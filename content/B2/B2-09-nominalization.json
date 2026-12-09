@@ -1,0 +1,571 @@
+{
+  "id": "B2-09",
+  "level": "B2",
+  "kind": "grammar",
+  "title": "VERBAL ↔ NOMINAL",
+  "file_title": "Verbal y nominal",
+  "subtitle": "Nominalisierung · convertir verbos y frases en sustantivos",
+  "icon": "🏗️",
+  "map": {
+    "center": "Verbo o adjetivo → sustantivo: <b>planen → die Planung</b>. Y una frase entera cabe en un trozo: <b>nach der Ankunft</b>.",
+    "listen": "nach der Ankunft",
+    "nodes": [
+      { "title": "Infinitivo → das", "icon": "📖", "color": "green", "rows": [["lesen", "<das>das Lesen</das>"], ["warten", "<das>das Warten</das>"], ["kochen", "<b>beim</b> <das>Kochen</das>"]], "after": "siempre <das>das</das> y con mayúscula" },
+      { "title": "Raíz + -ung → die", "icon": "🔴", "color": "red", "rows": [["planen", "<die>die Planung</die>"], ["lösen", "<die>die Lösung</die>"], ["entscheiden", "<die>die Entscheidung</die>"]] },
+      { "title": "Sin sufijo", "icon": "🧠", "color": "blue", "rows": [["anrufen", "<der>der Anruf</der>"], ["fliegen", "<der>der Flug</der>"], ["ankommen", "<die>die Ankunft</die>"]], "after": "¡apréndelas de memoria!" },
+      { "title": "Adjetivo → sustantivo", "icon": "✨", "color": "purple", "items": ["<das>das Gute</das>, <das>das Wichtigste</das>", "etwas <b>Neues</b>, nichts <b>Besonderes</b>", "<der>der</der>/<die>die Deutsche</die>, ein Deutsch<b>er</b>"] },
+      { "title": "Frase → trozo", "icon": "🗜️", "color": "orange", "rows": [["Nachdem ich angekommen bin", "Nach meiner Ankunft"], ["Weil es regnet", "Wegen des Regens"], ["Wenn Sie Fragen haben", "Bei Fragen"]] },
+      { "title": "¿Cuándo nominal?", "icon": "📄", "color": "teal", "items": ["emails formales, informes, noticias", "charlando: mejor verbal", "el sujeto pasa a genitivo: die Ankunft <b>des Zuges</b>"], "art": "💼" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["<s>Nach</s> ich angekommen bin, …"],
+      "good": ["<b>Nachdem</b> ich angekommen bin, …", "<b>Nach</b> meiner Ankunft …"],
+      "note": "nach es preposición: va con sustantivo. Si viene una frase con verbo al final, usa nachdem."
+    },
+    "mini": {
+      "es": "Escribe el sustantivo con su artículo:",
+      "de": "Schreib das Nomen mit Artikel.",
+      "items": [
+        { "q": "🗓️ planen → ______", "a": "die Planung" },
+        { "q": "📖 lesen → ______", "a": "das Lesen" },
+        { "q": "🚉 ankommen → ______", "a": "die Ankunft" },
+        { "q": "📞 anrufen → ______", "a": "der Anruf" },
+        { "q": "🤔 entscheiden → ______", "a": "die Entscheidung" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es nominalizar?",
+      "title_de": "Was ist Nominalisierung?",
+      "icon": "🔎",
+      "es": "<b>Nominalizar</b> es convertir un verbo o un adjetivo en <b>sustantivo</b> (un nombre): llegar → la llegada, decidir → la decisión, bueno → lo bueno. En español lo haces sin pensar: «Después de que llegue el tren» = «Tras la llegada del tren». El alemán escrito <mark>adora</mark> esta segunda forma: emails, informes, noticias y carteles de la Deutsche Bahn están llenos de ella. Aquí aprendes a fabricar sustantivos y a pasar de una frase (estilo <b>verbal</b>) a un trozo con preposición (estilo <b>nominal</b>), y al revés.",
+      "de": "Aus Verben und Adjektiven werden Nomen: planen → die Planung. Statt eines Nebensatzes steht eine Präposition mit Nomen: nach der Ankunft.",
+      "formula": ["planen → *die Planung*", "Nachdem der Zug angekommen ist → *Nach der Ankunft des Zuges*"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · El infinitivo, tal cual: das",
+      "title_de": "Der Infinitiv als Nomen",
+      "icon": "📖",
+      "color": "green",
+      "es": "La forma más fácil: coges el infinitivo, le pones <mark>mayúscula</mark> y <das>das</das>. Vale para <b>cualquier</b> verbo y expresa la acción en sí: <das>das Lesen</das> (el leer, la lectura), <das>das Warten</das> (la espera). Dos combinaciones de oro: <b>beim</b> + infinitivo = «mientras / al hacer algo» y <b>zum</b> + infinitivo = «para hacer algo». Si el verbo lleva complemento, se pega: Auto fahren → <das>das Autofahren</das>.",
+      "de": "Jeder Infinitiv kann ein Nomen sein: das Lesen, das Warten. Beim Kochen = während man kocht. Zum Lesen = um zu lesen.",
+      "formula": ["lesen → *das Lesen*", "*beim* Kochen = mientras cocino", "*zum* Lesen = para leer"],
+      "examples": [
+        { "de": "<das>Das Warten</das> beim Bürgeramt nervt.", "es": "La espera en el Bürgeramt saca de quicio.", "icon": "⏳" },
+        { "de": "Beim Kochen hört Jonas Podcasts.", "es": "Mientras cocina, Jonas escucha pódcasts.", "icon": "🍳" },
+        { "de": "Ich brauche meine Brille zum Lesen.", "es": "Necesito las gafas para leer.", "icon": "👓" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Raíz + -ung: die",
+      "title_de": "Verbstamm + -ung",
+      "icon": "🔴",
+      "color": "red",
+      "es": "Quitas el -en del infinitivo y añades <b>-ung</b>: el resultado es <mark>siempre</mark> <die>die</die> (→ A1-15) y casi siempre plural en -en. Es el sufijo estrella de la oficina: planen → <die>die Planung</die>, liefern → <die>die Lieferung</die>, sich bewerben → <die>die Bewerbung</die>. <em>Pero ojo:</em> no todos los verbos lo aceptan. No existe <s>die Ankommung</s> ni <s>die Helfung</s>. Si dudas, busca en el diccionario. Más sufijos (-heit, -keit, -nis…) en → C1-06.",
+      "de": "Verbstamm + -ung ergibt ein feminines Nomen: planen → die Planung. Aber nicht jedes Verb hat ein -ung-Nomen.",
+      "formula": ["plan(en) + *ung* → die Planung", "entscheid(en) + *ung* → die Entscheidung"],
+      "examples": [
+        { "de": "<die>Die Planung</die> dauert zu lange.", "es": "La planificación está tardando demasiado.", "icon": "🗓️" },
+        { "de": "<die>Die Lieferung</die> kommt morgen.", "es": "La entrega llega mañana.", "icon": "📦" },
+        { "de": "Wir warten auf <die>die Entscheidung</die> von Herrn Weber.", "es": "Esperamos la decisión del señor Weber.", "icon": "🤔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Sin sufijo: la raíz pelada",
+      "title_de": "Nomen ohne Endung",
+      "icon": "🧠",
+      "color": "blue",
+      "es": "Muchos verbos frecuentes forman un sustantivo <b>corto</b>, a veces con otra vocal. Estos hay que <mark>memorizarlos</mark>, pero hay pistas: la raíz sola suele ser <der>der</der> (anrufen → <der>der Anruf</der>, besuchen → <der>der Besuch</der>, fliegen → <der>der Flug</der>, umziehen → <der>der Umzug</der>); las que acaban en <b>-t</b> o <b>-e</b> suelen ser <die>die</die> (ankommen → <die>die Ankunft</die>, abfahren → <die>die Abfahrt</die>, helfen → <die>die Hilfe</die>). Y los verbos en <b>-ieren</b> dan <b>-ion</b>: reagieren → <die>die Reaktion</die>.",
+      "de": "Viele Nomen haben keine Endung: der Anruf, der Flug. Nomen auf -t oder -e sind oft feminin: die Ankunft, die Hilfe. -ieren → -ion.",
+      "formula": ["anrufen → *der* Anruf", "ankommen → *die* Ankunft", "reagieren → *die* Reaktion"],
+      "examples": [
+        { "de": "Danke für <der>den Anruf</der>!", "es": "¡Gracias por la llamada!", "icon": "📞" },
+        { "de": "<die>Die Ankunft</die> ist um 18 Uhr.", "say": "ánkunft", "es": "La llegada es a las 18:00.", "icon": "🚉" },
+        { "de": "<der>Der Umzug</der> war ein Albtraum.", "es": "La mudanza fue una pesadilla.", "icon": "📦" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Adjetivos: lo bueno, algo nuevo",
+      "title_de": "Adjektive als Nomen",
+      "icon": "✨",
+      "color": "purple",
+      "es": "Un adjetivo con mayúscula se vuelve sustantivo y <mark>se declina como un adjetivo</mark> (→ A2-16, A2-17). Para ideas usa <das>das</das>: <das>das Gute</das> (lo bueno), <das>das Wichtigste</das> (lo más importante). Tras <b>etwas, nichts, viel, wenig</b> se añade <b>-es</b>: etwas Neues, nichts Besonderes; tras <b>alles</b>, <b>-e</b>: alles Gute. Para personas: <der>der Deutsche</der>, <die>die Deutsche</die>, pero ein Deutsch<b>er</b>. Los participios (die Reisenden) van en → B2-06.",
+      "de": "Adjektive als Nomen schreibt man groß und dekliniert sie wie Adjektive: das Gute, etwas Neues, alles Gute, ein Deutscher.",
+      "formula": ["das + *Gute* → lo bueno", "etwas + *Neues* → algo nuevo", "alles + *Gute* → todo lo mejor"],
+      "examples": [
+        { "de": "<das>Das Wichtigste</das> zuerst: der Termin.", "es": "Lo más importante primero: la cita.", "icon": "☝️" },
+        { "de": "Gibt es etwas Neues im Büro?", "es": "¿Hay algo nuevo en la oficina?", "icon": "🗞️" },
+        { "de": "Mehmet ist ein Bekannter von mir.", "es": "Mehmet es un conocido mío.", "icon": "🤝" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · ¿Y el sujeto? Al genitivo",
+      "title_de": "Subjekt und Objekt im Genitiv",
+      "icon": "🧲",
+      "color": "teal",
+      "es": "Al nominalizar, el verbo desaparece y sus compañeros se reorganizan. El <b>sujeto</b> y el <b>complemento directo</b> (lo que recibe la acción) pasan a <mark>genitivo</mark> (→ B1-07): der Zug kommt an → die Ankunft <b>des Zuges</b>. Si es un pronombre, se convierte en <b>posesivo</b>: ich komme an → <b>meine</b> Ankunft. Sin artículo, usa <b>von</b>: die Planung <b>von</b> Projekten. Y el <b>adverbio</b> se convierte en <b>adjetivo</b> con terminación: schnell reagieren → die schnell<b>e</b> Reaktion.",
+      "de": "Subjekt und Objekt → Genitiv oder Possessivartikel: die Ankunft des Zuges, meine Ankunft. Adverb → Adjektiv: die schnelle Reaktion.",
+      "formula": ["*der Zug* kommt an → die Ankunft *des Zuges*", "*ich* komme an → *meine* Ankunft", "*schnell* reagieren → die *schnelle* Reaktion"],
+      "examples": [
+        { "de": "Wir planen das Projekt. → <die>die Planung</die> des Projekts", "es": "Planificamos el proyecto. → la planificación del proyecto", "icon": "📊" },
+        { "de": "Lena reagiert schnell. → Lenas schnelle Reaktion", "es": "Lena reacciona rápido. → la rápida reacción de Lena", "icon": "⚡" },
+        { "de": "Sie entscheiden. → Ihre Entscheidung", "es": "Usted decide. → su decisión", "icon": "✅" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Conjunción → preposición",
+      "title_de": "Konjunktion → Präposition",
+      "icon": "🗜️",
+      "color": "orange",
+      "es": "Este es el gran truco: cada <b>conjunción</b> (une frases y manda el verbo al final) tiene una <b>preposición</b> gemela que va con sustantivo. nachdem → <b>nach</b>, bevor → <b>vor</b>, weil → <b>wegen</b>, obwohl → <b>trotz</b>, wenn/als → <b>bei</b>, indem → <b>durch</b>. Resultado: <mark>la subordinada desaparece</mark> y la frase se queda con un solo verbo. Tienes la lista completa en la tabla. Las preposiciones de genitivo cultas (aufgrund, infolge…) están en → B2-08.",
+      "de": "Jede Konjunktion hat eine Präposition als Partner: nachdem → nach, weil → wegen, obwohl → trotz, wenn → bei.",
+      "formula": ["*Weil* es regnet, + bleiben wir hier.", "*Wegen* des Regens + bleiben wir hier."],
+      "examples": [
+        { "de": "Nachdem ich angekommen bin, rufe ich an. → Nach meiner Ankunft rufe ich an.", "es": "Cuando haya llegado, llamo. → Tras mi llegada, llamo.", "icon": "🛬" },
+        { "de": "Obwohl er krank war, kam er. → Trotz seiner Krankheit kam er.", "es": "Aunque estaba enfermo, vino. → A pesar de su enfermedad, vino.", "icon": "🤧" },
+        { "de": "Indem man jeden Tag übt, … → Durch tägliches Üben …", "es": "Practicando cada día… → Con la práctica diaria…", "icon": "💪" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Al revés: descomprimir",
+      "title_de": "Vom Nominalstil zum Verbalstil",
+      "icon": "🔓",
+      "color": "pink",
+      "es": "Muchas veces te tocará <b>entender</b> estilo nominal más que producirlo: una carta del Finanzamt, un correo de RR. HH. Truco: <mark>busca el sustantivo de acción</mark> (-ung, infinitivo, raíz), conviértelo en verbo, pon el genitivo como sujeto y la preposición como conjunción. «Bei Verlust der Karte» → Wenn <b>man</b> die Karte <b>verliert</b>. Al hablar, el alemán también prefiere el estilo verbal, como tú.",
+      "de": "Nominalstil verstehen: Nomen → Verb, Genitiv → Subjekt oder Objekt, Präposition → Konjunktion.",
+      "formula": ["*Bei* Verlust der Karte", "→ *Wenn* man die Karte *verliert*"],
+      "examples": [
+        { "de": "Bei Verlust der Karte rufen Sie bitte sofort an.", "es": "Si pierde la tarjeta, llame inmediatamente.", "icon": "💳" },
+        { "de": "Nach Ablauf der Frist ist keine Änderung möglich.", "es": "Una vez vencido el plazo, no se puede cambiar nada.", "icon": "⏰" },
+        { "de": "Vor Betreten der Baustelle Helm aufsetzen!", "es": "¡Ponerse el casco antes de entrar en la obra!", "icon": "⛑️" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las parejas: conjunción ↔ preposición",
+      "title_de": "Verbalstil und Nominalstil",
+      "icon": "🧭",
+      "head": ["Verbal (conjunción)", "Nominal (preposición + caso)", "Ejemplo verbal", "Ejemplo nominal"],
+      "rows": [
+        ["nachdem", "nach + D", "Nachdem wir gegessen hatten, …", "Nach dem Essen …"],
+        ["bevor", "vor + D", "Bevor das Meeting beginnt, …", "Vor Beginn des Meetings …"],
+        ["während", "während + G / beim", "Während wir essen, …", "Während des Essens / Beim Essen …"],
+        ["als, wenn (tiempo)", "bei + D", "Als ich umgezogen bin, …", "Bei meinem Umzug …"],
+        ["wenn, falls (condición)", "bei + D", "Wenn Sie Fragen haben, …", "Bei Fragen …"],
+        ["seit(dem)", "seit + D", "Seit ich angekommen bin, …", "Seit meiner Ankunft …"],
+        ["bis", "bis zu + D", "Bis das Projekt abgeschlossen ist, …", "Bis zum Abschluss des Projekts …"],
+        ["weil, da", "wegen + G", "Weil es stark regnet, …", "Wegen des starken Regens …"],
+        ["obwohl", "trotz + G", "Obwohl er krank war, …", "Trotz seiner Krankheit …"],
+        ["um … zu, damit", "zu + D / für + A", "Um das Projekt zu planen, …", "Zur Planung des Projekts …"],
+        ["indem", "durch + A", "Indem man täglich übt, …", "Durch tägliches Üben …"],
+        ["ohne dass, ohne … zu", "ohne + A", "Ohne dass man sich anmeldet, …", "Ohne Anmeldung …"]
+      ],
+      "note": "D = dativo, A = acusativo, G = genitivo. Fíjate: en la columna nominal hay un solo verbo en toda la frase.",
+      "note_de": "Im Nominalstil hat der Satz nur noch ein Verb."
+    },
+    {
+      "t": "vocab",
+      "title": "Verbo → sustantivo en la oficina",
+      "title_de": "Nomen aus dem Büroalltag",
+      "icon": "💼",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<die>die Besprechung</die>, -en", "es": "besprechen · la reunión", "icon": "🗣️" },
+        { "de": "<die>die Bewerbung</die>, -en", "es": "sich bewerben · la candidatura", "icon": "📨" },
+        { "de": "<die>die Verspätung</die>, -en", "es": "sich verspäten · el retraso", "icon": "🚆", "say": "feashpéetung" },
+        { "de": "<die>die Kündigung</die>, -en", "es": "kündigen · el despido o la dimisión", "icon": "🚪", "say": "kündigung" },
+        { "de": "<die>die Genehmigung</die>, -en", "es": "genehmigen · el permiso", "icon": "✅", "say": "guənéemigung" },
+        { "de": "<die>die Teilnahme</die>", "es": "teilnehmen · la participación", "icon": "🙋", "say": "táilnaamə" },
+        { "de": "<die>die Abgabe</die>, -n", "es": "abgeben · la entrega", "icon": "📤" },
+        { "de": "<die>die Rückmeldung</die>, -en", "es": "sich zurückmelden · la respuesta, el feedback", "icon": "💬" },
+        { "de": "<der>der Abschluss</der>, ¨-e", "es": "abschließen · el cierre, el título", "icon": "🎓", "say": "ápshlus" },
+        { "de": "<der>der Antrag</der>, ¨-e", "es": "beantragen · la solicitud", "icon": "📝" },
+        { "de": "<der>der Anstieg</der>, -e", "es": "ansteigen · la subida", "icon": "📈" },
+        { "de": "<der>der Rückgang</der>, ¨-e", "es": "zurückgehen · el descenso", "icon": "📉" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Dos estilos, una idea",
+      "title_de": "Zwei Stile, eine Idee",
+      "es": "Las dos columnas dicen lo mismo. La de la izquierda es la de la charla; la de la derecha, la del email a Herr Weber.",
+      "de": "Verbalstil für Gespräche, Nominalstil für E-Mails und Berichte.",
+      "cols": [
+        { "head": "🗣️ Verbal · hablar, chatear", "color": "green", "items": ["<b>Nachdem</b> wir das besprochen <b>haben</b>, …", "<b>Weil</b> die Bahn <b>streikt</b>, …", "<b>Wenn</b> Sie Fragen <b>haben</b>, …", "<b>Bevor</b> das Meeting <b>beginnt</b>, …"] },
+        { "head": "📄 Nominal · emails, informes", "color": "blue", "items": ["<b>Nach</b> der Besprechung …", "<b>Wegen</b> des Bahnstreiks …", "<b>Bei</b> Fragen …", "<b>Vor</b> Beginn des Meetings …"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Nach der Besprechung schicke ich Ihnen das Protokoll.", "es": "Después de la reunión le envío el acta.", "icon": "📧" },
+        { "de": "Wegen des Bahnstreiks arbeite ich heute im Homeoffice.", "es": "Por la huelga de trenes, hoy teletrabajo.", "icon": "🏠" },
+        { "de": "Bei Fragen stehe ich Ihnen gern zur Verfügung.", "es": "Si tiene preguntas, estoy a su disposición.", "icon": "🙋" },
+        { "de": "Trotz der hohen Miete bleibt Jonas in der WG.", "es": "A pesar del alquiler alto, Jonas se queda en el piso compartido.", "icon": "💸" },
+        { "de": "Nach dem Umzug muss ich mich ummelden.", "es": "Después de la mudanza tengo que empadronarme en la nueva dirección.", "icon": "📦" },
+        { "de": "Seit meiner Ankunft in Berlin lerne ich jeden Tag Deutsch.", "es": "Desde que llegué a Berlín, estudio alemán cada día.", "icon": "🇩🇪" },
+        { "de": "Beim Aufräumen hat Jonas seinen Schlüssel gefunden.", "es": "Ordenando, Jonas encontró su llave.", "icon": "🔑" },
+        { "de": "Das Rauchen ist im ganzen Gebäude verboten.", "es": "Está prohibido fumar en todo el edificio.", "icon": "🚭" },
+        { "de": "Frau Schmidt erwartet die pünktliche Zahlung der Miete.", "es": "La señora Schmidt espera el pago puntual del alquiler.", "icon": "🧾" },
+        { "de": "Zur Vorbereitung des Meetings lese ich den Bericht.", "es": "Para preparar la reunión, leo el informe.", "icon": "📑" },
+        { "de": "Durch regelmäßiges Üben wird dein Deutsch besser.", "es": "Practicando con regularidad, tu alemán mejora.", "icon": "💪" },
+        { "de": "Ich wünsche dir alles Gute zum Geburtstag!", "es": "¡Te deseo todo lo mejor en tu cumpleaños!", "icon": "🎂" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "error",
+      "title": "¡Caza al monstruo!",
+      "items": [
+        { "bad": "<s>Nach</s> ich gegessen habe, …", "good": "<b>Nachdem</b> ich gegessen habe, … / <b>Nach</b> dem Essen …", "why": "nach es preposición y no puede llevar una frase con verbo. Para frase, nachdem.", "why_de": "nach + Nomen, nachdem + Nebensatz." },
+        { "bad": "<s>Wegen</s> es regnet, …", "good": "<b>Weil</b> es regnet, … / <b>Wegen</b> des Regens …", "why": "Igual: wegen va con sustantivo en genitivo; weil, con frase.", "why_de": "wegen + Genitiv, weil + Nebensatz." },
+        { "bad": "beim <s>essen</s>", "good": "beim <b>Essen</b>", "why": "Un infinitivo sustantivado es un sustantivo: mayúscula. La pista es el artículo (beim = bei dem).", "why_de": "Nominalisierte Verben schreibt man groß." },
+        { "bad": "<s>die</s> Lesen", "good": "<das>das Lesen</das>", "why": "El infinitivo sustantivado es siempre neutro.", "why_de": "Der Infinitiv als Nomen ist immer neutral." },
+        { "bad": "die <s>Ankommung</s>", "good": "<die>die Ankunft</die>", "why": "No todo verbo admite -ung. Las formas cortas hay que aprenderlas.", "why_de": "Nicht jedes Verb bildet ein Nomen auf -ung." },
+        { "bad": "die Planung <s>das</s> Projekt", "good": "die Planung <b>des Projekts</b>", "why": "El complemento del verbo pasa a genitivo al nominalizar.", "why_de": "Das Objekt steht im Genitiv." },
+        { "bad": "die <s>schnell</s> Reaktion", "good": "die <b>schnelle</b> Reaktion", "why": "El adverbio se convierte en adjetivo delante del sustantivo, y lleva terminación.", "why_de": "Adverb → Adjektiv mit Endung." },
+        { "bad": "etwas <s>neues</s>, alles <s>gute</s>", "good": "etwas <b>Neues</b>, alles <b>Gute</b>", "why": "Tras etwas, nichts, viel y alles, el adjetivo es sustantivo: mayúscula.", "why_de": "Nach etwas, nichts, alles: großschreiben." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "De verbal a nominal en 4 pasos",
+      "title_de": "In vier Schritten zum Nominalstil",
+      "color": "orange",
+      "items": [
+        { "es": "Localiza la conjunción y cámbiala por su preposición gemela: <b>nachdem → nach</b>.", "de": "Konjunktion → Präposition." },
+        { "es": "Convierte el verbo en sustantivo con su artículo: ankommen → <die>die Ankunft</die>.", "de": "Verb → Nomen mit Artikel." },
+        { "es": "El sujeto o el complemento pasan a <b>genitivo</b> o a posesivo: der Zug → <b>des Zuges</b>, ich → <b>meine</b>.", "de": "Subjekt/Objekt → Genitiv oder Possessivartikel." },
+        { "es": "Declina el artículo según la preposición (nach + dativo: <b>nach der</b> Ankunft) y pon el verbo principal en posición 2.", "de": "Kasus nach der Präposition, dann Verb auf Position 2." },
+        { "es": "Léelo en voz alta. Si suena a Hacienda, en una charla vuelve al estilo verbal 😉.", "de": "Klingt es zu bürokratisch? Dann lieber verbal." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Lena te pule el email",
+      "title_de": "Lena korrigiert deine E-Mail",
+      "lines": [
+        { "who": "Lena", "de": "Zeig mal! Was schreibst du Herrn Weber?", "es": "¡A ver! ¿Qué le escribes al señor Weber?" },
+        { "who": "Tú", "de": "„Nachdem wir das Projekt besprochen haben, schicke ich Ihnen den Bericht.“", "es": "«Después de que hayamos hablado del proyecto, le envío el informe»." },
+        { "who": "Lena", "de": "Richtig, aber lang. Schreib: „Nach der Besprechung des Projekts …“", "es": "Correcto, pero largo. Escribe: «Tras la reunión sobre el proyecto…»." },
+        { "who": "Tú", "de": "Und hier? „Weil der Lieferant sich verspätet hat, …“", "es": "¿Y aquí? «Como el proveedor se ha retrasado…»." },
+        { "who": "Lena", "de": "„Wegen der Verspätung des Lieferanten …“ Klingt sofort professionell!", "es": "«Debido al retraso del proveedor…». ¡Suena profesional al instante!" },
+        { "who": "Tú", "de": "Super. Und beim Mittagessen rede ich dann auch so?", "es": "Genial. ¿Y en la comida hablo también así?" },
+        { "who": "Lena", "de": "Bloß nicht! Sonst denken alle, du bist vom Finanzamt. 😄", "es": "¡Ni se te ocurra! Si no, todos pensarán que eres de Hacienda." },
+        { "who": "Tú", "de": "Verstanden: nominal für Herrn Weber, verbal für dich.", "es": "Entendido: nominal para el señor Weber, verbal para ti." }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡No te pases de nominal!",
+      "es": "Una frase con tres sustantivos de acción seguidos es el famoso <b>Behördendeutsch</b> (alemán de ventanilla): «Nach Durchführung der Überprüfung der Unterlagen…». Se entiende, pero cansa. En B2 basta con <mark>una nominalización por frase</mark>. El estilo nominal denso, el de tesis y artículos, llega en → C1-03.",
+      "de": "Zu viele Nomen machen den Text schwer. Eine Nominalisierung pro Satz reicht."
+    },
+    {
+      "t": "tip",
+      "title": "El truco del titular",
+      "title_de": "Der Schlagzeilen-Trick",
+      "es": "Los titulares de prensa son estilo nominal puro: «<b>Streik bei der Bahn</b>», «<b>Anstieg der Mieten in Berlin</b>», «<b>Rücktritt des Ministers</b>». Ejercicio diario de 2 minutos: abre una web de noticias alemana, elige un titular y <mark>cuéntalo con una frase verbal</mark>: «Die Mieten in Berlin steigen». Y al revés: resume tu día en titulares. «Ankunft im Büro um 9. Kaffee. Besprechung mit Herrn Weber.» 📰",
+      "de": "Schlagzeilen sind Nominalstil. Mach daraus Sätze mit Verb, und aus Sätzen Schlagzeilen."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "match",
+      "title": "Verbo y sustantivo",
+      "title_de": "Verb und Nomen",
+      "icon": "🔗",
+      "es": "Une cada verbo con su sustantivo.",
+      "de": "Verbinde Verb und Nomen.",
+      "pairs": [
+        ["planen", "die Planung"],
+        ["ankommen", "die Ankunft"],
+        ["anrufen", "der Anruf"],
+        ["helfen", "die Hilfe"],
+        ["fliegen", "der Flug"],
+        ["teilnehmen", "die Teilnahme"],
+        ["beginnen", "der Beginn"],
+        ["entscheiden", "die Entscheidung"]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Der, die o das?",
+      "title_de": "Der, die oder das?",
+      "icon": "🎨",
+      "es": "Todos son sustantivos que vienen de verbos. Clasifícalos por su artículo.",
+      "de": "Sortiere die Nomen nach ihrem Artikel.",
+      "cats": [
+        { "name": "🔵 der", "words": ["Anruf", "Besuch", "Beginn", "Flug", "Verkauf", "Umzug"] },
+        { "name": "🔴 die", "words": ["Planung", "Ankunft", "Hilfe", "Abfahrt", "Lösung", "Teilnahme"] },
+        { "name": "🟢 das", "words": ["Lesen", "Warten", "Rauchen", "Schwimmen", "Kochen", "Aufräumen"] }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Conjunción o preposición?",
+      "title_de": "Konjunktion oder Präposition?",
+      "icon": "⭕",
+      "es": "Mira lo que viene detrás: ¿una frase con verbo o un sustantivo? Rodea la palabra correcta.",
+      "de": "Satz mit Verb oder Nomen? Kreise das richtige Wort ein.",
+      "items": [
+        { "q": "[Nach|Nachdem] dem Meeting gehen wir essen.", "a": "Nach" },
+        { "q": "[Nach|Nachdem] wir gegessen haben, arbeiten wir weiter.", "a": "Nachdem" },
+        { "q": "[Wegen|Weil] des Streiks fährt kein Zug.", "a": "Wegen" },
+        { "q": "[Wegen|Weil] die Bahn streikt, fahre ich mit dem Rad.", "a": "Weil" },
+        { "q": "[Trotz|Obwohl] des Regens joggt Jonas.", "a": "Trotz" },
+        { "q": "[Trotz|Obwohl] es regnet, joggt Jonas.", "a": "Obwohl" },
+        { "q": "[Vor|Bevor] dem Termin rufe ich Sie an.", "a": "Vor" },
+        { "q": "[Bei|Wenn] Problemen rufen Sie mich bitte an.", "a": "Bei" },
+        { "q": "[Während|Beim] Essen redet Frau Schmidt über den Müll.", "a": "Beim" },
+        { "q": "[Durch|Indem] tägliches Üben wird dein Deutsch besser.", "a": "Durch" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Verbos y adjetivos con mayúscula",
+      "title_de": "Verben und Adjektive als Nomen",
+      "icon": "✏️",
+      "es": "Convierte la palabra del paréntesis en sustantivo. ¡Mayúscula y terminación!",
+      "de": "Mach aus dem Wort in Klammern ein Nomen.",
+      "items": [
+        { "q": "Beim ___ hört Jonas Musik.", "hint": "kochen", "a": "Kochen" },
+        { "q": "___ ist hier verboten.", "hint": "rauchen", "a": "Rauchen" },
+        { "q": "Ich brauche eine Brille zum ___.", "hint": "lesen", "a": "Lesen" },
+        { "q": "Das lange ___ beim Bürgeramt nervt.", "hint": "warten", "a": "Warten" },
+        { "q": "Ich wünsche dir alles ___!", "hint": "gut", "a": "Gute" },
+        { "q": "Gibt es etwas ___?", "hint": "neu", "a": "Neues" },
+        { "q": "Das ___ zuerst: der Termin.", "hint": "wichtig, superlativo", "a": "Wichtigste" },
+        { "q": "Im Büro ist heute nichts ___ passiert.", "hint": "besonders", "a": "Besonderes" },
+        { "q": "Mehmet ist ein ___ von mir.", "hint": "bekannt", "a": "Bekannter" },
+        { "q": "Beim ___ telefoniert man nicht.", "hint": "Auto fahren", "a": "Autofahren" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Fábrica de sustantivos",
+      "title_de": "Die Nomenfabrik",
+      "icon": "🏭",
+      "wide": true,
+      "es": "Completa: el sustantivo con su artículo o el verbo del que viene.",
+      "de": "Ergänze Nomen mit Artikel oder das Verb.",
+      "head": ["Verbo", "Sustantivo", "Español"],
+      "rows": [
+        ["planen", "?die Planung", "la planificación"],
+        ["?ankommen", "die Ankunft", "la llegada"],
+        ["anrufen", "?der Anruf", "la llamada"],
+        ["sich bewerben", "?die Bewerbung", "la candidatura"],
+        ["?abfahren", "die Abfahrt", "la salida (de un tren)"],
+        ["teilnehmen", "?die Teilnahme", "la participación"],
+        ["umziehen", "?der Umzug", "la mudanza"],
+        ["?entscheiden", "die Entscheidung", "la decisión"],
+        ["abschließen", "?der Abschluss", "el cierre"],
+        ["reagieren", "?die Reaktion", "la reacción"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "La preposición gemela",
+      "title_de": "Die passende Präposition",
+      "icon": "🧩",
+      "es": "Completa con la preposición que sustituye a la frase en cursiva.",
+      "de": "Ergänze die passende Präposition.",
+      "bank": ["nach", "vor", "wegen", "trotz", "während", "bei", "seit", "bis zum", "zur", "ohne"],
+      "items": [
+        { "q": "Ich rufe dich ___ meiner Ankunft an. <i>(nachdem ich angekommen bin)</i>", "a": "nach" },
+        { "q": "Das Spiel fällt ___ des Regens aus. <i>(weil es regnet)</i>", "a": "wegen" },
+        { "q": "Lena kommt ___ ihrer Erkältung ins Büro. <i>(obwohl sie erkältet ist)</i>", "a": "trotz" },
+        { "q": "Lena schläft ___ des Films ein. <i>(während der Film läuft)</i>", "a": "während" },
+        { "q": "Wir sprechen ___ dem Meeting kurz. <i>(bevor das Meeting beginnt)</i>", "a": "vor" },
+        { "q": "Schreiben Sie mir ___ Fragen eine Mail. <i>(wenn Sie Fragen haben)</i>", "a": "bei" },
+        { "q": "Ich wohne ___ meinem Umzug in Kreuzberg. <i>(seit ich umgezogen bin)</i>", "a": "seit" },
+        { "q": "Das Team bleibt ___ Abschluss des Projekts zusammen. <i>(bis das Projekt abgeschlossen ist)</i>", "a": "bis zum" },
+        { "q": "Wir treffen uns ___ Vorbereitung der Messe. <i>(um die Messe vorzubereiten)</i>", "a": "zur" },
+        { "q": "Hier kommt niemand ___ Termin rein. <i>(wenn er keinen Termin hat)</i>", "a": "ohne" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De verbal a nominal",
+      "title_de": "Vom Verbalstil zum Nominalstil",
+      "icon": "🗜️",
+      "es": "Convierte la subordinada en preposición + sustantivo.",
+      "de": "Forme den Nebensatz in eine Präposition mit Nomen um.",
+      "items": [
+        { "q": "Nachdem der Zug angekommen war, …", "a": "Nach der Ankunft des Zuges …" },
+        { "q": "Weil es stark regnete, …", "a": "Wegen des starken Regens …" },
+        { "q": "Bevor das Meeting beginnt, …", "a": "Vor (dem) Beginn des Meetings …" },
+        { "q": "Obwohl er krank war, …", "a": "Trotz seiner Krankheit …" },
+        { "q": "Wenn Sie Fragen haben, …", "a": "Bei Fragen …" },
+        { "q": "Während wir essen, …", "a": "Beim Essen … / Während des Essens …" },
+        { "q": "Um das Projekt zu planen, …", "a": "Zur Planung des Projekts …" },
+        { "q": "Indem man jeden Tag übt, …", "a": "Durch tägliches Üben …" },
+        { "q": "Seit ich umgezogen bin, …", "a": "Seit meinem Umzug …" },
+        { "q": "Bis das Projekt abgeschlossen ist, …", "a": "Bis zum Abschluss des Projekts …" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De nominal a verbal",
+      "title_de": "Vom Nominalstil zum Verbalstil",
+      "icon": "🔓",
+      "es": "Descomprime: escribe la frase con una subordinada (conjunción + verbo al final).",
+      "de": "Schreib den Satz mit einem Nebensatz.",
+      "items": [
+        { "q": "Nach dem Abschluss ihres Studiums ging Sophie nach München.", "a": "Nachdem Sophie ihr Studium abgeschlossen hatte, ging sie nach München." },
+        { "q": "Wegen der Verspätung des Zuges kam Lena zu spät.", "a": "Weil der Zug Verspätung hatte, kam Lena zu spät." },
+        { "q": "Trotz der hohen Miete bleibt Jonas in der WG.", "a": "Obwohl die Miete hoch ist, bleibt Jonas in der WG." },
+        { "q": "Bei schlechtem Wetter bleiben wir zu Hause.", "a": "Wenn das Wetter schlecht ist, bleiben wir zu Hause." },
+        { "q": "Vor meiner Abfahrt kaufe ich noch Wasser bei Mehmet.", "a": "Bevor ich abfahre, kaufe ich noch Wasser bei Mehmet." },
+        { "q": "Nach der Entscheidung des Chefs informieren wir das Team.", "a": "Nachdem der Chef entschieden hat, informieren wir das Team." },
+        { "q": "Beim Aufräumen hat Jonas seinen Schlüssel gefunden.", "a": "Als (o: Während) Jonas aufgeräumt hat, hat er seinen Schlüssel gefunden." },
+        { "q": "Ohne Anmeldung bekommen Sie keinen Termin.", "a": "Wenn Sie sich nicht anmelden, bekommen Sie keinen Termin." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Un infinitivo convertido en sustantivo es siempre das.", "a": true },
+        { "q": "Todos los verbos forman su sustantivo con -ung.", "a": false, "why": "ankommen → die Ankunft, anrufen → der Anruf" },
+        { "q": "Detrás de la preposición nach puede ir una frase con el verbo al final.", "a": false, "why": "nach + sustantivo; con frase, nachdem" },
+        { "q": "Al nominalizar, el sujeto suele pasar a genitivo: die Ankunft des Zuges.", "a": true },
+        { "q": "«etwas Neues» se escribe con mayúscula.", "a": true },
+        { "q": "El estilo nominal es lo más natural para charlar con amigos.", "a": false, "why": "suena acartonado: hablando se prefiere el verbal" },
+        { "q": "«beim Essen» significa «mientras se come».", "a": true },
+        { "q": "«schnell reagieren» se nominaliza como «die schnell Reaktion».", "a": false, "why": "el adverbio pasa a adjetivo con terminación: die schnelle Reaktion" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Nach ich gegessen habe, rufe ich dich an.", "a": "Nachdem ich gegessen habe, rufe ich dich an." },
+        { "q": "Beim essen liest Jonas die Nachrichten.", "a": "Beim Essen liest Jonas die Nachrichten." },
+        { "q": "Die Warten beim Arzt nervt.", "a": "Das Warten beim Arzt nervt." },
+        { "q": "Nach der Ankunft der Zug gehen wir ins Hotel.", "a": "Nach der Ankunft des Zuges gehen wir ins Hotel." },
+        { "q": "Ich wünsche dir alles gute!", "a": "Ich wünsche dir alles Gute!" },
+        { "q": "Die Ankommung der Gäste ist um acht.", "a": "Die Ankunft der Gäste ist um acht." },
+        { "q": "Trotz es regnet, gehen wir spazieren.", "a": "Obwohl es regnet, gehen wir spazieren." },
+        { "q": "Die schnell Reaktion von Lena hat uns gerettet.", "a": "Die schnelle Reaktion von Lena hat uns gerettet." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase nominal",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. La mayúscula te dice qué va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "gehen / Nach / essen / der / wir / Besprechung", "a": "Nach der Besprechung gehen wir essen." },
+        { "q": "fahre / des / Wegen / mit / Streiks / ich / dem / Rad", "a": "Wegen des Streiks fahre ich mit dem Rad." },
+        { "q": "Sie / Bei / bitte / an / Fragen / mich / rufen", "a": "Bei Fragen rufen Sie mich bitte an." },
+        { "q": "hört / Kochen / Podcasts / Beim / Jonas", "a": "Beim Kochen hört Jonas Podcasts." },
+        { "q": "Regens / grillen / Trotz / im / des / wir / Park", "a": "Trotz des Regens grillen wir im Park." },
+        { "q": "der / Vor / schalten / Konferenz / alle / Beginn / aus / Handys / ihre", "a": "Vor Beginn der Konferenz schalten alle ihre Handys aus." },
+        { "q": "des / lese / Zur / den / Meetings / ich / Vorbereitung / Bericht", "a": "Zur Vorbereitung des Meetings lese ich den Bericht." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce usando el estilo nominal (preposición + sustantivo).",
+      "de": "Übersetze im Nominalstil.",
+      "items": [
+        { "q": "Después de la reunión te llamo. <i>(die Besprechung)</i>", "a": "Nach der Besprechung rufe ich dich an." },
+        { "q": "Por la huelga no circulan trenes. <i>(der Streik)</i>", "a": "Wegen des Streiks fahren keine Züge." },
+        { "q": "Lo más importante es la salud.", "a": "Das Wichtigste ist die Gesundheit." },
+        { "q": "Al conducir no se usa el móvil.", "a": "Beim Autofahren benutzt man kein Handy." },
+        { "q": "¡Te deseo todo lo mejor!", "a": "Ich wünsche dir alles Gute!" },
+        { "q": "Antes del viaje tengo que hacer la maleta. <i>(die Reise)</i>", "a": "Vor der Reise muss ich den Koffer packen." },
+        { "q": "A pesar de la lluvia, Jonas va en bici.", "a": "Trotz des Regens fährt Jonas mit dem Fahrrad." },
+        { "q": "La llegada del tren se retrasa diez minutos.", "a": "Die Ankunft des Zuges verzögert sich um zehn Minuten." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Un email muy nominal",
+      "title_de": "Eine E-Mail im Nominalstil",
+      "icon": "📧",
+      "es": "Lee el email de Herr Weber y contesta.",
+      "de": "Lies die E-Mail und beantworte die Fragen.",
+      "text_title": "Umzug der Abteilung",
+      "text": [
+        "Liebes Team, nach der Fertigstellung des neuen Büros findet der Umzug unserer Abteilung am 15. März statt. Wegen der Umbauarbeiten ist das Gebäude an diesem Tag ab 12 Uhr geschlossen.",
+        "Vor dem Umzug bitte ich Sie um das Einpacken Ihrer Unterlagen. Zur Vorbereitung finden Sie Kartons im Keller. Bei Fragen wenden Sie sich bitte an Lena.",
+        "Nach Abschluss des Umzugs gibt es ein kleines Fest. Für Ihre Mithilfe bedanke ich mich schon jetzt. Viele Grüße, Weber"
+      ],
+      "items": [
+        { "q": "La mudanza es antes de que esté terminada la oficina nueva.", "tf": true, "a": false, "why": "nach der Fertigstellung = después de terminarla" },
+        { "q": "El 15 de marzo el edificio cierra a mediodía por obras.", "tf": true, "a": true },
+        { "q": "Copia del texto un infinitivo sustantivado.", "a": "das Einpacken" },
+        { "q": "¿Qué preposición expresa la causa del cierre? ¿Con qué caso va?", "a": "wegen, con genitivo: wegen der Umbauarbeiten" },
+        { "q": "Escribe «Bei Fragen» en estilo verbal.", "a": "Wenn Sie Fragen haben, …" },
+        { "q": "Escribe «Nach Abschluss des Umzugs» en estilo verbal.", "a": "Nachdem der Umzug abgeschlossen ist, …" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de sustantivos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, di el verbo del que viene.",
+      "de": "Finde die 10 Nomen und sag das Verb dazu.",
+      "words": ["Planung", "Ankunft", "Abfahrt", "Besuch", "Anruf", "Lösung", "Beginn", "Hilfe", "Umzug", "Teilnahme"],
+      "clues": ["die Planung · planen", "die Ankunft · ankommen", "die Abfahrt · abfahren", "der Besuch · besuchen", "der Anruf · anrufen", "die Lösung · lösen", "der Beginn · beginnen", "die Hilfe · helfen", "der Umzug · umziehen", "die Teilnahme · teilnehmen"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe en estilo nominal, como en un email de trabajo.",
+      "de": "Schreib im Nominalstil.",
+      "items": [
+        { "q": "Avisa a tu jefe de que llegas tarde por un retraso del tren (wegen).", "lines": 2, "a": "Ej.: Wegen einer Verspätung des Zuges komme ich heute etwa 20 Minuten später." },
+        { "q": "Anuncia qué harás después de la reunión y antes del fin de semana (nach, vor).", "lines": 2, "a": "Ej.: Nach der Besprechung schicke ich Ihnen das Protokoll. Vor dem Wochenende bekommen Sie den Bericht." },
+        { "q": "Escribe tres titulares sobre tu semana.", "lines": 2, "a": "Ej.: Ankunft in Berlin. Anmeldung beim Bürgeramt. Umzug in die WG." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Convierto cualquier infinitivo en sustantivo: <das>das Lesen</das>, beim Kochen.", "de": "Ich kann Infinitive nominalisieren." },
+    { "es": "Conozco los sustantivos en -ung y los cortos: <die>die Planung</die>, <der>der Anruf</der>, <die>die Ankunft</die>.", "de": "Ich kenne Nomen auf -ung und ohne Endung." },
+    { "es": "Uso adjetivos como sustantivo: das Wichtigste, etwas Neues, alles Gute.", "de": "Ich kann Adjektive nominalisieren." },
+    { "es": "Paso de conjunción a preposición: nachdem → nach, weil → wegen, obwohl → trotz.", "de": "Ich kenne die Paare Konjunktion – Präposition." },
+    { "es": "Pongo el sujeto en genitivo: die Ankunft des Zuges, meine Ankunft.", "de": "Ich setze Subjekt und Objekt in den Genitiv." },
+    { "es": "Entiendo un email nominal y lo cuento con verbos.", "de": "Ich verstehe den Nominalstil und kann ihn verbal ausdrücken." }
+  ]
+}

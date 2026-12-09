@@ -1,0 +1,636 @@
+{
+  "id": "A1-22",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "VERBOS QUE <em>CAMBIAN</em>",
+  "file_title": "Verbos que cambian",
+  "subtitle": "Verben mit Vokalwechsel · los verbos disfrazados",
+  "icon": "🎭",
+  "map": {
+    "center": "Algunos verbos cambian de vocal, pero <b>solo con du y er/sie/es</b>. ¡El ich no se disfraza (salvo wissen)!",
+    "listen": "du sprichst",
+    "nodes": [
+      {
+        "title": "e → i",
+        "icon": "🗣️",
+        "color": "blue",
+        "rows": [
+          ["sprechen", "du spr<b>i</b>chst"],
+          ["essen", "er <b>i</b>sst"],
+          ["nehmen", "du n<b>imm</b>st"]
+        ]
+      },
+      {
+        "title": "e → ie",
+        "icon": "👀",
+        "color": "red",
+        "rows": [
+          ["sehen", "du s<b>ie</b>hst"],
+          ["lesen", "er l<b>ie</b>st"]
+        ]
+      },
+      {
+        "title": "a → ä · au → äu",
+        "icon": "🚗",
+        "color": "green",
+        "rows": [
+          ["fahren", "du f<b>ä</b>hrst"],
+          ["schlafen", "er schl<b>ä</b>ft"],
+          ["laufen", "er l<b>äu</b>ft"]
+        ]
+      },
+      {
+        "title": "Los rebeldes",
+        "icon": "😈",
+        "color": "purple",
+        "rows": [
+          ["wissen", "ich / er <b>weiß</b>"],
+          ["werden", "du <b>wirst</b>, er <b>wird</b>"]
+        ]
+      },
+      {
+        "title": "¿Quién se disfraza?",
+        "icon": "🕵️",
+        "color": "orange",
+        "items": [
+          "ich: <b>no</b> (salvo wissen)",
+          "du y er/sie/es: <b>sí</b>",
+          "wir, ihr, sie: <b>nunca</b>"
+        ]
+      },
+      {
+        "title": "Carnaval",
+        "icon": "🎉",
+        "color": "yellow",
+        "html": "Solo <b>du</b> y <b>er</b> van al carnaval: los demás vienen vestidos de siempre.",
+        "art": "🎭"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Du sprechst gut Deutsch."],
+      "good": ["Du spr<b>i</b>chst gut Deutsch."],
+      "note": "sprechen cambia e → i con du y con er/sie/es."
+    },
+    "mini": {
+      "es": "Escribe el verbo:",
+      "de": "Schreib das Verb.",
+      "items": [
+        { "q": "🗣️ Lena ____ Englisch. (sprechen)", "a": "spricht" },
+        { "q": "🍕 Was ____ du? (essen)", "a": "isst" },
+        { "q": "🚌 Du ____ den Bus. (nehmen)", "a": "nimmst" },
+        { "q": "📖 Sophie ____ gern. (lesen)", "a": "liest" },
+        { "q": "🚆 Er ____ nach Berlin. (fahren)", "a": "fährt" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Verbos con disfraz",
+      "title_de": "Verben mit Kostüm",
+      "icon": "🎭",
+      "es": "<b>Conjugar</b> es cambiar el verbo según quién lo hace: yo hablo, tú hablas… En español ya tienes verbos que cambian de vocal: <i>pedir → p<b>i</b>do</i>, <i>dormir → d<b>ue</b>rmo</i>. El alemán también los tiene, con una gran ventaja: <mark>solo cambian con du y er/sie/es</mark>. El ich, el wir, el ihr y el sie/Sie se conjugan como siempre (→ A1-13). Son pocos, pero son los verbos más usados del día a día.",
+      "de": "Einige Verben ändern den Vokal, aber nur bei du und er/sie/es.",
+      "formula": ["ich + *spreche*", "du + *sprichst* · er + *spricht*"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Solo du y er/sie/es",
+      "title_de": "Nur du und er/sie/es",
+      "icon": "🕵️",
+      "color": "blue",
+      "es": "El disfraz se pone <mark>solo en dos personas</mark>: du y er/sie/es (también con nombres: Lena, Jonas, der Chef…). Las terminaciones son las de siempre: <b>-st</b> para du y <b>-t</b> para er. Lo único que cambia es la vocal del centro. Ojo con el error más típico: el ich <b>no</b> cambia: <s>ich spriche</s> (la única excepción es el rebelde wissen, regla 6).",
+      "de": "Der Vokal ändert sich nur bei du und er/sie/es. Die Endungen sind normal.",
+      "formula": ["ich *spreche* · wir *sprechen*", "du *sprichst* · er *spricht*"],
+      "examples": [
+        { "de": "Ich <b>spreche</b> Spanisch.", "say": "iç shpréçə shpáanish", "es": "Hablo español.", "icon": "🇪🇸" },
+        { "de": "Du <b>sprichst</b> Deutsch.", "say": "du shpriçst doich", "es": "Hablas alemán.", "icon": "🇩🇪" },
+        { "de": "Wir <b>sprechen</b> Englisch.", "say": "viia shpréçən énglish", "es": "Hablamos inglés.", "icon": "🇬🇧" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · e → i",
+      "title_de": "e wird zu i",
+      "icon": "🗣️",
+      "color": "red",
+      "es": "El grupo más grande: la <b>e</b> se convierte en <b>i</b>. <b>sprechen</b> (hablar) → du spr<b>i</b>chst, er spr<b>i</b>cht. <b>essen</b> (comer) → du <b>i</b>sst, er <b>i</b>sst. <b>geben</b> (dar) → du g<b>i</b>bst, er g<b>i</b>bt: ¡por eso es <mark>es gibt</mark> (hay)! <b>helfen</b> (ayudar) → du h<b>i</b>lfst, er h<b>i</b>lft.",
+      "de": "sprechen, essen, geben, helfen: e wird zu i.",
+      "formula": ["sprechen → du *sprichst* · er *spricht*", "geben → er *gibt* → es *gibt*"],
+      "examples": [
+        { "de": "Du <b>sprichst</b> gut Deutsch!", "say": "du shpriçst guut doich!", "es": "¡Hablas bien alemán!", "icon": "👏" },
+        { "de": "Lena <b>spricht</b> drei Sprachen.", "say": "léena shpriçt drai shpráajən", "es": "Lena habla tres idiomas.", "icon": "🌍" },
+        { "de": "Jonas <b>isst</b> gern Döner.", "say": "yóonas ist guern dööna", "es": "A Jonas le gusta comer döner.", "icon": "🥙" },
+        { "de": "<b>Gibst</b> du eine Party?", "say": "guiipst du áinə páati?", "es": "¿Das una fiesta?", "icon": "🎉" },
+        { "de": "Hier <b>gibt</b> es keinen Park.", "say": "hiia guiipt es káinən park", "es": "Aquí no hay ningún parque.", "icon": "🌳" },
+        { "de": "Lena <b>hilft</b> gern.", "say": "léena hilft guern", "es": "A Lena le gusta ayudar.", "icon": "🤝" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · nehmen: doble disfraz",
+      "title_de": "nehmen: doppeltes Kostüm",
+      "icon": "🚌",
+      "color": "green",
+      "es": "<b>nehmen</b> (coger, tomar) es del grupo e → i, pero se pasa de listo: además pierde la h y <mark>dobla la m</mark>. du n<b>imm</b>st, er n<b>imm</b>t. Y la vocal pasa de larga a corta: <code>néemə</code> → <code>nimst</code>. Lo usarás muchísimo: el bus, el tren, un café… ¡Lo que «coges» en España, en alemán lo <i>nimmst</i>!",
+      "de": "nehmen: du nimmst, er nimmt. Kein h, aber mm!",
+      "formula": ["ich *nehme*", "du *nimmst* · er *nimmt*"],
+      "examples": [
+        { "de": "Ich <b>nehme</b> den Bus.", "say": "iç néemə deen bus", "es": "Cojo el autobús.", "icon": "🚌" },
+        { "de": "Du <b>nimmst</b> den Zug.", "say": "du nimst deen tsuuk", "es": "Coges el tren.", "icon": "🚆" },
+        { "de": "Lena <b>nimmt</b> einen Kaffee.", "say": "léena nimt áinən káfe", "es": "Lena se toma un café.", "icon": "☕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · e → ie",
+      "title_de": "e wird zu ie",
+      "icon": "👀",
+      "color": "purple",
+      "es": "Aquí la <b>e</b> se convierte en <b>ie</b>, que se lee como una i larga: <code>ii</code>. <b>sehen</b> (ver) → du s<b>ie</b>hst, er s<b>ie</b>ht. <b>lesen</b> (leer) → du l<b>ie</b>st, er l<b>ie</b>st. Fíjate: con lesen, <mark>du y er son iguales</mark>, porque la raíz ya acaba en s y no se pone otra.",
+      "de": "sehen und lesen: e wird zu ie. du liest = er liest.",
+      "formula": ["sehen → du *siehst* · er *sieht*", "lesen → du *liest* · er *liest*"],
+      "examples": [
+        { "de": "<b>Siehst</b> du den Zug?", "say": "<u>s</u>iist du deen tsuuk?", "es": "¿Ves el tren?", "icon": "🚆" },
+        { "de": "Sophie <b>liest</b> gern.", "say": "<u>s</u>ofíi liist guern", "es": "A Sophie le gusta leer.", "icon": "📚" },
+        { "de": "Was <b>liest</b> du?", "say": "vas liist du?", "es": "¿Qué lees?", "icon": "📖" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · a → ä y au → äu",
+      "title_de": "a wird zu ä, au wird zu äu",
+      "icon": "🚗",
+      "color": "orange",
+      "es": "A la <b>a</b> le salen dos puntitos: <b>ä</b>, que suena como una e. <b>fahren</b> (ir en vehículo) → du f<b>ä</b>hrst <code>feeast</code>. <b>schlafen</b> (dormir) → er schl<b>ä</b>ft. <b>tragen</b> (llevar puesto) → er tr<b>ä</b>gt. Y <b>laufen</b> (correr, andar) → er l<b>äu</b>ft <code>loift</code>: <b>äu</b> suena <i>oi</i>, como en «hoy». <mark>¡Sin puntitos es una falta!</mark>",
+      "de": "fahren, schlafen, tragen: a wird zu ä. laufen: au wird zu äu.",
+      "formula": ["fahren → du *fährst* · er *fährt*", "laufen → du *läufst* · er *läuft*"],
+      "examples": [
+        { "de": "<b>Fährst</b> du morgen nach Hamburg?", "say": "feeast du mórgən naaj hámburk?", "es": "¿Vas mañana a Hamburgo?", "icon": "🚄" },
+        { "de": "Lena <b>fährt</b> nach München.", "say": "léena feeat naaj münçən", "es": "Lena va a Múnich.", "icon": "🚗" },
+        { "de": "Jonas <b>schläft</b> bis elf.", "say": "yóonas shleeft bis elf", "es": "Jonas duerme hasta las once.", "icon": "😴" },
+        { "de": "Du <b>schläfst</b> zu wenig.", "say": "du shleefst tsu véeniç", "es": "Duermes demasiado poco.", "icon": "🥱" },
+        { "de": "Herr Weber <b>trägt</b> immer eine Krawatte.", "say": "her véeba treekt íma áinə kravátə", "es": "El señor Weber siempre lleva corbata.", "icon": "👔" },
+        { "de": "Sophie <b>läuft</b> jeden Morgen.", "say": "<u>s</u>ofíi loift yéedən mórgən", "es": "Sophie corre todas las mañanas.", "icon": "🏃" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · wissen: el rebelde",
+      "title_de": "wissen: der Rebell",
+      "icon": "😈",
+      "color": "teal",
+      "es": "<b>wissen</b> (saber) va por libre: cambia también en el ich. <b>ich weiß</b>, <b>du weißt</b>, <b>er weiß</b>, y vuelve a la normalidad en plural: wir wissen, ihr wisst, sie wissen. Igual que con möchten (→ A1-24): <mark>ich y er son iguales y no llevan -t</mark>. La frase que más dirás en Alemania: <b>Ich weiß es nicht</b> (no lo sé).",
+      "de": "wissen: ich weiß, du weißt, er weiß, wir wissen, ihr wisst, sie wissen.",
+      "formula": ["ich *weiß* · du *weißt* · er *weiß*", "wir *wissen* · ihr *wisst*"],
+      "examples": [
+        { "de": "Ich <b>weiß</b> es nicht.", "say": "iç vais es niçt", "es": "No lo sé.", "icon": "🤷" },
+        { "de": "<b>Weißt</b> du das?", "say": "vaist du das?", "es": "¿Sabes eso?", "icon": "🤔" },
+        { "de": "Lena <b>weiß</b> alles.", "say": "léena vais áləs", "es": "Lena lo sabe todo.", "icon": "🧠" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · werden: wirst y wird",
+      "title_de": "werden: wirst und wird",
+      "icon": "🌱",
+      "color": "pink",
+      "es": "<b>werden</b> significa <b>hacerse, volverse, ponerse</b> y sirve para <b>cumplir años</b>. Se disfraza a lo grande: du <b>wirst</b>, er <b>wird</b> (¡sin la e y con -d final!). El resto, normal: ich werde, wir werden, ihr werdet. Más adelante lo usarás para el futuro (→ B1-06), pero de momento: <mark>Ich werde 30</mark> = cumplo 30.",
+      "de": "werden: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.",
+      "formula": ["ich *werde* · du *wirst* · er *wird*", "Es + *wird* + kalt"],
+      "examples": [
+        { "de": "Ich <b>werde</b> dreißig.", "say": "iç véeadə dráisiç", "es": "Cumplo treinta.", "icon": "🎂" },
+        { "de": "Es <b>wird</b> kalt.", "say": "es virt kalt", "es": "Se pone a hacer frío.", "icon": "🥶" },
+        { "de": "Du <b>wirst</b> müde.", "say": "du virst müüdə", "es": "Te estás cansando.", "icon": "😪" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "Suena igual: isst e ist",
+      "es": "<b>Jonas isst</b> (Jonas come) y <b>Jonas ist</b> (Jonas es) suenan exactamente igual: <code>ist</code>. Solo se distinguen por escrito (doble s) y por el contexto. Lo mismo pasa con du: <b>du isst</b>, nunca <s>du issst</s>.",
+      "de": "isst und ist klingen gleich."
+    },
+    {
+      "t": "note",
+      "title": "wissen o kennen",
+      "es": "Los dos son «saber/conocer», pero no son iguales. <b>wissen</b> = saber un dato: Ich weiß es. <b>kennen</b> = conocer a una persona o un sitio: Ich kenne Lena. Ich kenne Berlin. Y kennen es regular: du kennst, er kennt.",
+      "de": "wissen: eine Information. kennen: eine Person, einen Ort."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los disfrazados, de un vistazo",
+      "title_de": "Alle Verben auf einen Blick",
+      "icon": "🧮",
+      "head": ["Infinitivo", "ich", "du", "er / sie / es", "ihr"],
+      "rows": [
+        ["sprechen · hablar", "spreche", "spr<b>i</b>chst", "spr<b>i</b>cht", "sprecht"],
+        ["essen · comer", "esse", "<b>i</b>sst", "<b>i</b>sst", "esst"],
+        ["geben · dar", "gebe", "g<b>i</b>bst", "g<b>i</b>bt", "gebt"],
+        ["helfen · ayudar", "helfe", "h<b>i</b>lfst", "h<b>i</b>lft", "helft"],
+        ["nehmen · coger", "nehme", "n<b>imm</b>st", "n<b>imm</b>t", "nehmt"],
+        ["sehen · ver", "sehe", "s<b>ie</b>hst", "s<b>ie</b>ht", "seht"],
+        ["lesen · leer", "lese", "l<b>ie</b>st", "l<b>ie</b>st", "lest"],
+        ["fahren · ir (en vehículo)", "fahre", "f<b>ä</b>hrst", "f<b>ä</b>hrt", "fahrt"],
+        ["schlafen · dormir", "schlafe", "schl<b>ä</b>fst", "schl<b>ä</b>ft", "schlaft"],
+        ["tragen · llevar puesto", "trage", "tr<b>ä</b>gst", "tr<b>ä</b>gt", "tragt"],
+        ["laufen · correr, andar", "laufe", "l<b>äu</b>fst", "l<b>äu</b>ft", "lauft"],
+        ["wissen · saber", "<b>weiß</b>", "<b>weißt</b>", "<b>weiß</b>", "wisst"],
+        ["werden · hacerse", "werde", "<b>wirst</b>", "<b>wird</b>", "werdet"]
+      ],
+      "note": "En todos estos verbos, wir y sie/Sie son iguales que el infinitivo: wir sprechen, sie fahren, wir wissen.",
+      "note_de": "wir und sie/Sie = Infinitiv."
+    },
+    {
+      "t": "vocab",
+      "title": "Los 12 disfrazados",
+      "title_de": "Die 12 Verben mit Vokalwechsel",
+      "icon": "🎭",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "sprechen · er spricht", "es": "hablar", "icon": "🗣️", "say": "shpréçən" },
+        { "de": "essen · er isst", "es": "comer", "icon": "🍽️", "say": "ésən" },
+        { "de": "geben · er gibt", "es": "dar", "icon": "🎁", "say": "guéebən" },
+        { "de": "helfen · er hilft", "es": "ayudar", "icon": "🤝", "say": "hélfən" },
+        { "de": "nehmen · er nimmt", "es": "coger, tomar", "icon": "✋", "say": "néemən" },
+        { "de": "sehen · er sieht", "es": "ver", "icon": "👀", "say": "<u>s</u>éeən" },
+        { "de": "lesen · er liest", "es": "leer", "icon": "📖", "say": "lée<u>s</u>ən" },
+        { "de": "fahren · er fährt", "es": "ir (en vehículo)", "icon": "🚗", "say": "fáarən" },
+        { "de": "schlafen · er schläft", "es": "dormir", "icon": "😴", "say": "shláafən" },
+        { "de": "tragen · er trägt", "es": "llevar (puesto)", "icon": "👓", "say": "tráaguən" },
+        { "de": "laufen · er läuft", "es": "correr, andar", "icon": "🏃", "say": "láufən" },
+        { "de": "wissen · er weiß", "es": "saber", "icon": "🧠", "say": "vísən" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Español y alemán, disfraces distintos",
+      "title_de": "Spanisch und Deutsch",
+      "icon": "⚖️",
+      "es": "En español el disfraz afecta a más personas; en alemán, solo a dos.",
+      "de": "Im Spanischen ändern sich mehr Formen, im Deutschen nur zwei.",
+      "cols": [
+        {
+          "head": "🇪🇸 pedir",
+          "color": "orange",
+          "items": ["<b>pido</b> (yo) ✏️", "<b>pides</b> (tú) ✏️", "<b>pide</b> (él) ✏️", "pedimos (nosotros)", "<b>piden</b> (ellos) ✏️"]
+        },
+        {
+          "head": "🇩🇪 sprechen",
+          "color": "blue",
+          "items": ["spreche (ich)", "<b>sprichst</b> (du) ✏️", "<b>spricht</b> (er) ✏️", "sprechen (wir)", "sprechen (sie)"]
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "<b>Sprichst</b> du Englisch?", "say": "shpriçst du énglish?", "es": "¿Hablas inglés?", "icon": "🇬🇧" },
+        { "de": "Jonas <b>isst</b> jeden Tag Pizza.", "say": "yóonas ist yéedən taak pítsa", "es": "Jonas come pizza todos los días.", "icon": "🍕" },
+        { "de": "Lena <b>nimmt</b> immer den Zug.", "say": "léena nimt íma deen tsuuk", "es": "Lena siempre coge el tren.", "icon": "🚆" },
+        { "de": "Frau Schmidt <b>sieht</b> alles!", "say": "frau shmit <u>s</u>iit áləs!", "es": "¡La señora Schmidt lo ve todo!", "icon": "👁️" },
+        { "de": "Was <b>liest</b> du gerade?", "say": "vas liist du guəráadə?", "es": "¿Qué estás leyendo?", "icon": "📖" },
+        { "de": "Herr Weber <b>fährt</b> einen Porsche.", "say": "her véeba feeat áinən pórshə", "es": "El señor Weber conduce un Porsche.", "icon": "🏎️" },
+        { "de": "Mehmet <b>schläft</b> nie.", "say": "méhmet shleeft nii", "es": "Mehmet no duerme nunca.", "icon": "🌙" },
+        { "de": "<b>Trägst</b> du heute eine Krawatte?", "say": "treekst du hóitə áinə kravátə?", "es": "¿Hoy llevas corbata?", "icon": "👔" },
+        { "de": "Sophie <b>läuft</b> zehn Kilometer.", "say": "<u>s</u>ofíi loift tseen kiloméeta", "es": "Sophie corre diez kilómetros.", "icon": "🏃" },
+        { "de": "<b>Weißt</b> du das schon?", "say": "vaist du das shoon?", "es": "¿Ya lo sabes?", "icon": "🤔" },
+        { "de": "Jonas <b>wird</b> morgen dreißig.", "say": "yóonas virt mórgən dráisiç", "es": "Jonas cumple treinta mañana.", "icon": "🎂" },
+        { "de": "<b>Gibt</b> es hier einen Späti?", "say": "guiipt es hiia áinən shpéeti?", "es": "¿Hay un Späti por aquí?", "icon": "🏪" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza a los disfrazados!",
+      "title_de": "Fang die verkleideten Verben!",
+      "items": [
+        { "bad": "Du sprechst gut Deutsch.", "good": "Du <b>sprichst</b> gut Deutsch.", "why": "sprechen cambia e → i con du.", "why_de": "du sprichst." },
+        { "bad": "Ich spriche Spanisch.", "good": "Ich <b>spreche</b> Spanisch.", "why": "El ich nunca se disfraza.", "why_de": "ich spreche, ohne i." },
+        { "bad": "Jonas fahrt nach Hamburg.", "good": "Jonas <b>fährt</b> nach Hamburg.", "why": "fahren lleva ä con er: ¡no pierdas los puntitos!", "why_de": "er fährt, mit ä." },
+        { "bad": "Lena nehmt den Bus.", "good": "Lena <b>nimmt</b> den Bus.", "why": "nehmen: e → i, sin h y con doble m.", "why_de": "er nimmt." },
+        { "bad": "Was liesst du?", "good": "Was <b>liest</b> du?", "why": "La raíz ya acaba en s: con du solo se añade -t.", "why_de": "du liest, nicht liesst." },
+        { "bad": "Ich weiße es nicht.", "good": "Ich <b>weiß</b> es nicht.", "why": "wissen: ich weiß, sin -e.", "why_de": "ich weiß." },
+        { "bad": "Es werdet kalt.", "good": "Es <b>wird</b> kalt.", "why": "werden con er/sie/es: wird.", "why_de": "es wird." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo conjugar un disfrazado",
+      "title_de": "So konjugierst du die Verben",
+      "color": "orange",
+      "items": [
+        { "es": "¿El sujeto es <b>ich, wir, ihr o sie/Sie</b>? Conjuga normal y listo.", "de": "ich, wir, ihr, sie: normal." },
+        { "es": "¿Es <b>du</b> o <b>er/sie/es</b>? Mira si el verbo está en la lista de disfrazados.", "de": "du, er/sie/es: Ist das Verb in der Liste?" },
+        { "es": "Cambia la vocal: e → i, e → ie, a → ä, au → äu.", "de": "Ändere den Vokal." },
+        { "es": "Añade la terminación: <b>-st</b> (du) o <b>-t</b> (er). Si la raíz acaba en s, ß o z, con du solo -t: du <b>isst</b>, du <b>liest</b>.", "de": "Endung -st / -t." },
+        { "es": "Los rebeldes, de memoria: nimmst, weiß, wirst, wird.", "de": "Lerne nimmst, weiß, wirst, wird auswendig." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Tándem con Sophie",
+      "title_de": "Tandem mit Sophie",
+      "lines": [
+        { "who": "Sophie", "de": "Hallo! <b>Sprichst</b> du schon gut Deutsch?", "say": "hálo! shpriçst du shoon guut doich?", "es": "¡Hola! ¿Ya hablas bien alemán?" },
+        { "who": "Tú", "de": "Ein bisschen. Ich <b>lese</b> viel und ich <b>sehe</b> Serien.", "say": "ain bísçən. iç lée<u>s</u>ə fiil unt iç <u>s</u>éeə <u>s</u>éeriən", "es": "Un poco. Leo mucho y veo series." },
+        { "who": "Sophie", "de": "Super! Und was <b>liest</b> du?", "say": "<u>s</u>úupa! unt vas liist du?", "es": "¡Genial! ¿Y qué lees?" },
+        { "who": "Tú", "de": "Krimis. Und du? <b>Liest</b> du auch?", "say": "kríimis. unt du? liist du auj?", "es": "Novelas policiacas. ¿Y tú? ¿Tú también lees?" },
+        { "who": "Sophie", "de": "Nein, ich <b>schlafe</b> lieber! Aber Jonas? Er <b>läuft</b> jeden Morgen.", "say": "nain, iç shláafə líiba! áaba yóonas? eea loift yéedən mórgən", "es": "¡No, prefiero dormir! ¿Pero Jonas? Corre todas las mañanas." },
+        { "who": "Tú", "de": "Ja, und dann <b>isst</b> er drei Brötchen!", "say": "yaa, unt dan ist eea drai bröötçən!", "es": "Sí, ¡y luego se come tres panecillos!" },
+        { "who": "Sophie", "de": "Typisch! <b>Fährst</b> du am Freitag nach München?", "say": "tüüpish! feeast du am fráitaak naaj münçən?", "es": "¡Típico! ¿Vienes el viernes a Múnich?" },
+        { "who": "Tú", "de": "Ich <b>weiß</b> es noch nicht. Vielleicht <b>nehme</b> ich den Zug.", "say": "iç vais es noj niçt. filáiçt néemə iç deen tsuuk", "es": "Todavía no lo sé. Quizá coja el tren." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Du y él se van de carnaval",
+      "title_de": "Du und er gehen zum Karneval",
+      "es": "Imagina una fiesta de carnaval en Colonia 🎭. Solo dos invitados se disfrazan: <b>du</b> y <b>er/sie/es</b>. La e se pone peluca de <b>i</b>, la a se pone gafas de puntitos (<b>ä</b>) y nehmen exagera con doble m. El ich, el wir, el ihr y el sie llegan con la ropa de siempre. Así que, si dudas, pregúntate: <mark>¿es du o er? Entonces, disfraz</mark>.",
+      "de": "Nur du und er/sie/es tragen ein Kostüm. ich, wir, ihr und sie bleiben normal."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Con disfraz o sin él?",
+      "title_de": "Mit oder ohne Kostüm?",
+      "icon": "⭕",
+      "es": "Rodea la forma correcta. Mira primero quién es el sujeto.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Du [sprichst|sprechst] gut Deutsch.", "a": "sprichst" },
+        { "q": "Ich [spreche|spriche] Spanisch.", "a": "spreche" },
+        { "q": "Jonas [isst|esst] gern Pizza.", "a": "isst" },
+        { "q": "Lena [nimmt|nehmt] den Bus.", "a": "nimmt" },
+        { "q": "[Siehst|Sehst] du den Zug?", "a": "Siehst" },
+        { "q": "Sophie [liest|lest] ein Buch.", "a": "liest" },
+        { "q": "Herr Weber [fahrt|fährt] nach Hamburg.", "a": "fährt" },
+        { "q": "Wir [schlafen|schläfen] bis neun.", "a": "schlafen" },
+        { "q": "Du [läufst|laufst] sehr schnell.", "a": "läufst" },
+        { "q": "Ich [weiß|weiße] es nicht.", "a": "weiß" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Qué disfraz llevan?",
+      "title_de": "Welches Kostüm?",
+      "icon": "🗂️",
+      "es": "Clasifica los verbos según su cambio de vocal con du y er.",
+      "de": "Welcher Vokalwechsel?",
+      "cats": [
+        { "name": "e → i", "words": ["sprechen", "essen", "geben", "helfen", "nehmen"] },
+        { "name": "e → ie", "words": ["sehen", "lesen"] },
+        { "name": "a → ä", "words": ["fahren", "schlafen", "tragen"] },
+        { "name": "au → äu", "words": ["laufen"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada forma con su traducción.",
+      "de": "Verbinde die Formen.",
+      "pairs": [
+        ["du sprichst", "hablas"],
+        ["er isst", "él come"],
+        ["du nimmst", "coges"],
+        ["sie liest", "ella lee"],
+        ["du fährst", "vas (en vehículo)"],
+        ["er schläft", "él duerme"],
+        ["du weißt", "sabes"],
+        ["sie hilft", "ella ayuda"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Conjuga el verbo",
+      "title_de": "Konjugiere das Verb",
+      "icon": "✍️",
+      "es": "Escribe el verbo entre paréntesis bien conjugado. ¡No todos se disfrazan!",
+      "de": "Schreib das Verb in der richtigen Form.",
+      "items": [
+        { "q": "Lena ___ drei Sprachen. <i>(sprechen)</i>", "a": "spricht" },
+        { "q": "Was ___ du zum Frühstück? <i>(essen)</i>", "a": "isst" },
+        { "q": "Hier ___ es keinen Supermarkt. <i>(geben)</i>", "a": "gibt" },
+        { "q": "Jonas ___ immer gern. <i>(helfen)</i>", "a": "hilft" },
+        { "q": "___ du den Bus oder das Fahrrad? <i>(nehmen)</i>", "a": "Nimmst" },
+        { "q": "Frau Schmidt ___ alles! <i>(sehen)</i>", "a": "sieht" },
+        { "q": "Am Wochenende ___ ich viel. <i>(lesen)</i>", "a": "lese" },
+        { "q": "Du ___ morgen nach Berlin. <i>(fahren)</i>", "a": "fährst" },
+        { "q": "Mehmet ___ nur fünf Stunden. <i>(schlafen)</i>", "a": "schläft" },
+        { "q": "Im November ___ es kalt. <i>(werden)</i>", "a": "wird" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Escribe la forma de du y de er/sie/es.",
+      "de": "Schreib die Formen für du und er/sie/es.",
+      "head": ["Infinitivo", "du", "er / sie / es"],
+      "rows": [
+        ["sprechen", "?sprichst", "?spricht"],
+        ["essen", "?isst", "?isst"],
+        ["geben", "?gibst", "?gibt"],
+        ["nehmen", "?nimmst", "?nimmt"],
+        ["lesen", "?liest", "?liest"],
+        ["fahren", "?fährst", "?fährt"],
+        ["laufen", "?läufst", "?läuft"],
+        ["wissen", "?weißt", "?weiß"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En estos verbos solo cambian du y er/sie/es.", "a": true },
+        { "q": "La forma de ich también cambia: «ich spriche».", "a": false, "why": "el ich nunca cambia: ich spreche" },
+        { "q": "Con wir, ihr y sie todo es regular: wir sprechen.", "a": true },
+        { "q": "«du isst» y «er isst» se escriben igual.", "a": true },
+        { "q": "nehmen hace «du nehmst».", "a": false, "why": "du nimmst, er nimmt (sin h y con doble m)" },
+        { "q": "fahren cambia la a por ä: du fährst, er fährt.", "a": true },
+        { "q": "wissen hace «ich weiß» y «er weiß», sin -t.", "a": true },
+        { "q": "En A1, werden solo sirve para el futuro.", "a": false, "why": "significa hacerse, ponerse o cumplir años: Ich werde 30" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cambia el sujeto",
+      "title_de": "Ändere das Subjekt",
+      "icon": "🔁",
+      "es": "Reescribe la frase con el sujeto entre paréntesis.",
+      "de": "Schreib den Satz mit dem neuen Subjekt.",
+      "items": [
+        { "q": "Ich spreche Deutsch. <i>(Lena)</i>", "a": "Lena spricht Deutsch." },
+        { "q": "Ich esse kein Fleisch. <i>(Jonas)</i>", "a": "Jonas isst kein Fleisch." },
+        { "q": "Wir nehmen den Zug. <i>(du)</i>", "a": "Du nimmst den Zug." },
+        { "q": "Ich lese die Zeitung. <i>(Herr Weber)</i>", "a": "Herr Weber liest die Zeitung." },
+        { "q": "Wir fahren nach Köln. <i>(ihr)</i>", "a": "Ihr fahrt nach Köln." },
+        { "q": "Ich schlafe lange. <i>(du)</i>", "a": "Du schläfst lange." },
+        { "q": "Ich trage eine Brille. <i>(Sophie)</i>", "a": "Sophie trägt eine Brille." },
+        { "q": "Ich weiß es nicht. <i>(Mehmet)</i>", "a": "Mehmet weiß es nicht." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. Empieza por la ficha subrayada.",
+      "de": "Bring die Wörter in die richtige Reihenfolge. Beginne mit dem unterstrichenen Wort.",
+      "items": [
+        { "q": "gut Deutsch / <u>Du</u> / sprichst", "a": "Du sprichst gut Deutsch." },
+        { "q": "<u>Jonas</u> / Pizza / isst", "a": "Jonas isst Pizza." },
+        { "q": "<u>Morgen</u> / du / nach Berlin / fährst", "a": "Morgen fährst du nach Berlin." },
+        { "q": "den Bus / <u>Lena</u> / nimmt", "a": "Lena nimmt den Bus." },
+        { "q": "<u>Frau Schmidt</u> / alles / sieht", "a": "Frau Schmidt sieht alles." },
+        { "q": "es / <u>Ich</u> / nicht / weiß", "a": "Ich weiß es nicht." },
+        { "q": "<u>Heute</u> / es / kalt / wird", "a": "Heute wird es kalt." },
+        { "q": "bis elf / <u>Am Sonntag</u> / Jonas / schläft", "a": "Am Sonntag schläft Jonas bis elf." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Pregúntale a un amigo",
+      "title_de": "Frag einen Freund",
+      "icon": "❓",
+      "es": "Convierte la frase en una pregunta con du. El verbo va primero.",
+      "de": "Mach eine Ja/Nein-Frage mit du.",
+      "items": [
+        { "q": "Ich spreche Englisch.", "a": "Sprichst du Englisch?" },
+        { "q": "Ich esse Fleisch.", "a": "Isst du Fleisch?" },
+        { "q": "Ich nehme den Bus.", "a": "Nimmst du den Bus?" },
+        { "q": "Ich sehe den Zug.", "a": "Siehst du den Zug?" },
+        { "q": "Ich lese gern.", "a": "Liest du gern?" },
+        { "q": "Ich fahre nach Hamburg.", "a": "Fährst du nach Hamburg?" },
+        { "q": "Ich schlafe gut.", "a": "Schläfst du gut?" },
+        { "q": "Ich weiß das.", "a": "Weißt du das?" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error en el verbo. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Du esst zu viel.", "a": "Du isst zu viel." },
+        { "q": "Lena sprecht gut Englisch.", "a": "Lena spricht gut Englisch." },
+        { "q": "Jonas nimt den Zug.", "a": "Jonas nimmt den Zug." },
+        { "q": "Er fahrt nach München.", "a": "Er fährt nach München." },
+        { "q": "Ich liese ein Buch.", "a": "Ich lese ein Buch." },
+        { "q": "Sophie lauft jeden Morgen.", "a": "Sophie läuft jeden Morgen." },
+        { "q": "Herr Weber weißt alles.", "a": "Herr Weber weiß alles." },
+        { "q": "Du werdest müde.", "a": "Du wirst müde." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Si hay una palabra en negrita, empieza por ella.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "¿Hablas alemán?", "a": "Sprichst du Deutsch?" },
+        { "q": "Lena come mucho.", "a": "Lena isst viel." },
+        { "q": "Jonas coge el autobús. <i>(nehmen)</i>", "a": "Jonas nimmt den Bus." },
+        { "q": "¿Ves el tren?", "a": "Siehst du den Zug?" },
+        { "q": "Sophie lee un libro.", "a": "Sophie liest ein Buch." },
+        { "q": "<b>Mañana</b> vas a Berlín. <i>(fahren)</i>", "a": "Morgen fährst du nach Berlin." },
+        { "q": "El señor Weber duerme poco.", "a": "Herr Weber schläft wenig." },
+        { "q": "Mehmet cumple cuarenta. <i>(werden)</i>", "a": "Mehmet wird vierzig." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Die WG am Morgen",
+      "text": [
+        "Jonas schläft bis neun. Dann isst er drei Brötchen und liest die Zeitung.",
+        "Lena nimmt jeden Tag den Bus, aber Jonas fährt Fahrrad. Er sagt: «Du siehst mehr von Berlin!»",
+        "Und ich? Ich laufe. Das ist gesund!"
+      ],
+      "items": [
+        { "q": "Jonas se levanta a las siete.", "tf": true, "a": false, "why": "Jonas schläft bis neun." },
+        { "q": "Jonas lee el periódico.", "tf": true, "a": true },
+        { "q": "Lena va en bici.", "tf": true, "a": false, "why": "Lena nimmt den Bus; Jonas fährt Fahrrad." },
+        { "q": "Copia dos verbos disfrazados con er/sie.", "a": "Dos de estos: schläft, isst, liest, nimmt, fährt." },
+        { "q": "¿Por qué pone «siehst» y no «sehst»?", "a": "Porque sehen cambia e → ie con du: du siehst." },
+        { "q": "¿Qué verbo usa el narrador para sí mismo? ¿Cambia?", "a": "laufen: ich laufe. No cambia, porque es ich." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de disfrazados",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 formas de er/sie/es. Con cada una, di una frase en voz alta.",
+      "de": "Finde die 10 Formen und sag einen Satz.",
+      "words": ["spricht", "isst", "gibt", "hilft", "nimmt", "sieht", "liest", "fährt", "schläft", "läuft"],
+      "clues": ["spricht · habla", "isst · come", "gibt · da", "hilft · ayuda", "nimmt · coge", "sieht · ve", "liest · lee", "fährt · va (en vehículo)", "schläft · duerme", "läuft · corre"]
+    },
+    {
+      "t": "choose",
+      "title": "Los rebeldes: wissen y werden",
+      "title_de": "wissen und werden",
+      "icon": "😈",
+      "es": "Rodea la forma correcta de wissen o werden.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich [weiß|weißt] es nicht.", "a": "weiß" },
+        { "q": "[Weißt|Weiß] du das?", "a": "Weißt" },
+        { "q": "Lena [weiß|weißt] alles.", "a": "weiß" },
+        { "q": "Wir [wissen|weißen] es schon.", "a": "wissen" },
+        { "q": "Es [wird|werdet] kalt.", "a": "wird" },
+        { "q": "Du [wirst|wirdst] müde.", "a": "wirst" },
+        { "q": "Jonas [wird|werde] morgen dreißig.", "a": "wird" },
+        { "q": "Ihr [werdet|wirdet] Freunde.", "a": "werdet" }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre ti y la gente que conoces. Usa verbos disfrazados.",
+      "de": "Schreib über dich und andere.",
+      "items": [
+        { "q": "¿Qué idiomas hablas tú? ¿Y un amigo? Usa sprechen.", "lines": 2, "a": "Ej.: Ich spreche Spanisch und Englisch. Mein Freund Pablo spricht auch Deutsch." },
+        { "q": "¿Cómo va al trabajo un amigo? ¿Qué come? Usa nehmen, fahren, essen.", "lines": 2, "a": "Ej.: Pablo nimmt den Bus. Er isst viel Pizza." },
+        { "q": "Pregunta a Sophie dos cosas con du: lesen, schlafen, laufen…", "lines": 2, "a": "Ej.: Liest du gern? Schläfst du am Sonntag lange?" }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé que solo cambian <b>du</b> y <b>er/sie/es</b>.", "de": "Nur du und er/sie/es ändern sich." },
+    { "es": "Conjugo los e → i: sprichst, isst, gibst, hilfst y <b>nimmst</b>.", "de": "e → i: sprichst, isst, gibst, hilfst, nimmst." },
+    { "es": "Conjugo los e → ie: siehst, liest.", "de": "e → ie: siehst, liest." },
+    { "es": "No olvido los puntitos: fährst, schläft, trägt, läuft.", "de": "a → ä, au → äu." },
+    { "es": "Digo <b>Ich weiß es nicht</b> sin pensar.", "de": "Ich weiß es nicht." },
+    { "es": "Uso werden para cumplir años: <b>Ich werde 30</b>.", "de": "Ich werde 30." }
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "id": "C1-09",
+  "level": "C1",
+  "kind": "grammar",
+  "title": "ALTERNATIVAS A LOS MODALES",
+  "file_title": "Alternativas a los modales",
+  "subtitle": "Modalverben ersetzen · necesidad, posibilidad y capacidad sin modal",
+  "icon": "🎩",
+  "map": {
+    "center": "Para sonar culto, cambia <b>müssen</b>, <b>können</b> y <b>dürfen</b> por <b>haben zu</b>, <b>sein zu</b>, <b>lassen sich</b>, <b>-bar</b>…",
+    "listen": "lässt sich nicht",
+    "nodes": [
+      { "title": "haben + zu = müssen", "icon": "📌", "color": "blue", "rows": [["Ich <b>habe</b> viel <b>zu tun</b>.", "tengo mucho que hacer"], ["Sie <b>haben</b> das <b>auszufüllen</b>.", "tiene que rellenarlo"]], "after": "habla la persona obligada" },
+      { "title": "sein + zu = pasiva", "icon": "📜", "color": "red", "rows": [["Das <b>ist zu beachten</b>.", "hay que tenerlo en cuenta"], ["Das <b>ist</b> kaum <b>zu glauben</b>.", "casi no se puede creer"]], "after": "= muss o kann + pasiva" },
+      { "title": "sich lassen", "icon": "🔧", "color": "green", "rows": [["Das <b>lässt sich</b> lösen.", "se puede solucionar"], ["Die Tür <b>lässt sich</b> nicht öffnen.", "no hay manera de abrirla"]] },
+      { "title": "-bar · -lich", "icon": "🧩", "color": "orange", "rows": [["machbar", "se puede hacer"], ["erreichbar", "localizable"], ["unvermeidlich", "inevitable"]], "after": "un adjetivo = «se puede»" },
+      { "title": "Necesidad", "icon": "❗", "color": "pink", "items": ["es ist <b>notwendig</b> / <b>erforderlich</b>", "<b>bedürfen</b> + genitivo", "<b>nicht brauchen zu</b> = no hace falta"] },
+      { "title": "Capacidad y permiso", "icon": "💪", "color": "purple", "items": ["<b>in der Lage</b> / <b>imstande</b> sein", "es besteht die <b>Möglichkeit</b>", "<b>berechtigt</b> · <b>untersagt</b>"], "art": "🎩" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Das Formular ist <s>zu ausfüllen</s>."],
+      "good": ["Das Formular ist <b>auszufüllen</b>. ✅"],
+      "note": "Con verbos separables, el zu se mete en medio: aus<b>zu</b>füllen, ein<b>zu</b>halten (→ B1-12)."
+    },
+    "mini": {
+      "es": "Completa la frase:",
+      "de": "Ergänze.",
+      "items": [
+        { "q": "📄 Das ist sofort zu ___. (erledigen)", "a": "erledigen" },
+        { "q": "🔧 Das lässt ___ reparieren.", "a": "sich" },
+        { "q": "📖 Der Text ist gut ___. (lesen + -bar)", "a": "lesbar" },
+        { "q": "😩 Ich bin nicht in der ___, das zu tun.", "a": "Lage" },
+        { "q": "📝 Sie haben den Antrag ___. (ausfüllen)", "a": "auszufüllen" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Por qué evitar los modales?",
+      "title_de": "Warum Modalverben ersetzen?",
+      "icon": "🔎",
+      "es": "Los <b>modales</b> (müssen, können, dürfen, sollen) dicen si algo es obligatorio, posible o está permitido. En la oficina, en los emails y en las cartas oficiales los alemanes los cambian por <mark>otras estructuras más formales y compactas</mark>. Si no las reconoces, no entiendes la carta del Finanzamt. Y si las usas, tus informes suenan a C1. Hoy aprendes a decir lo mismo de seis maneras: con <b>zu</b>, con <b>lassen</b>, con un adjetivo o con una expresión fija.",
+      "de": "In formellen Texten ersetzt man Modalverben oft durch haben zu, sein zu, sich lassen, Adjektive auf -bar oder feste Ausdrücke.",
+      "formula": ["Man *muss* den Müll trennen. → Der Müll *ist zu trennen*.", "Man *kann* das lösen. → Das *lässt sich* lösen. → Das ist *lösbar*."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · haben + zu + infinitivo = müssen",
+      "title_de": "haben + zu + Infinitiv",
+      "icon": "📌",
+      "color": "blue",
+      "es": "<b>haben … zu</b> + infinitivo (el verbo sin conjugar, al final) equivale a <b>müssen</b>. El sujeto es la <mark>persona que tiene la obligación</mark>, como en el español «tener que». Suena formal y a veces mandón: es la voz de las normas y de los jefes. En la conversación hay usos fijos y nada mandones: <i>Ich habe noch viel zu tun</i>, <i>Du hast hier nichts zu sagen</i>. Ojo con los separables: el zu va en medio, <b>auszufüllen</b>.",
+      "de": "haben + zu + Infinitiv bedeutet müssen. Das Subjekt ist die Person mit der Pflicht.",
+      "formula": ["Sie *müssen* das Formular *ausfüllen*.", "Sie *haben* das Formular *auszufüllen*."],
+      "examples": [
+        { "de": "Ich habe heute noch einen Bericht zu schreiben.", "es": "Hoy todavía tengo que escribir un informe.", "icon": "📝" },
+        { "de": "Mieter haben die Hausordnung einzuhalten.", "es": "Los inquilinos tienen que cumplir las normas de la casa.", "icon": "🏢" },
+        { "de": "Sie haben sich bis Montag bei Herrn Weber zu melden.", "es": "Tiene que presentarse ante el señor Weber antes del lunes.", "icon": "👔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · sein + zu + infinitivo: pasiva con modal",
+      "title_de": "sein + zu + Infinitiv",
+      "icon": "📜",
+      "color": "red",
+      "es": "<b>sein … zu</b> + infinitivo es una <b>pasiva</b> (la cosa sufre la acción y no se dice quién la hace) con un modal escondido. Puede ser <b>muss</b> o <b>kann</b>: <mark>decide el contexto</mark>. Plazos, normas e instrucciones → <b>muss</b>. Con <i>nicht, kaum, leicht, schwer</i> → casi siempre <b>kann</b>. Ya la viste en → B2-05; aquí la usas a propósito para sonar formal.",
+      "de": "sein + zu + Infinitiv = Passiv mit müssen oder können. Der Kontext entscheidet.",
+      "formula": ["Die Miete *muss* bis zum 3. *bezahlt werden*. → Die Miete *ist* bis zum 3. *zu bezahlen*.", "Das *kann* man kaum glauben. → Das *ist* kaum *zu glauben*."],
+      "examples": [
+        { "de": "Die Miete ist bis zum dritten Werktag zu überweisen.", "es": "El alquiler hay que transferirlo antes del tercer día laborable.", "icon": "💶" },
+        { "de": "Der Müll ist sorgfältig zu trennen.", "es": "La basura hay que separarla con cuidado.", "icon": "🗑️" },
+        { "de": "Der Lärm im Büro ist kaum auszuhalten.", "es": "El ruido en la oficina casi no se puede aguantar.", "icon": "🔊" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · sich lassen = se puede",
+      "title_de": "sich lassen + Infinitiv",
+      "icon": "🔧",
+      "color": "green",
+      "es": "<b>sich lassen</b> + infinitivo significa «<mark>se puede</mark> + participio»: Das Problem <b>lässt sich</b> lösen = el problema se puede resolver. El sujeto es la cosa, y lassen concuerda con ella: Die Kosten <b>lassen</b> sich berechnen. Con nicht expresa imposibilidad, a menudo con fastidio: <i>Die Tür lässt sich nicht öffnen</i>. Lassen con personas («mandar hacer») está en → B1-17. Bonus coloquial: <i>Das lässt sich hören!</i> = ¡eso suena bien!",
+      "de": "sich lassen + Infinitiv = können + Passiv. Das Verb lassen passt zum Subjekt.",
+      "formula": ["Das Problem *kann gelöst werden*.", "Das Problem *lässt sich lösen*."],
+      "examples": [
+        { "de": "Das lässt sich leider nicht mehr ändern.", "es": "Eso, por desgracia, ya no se puede cambiar.", "icon": "🤷" },
+        { "de": "Der Termin lässt sich problemlos verschieben.", "es": "La cita se puede aplazar sin problema.", "icon": "📅" },
+        { "de": "Die Kosten lassen sich nur schwer berechnen.", "es": "Los costes son difíciles de calcular.", "icon": "🧮" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · -bar y -lich: un adjetivo = «se puede»",
+      "title_de": "Adjektive auf -bar und -lich",
+      "icon": "🧩",
+      "color": "orange",
+      "es": "Muchos adjetivos en <b>-bar</b> (y algunos en <b>-lich</b>) resumen una frase entera con können + pasiva, como nuestro «-ble»: machbar = factible (se puede hacer), lesbar = legible, erreichbar = localizable. Con <b>un-</b> es lo contrario: unbezahlbar, unvermeidlich. Ojo: <mark>no todo -lich es «se puede»</mark> (freundlich, täglich). La formación de palabras va en → C1-06.",
+      "de": "Adjektive auf -bar (und manche auf -lich) bedeuten: Das kann man machen. Mit un-: Das kann man nicht machen.",
+      "formula": ["Das *kann* man *machen*. → Das ist *machbar*.", "Das *kann* man *nicht vermeiden*. → Das ist *unvermeidlich*."],
+      "examples": [
+        { "de": "Der Zeitplan ist ehrgeizig, aber machbar.", "es": "El calendario es ambicioso, pero factible.", "icon": "🗓️" },
+        { "de": "Herr Weber ist heute nicht erreichbar.", "es": "Hoy no se puede localizar al señor Weber.", "icon": "📵" },
+        { "de": "Bei der Deutschen Bahn sind Verspätungen leider unvermeidlich.", "es": "En la Deutsche Bahn los retrasos, por desgracia, son inevitables.", "icon": "🚆" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Necesidad: notwendig, erforderlich, nicht brauchen zu",
+      "title_de": "Notwendigkeit ohne müssen",
+      "icon": "❗",
+      "color": "pink",
+      "es": "En vez de «man muss…», el alemán formal dice <b>es ist notwendig / nötig / erforderlich</b> + <b>dass</b> o + <b>zu</b> + infinitivo. <b>erforderlich</b> es el favorito de los formularios: <i>Ein Pass ist erforderlich</i>. Más fuerte: <b>unerlässlich</b> (imprescindible). Y para «no hace falta» (= nicht müssen) usa <mark>nicht brauchen zu</mark>: Du brauchst nicht zu kommen.",
+      "de": "Statt müssen: Es ist notwendig/erforderlich, … zu … Statt nicht müssen: nicht brauchen zu.",
+      "formula": ["Man *muss* sich anmelden. → Eine Anmeldung ist *erforderlich*.", "Du *musst* nicht kommen. → Du *brauchst* nicht *zu* kommen."],
+      "examples": [
+        { "de": "Für den Antrag ist ein gültiger Pass erforderlich.", "es": "Para la solicitud se requiere un pasaporte válido.", "icon": "🛂" },
+        { "de": "Es ist notwendig, die Daten regelmäßig zu sichern.", "es": "Es necesario hacer copias de seguridad de los datos con regularidad.", "icon": "💾" },
+        { "de": "Sie brauchen heute nicht ins Büro zu kommen.", "es": "Hoy no hace falta que venga a la oficina.", "icon": "🏠" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · bedürfen: «requerir» con genitivo",
+      "title_de": "bedürfen + Genitiv",
+      "icon": "🧾",
+      "color": "teal",
+      "es": "<b>bedürfen</b> <code>bədürfən</code> significa «requerir, necesitar» y va con <b>genitivo</b> (el caso de «de»: einer Erklärung, großer Geduld). Es muy elegante y muy de contratos. Se conjuga como dürfen: <b>es bedarf</b>, bedurfte, hat bedurft. Con <b>es</b> de sujeto vacío: <i>Es bedarf keiner weiteren Worte</i> (sobran las palabras). En el día a día: <b>brauchen</b> o <b>erfordern</b> + acusativo. Regencia de bedürfen → C1-07.",
+      "de": "bedürfen (+ Genitiv) bedeutet brauchen, ist aber sehr formell: Das bedarf einer Erklärung.",
+      "formula": ["Das *braucht* eine Erklärung. → Das *bedarf einer* Erklärung.", "Man *braucht* viel Geduld. → Es *bedarf großer* Geduld."],
+      "examples": [
+        { "de": "Der Vertrag bedarf der Schriftform.", "es": "El contrato requiere la forma escrita.", "icon": "📄" },
+        { "de": "Ihre Entscheidung bedarf einer Erklärung.", "es": "Su decisión requiere una explicación.", "icon": "🤨" },
+        { "de": "Es bedarf großer Geduld, mit Jonas zusammenzuwohnen.", "es": "Hace falta mucha paciencia para vivir con Jonas.", "icon": "😮‍💨" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Capacidad: in der Lage sein, imstande sein",
+      "title_de": "Fähigkeit ohne können",
+      "icon": "💪",
+      "color": "purple",
+      "es": "Cuando können significa «ser capaz», el registro formal usa <b>in der Lage sein</b> (estar en condiciones), <b>imstande sein</b> <code>imshtándə</code> (también <i>im Stande</i>) o <b>fähig sein</b> + zu. Van con zu + infinitivo y <mark>coma</mark> delante: <i>Ich bin nicht in der Lage, das zu beurteilen</i>. Para lo que no depende de ti, <b>es besteht die Möglichkeit</b>, zu… (existe la posibilidad de…).",
+      "de": "Statt können: in der Lage sein, imstande sein, fähig sein + zu + Infinitiv. Möglichkeit: Es besteht die Möglichkeit, … zu …",
+      "formula": ["Ich *kann* das nicht beurteilen.", "Ich *bin nicht in der Lage*, das *zu* beurteilen."],
+      "examples": [
+        { "de": "Ich bin im Moment nicht in der Lage, das zu beurteilen.", "es": "Ahora mismo no estoy en condiciones de valorarlo.", "icon": "🤔" },
+        { "de": "Jonas ist imstande, den ganzen Sonntag zu verschlafen.", "es": "Jonas es capaz de pasarse el domingo entero durmiendo.", "icon": "😴" },
+        { "de": "Es besteht die Möglichkeit, zwei Tage pro Woche im Homeoffice zu arbeiten.", "es": "Existe la posibilidad de teletrabajar dos días por semana.", "icon": "💻" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Permiso y prohibición: dürfen sin dürfen",
+      "title_de": "Erlaubnis und Verbot",
+      "icon": "🚦",
+      "color": "yellow",
+      "es": "Los carteles y los contratos casi nunca dicen «darf». Dicen: <b>es ist erlaubt / gestattet</b> (se permite), <b>berechtigt sein</b> (tener derecho), <b>es ist verboten / untersagt</b> (se prohíbe) y, para la obligación, <b>verpflichtet sein</b> + zu (estar obligado). <mark>untersagt</mark> es la palabra favorita de Frau Schmidt 🗑️.",
+      "de": "dürfen → erlaubt, gestattet, berechtigt sein. nicht dürfen → verboten, untersagt. müssen → verpflichtet sein.",
+      "formula": ["Hier *darf* man *nicht* rauchen. → Rauchen ist hier *untersagt*.", "Sie *dürfen* die Akte sehen. → Sie *sind berechtigt*, die Akte einzusehen."],
+      "examples": [
+        { "de": "Das Rauchen ist im gesamten Gebäude untersagt.", "es": "Se prohíbe fumar en todo el edificio.", "icon": "🚭" },
+        { "de": "Haustiere sind in der Wohnung nicht gestattet.", "es": "No se permiten mascotas en el piso.", "icon": "🐕" },
+        { "de": "Der Arbeitgeber ist verpflichtet, das Gehalt pünktlich zu zahlen.", "es": "El empleador está obligado a pagar el sueldo puntualmente.", "icon": "💰" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Tu chuleta: modal → alternativa",
+      "title_de": "Modalverb → Alternative",
+      "icon": "🧭",
+      "head": ["Con modal", "Sin modal", "Ejemplo", "Registro"],
+      "rows": [
+        ["müssen (persona)", "haben + zu", "Sie haben das Formular auszufüllen.", "formal, mandón"],
+        ["müssen + pasiva", "sein + zu", "Die Miete ist pünktlich zu zahlen.", "normas, cartas"],
+        ["können + pasiva", "sein + zu (con nicht, kaum…)", "Das ist kaum zu glauben.", "neutro"],
+        ["können + pasiva", "sich lassen", "Das lässt sich lösen.", "neutro, muy frecuente"],
+        ["können + pasiva", "-bar, -lich", "Das ist machbar / unvermeidlich.", "neutro"],
+        ["müssen", "notwendig, erforderlich, unerlässlich", "Ein Pass ist erforderlich.", "formal"],
+        ["brauchen (necesitar)", "bedürfen + genitivo", "Das bedarf einer Erklärung.", "muy formal"],
+        ["nicht müssen", "nicht brauchen zu", "Du brauchst nicht zu kommen.", "neutro"],
+        ["können (capacidad)", "in der Lage / imstande sein", "Ich bin nicht in der Lage, das zu tun.", "formal"],
+        ["können (posibilidad)", "es besteht die Möglichkeit", "Es besteht die Möglichkeit, … zu …", "formal"],
+        ["dürfen / nicht dürfen", "gestattet, berechtigt / untersagt", "Rauchen ist untersagt.", "carteles, contratos"],
+        ["müssen (deber legal)", "verpflichtet sein", "Sie sind verpflichtet, … zu …", "contratos"]
+      ],
+      "note": "Regla rápida: en un email a tu jefe usa 2 o 3 de estas; en un chat con Jonas, ninguna.",
+      "note_de": "Im formellen Text: ja. Im Chat mit Freunden: lieber Modalverben."
+    },
+    {
+      "t": "vocab",
+      "title": "Palabras que suben de nivel",
+      "title_de": "Wortschatz für den formellen Stil",
+      "icon": "🎩",
+      "wide": true,
+      "cols": 3,
+      "items": [
+        { "de": "erforderlich", "es": "requerido, necesario", "icon": "📋", "say": "eafórdaliç" },
+        { "de": "notwendig", "es": "necesario", "icon": "❗", "say": "nóotvendiç" },
+        { "de": "unerlässlich", "es": "imprescindible", "icon": "🔒", "say": "ún'ealesliç" },
+        { "de": "bedürfen (+ Gen.)", "es": "requerir", "icon": "🧾", "say": "bədürfən" },
+        { "de": "in der Lage sein", "es": "estar en condiciones", "icon": "🏋️", "say": "in dea láagə <u>s</u>ain" },
+        { "de": "imstande sein", "es": "ser capaz", "icon": "💪", "say": "imshtándə <u>s</u>ain" },
+        { "de": "fähig sein (zu)", "es": "ser capaz (de)", "icon": "🧠", "say": "féeiç <u>s</u>ain" },
+        { "de": "<die>die Möglichkeit</die>, -en", "es": "la posibilidad", "icon": "🚪", "say": "dii möökliçkait" },
+        { "de": "berechtigt sein", "es": "tener derecho", "icon": "🎫", "say": "bəréçtiçt <u>s</u>ain" },
+        { "de": "verpflichtet sein", "es": "estar obligado", "icon": "⚖️", "say": "feapflíçtət <u>s</u>ain" },
+        { "de": "gestattet", "es": "permitido", "icon": "✅", "say": "guəshtátət" },
+        { "de": "untersagt", "es": "prohibido", "icon": "🚫", "say": "unta<u>s</u>áakt" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "La misma norma, tres registros",
+      "title_de": "Eine Regel, drei Stilebenen",
+      "icon": "🎚️",
+      "es": "Frau Schmidt puede decir lo mismo de tres maneras. Cuanto más a la derecha, más formal (y más mandona).",
+      "de": "Dieselbe Regel: neutral, formell, sehr formell.",
+      "cols": [
+        { "head": "🗣️ Neutro (con modal)", "color": "green", "items": ["Man muss den Müll trennen.", "Man kann das nicht ändern.", "Hier darf man nicht rauchen.", "Du musst nicht kommen."] },
+        { "head": "💼 Formal", "color": "blue", "items": ["Der Müll muss getrennt werden.", "Das lässt sich nicht ändern.", "Rauchen ist hier verboten.", "Du brauchst nicht zu kommen."] },
+        { "head": "🏛️ Muy formal", "color": "purple", "items": ["Der Müll ist zu trennen.", "Das ist nicht zu ändern.", "Das Rauchen ist untersagt.", "Ihre Anwesenheit ist nicht erforderlich."] }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡Ojo! zu + adjetivo no es esto",
+      "es": "No confundas <b>sein zu + infinitivo</b> con <b>zu + adjetivo</b> (demasiado). <i>Die Wohnung ist zu teuer</i> = el piso es demasiado caro. <i>Die Wohnung ist zu vermieten</i> = el piso se alquila (se puede / se quiere alquilar). Truco: si detrás de zu hay un <mark>verbo en infinitivo al final</mark>, es la estructura de hoy.",
+      "de": "zu + Adjektiv = zu viel (zu teuer). zu + Infinitiv am Ende = Passiv mit Modalverb (zu vermieten)."
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Die Unterlagen sind bis spätestens Freitag einzureichen.", "es": "La documentación debe presentarse a más tardar el viernes.", "icon": "📂" },
+        { "de": "Bei Fragen stehe ich Ihnen gern zur Verfügung.", "es": "Para cualquier pregunta, quedo a su disposición.", "icon": "✉️" },
+        { "de": "Der Fehler lässt sich leicht beheben.", "es": "El fallo se puede corregir fácilmente.", "icon": "🛠️" },
+        { "de": "Das Ziel ist ehrgeizig, aber durchaus erreichbar.", "es": "El objetivo es ambicioso, pero perfectamente alcanzable.", "icon": "🎯" },
+        { "de": "Frau Schmidt: „Die Treppe ist jeden Samstag zu putzen.“", "es": "La señora Schmidt: «La escalera hay que fregarla todos los sábados».", "icon": "🧹" },
+        { "de": "Mehmet ist imstande, in fünf Minuten zwanzig Döner zu machen.", "es": "Mehmet es capaz de hacer veinte döner en cinco minutos.", "icon": "🥙" },
+        { "de": "Für die Anmeldung ist ein Termin beim Bürgeramt erforderlich.", "es": "Para empadronarse hace falta cita en el Bürgeramt.", "icon": "🏛️" },
+        { "de": "Diese Entscheidung bedarf der Zustimmung des Vorstands.", "es": "Esta decisión requiere la aprobación de la junta directiva.", "icon": "🤝" },
+        { "de": "Es besteht die Möglichkeit, das Ticket online zu stornieren.", "es": "Existe la posibilidad de cancelar el billete por internet.", "icon": "🎟️" },
+        { "de": "Lena ist berechtigt, Verträge zu unterschreiben.", "es": "Lena está autorizada para firmar contratos.", "icon": "✍️" },
+        { "de": "Du brauchst mich nicht abzuholen, ich nehme die S-Bahn.", "es": "No hace falta que me recojas, cojo el tren de cercanías.", "icon": "🚈" },
+        { "de": "Seine Handschrift ist kaum lesbar.", "es": "Su letra apenas se puede leer.", "icon": "🖋️" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "error",
+      "title": "¡Caza los errores!",
+      "title_de": "Fang die Fehler!",
+      "items": [
+        { "bad": "Sie haben das Formular <s>zu ausfüllen</s>.", "good": "Sie haben das Formular <b>auszufüllen</b>.", "why": "Verbo separable: el zu va entre el prefijo y el verbo.", "why_de": "Bei trennbaren Verben steht zu in der Mitte." },
+        { "bad": "Die Rechnung ist zu bezahlen <s>werden</s>.", "good": "Die Rechnung ist <b>zu bezahlen</b>.", "why": "sein zu ya es pasiva: no añadas werden.", "why_de": "sein + zu ist schon passivisch." },
+        { "bad": "Das Problem <s>lässt</s> leicht lösen.", "good": "Das Problem lässt <b>sich</b> leicht lösen.", "why": "Sin sich significa «deja resolver». El sich es obligatorio.", "why_de": "Ohne sich ändert sich die Bedeutung." },
+        { "bad": "Die Kosten <s>lässt</s> sich nicht berechnen.", "good": "Die Kosten <b>lassen</b> sich nicht berechnen.", "why": "lassen concuerda con el sujeto, que aquí es plural.", "why_de": "Das Verb passt zum Subjekt: die Kosten → lassen." },
+        { "bad": "Das bedarf <s>eine</s> Erklärung.", "good": "Das bedarf <b>einer</b> Erklärung.", "why": "bedürfen pide genitivo, no acusativo.", "why_de": "bedürfen + Genitiv." },
+        { "bad": "Ich bin nicht in <s>die</s> Lage, das zu tun.", "good": "Ich bin nicht in <b>der</b> Lage, das zu tun.", "why": "Expresión fija con dativo: in der Lage sein.", "why_de": "Feste Wendung: in der Lage sein." },
+        { "bad": "Es besteht die Möglichkeit, im Homeoffice <s>arbeiten</s>.", "good": "Es besteht die Möglichkeit, im Homeoffice <b>zu arbeiten</b>.", "why": "Tras Möglichkeit, in der Lage, imstande… siempre zu + infinitivo.", "why_de": "Nach diesen Ausdrücken: zu + Infinitiv." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo «subir de nivel» una frase con modal",
+      "title_de": "So ersetzt du ein Modalverb",
+      "color": "orange",
+      "items": [
+        { "es": "Busca el modal y pregúntate qué expresa: ¿<b>obligación</b>, <b>posibilidad</b>, <b>capacidad</b> o <b>permiso</b>?", "de": "Was bedeutet das Modalverb hier?" },
+        { "es": "¿Importa quién lo hace? Si sí, usa una persona: <b>haben zu</b>, <b>in der Lage sein</b>, <b>verpflichtet sein</b>.", "de": "Person wichtig? haben zu, in der Lage sein." },
+        { "es": "¿Importa solo la cosa? Ponla de sujeto: <b>sein zu</b>, <b>sich lassen</b>, <b>-bar</b>.", "de": "Nur die Sache wichtig? sein zu, sich lassen, -bar." },
+        { "es": "Coloca el infinitivo con <b>zu</b> al final (separables: <b>auszufüllen</b>) y conjuga haben, sein o lassen en posición 2.", "de": "zu + Infinitiv ans Ende." },
+        { "es": "Relee: si suena a Amtsdeutsch en un mensaje a un amigo, <mark>vuelve al modal</mark>.", "de": "Zu formell? Dann zurück zum Modalverb." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Reunión de proyecto",
+      "title_de": "Projektbesprechung",
+      "lines": [
+        { "who": "Herr Weber", "de": "Frau Müller, ist der Termin am Freitag noch zu halten?", "es": "Señora Müller, ¿todavía se puede cumplir el plazo del viernes?" },
+        { "who": "Lena", "de": "Ehrlich gesagt: kaum. Die Daten lassen sich erst am Donnerstag auswerten.", "es": "Sinceramente: difícilmente. Los datos no se pueden analizar hasta el jueves." },
+        { "who": "Herr Weber", "de": "Hm. Und eine Verschiebung auf Montag, wäre das machbar?", "es": "Mmm. ¿Y aplazarlo al lunes sería factible?" },
+        { "who": "Tú", "de": "Ja, das ließe sich machen. Allerdings ist dafür die Zustimmung des Kunden erforderlich.", "es": "Sí, eso se podría hacer. Pero para ello hace falta la aprobación del cliente." },
+        { "who": "Herr Weber", "de": "Gut. Dann haben Sie den Kunden heute noch zu informieren.", "es": "Bien. Entonces tiene que informar al cliente hoy mismo." },
+        { "who": "Tú", "de": "Selbstverständlich. Ich bin allerdings erst ab 15 Uhr erreichbar.", "es": "Por supuesto. Eso sí, no estoy localizable hasta las tres." },
+        { "who": "Lena", "de": "Kein Problem, das bedarf keiner langen Erklärung. Ich schreibe ihm kurz.", "es": "No pasa nada, eso no requiere una larga explicación. Le escribo yo un momento." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El sombrero de copa 🎩",
+      "title_de": "Der Zylinder",
+      "es": "Imagina que los modales van en vaqueros y estas estructuras llevan <b>sombrero de copa</b>. Para un email a Herr Weber, ponle el sombrero a 2 o 3 frases: <i>ist zu beachten</i>, <i>lässt sich lösen</i>, <i>ist erforderlich</i>. Más de eso y pareces una carta del Finanzamt. Y en el chat de la WG, <mark>¡fuera sombrero!</mark>",
+      "de": "Modalverben = Jeans, haben zu / sein zu / sich lassen = Zylinder. Im formellen Text: zwei oder drei Mal."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Muss o kann?",
+      "title_de": "Muss oder kann?",
+      "icon": "⭕",
+      "es": "¿Qué modal se esconde en sein + zu? Rodea muss o kann.",
+      "de": "Welches Modalverb steckt in sein + zu? Kreise ein.",
+      "items": [
+        { "q": "Die Rechnung ist bis Freitag zu bezahlen. → [muss|kann]", "a": "muss" },
+        { "q": "Das ist kaum zu glauben. → [muss|kann]", "a": "kann" },
+        { "q": "Der Ausweis ist immer mitzuführen. → [muss|kann]", "a": "muss" },
+        { "q": "Der Fleck ist nicht mehr zu entfernen. → [muss|kann]", "a": "kann" },
+        { "q": "Der Müll ist bis 7 Uhr rauszustellen. → [muss|kann]", "a": "muss" },
+        { "q": "Die Aufgabe ist leicht zu lösen. → [muss|kann]", "a": "kann" },
+        { "q": "Der Lärm war nicht mehr auszuhalten. → [muss|kann]", "a": "kann" },
+        { "q": "Die Hausordnung ist unbedingt einzuhalten. → [muss|kann]", "a": "muss" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une las dos versiones",
+      "title_de": "Verbinde die Sätze",
+      "icon": "🔗",
+      "es": "Une cada frase con modal con su versión sin modal.",
+      "de": "Verbinde jeden Satz mit seiner Alternative.",
+      "pairs": [
+        ["Ich muss das heute tun.", "Ich habe das heute zu tun."],
+        ["Das kann man lösen.", "Das lässt sich lösen."],
+        ["Das kann man essen.", "Das ist essbar."],
+        ["Das muss man beachten.", "Das ist zu beachten."],
+        ["Ich kann das nicht beurteilen.", "Ich bin nicht in der Lage, das zu beurteilen."],
+        ["Hier darf man nicht rauchen.", "Rauchen ist hier untersagt."],
+        ["Man braucht einen Pass.", "Ein Pass ist erforderlich."],
+        ["Du musst nicht kommen.", "Du brauchst nicht zu kommen."]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Qué expresa?",
+      "title_de": "Was drückt es aus?",
+      "icon": "🗂️",
+      "es": "Clasifica cada expresión según el modal al que sustituye.",
+      "de": "Ordne die Ausdrücke zu.",
+      "cats": [
+        { "name": "❗ Necesidad (müssen)", "words": ["haben … zu", "erforderlich", "notwendig", "bedürfen", "verpflichtet sein"] },
+        { "name": "🔧 Se puede (kann + pasiva)", "words": ["sich lassen", "machbar", "lesbar"] },
+        { "name": "💪 Capacidad (können)", "words": ["in der Lage sein", "imstande sein", "fähig sein"] },
+        { "name": "🚦 Permiso (dürfen)", "words": ["gestattet", "berechtigt sein", "erlaubt"] }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿Dónde va el zu?",
+      "title_de": "Wo steht zu?",
+      "icon": "✏️",
+      "es": "Escribe el infinitivo con zu. Si el verbo es separable, el zu va en medio.",
+      "de": "Schreib den Infinitiv mit zu.",
+      "items": [
+        { "q": "Sie haben das Formular bis Montag ___. <i>(ausfüllen)</i>", "a": "auszufüllen" },
+        { "q": "Der Ausweis ist immer ___. <i>(mitbringen)</i>", "a": "mitzubringen" },
+        { "q": "Die Fenster sind abends ___. <i>(zumachen)</i>", "a": "zuzumachen" },
+        { "q": "Wir haben die Kosten ___. <i>(übernehmen)</i>", "a": "zu übernehmen" },
+        { "q": "Der Müll ist am Dienstag ___. <i>(rausstellen)</i>", "a": "rauszustellen" },
+        { "q": "Die Regeln sind streng ___. <i>(einhalten)</i>", "a": "einzuhalten" },
+        { "q": "Sie haben sich bei Herrn Weber ___. <i>(anmelden)</i>", "a": "anzumelden" },
+        { "q": "Die Unterlagen sind bis Freitag ___. <i>(verschicken)</i>", "a": "zu verschicken" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Un adjetivo lo dice todo",
+      "title_de": "Ein Adjektiv sagt alles",
+      "icon": "🧩",
+      "es": "Resume la frase con un adjetivo. Usa el sufijo indicado.",
+      "de": "Fasse den Satz mit einem Adjektiv zusammen.",
+      "items": [
+        { "q": "💧 Das Wasser kann man trinken. → Es ist ___. <i>(-bar)</i>", "a": "trinkbar" },
+        { "q": "🗓️ Den Plan kann man machen. → Er ist ___. <i>(-bar)</i>", "a": "machbar" },
+        { "q": "🖋️ Seine Schrift kann man kaum lesen. → Sie ist kaum ___. <i>(-bar)</i>", "a": "lesbar" },
+        { "q": "📵 Herrn Weber kann man heute nicht erreichen. → Er ist heute nicht ___. <i>(-bar)</i>", "a": "erreichbar" },
+        { "q": "💸 Die Miete kann man nicht bezahlen. → Sie ist ___. <i>(un- … -bar)</i>", "a": "unbezahlbar" },
+        { "q": "🚆 Die Verspätung konnte man nicht vermeiden. → Sie war ___. <i>(un- … -lich)</i>", "a": "unvermeidlich" },
+        { "q": "🗣️ Deinen Akzent kann man gut verstehen. → Er ist gut ___. <i>(-lich)</i>", "a": "verständlich" },
+        { "q": "😠 Den Fehler kann man nicht verzeihen. → Er ist ___. <i>(un- … -lich)</i>", "a": "unverzeihlich" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Cuatro maneras de decir «se puede»",
+      "title_de": "Vier Wege für können + Passiv",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe la misma idea con sich lassen, sein zu y un adjetivo en -bar.",
+      "de": "Schreib den Satz mit sich lassen, sein zu und -bar.",
+      "head": ["können + pasiva", "sich lassen", "sein zu", "-bar"],
+      "rows": [
+        ["Das Problem kann gelöst werden.", "?Das Problem lässt sich lösen.", "?Das Problem ist zu lösen.", "?Das Problem ist lösbar."],
+        ["Das Ziel kann erreicht werden.", "?Das Ziel lässt sich erreichen.", "?Das Ziel ist zu erreichen.", "?Das Ziel ist erreichbar."],
+        ["Der Fehler kann nicht erklärt werden.", "?Der Fehler lässt sich nicht erklären.", "?Der Fehler ist nicht zu erklären.", "?Der Fehler ist nicht erklärbar."],
+        ["Die Kosten können berechnet werden.", "?Die Kosten lassen sich berechnen.", "?Die Kosten sind zu berechnen.", "?Die Kosten sind berechenbar."]
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De müssen a haben zu",
+      "title_de": "Von müssen zu haben + zu",
+      "icon": "📌",
+      "es": "Reescribe la frase con haben + zu + infinitivo.",
+      "de": "Schreib den Satz mit haben + zu.",
+      "items": [
+        { "q": "Ich muss heute noch viel erledigen.", "a": "Ich habe heute noch viel zu erledigen." },
+        { "q": "Sie müssen den Antrag persönlich abgeben.", "a": "Sie haben den Antrag persönlich abzugeben." },
+        { "q": "Mieter müssen die Hausordnung einhalten.", "a": "Mieter haben die Hausordnung einzuhalten." },
+        { "q": "Wir müssen bis Freitag eine Lösung finden.", "a": "Wir haben bis Freitag eine Lösung zu finden." },
+        { "q": "Du musst pünktlich sein.", "a": "Du hast pünktlich zu sein." },
+        { "q": "Die Bewerber müssen ihre Zeugnisse vorlegen.", "a": "Die Bewerber haben ihre Zeugnisse vorzulegen." },
+        { "q": "Jonas muss endlich sein Zimmer aufräumen.", "a": "Jonas hat endlich sein Zimmer aufzuräumen." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De können + pasiva a sich lassen",
+      "title_de": "Von können + Passiv zu sich lassen",
+      "icon": "🔧",
+      "es": "Reescribe con sich lassen. Ojo con el plural.",
+      "de": "Schreib den Satz mit sich lassen.",
+      "items": [
+        { "q": "Das Problem kann schnell gelöst werden.", "a": "Das Problem lässt sich schnell lösen." },
+        { "q": "Die Tür kann nicht geöffnet werden.", "a": "Die Tür lässt sich nicht öffnen." },
+        { "q": "Der Termin kann leider nicht verschoben werden.", "a": "Der Termin lässt sich leider nicht verschieben." },
+        { "q": "Diese These kann gut begründet werden.", "a": "Diese These lässt sich gut begründen." },
+        { "q": "Der Schaden kann nicht mehr repariert werden.", "a": "Der Schaden lässt sich nicht mehr reparieren." },
+        { "q": "Die Kosten können kaum berechnet werden.", "a": "Die Kosten lassen sich kaum berechnen." },
+        { "q": "Die Ergebnisse können so nicht erklärt werden.", "a": "Die Ergebnisse lassen sich so nicht erklären." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Al estilo Frau Schmidt: sein zu",
+      "title_de": "Im Stil von Frau Schmidt: sein + zu",
+      "icon": "📜",
+      "es": "Reescribe la frase con sein + zu + infinitivo.",
+      "de": "Schreib den Satz mit sein + zu.",
+      "items": [
+        { "q": "Die Rechnung muss sofort bezahlt werden.", "a": "Die Rechnung ist sofort zu bezahlen." },
+        { "q": "Die Formulare müssen vollständig ausgefüllt werden.", "a": "Die Formulare sind vollständig auszufüllen." },
+        { "q": "Der Lärm kann nicht ertragen werden.", "a": "Der Lärm ist nicht zu ertragen." },
+        { "q": "Der Müll muss getrennt werden.", "a": "Der Müll ist zu trennen." },
+        { "q": "Die Frist muss unbedingt eingehalten werden.", "a": "Die Frist ist unbedingt einzuhalten." },
+        { "q": "Das kann kaum geglaubt werden.", "a": "Das ist kaum zu glauben." },
+        { "q": "Die Geräte müssen nach der Nutzung ausgeschaltet werden.", "a": "Die Geräte sind nach der Nutzung auszuschalten." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las piezas y escribe la frase.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "lässt / Das / lösen / sich / leicht", "a": "Das lässt sich leicht lösen." },
+        { "q": "ist / Der Antrag / auszufüllen / vollständig", "a": "Der Antrag ist vollständig auszufüllen." },
+        { "q": "nicht in der Lage / bin / Ich / heute / klar zu denken", "a": "Ich bin heute nicht in der Lage, klar zu denken." },
+        { "q": "hat / zu tun / noch viel / Herr Weber", "a": "Herr Weber hat noch viel zu tun." },
+        { "q": "bedarf / Das / einer Erklärung / dringend", "a": "Das bedarf dringend einer Erklärung." },
+        { "q": "die Möglichkeit / Es / im Homeoffice / besteht / zu arbeiten", "a": "Es besteht die Möglichkeit, im Homeoffice zu arbeiten." },
+        { "q": "ist / Rauchen / im ganzen Gebäude / untersagt", "a": "Rauchen ist im ganzen Gebäude untersagt." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "«Ich habe zu arbeiten» significa lo mismo que «Ich muss arbeiten».", "a": true },
+        { "q": "«Das ist zu beachten» significa «eso se puede tener en cuenta, si quieres».", "a": false, "why": "en normas e instrucciones es «hay que»" },
+        { "q": "Con sich lassen, el sujeto es la cosa que recibe la acción.", "a": true },
+        { "q": "Todos los adjetivos en -lich expresan posibilidad.", "a": false, "why": "freundlich o täglich no" },
+        { "q": "bedürfen va con acusativo: Das bedarf eine Erklärung.", "a": false, "why": "va con genitivo: einer Erklärung" },
+        { "q": "«Du brauchst nicht zu kommen» = «No hace falta que vengas».", "a": true },
+        { "q": "«untersagt» equivale a «nicht dürfen».", "a": true },
+        { "q": "«in der Lage sein» expresa permiso.", "a": false, "why": "expresa capacidad (können)" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Sie haben das Formular zu ausfüllen.", "a": "Sie haben das Formular auszufüllen." },
+        { "q": "Das Problem lässt leicht lösen.", "a": "Das Problem lässt sich leicht lösen." },
+        { "q": "Die Rechnung ist sofort zu bezahlen werden.", "a": "Die Rechnung ist sofort zu bezahlen." },
+        { "q": "Das bedarf eine Erklärung.", "a": "Das bedarf einer Erklärung." },
+        { "q": "Ich bin nicht in die Lage, das zu machen.", "a": "Ich bin nicht in der Lage, das zu machen." },
+        { "q": "Die Kosten lässt sich nicht berechnen.", "a": "Die Kosten lassen sich nicht berechnen." },
+        { "q": "Es besteht die Möglichkeit, im Homeoffice arbeiten.", "a": "Es besteht die Möglichkeit, im Homeoffice zu arbeiten." },
+        { "q": "Der Plan ist machtbar.", "a": "Der Plan ist machbar." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce sin usar ningún modal. La pista dice qué estructura usar.",
+      "de": "Übersetze ohne Modalverb.",
+      "items": [
+        { "q": "Hay que separar la basura. <i>(sein zu)</i>", "a": "Der Müll ist zu trennen." },
+        { "q": "Esto se puede reparar. <i>(sich lassen)</i>", "a": "Das lässt sich reparieren." },
+        { "q": "Hoy no estoy en condiciones de conducir. <i>(in der Lage)</i>", "a": "Ich bin heute nicht in der Lage, Auto zu fahren." },
+        { "q": "Para la solicitud se requiere un pasaporte válido. <i>(erforderlich)</i>", "a": "Für den Antrag ist ein gültiger Pass erforderlich." },
+        { "q": "Esto requiere mucha paciencia. <i>(bedürfen)</i>", "a": "Das bedarf großer Geduld." },
+        { "q": "Existe la posibilidad de trabajar desde casa. <i>(Möglichkeit)</i>", "a": "Es besteht die Möglichkeit, von zu Hause aus zu arbeiten. (o: im Homeoffice zu arbeiten)" },
+        { "q": "El plan es factible. <i>(-bar)</i>", "a": "Der Plan ist machbar." },
+        { "q": "No hace falta que vengas. <i>(brauchen)</i>", "a": "Du brauchst nicht zu kommen." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee la nueva hoja de normas que Frau Schmidt ha colgado en el portal. Después marca V o F y contesta.",
+      "de": "Lies die Hausordnung und beantworte die Fragen.",
+      "text_title": "Hausordnung – bitte unbedingt lesen!",
+      "text": [
+        "Liebe Mieterinnen und Mieter, der Müll ist ab sofort streng zu trennen. Wer das nicht tut, hat die Kosten für die Nachsortierung selbst zu tragen.",
+        "Das Rauchen ist im Treppenhaus untersagt. Fahrräder sind im Keller abzustellen, nicht im Flur. Haustiere sind nur mit schriftlicher Zustimmung der Vermieterin gestattet.",
+        "Die Waschmaschine im Keller lässt sich leider nicht mehr reparieren. Es besteht aber die Möglichkeit, die Waschmaschine im Nachbarhaus zu benutzen. Dafür ist ein Schlüssel erforderlich, den Sie bei mir abholen können. Gez. B. Schmidt"
+      ],
+      "items": [
+        { "q": "Separar la basura es opcional.", "tf": true, "a": false, "why": "ist streng zu trennen = hay que separarla" },
+        { "q": "Se puede fumar en la escalera.", "tf": true, "a": false, "why": "Das Rauchen ist im Treppenhaus untersagt." },
+        { "q": "La lavadora del sótano ya no tiene arreglo.", "tf": true, "a": true },
+        { "q": "¿Dónde hay que dejar las bicis?", "a": "En el sótano (im Keller), no en el pasillo." },
+        { "q": "¿Qué hace falta para usar la lavadora del edificio de al lado?", "a": "Una llave, que se recoge en casa de Frau Schmidt (ein Schlüssel ist erforderlich)." },
+        { "q": "Reescribe con modal: «Haustiere sind nur mit schriftlicher Zustimmung gestattet».", "a": "Haustiere darf man nur mit schriftlicher Zustimmung halten." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases formales sin modales. Pon el sombrero de copa 🎩.",
+      "de": "Schreib formelle Sätze ohne Modalverben.",
+      "items": [
+        { "q": "Escribe 3 normas para tu WG con sein zu, untersagt y gestattet.", "lines": 2, "a": "Ej.: Das Geschirr ist sofort zu spülen. Laute Musik nach 22 Uhr ist untersagt. Besuch ist gestattet." },
+        { "q": "Escribe a Herr Weber que el problema se puede resolver, pero no antes del lunes.", "lines": 2, "a": "Ej.: Das Problem lässt sich lösen, allerdings nicht vor Montag. Dafür ist Ihre Zustimmung erforderlich." },
+        { "q": "Escribe 2 frases sobre lo que eres (o no eres) capaz de hacer en alemán.", "lines": 2, "a": "Ej.: Ich bin inzwischen in der Lage, Verträge zu verstehen. Ich bin noch nicht imstande, Dialekte zu verstehen." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé cambiar müssen por <b>haben zu</b> y poner el zu bien en los separables.", "de": "Ich kann müssen durch haben + zu ersetzen." },
+    { "es": "Entiendo <b>sein zu</b> y sé si significa «hay que» o «se puede».", "de": "Ich verstehe sein + zu im Kontext." },
+    { "es": "Uso <b>sich lassen</b> y adjetivos en <b>-bar</b> para decir «se puede».", "de": "Ich benutze sich lassen und Adjektive auf -bar." },
+    { "es": "Expreso necesidad con <b>erforderlich</b>, <b>notwendig</b> y <b>bedürfen</b> + genitivo.", "de": "Ich drücke Notwendigkeit ohne müssen aus." },
+    { "es": "Expreso capacidad y permiso con <b>in der Lage sein</b>, <b>berechtigt</b> y <b>untersagt</b>.", "de": "Ich drücke Fähigkeit und Erlaubnis formell aus." },
+    { "es": "Sé cuándo usar estas formas (emails, informes) y cuándo no (chat con amigos).", "de": "Ich weiß, wann der formelle Stil passt." }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "german-all-levels",
+  "version": "1.0.0",
+  "description": "Alemán de cero a C2: mapas mentales en PDF para aprender alemán desde cero (gramática + fonética), explicado en español con pronunciación figurada, trucos, ejercicios y solucionario.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "node tools/build.mjs all --book",
+    "validate": "node tools/validate.mjs content"
+  },
+  "keywords": ["german", "alemán", "deutsch", "grammar", "gramática", "pronunciation", "pronunciación", "phonetics", "A1", "C2", "mind maps", "mapas mentales", "DaF", "worksheets"],
+  "author": "Óscar R. Garrucho (oskarko)",
+  "license": "MIT AND CC-BY-4.0",
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "puppeteer-core": "^23.11.1",
+    "qrcode-generator": "^1.4.4"
+  }
+}

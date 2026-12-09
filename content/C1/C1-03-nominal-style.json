@@ -1,0 +1,564 @@
+{
+  "id": "C1-03",
+  "level": "C1",
+  "kind": "grammar",
+  "title": "ESTILO NOMINAL <em>ACADÉMICO</em>",
+  "file_title": "Estilo nominal academico",
+  "subtitle": "Nominalstil · escribir (y descifrar) como un informe alemán",
+  "icon": "📑",
+  "map": {
+    "center": "El alemán escrito convierte verbos en <b>sustantivos</b>: <i>weil die Preise steigen</i> → <b>wegen des Anstiegs der Preise</b>.",
+    "listen": "Durchführung",
+    "nodes": [
+      { "title": "Verbo → sustantivo", "icon": "🏭", "color": "blue", "rows": [["durchführen", "<die>die Durchführung</die>"], ["ansteigen", "<der>der Anstieg</der>"], ["in Anspruch nehmen", "<die>die Inanspruchnahme</die>"]] },
+      { "title": "Sujeto → genitivo", "icon": "🔁", "color": "green", "rows": [["Die Preise steigen.", "der Anstieg <b>der Preise</b>"], ["Wir reisen ab.", "<b>unsere</b> Abreise"]] },
+      { "title": "Y el resto, ¿adónde va?", "icon": "🧳", "color": "purple", "items": ["objeto → genitivo: die Prüfung <b>des Antrags</b>", "quién lo hace → <b>durch</b> das Amt", "adverbio → adjetivo: die <b>schnelle</b> Prüfung"] },
+      { "title": "Conjunción → preposición", "icon": "🔀", "color": "orange", "rows": [["weil", "<b>wegen · aufgrund</b>"], ["obwohl", "<b>trotz</b>"], ["wenn · nachdem", "<b>bei · nach</b>"], ["um … zu", "<b>zur · zum</b>"]] },
+      { "title": "Cadenas de genitivo", "icon": "⛓️", "color": "pink", "html": "die Prüfung <b>der Einhaltung</b> <b>der Regeln</b>: <mark>dos eslabones como máximo</mark>. Con más, la frase se rompe.", "art": "🚂" },
+      { "title": "¿Cuándo sí?", "icon": "🎯", "color": "teal", "items": ["✅ informes, tesis, artículos, diapositivas", "❌ emails a colegas, charlas, WhatsApp", "lo van a <b>leer</b> → nominal; lo van a <b>oír</b> → verbal"] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["die Durchführung der Überprüfung der Einhaltung der Regeln der Abteilung"],
+      "good": ["Wir prüfen, ob die Abteilung die Regeln einhält. ✅"],
+      "note": "Cuatro genitivos seguidos no son «académicos»: son ilegibles. Rompe la cadena con un verbo."
+    },
+    "mini": {
+      "es": "Escribe el sustantivo:",
+      "de": "Bilde das Nomen.",
+      "items": [
+        { "q": "📈 ansteigen → der ___", "a": "Anstieg" },
+        { "q": "🔧 durchführen → die ___", "a": "Durchführung" },
+        { "q": "🙋 teilnehmen → die ___", "a": "Teilnahme" },
+        { "q": "📉 zurückgehen → der ___", "a": "Rückgang" },
+        { "q": "🤝 entscheiden → die ___", "a": "Entscheidung" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el estilo nominal?",
+      "title_de": "Was ist Nominalstil?",
+      "icon": "🔎",
+      "es": "En español también existe: «tras la realización del análisis de los datos» frente a «después de analizar los datos». El alemán académico lo lleva al extremo: la acción no va en un <b>verbo</b>, sino en un <b>sustantivo</b> (Analyse, Durchführung), y todo lo demás se cuelga de él con genitivos y preposiciones. <mark>Es más corto y más impersonal, pero también más duro de leer.</mark> La base (die Planung, nach der Ankunft) ya la viste en → B2-09; aquí vamos a la versión densa: tesis, informes y artículos.",
+      "de": "Im Nominalstil steht die Handlung nicht im Verb, sondern im Nomen. Typisch für Berichte, Abschlussarbeiten und Fachartikel.",
+      "formula": ["*Verbal*: Nachdem wir die Daten analysiert hatten, …", "*Nominal*: Nach der Analyse der Daten …"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · La fábrica de sustantivos",
+      "title_de": "Wie aus Verben Nomen werden",
+      "icon": "🏭",
+      "es": "Cinco moldes. <b>-ung</b>, el rey: durchführen → <die>die Durchführung</die>. La <b>raíz pelada</b> (a veces con cambio de vocal), casi siempre <der>der</der>: ansteigen → <der>der Anstieg</der>, zurückgehen → <der>der Rückgang</der> <i>(ojo: das Angebot)</i>. <b>-nahme</b> para todo lo que lleva nehmen: teilnehmen → <die>die Teilnahme</die>, in Anspruch nehmen → <die>die Inanspruchnahme</die>. Los verbos en <b>-ieren</b> suelen dar <b>-ion</b> o <b>-e</b>: reagieren → <die>die Reaktion</die>, analysieren → <die>die Analyse</die>. Y el <b>infinitivo</b> con <das>das</das> vale para todo: <das>das Einhalten</das>.",
+      "de": "Nomen auf -ung, Verbstamm (meist maskulin), -nahme, -ion/-e und der nominalisierte Infinitiv.",
+      "formula": ["durchführen + *ung* → die Durchführung", "ansteigen → *der* Anstieg", "teilnehmen → die Teil*nahme*"],
+      "examples": [
+        { "de": "<die>die Durchführung</die>", "say": "dúrçfüürung", "es": "la realización, la ejecución", "icon": "🔧" },
+        { "de": "<der>der Anstieg</der>", "say": "ánshtiik", "es": "la subida, el aumento", "icon": "📈" },
+        { "de": "<die>die Inanspruchnahme</die>", "say": "in'ánshprujnaamə", "es": "el uso (de un servicio)", "icon": "🧾" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · El sujeto se vuelve genitivo",
+      "title_de": "Das Subjekt wird zum Genitiv",
+      "icon": "🔁",
+      "color": "green",
+      "es": "El <b>sujeto</b> es quien hace la acción del verbo (en «los precios suben», «los precios»). Al nominalizar, el sujeto se cuelga detrás en <mark>genitivo</mark>: Die Preise steigen → der Anstieg <b>der Preise</b>. Si el sujeto es un pronombre (ich, er, wir…), se convierte en <b>posesivo</b>: Wir reisen ab → <b>unsere</b> Abreise. Igual que en español: «llegamos» → «nuestra llegada».",
+      "de": "Das Subjekt wird Genitivattribut. Pronomen werden zu Possessivartikeln: wir → unsere Abreise.",
+      "formula": ["Die Preise + *steigen* → der *Anstieg* + der Preise", "Wir + *reisen ab* → *unsere* Abreise"],
+      "examples": [
+        { "de": "Der Zug kommt an. → die Ankunft des Zuges", "es": "El tren llega. → la llegada del tren", "icon": "🚆" },
+        { "de": "Die Mieten steigen. → der Anstieg der Mieten", "es": "Los alquileres suben. → la subida de los alquileres", "icon": "🏠" },
+        { "de": "Sie kehrt zurück. → ihre Rückkehr", "es": "Ella vuelve. → su vuelta", "icon": "🔙" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Objeto en genitivo, autor con durch",
+      "title_de": "Objekt im Genitiv, Agens mit durch",
+      "icon": "🧳",
+      "color": "purple",
+      "es": "Si el verbo tiene <b>objeto directo</b> (lo que recibe la acción: «el ayuntamiento renueva <u>la escuela</u>»), el objeto ocupa el genitivo: die Renovierung <b>der Schule</b>. ¿Y quién lo hace? Va con <mark>durch + acusativo</mark>: … <b>durch die Stadt</b>. En textos muy formales verás también <b>seitens</b> + genitivo (seitens der Stadt). Si no importa quién, simplemente desaparece: el estilo nominal adora lo impersonal.",
+      "de": "Das Akkusativobjekt wird zum Genitiv, das Subjekt (Agens) steht mit durch oder seitens.",
+      "formula": ["Die Stadt + renoviert + *die Schule* → die Renovierung *der Schule* + *durch* die Stadt"],
+      "examples": [
+        { "de": "Das Amt prüft den Antrag. → die Prüfung des Antrags durch das Amt", "es": "La oficina revisa la solicitud. → la revisión de la solicitud por parte de la oficina", "icon": "🏛️" },
+        { "de": "Man wertet die Daten aus. → die Auswertung der Daten", "es": "Se analizan los datos. → el análisis de los datos", "icon": "📊" },
+        { "de": "Herr Weber genehmigt das Budget. → die Genehmigung des Budgets durch Herrn Weber", "es": "El Sr. Weber aprueba el presupuesto. → la aprobación del presupuesto por el Sr. Weber", "icon": "👔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Adverbio → adjetivo; la preposición se queda",
+      "title_de": "Adverb wird Adjektiv, Präposition bleibt",
+      "icon": "🪄",
+      "color": "orange",
+      "es": "Un <b>adverbio</b> (dice cómo: schnell, regelmäßig) se convierte en <b>adjetivo</b> y se declina: schnell reagieren → die <b>schnelle</b> Reaktion. Las <b>preposiciones</b> del verbo se mantienen: teilnehmen <b>an</b> → die Teilnahme <b>an</b>, abhängen <b>von</b> → die Abhängigkeit <b>von</b>. <em>¡Pero algunas cambian!</em> sich interessieren <b>für</b> → das Interesse <b>an</b>; sich freuen <b>auf</b> → die Vorfreude <b>auf</b>, pero sich bemühen <b>um</b> → die Bemühung <b>um</b>. Ante la duda, diccionario.",
+      "de": "Adverbien werden dekliniert, Präpositionen bleiben meistens. Aber: sich interessieren für → das Interesse an.",
+      "formula": ["*schnell* reagieren → die *schnelle* Reaktion", "sich interessieren *für* → das Interesse *an*"],
+      "examples": [
+        { "de": "Die Firma reagiert schnell. → die schnelle Reaktion der Firma", "es": "La empresa reacciona rápido. → la rápida reacción de la empresa", "icon": "⚡" },
+        { "de": "Die Mitarbeiter nehmen regelmäßig am Kurs teil. → die regelmäßige Teilnahme der Mitarbeiter am Kurs", "es": "Los empleados asisten al curso con regularidad. → la asistencia regular de los empleados al curso", "icon": "🎓" },
+        { "de": "Viele interessieren sich für Kunst. → das Interesse vieler an Kunst", "es": "Mucha gente se interesa por el arte. → el interés de muchos por el arte", "icon": "🎨" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · De conjunción a preposición",
+      "title_de": "Von der Konjunktion zur Präposition",
+      "icon": "🔀",
+      "color": "blue",
+      "es": "Una subordinada entera (weil…, obwohl…) se encoge hasta ser <mark>preposición + sustantivo</mark>. weil → <b>wegen / aufgrund</b> (+ genitivo, → B2-08), obwohl → <b>trotz</b>, wenn → <b>bei</b>, nachdem → <b>nach</b>, bevor → <b>vor</b>, während → <b>während</b>, um … zu → <b>zur / zum</b>, indem → <b>durch</b>. Y el verbo desaparece: ya no hay que mandarlo al final. <i>Truco: zur + sustantivo femenino (zur Verbesserung), zum + masculino o neutro (zum Schutz).</i>",
+      "de": "weil → wegen/aufgrund, obwohl → trotz, wenn → bei, nachdem → nach, bevor → vor, um … zu → zur/zum, indem → durch.",
+      "formula": ["*Weil* die Kosten gestiegen sind, … → *Aufgrund* des Anstiegs der Kosten …", "*Um* die Qualität *zu* verbessern, … → *Zur* Verbesserung der Qualität …"],
+      "examples": [
+        { "de": "Aufgrund des Anstiegs der Kosten müssen wir sparen.", "es": "Debido a la subida de los costes, tenemos que ahorrar.", "icon": "💶" },
+        { "de": "Trotz der Kritik bleibt Herr Weber bei seinem Plan.", "es": "A pesar de las críticas, el Sr. Weber mantiene su plan.", "icon": "🙉" },
+        { "de": "Bei falscher Benutzung des Geräts erlischt die Garantie.", "say": "erlísht", "es": "Si el aparato se usa mal, la garantía queda anulada.", "icon": "🔌" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Cadenas de genitivo: dos eslabones",
+      "title_de": "Genitivketten: höchstens zwei",
+      "icon": "⛓️",
+      "color": "pink",
+      "es": "El estilo nominal fabrica <b>cadenas</b>: die Überprüfung <b>der Einhaltung</b> <b>der Vorschriften</b> (la comprobación del cumplimiento de las normas). Dos genitivos seguidos se leen bien; <em>tres o más</em> son un trabalenguas. Soluciones: rompe la cadena con un <b>verbo</b> o una relativa. Y un detalle: si el sustantivo va en <b>plural sin artículo</b>, el genitivo no se nota, así que se usa <mark>von + dativo</mark>: die Auswertung <b>von Daten</b>, no <s>die Auswertung Daten</s>.",
+      "de": "Mehr als zwei Genitive hintereinander sind schwer lesbar. Plural ohne Artikel: von + Dativ.",
+      "formula": ["die Analyse + *der Ergebnisse* + *der Studie* ✅", "die Auswertung + *von* Daten ✅"],
+      "examples": [
+        { "de": "die Analyse der Ergebnisse der Studie", "es": "el análisis de los resultados del estudio", "icon": "🔬" },
+        { "de": "die Auswertung von Umfragen", "es": "el análisis de encuestas", "icon": "📋" },
+        { "de": "Es wird geprüft, ob die Vorschriften eingehalten werden.", "es": "Se comprueba si se cumplen las normas.", "icon": "✅" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · ¿Cuándo sí y cuándo no?",
+      "title_de": "Wann Nominalstil, wann nicht?",
+      "icon": "🎯",
+      "color": "teal",
+      "es": "<b>Sí</b>: tesis, informes, artículos, actas y, sobre todo, <b>títulos y diapositivas</b>, donde no cabe un verbo. <b>No</b>: al hablar, en presentaciones orales, en emails a compañeros y en textos para el gran público. La regla rápida: <mark>si lo van a leer despacio, nominal; si lo van a oír, verbal</mark>. Un buen texto académico mezcla los dos. El nominal llevado al extremo es el temido <i>Behördendeutsch</i>, el alemán de las oficinas públicas (→ C2-03).",
+      "de": "Nominalstil für Texte zum Lesen (Berichte, Folien), Verbalstil zum Sprechen und für E-Mails.",
+      "examples": [
+        { "de": "Einführung der neuen Software", "es": "Implantación del nuevo software (título de diapositiva)", "icon": "🖥️" },
+        { "de": "Senkung der Reisekosten um 10 %", "es": "Reducción de los gastos de viaje en un 10 %", "icon": "✈️" },
+        { "de": "Optimierung der Abläufe im Lager", "say": "'optimíirung", "es": "Optimización de los procesos del almacén", "icon": "📦" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡Ojo! Los verbos «de relleno»",
+      "es": "El estilo nominal va de la mano de las <b>Nomen-Verb-Verbindungen</b>: un sustantivo que lleva el significado y un verbo casi vacío que solo hace de soporte (zur Verfügung stellen, in Kraft treten, eine Entscheidung treffen). Los tienes en → B2-12. Y si ves bloques como <i>die seit Jahren steigenden Mieten</i>, eso es el atributo extendido: → C1-02.",
+      "de": "Nominalstil und Nomen-Verb-Verbindungen gehören zusammen (→ B2-12). Erweiterte Attribute: → C1-02."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Verbal ↔ nominal: la tabla de conversión",
+      "title_de": "Umformungstabelle",
+      "icon": "🧭",
+      "head": ["En la frase verbal…", "…pasa a ser", "Verbal", "Nominal"],
+      "rows": [
+        ["el verbo", "sustantivo", "durchführen", "die Durchführung"],
+        ["el sujeto (sin objeto)", "genitivo", "Die Preise steigen.", "der Anstieg der Preise"],
+        ["un pronombre sujeto", "posesivo", "Wir reisen ab.", "unsere Abreise"],
+        ["el objeto directo", "genitivo", "Man prüft den Antrag.", "die Prüfung des Antrags"],
+        ["el sujeto, si hay objeto", "durch + acusativo", "Das Amt prüft den Antrag.", "die Prüfung des Antrags durch das Amt"],
+        ["un adverbio", "adjetivo declinado", "Sie reagiert schnell.", "ihre schnelle Reaktion"],
+        ["el objeto con preposición", "preposición (¡a veces cambia!)", "sich für Kunst interessieren", "das Interesse an Kunst"],
+        ["un plural sin artículo", "von + dativo", "Man wertet Daten aus.", "die Auswertung von Daten"],
+        ["weil / obwohl", "wegen, aufgrund / trotz", "weil es regnet", "wegen des Regens"],
+        ["wenn / nachdem / bevor", "bei / nach / vor", "bevor wir abreisen", "vor unserer Abreise"],
+        ["um … zu / damit", "zur / zum", "um Kosten zu senken", "zur Senkung der Kosten"],
+        ["indem", "durch", "indem man die Abläufe vereinfacht", "durch die Vereinfachung der Abläufe"]
+      ],
+      "note": "Para volver al estilo verbal, haz el camino al revés: busca el verbo dentro del sustantivo y pregúntate <b>quién hace qué</b>.",
+      "note_de": "Rückweg: Verb im Nomen finden und fragen: Wer macht was?"
+    },
+    {
+      "t": "vocab",
+      "title": "Los sustantivos estrella del informe",
+      "title_de": "Typische Nomen in Berichten",
+      "icon": "📑",
+      "wide": true,
+      "cols": 3,
+      "items": [
+        { "de": "<die>die Durchführung</die>, -en", "es": "la realización (durchführen)", "icon": "🔧", "say": "dúrçfüürung" },
+        { "de": "<die>die Inanspruchnahme</die>", "es": "el uso de un servicio (in Anspruch nehmen)", "icon": "🧾", "say": "in'ánshprujnaamə" },
+        { "de": "<die>die Stellungnahme</die>, -n", "es": "el dictamen, la toma de postura", "icon": "🗣️", "say": "shtélungnaamə" },
+        { "de": "<der>der Anstieg</der>, -e", "es": "la subida (ansteigen)", "icon": "📈", "say": "ánshtiik" },
+        { "de": "<der>der Rückgang</der>, ¨-e", "es": "el descenso (zurückgehen)", "icon": "📉" },
+        { "de": "<die>die Zunahme</die>, -n", "es": "el aumento (zunehmen)", "icon": "➕" },
+        { "de": "<die>die Auswertung</die>, -en", "es": "el análisis de datos (auswerten)", "icon": "📊" },
+        { "de": "<die>die Umsetzung</die>, -en", "es": "la puesta en práctica (umsetzen)", "icon": "🛠️" },
+        { "de": "<die>die Einhaltung</die>", "es": "el cumplimiento (einhalten)", "icon": "📏" },
+        { "de": "<die>die Berücksichtigung</die>", "es": "la consideración (berücksichtigen)", "icon": "🤔", "say": "bərük<u>s</u>içtigung" },
+        { "de": "<die>die Gewährleistung</die>", "es": "la garantía (gewährleisten)", "icon": "🛡️", "say": "guəvéealaistung" },
+        { "de": "<die>die Inbetriebnahme</die>", "es": "la puesta en marcha (in Betrieb nehmen)", "icon": "⚙️", "say": "inbətríipnaamə" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Mismo contenido, dos estilos",
+      "title_de": "Gleicher Inhalt, zwei Stile",
+      "icon": "⚖️",
+      "es": "A la izquierda, para hablar o escribir un email. A la derecha, para el informe.",
+      "de": "Links zum Sprechen, rechts für den Bericht.",
+      "cols": [
+        { "head": "🗣️ Verbalstil", "color": "green", "items": ["<b>Weil</b> die Kosten <b>gestiegen sind</b>, …", "<b>Nachdem</b> wir das Projekt <b>abgeschlossen hatten</b>, …", "<b>Wenn</b> Sie Fragen <b>haben</b>, …", "<b>Um</b> Fehler <b>zu vermeiden</b>, …"] },
+        { "head": "📑 Nominalstil", "color": "blue", "items": ["<b>Aufgrund des Anstiegs</b> der Kosten …", "<b>Nach Abschluss</b> des Projekts …", "<b>Bei Fragen</b> …", "<b>Zur Vermeidung</b> von Fehlern …"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases de informe para leer en voz alta",
+      "title_de": "Berichtssätze zum lauten Lesen",
+      "items": [
+        { "de": "Die Durchführung der Studie dauerte zwei Jahre.", "es": "La realización del estudio duró dos años.", "icon": "⏳" },
+        { "de": "Aufgrund technischer Probleme verzögert sich die Lieferung.", "es": "Debido a problemas técnicos, la entrega se retrasa.", "icon": "🚚" },
+        { "de": "Nach Rücksprache mit der Abteilung erfolgt die Freigabe.", "say": "rükshpraajə", "es": "Tras consultarlo con el departamento, se dará la autorización.", "icon": "✅" },
+        { "de": "Die Inanspruchnahme der Beratung ist kostenlos.", "es": "El uso del servicio de asesoramiento es gratuito.", "icon": "🆓" },
+        { "de": "Bei Fragen stehen wir Ihnen gern zur Verfügung.", "es": "Si tiene preguntas, estamos a su disposición.", "icon": "📞" },
+        { "de": "Zur Verbesserung der Kommunikation finden wöchentliche Meetings statt.", "es": "Para mejorar la comunicación hay reuniones semanales.", "icon": "💬" },
+        { "de": "Trotz intensiver Bemühungen konnte keine Lösung gefunden werden.", "es": "A pesar de grandes esfuerzos, no se encontró ninguna solución.", "icon": "😓" },
+        { "de": "Ein Rückgang der Arbeitslosigkeit ist nicht zu erwarten.", "es": "No se espera un descenso del paro.", "icon": "📉" },
+        { "de": "Die Ergebnisse deuten auf eine Zunahme der Nutzung digitaler Medien hin.", "es": "Los resultados apuntan a un aumento del uso de medios digitales.", "icon": "📱" },
+        { "de": "Unter Berücksichtigung aller Faktoren empfehlen wir Variante B.", "es": "Teniendo en cuenta todos los factores, recomendamos la opción B.", "icon": "🅱️" },
+        { "de": "Die Einhaltung der Hygieneregeln wird regelmäßig kontrolliert.", "es": "El cumplimiento de las normas de higiene se controla con regularidad.", "icon": "🧼" },
+        { "de": "Seit der Einführung des Deutschlandtickets fahren mehr Menschen Bahn.", "es": "Desde la introducción del Deutschlandticket, más gente va en tren.", "icon": "🎫" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "error",
+      "title": "¡Caza al monstruo!",
+      "title_de": "Fang das Monster!",
+      "items": [
+        { "bad": "der Anstieg von den Preisen", "good": "der Anstieg <b>der Preise</b>", "why": "Con artículo, genitivo. von + dativo solo si no hay artículo (von Daten).", "why_de": "Mit Artikel: Genitiv. von nur ohne Artikel." },
+        { "bad": "die Prüfung des Antrags von dem Amt", "good": "die Prüfung des Antrags <b>durch das Amt</b>", "why": "Quien hace la acción va con durch (o seitens). Con von parece que la solicitud es «de» la oficina.", "why_de": "Das Agens steht mit durch." },
+        { "bad": "das Interesse für Politik", "good": "das Interesse <b>an</b> Politik", "why": "sich interessieren für, pero das Interesse an. La preposición puede cambiar.", "why_de": "Interesse an + Dativ." },
+        { "bad": "die schnell Reaktion", "good": "die <b>schnelle</b> Reaktion", "why": "El adverbio se convierte en adjetivo y se declina.", "why_de": "Das Adverb wird ein dekliniertes Adjektiv." },
+        { "bad": "Zum Verbesserung der Qualität …", "good": "<b>Zur</b> Verbesserung der Qualität …", "why": "die Verbesserung es femenino: zu + der = zur.", "why_de": "zu der = zur (feminin)." },
+        { "bad": "Wegen des Streik fällt der Zug aus.", "good": "Wegen des <b>Streiks</b> fällt der Zug aus.", "why": "Masculino en genitivo: -s o -es al final.", "why_de": "Genitiv maskulin: -(e)s." },
+        { "bad": "Die Analyse der Ergebnisse der Studie wurden veröffentlicht.", "good": "Die Analyse der Ergebnisse der Studie <b>wurde</b> veröffentlicht.", "why": "El sujeto es die Analyse (singular). Los genitivos que cuelgan no cuentan.", "why_de": "Das Subjekt ist die Analyse: Singular." },
+        { "bad": "Nachdem Abschluss des Projekts feiern wir.", "good": "<b>Nach</b> (dem) Abschluss des Projekts feiern wir.", "why": "Con sustantivo, preposición (nach). nachdem es conjunción y pide verbo.", "why_de": "Vor Nomen: nach, nicht nachdem." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Descifra un bloque nominal en 5 pasos",
+      "title_de": "Nominalstil entschlüsseln in 5 Schritten",
+      "color": "orange",
+      "items": [
+        { "es": "Busca el <b>verbo escondido</b> en cada sustantivo: Durchführung → durchführen, Anstieg → ansteigen.", "de": "Finde das Verb im Nomen." },
+        { "es": "El <b>genitivo</b> que va detrás es el «qué» (objeto) o, si no hay objeto, el «quién» (sujeto).", "de": "Der Genitiv ist Objekt oder Subjekt." },
+        { "es": "<b>durch</b> o <b>seitens</b> + persona = quién lo hace.", "de": "durch/seitens = wer handelt." },
+        { "es": "La <b>preposición</b> del principio es una conjunción disfrazada: aufgrund → weil, trotz → obwohl, bei → wenn, zur → um … zu.", "de": "Die Präposition ersetzt eine Konjunktion." },
+        { "es": "Dilo en español con verbos: «porque los costes han subido…». <mark>Si lo entiendes así, lo has descifrado.</mark>", "de": "Formuliere den Satz mit Verben neu." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "El informe para Herr Weber",
+      "title_de": "Der Bericht für Herrn Weber",
+      "lines": [
+        { "who": "Lena", "de": "Dein Bericht ist gut, aber für Herrn Weber ein bisschen zu locker.", "es": "Tu informe está bien, pero para el Sr. Weber es un poco informal." },
+        { "who": "Tú", "de": "Wieso? Ich schreibe: „Weil die Kosten gestiegen sind, müssen wir sparen.“", "es": "¿Por qué? Yo escribo: «Como los costes han subido, tenemos que ahorrar»." },
+        { "who": "Lena", "de": "Im Bericht klingt das so: „Aufgrund des Anstiegs der Kosten sind Einsparungen erforderlich.“", "say": "'áinshpaarung-ən", "es": "En un informe suena así: «Debido a la subida de los costes, es necesario ahorrar»." },
+        { "who": "Tú", "de": "Puh, das klingt ja wie ein Brief vom Finanzamt!", "es": "¡Uf, eso suena a carta de Hacienda!" },
+        { "who": "Lena", "de": "Genau das mag Herr Weber. Aber übertreib nicht: höchstens zwei Genitive hintereinander.", "es": "Eso es justo lo que le gusta al Sr. Weber. Pero no te pases: dos genitivos seguidos como mucho." },
+        { "who": "Tú", "de": "Und die E-Mail an das Team?", "es": "¿Y el email al equipo?" },
+        { "who": "Lena", "de": "Die schreibst du ganz normal, mit Verben. Sonst liest sie keiner.", "es": "Ese lo escribes normal, con verbos. Si no, no lo lee nadie." },
+        { "who": "Tú", "de": "Also: Bericht nominal, E-Mail verbal. Verstanden!", "es": "O sea: informe nominal, email verbal. ¡Entendido!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El tren de mercancías",
+      "title_de": "Der Güterzug",
+      "es": "Imagina el estilo nominal como un tren 🚂: la <b>locomotora</b> es el sustantivo de la acción (die Prüfung) y cada genitivo es un <b>vagón</b> (der Einhaltung, der Regeln). Con dos vagones el tren va como la seda. Con cuatro… descarrila, y tu lector se queda en la estación. Cuando veas que el tren se alarga, <mark>cambia de vía: mete un verbo</mark>.",
+      "de": "Nomen = Lokomotive, Genitive = Waggons. Mehr als zwei Waggons? Dann lieber ein Verb."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "match",
+      "title": "Conjunción y preposición",
+      "title_de": "Konjunktion und Präposition",
+      "icon": "🔗",
+      "es": "Une cada conjunción (estilo verbal) con la preposición que la sustituye en estilo nominal.",
+      "de": "Verbinde Konjunktion und Präposition.",
+      "pairs": [
+        ["weil", "wegen / aufgrund"],
+        ["obwohl", "trotz"],
+        ["wenn", "bei"],
+        ["nachdem", "nach"],
+        ["bevor", "vor"],
+        ["um … zu", "zur / zum"],
+        ["indem", "durch"],
+        ["seit (conjunción)", "seit (preposición)"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Genitivo, von o durch?",
+      "title_de": "Genitiv, von oder durch?",
+      "icon": "⭕",
+      "es": "Rodea la forma correcta para un texto escrito formal.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "der Anstieg [der Preise|von den Preisen]", "a": "der Preise" },
+        { "q": "die Auswertung [Daten|von Daten]", "a": "von Daten" },
+        { "q": "die Prüfung des Antrags [durch|für] das Amt", "a": "durch" },
+        { "q": "das Interesse [für|an] Kunst", "a": "an" },
+        { "q": "[Wegen|Weil] des Streiks fällt der Zug aus.", "a": "Wegen" },
+        { "q": "[Trotz|Obwohl] der Kritik bleibt er bei seinem Plan.", "a": "Trotz" },
+        { "q": "[Bei|Wenn] Regen findet das Fest im Saal statt.", "a": "Bei" },
+        { "q": "die [schnell|schnelle] Reaktion der Firma", "a": "schnelle" },
+        { "q": "[Zur|Zum] Verbesserung der Qualität", "a": "Zur" },
+        { "q": "die Teilnahme [am|zum] Kurs", "a": "am" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Der, die o das?",
+      "title_de": "Welcher Artikel?",
+      "icon": "🎨",
+      "es": "Clasifica los sustantivos por su género. Pista: raíz pelada → der; -ung, -nahme, -kunft → die; infinitivo → das.",
+      "de": "Sortiere die Nomen nach Genus.",
+      "cats": [
+        { "name": "🔵 der", "words": ["Anstieg", "Rückgang", "Beginn", "Abschluss", "Verlust"] },
+        { "name": "🔴 die", "words": ["Durchführung", "Teilnahme", "Stellungnahme", "Ankunft", "Umsetzung"] },
+        { "name": "🟢 das", "words": ["Einhalten", "Vorgehen", "Handeln", "Verhalten"] }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "La fábrica de sustantivos",
+      "title_de": "Bilde das Nomen",
+      "icon": "🏭",
+      "es": "Escribe el sustantivo que corresponde al verbo.",
+      "de": "Schreib das passende Nomen.",
+      "items": [
+        { "q": "verlieren → der ___", "a": "Verlust" },
+        { "q": "einführen → die ___", "a": "Einführung" },
+        { "q": "abschließen → der ___", "a": "Abschluss" },
+        { "q": "umsetzen → die ___", "a": "Umsetzung" },
+        { "q": "ankommen → die ___", "a": "Ankunft" },
+        { "q": "zunehmen → die ___", "a": "Zunahme" },
+        { "q": "beginnen → der ___", "a": "Beginn" },
+        { "q": "analysieren → die ___", "a": "Analyse" },
+        { "q": "Stellung nehmen → die ___", "a": "Stellungnahme" },
+        { "q": "zurückkehren → die ___", "a": "Rückkehr" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Encoge la subordinada",
+      "title_de": "Aus dem Nebensatz wird eine Präposition",
+      "icon": "🔀",
+      "es": "Escribe la preposición (con artículo, si hace falta) de la versión nominal.",
+      "de": "Ergänze die Präposition.",
+      "bank": ["Wegen", "Trotz", "Bei", "Nach", "Vor", "Zur", "Zum", "Durch"],
+      "items": [
+        { "q": "Weil es stark regnet, … → ___ des starken Regens …", "a": "Wegen" },
+        { "q": "Obwohl er krank war, … → ___ seiner Krankheit …", "a": "Trotz" },
+        { "q": "Wenn Sie Fragen haben, … → ___ Fragen …", "a": "Bei" },
+        { "q": "Nachdem wir angekommen waren, … → ___ unserer Ankunft …", "a": "Nach" },
+        { "q": "Bevor wir abreisen, … → ___ unserer Abreise …", "a": "Vor" },
+        { "q": "Um die Kosten zu senken, … → ___ Senkung der Kosten …", "a": "Zur" },
+        { "q": "Um die Umwelt zu schützen, … → ___ Schutz der Umwelt …", "a": "Zum" },
+        { "q": "Indem man Prozesse digitalisiert, … → ___ die Digitalisierung von Prozessen …", "a": "Durch" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "De verbal a nominal",
+      "title_de": "Vom Verbalstil zum Nominalstil",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa la tabla: el sustantivo con su artículo y la frase nominal.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Frase verbal", "Sustantivo", "Frase nominal"],
+      "rows": [
+        ["Die Preise steigen.", "?der Anstieg", "?der Anstieg der Preise"],
+        ["Der Zug kommt an.", "die Ankunft", "?die Ankunft des Zuges"],
+        ["Man führt die Software ein.", "?die Einführung", "die Einführung der Software"],
+        ["Wir reisen ab.", "die Abreise", "?unsere Abreise"],
+        ["Das Amt prüft den Antrag.", "?die Prüfung", "?die Prüfung des Antrags durch das Amt"],
+        ["Sie reagiert schnell.", "die Reaktion", "?ihre schnelle Reaktion"],
+        ["Man wertet Umfragen aus.", "?die Auswertung", "?die Auswertung von Umfragen"],
+        ["Die Mitarbeiter nehmen am Kurs teil.", "?die Teilnahme", "die Teilnahme der Mitarbeiter am Kurs"]
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Hazlo nominal",
+      "title_de": "Formuliere im Nominalstil",
+      "icon": "📑",
+      "es": "Convierte la subordinada en preposición + sustantivo. La oración principal no cambia.",
+      "de": "Ersetze den Nebensatz durch eine Präpositionalgruppe.",
+      "items": [
+        { "q": "Weil die Mieten stark gestiegen sind, ziehen viele aus der Stadt weg.", "a": "Wegen (Aufgrund) des starken Anstiegs der Mieten ziehen viele aus der Stadt weg." },
+        { "q": "Nachdem wir das Projekt abgeschlossen hatten, feierten wir.", "a": "Nach (dem) Abschluss des Projekts feierten wir." },
+        { "q": "Obwohl die Firma die Preise gesenkt hat, kaufen die Kunden weniger.", "a": "Trotz der Senkung der Preise (durch die Firma) kaufen die Kunden weniger." },
+        { "q": "Um die Qualität zu sichern, prüfen wir jedes Teil.", "a": "Zur Sicherung der Qualität prüfen wir jedes Teil." },
+        { "q": "Wenn man das Gerät falsch benutzt, erlischt die Garantie.", "a": "Bei falscher Benutzung des Geräts erlischt die Garantie." },
+        { "q": "Bevor man den Vertrag unterschreibt, muss man alles lesen.", "a": "Vor (der) Unterzeichnung des Vertrags muss man alles lesen." },
+        { "q": "Während wir verhandelten, schwieg Herr Weber.", "a": "Während der Verhandlungen schwieg Herr Weber." },
+        { "q": "Indem man die Abläufe vereinfacht, spart man Zeit.", "a": "Durch die Vereinfachung der Abläufe spart man Zeit." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Hazlo verbal",
+      "title_de": "Formuliere im Verbalstil",
+      "icon": "🗣️",
+      "es": "Ahora al revés: descifra el bloque nominal y escribe una subordinada con verbo.",
+      "de": "Ersetze die Präpositionalgruppe durch einen Nebensatz.",
+      "items": [
+        { "q": "Nach der Einführung der neuen Software nahmen die Beschwerden zu.", "a": "Nachdem die neue Software eingeführt worden war, nahmen die Beschwerden zu." },
+        { "q": "Wegen der Erkrankung von Herrn Weber fällt das Meeting aus.", "a": "Weil Herr Weber erkrankt (krank) ist, fällt das Meeting aus." },
+        { "q": "Bei Nichteinhaltung der Frist wird eine Gebühr fällig.", "a": "Wenn die Frist nicht eingehalten wird, wird eine Gebühr fällig." },
+        { "q": "Trotz intensiver Bemühungen des Teams scheiterte das Projekt.", "a": "Obwohl sich das Team intensiv bemüht hatte, scheiterte das Projekt." },
+        { "q": "Zur Vermeidung von Missverständnissen bitten wir um eine schriftliche Bestätigung.", "a": "Um Missverständnisse zu vermeiden, bitten wir um eine schriftliche Bestätigung." },
+        { "q": "Durch die Senkung der Energiekosten konnte die Firma viel sparen.", "a": "Indem die Firma die Energiekosten senkte, konnte sie viel sparen." },
+        { "q": "Vor Beginn der Prüfung müssen alle Handys ausgeschaltet werden.", "a": "Bevor die Prüfung beginnt, müssen alle Handys ausgeschaltet werden." },
+        { "q": "Die Inanspruchnahme der Beratung ist kostenlos.", "a": "Es kostet nichts, die Beratung in Anspruch zu nehmen. (O: Wer die Beratung in Anspruch nimmt, zahlt nichts.)" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La mayúscula te dice qué palabra va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "fällt / Aufgrund / Zug / des / aus / der / Streiks", "a": "Aufgrund des Streiks fällt der Zug aus." },
+        { "q": "des / gab / Nach / eine / Projekts / es / Abschluss / Feier", "a": "Nach Abschluss des Projekts gab es eine Feier." },
+        { "q": "Kosten / wird / Zur / Personal / der / abgebaut / Senkung", "a": "Zur Senkung der Kosten wird Personal abgebaut." },
+        { "q": "droht / Frist / Bei / eine / der / Nichteinhaltung / Strafe", "a": "Bei Nichteinhaltung der Frist droht eine Strafe." },
+        { "q": "hält / Kritik / Trotz / Herr / der / am / Weber / Plan / fest", "a": "Trotz der Kritik hält Herr Weber am Plan fest." },
+        { "q": "spart / Abläufe / Durch / Team / die / das / der / Vereinfachung / Zeit", "a": "Durch die Vereinfachung der Abläufe spart das Team Zeit." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Al nominalizar un verbo sin objeto, su sujeto suele pasar a genitivo.", "a": true },
+        { "q": "«Der Anstieg von den Preisen» es lo recomendado en un informe.", "a": false, "why": "con artículo, genitivo: der Anstieg der Preise" },
+        { "q": "Quien hace la acción se expresa con durch (o seitens).", "a": true },
+        { "q": "Los sustantivos en -ung y en -nahme son femeninos.", "a": true },
+        { "q": "Cuantos más genitivos seguidos, más elegante es el texto.", "a": false, "why": "más de dos se vuelven ilegibles" },
+        { "q": "En una presentación oral conviene un estilo más verbal.", "a": true },
+        { "q": "obwohl se convierte en trotz + genitivo.", "a": true },
+        { "q": "El adverbio de la frase verbal (schnell) no se declina en la nominal.", "a": false, "why": "pasa a ser adjetivo: die schnelle Reaktion" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Der Anstieg von den Mieten ist enorm.", "a": "Der Anstieg der Mieten ist enorm." },
+        { "q": "Die Prüfung des Antrags von dem Amt dauert lange.", "a": "Die Prüfung des Antrags durch das Amt dauert lange." },
+        { "q": "Das Interesse für Weiterbildung wächst.", "a": "Das Interesse an Weiterbildung wächst." },
+        { "q": "Die schnell Umsetzung des Plans ist wichtig.", "a": "Die schnelle Umsetzung des Plans ist wichtig." },
+        { "q": "Zum Verbesserung der Qualität gibt es neue Regeln.", "a": "Zur Verbesserung der Qualität gibt es neue Regeln." },
+        { "q": "Bei der Teilnahme zum Kurs bekommt man ein Zertifikat.", "a": "Bei der Teilnahme am Kurs bekommt man ein Zertifikat." },
+        { "q": "Wegen des Streik fällt der Unterricht aus.", "a": "Wegen des Streiks fällt der Unterricht aus." },
+        { "q": "Die Analyse der Ergebnisse der Studie wurden veröffentlicht.", "a": "Die Analyse der Ergebnisse der Studie wurde veröffentlicht." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce en estilo nominal",
+      "title_de": "Übersetze im Nominalstil",
+      "icon": "🌍",
+      "es": "Traduce al alemán con estilo de informe: preposición + sustantivo, sin subordinadas.",
+      "de": "Übersetze im Nominalstil.",
+      "items": [
+        { "q": "Debido a la subida de los precios, los clientes compran menos. <i>(aufgrund)</i>", "a": "Aufgrund des Anstiegs der Preise kaufen die Kunden weniger." },
+        { "q": "Tras la aprobación del presupuesto, empezamos. <i>(Genehmigung)</i>", "a": "Nach (der) Genehmigung des Budgets fangen wir an (beginnen wir)." },
+        { "q": "Para mejorar la comunicación hay una reunión semanal. <i>(zur)</i>", "a": "Zur Verbesserung der Kommunikation gibt es ein wöchentliches Meeting (eine wöchentliche Besprechung)." },
+        { "q": "A pesar de la crisis, la empresa ha crecido.", "a": "Trotz der Krise ist die Firma gewachsen." },
+        { "q": "La participación en el curso es obligatoria.", "a": "Die Teilnahme am Kurs ist verpflichtend (Pflicht)." },
+        { "q": "El análisis de los datos lleva dos semanas.", "a": "Die Auswertung (Analyse) der Daten dauert zwei Wochen." },
+        { "q": "En caso de retraso, informe a la oficina, por favor. <i>(bei, Sie)</i>", "a": "Bei Verspätung informieren Sie bitte das Büro." },
+        { "q": "Antes de la firma del contrato, lea todo, por favor. <i>(vor, Sie)</i>", "a": "Vor (der) Unterzeichnung des Vertrags lesen Sie bitte alles." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee el resumen de Sophie",
+      "title_de": "Lies Sophies Zusammenfassung",
+      "icon": "📖",
+      "es": "Sophie termina su máster en Múnich. Lee el resumen (Abstract) de su trabajo y contesta.",
+      "de": "Lies den Text und beantworte die Fragen.",
+      "text_title": "Homeoffice nach der Pandemie",
+      "text": [
+        "Die vorliegende Arbeit beschäftigt sich mit den Auswirkungen von Homeoffice auf die Zufriedenheit von Beschäftigten. Grundlage der Untersuchung ist eine Befragung von 400 Angestellten aus Berlin und München.",
+        "Die Auswertung der Daten zeigt einen deutlichen Anstieg der Zufriedenheit bei flexibler Arbeitszeitgestaltung. Gleichzeitig ist eine Zunahme der Isolation zu beobachten, insbesondere bei jüngeren Mitarbeitenden.",
+        "Zur Vermeidung dieser negativen Effekte empfiehlt die Arbeit die Einführung fester Teamtage sowie die Bereitstellung von Räumen für den persönlichen Austausch."
+      ],
+      "items": [
+        { "q": "El estudio se basa en una encuesta a 400 empleados.", "tf": true, "a": true },
+        { "q": "Con horarios flexibles, la satisfacción baja.", "tf": true, "a": false, "why": "sube: einen deutlichen Anstieg der Zufriedenheit" },
+        { "q": "Sobre todo los empleados jóvenes se sienten más aislados.", "tf": true, "a": true },
+        { "q": "Pasa a estilo verbal: «Zur Vermeidung dieser negativen Effekte».", "a": "Um diese negativen Effekte zu vermeiden, …" },
+        { "q": "¿Qué dos medidas recomienda el trabajo?", "a": "Días fijos de equipo en la oficina (feste Teamtage einführen) y espacios para el contacto personal (Räume für den persönlichen Austausch bereitstellen)." },
+        { "q": "Copia un ejemplo de von en lugar de genitivo. ¿Por qué se usa von?", "a": "von Beschäftigten / von 400 Angestellten / von Räumen: plural sin artículo, el genitivo no se notaría." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de sustantivos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 10 sustantivos. Al encontrar cada uno, di en voz alta su verbo.",
+      "de": "Finde die 10 Nomen und nenne das Verb.",
+      "words": ["Anstieg", "Rückgang", "Teilnahme", "Analyse", "Umsetzung", "Einhaltung", "Zunahme", "Abschluss", "Beginn", "Verlust"],
+      "clues": ["der Anstieg · ansteigen", "der Rückgang · zurückgehen", "die Teilnahme · teilnehmen", "die Analyse · analysieren", "die Umsetzung · umsetzen", "die Einhaltung · einhalten", "die Zunahme · zunehmen", "der Abschluss · abschließen", "der Beginn · beginnen", "der Verlust · verlieren"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe como en un informe… y luego como en un email.",
+      "de": "Schreib im Nominal- und im Verbalstil.",
+      "items": [
+        { "q": "Escribe 3 títulos de diapositiva (nominales) con planes de tu equipo para este año.", "lines": 2, "a": "Ej.: Einführung eines neuen CRM-Systems · Senkung der Reisekosten · Verbesserung der internen Kommunikation" },
+        { "q": "Escribe una frase de informe con aufgrund + genitivo y otra con zur o zum.", "lines": 2, "a": "Ej.: Aufgrund der hohen Nachfrage verlängern wir das Angebot. Zur Entlastung des Teams stellen wir eine Werkstudentin ein." },
+        { "q": "Reescribe para un email a un compañero: «Nach Rücksprache mit der Abteilung erfolgt die Freigabe des Budgets.»", "lines": 2, "a": "Ej.: Sobald ich mit der Abteilung gesprochen habe, geben wir das Budget frei." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Formo sustantivos de acción: -ung, raíz pelada, -nahme, -ion, infinitivo.", "de": "Ich kann aus Verben Nomen bilden." },
+    { "es": "Sé adónde va cada parte: sujeto u objeto → genitivo, autor → durch, adverbio → adjetivo.", "de": "Ich weiß, was aus Subjekt, Objekt und Adverb wird." },
+    { "es": "Cambio weil, obwohl, wenn, nachdem, um … zu por wegen, trotz, bei, nach, zur.", "de": "Ich ersetze Nebensätze durch Präpositionen." },
+    { "es": "Uso von con plurales sin artículo y no paso de dos genitivos seguidos.", "de": "Ich vermeide lange Genitivketten." },
+    { "es": "Descifro un bloque nominal y lo digo con verbos.", "de": "Ich kann Nominalstil in Verbalstil umformen." },
+    { "es": "Sé cuándo escribir nominal (informe, tesis) y cuándo verbal (email, charla).", "de": "Ich weiß, wann Nominalstil passt." }
+  ]
+}

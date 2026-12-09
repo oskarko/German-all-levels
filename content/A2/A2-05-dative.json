@@ -1,0 +1,1450 @@
+{
+  "id": "A2-05",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "EL DATIVO",
+  "file_title": "El dativo",
+  "subtitle": "Der Dativ · dem, der, den…",
+  "icon": "🎁",
+  "map": {
+    "center": "Dativo = el «a quién» (complemento indirecto). Pregunta: <b>Wem?</b> Ich gebe <em>dem Kind</em> ein Eis.",
+    "listen": "Wem gehört das",
+    "nodes": [
+      {
+        "title": "¿Qué es?",
+        "icon": "🤲",
+        "color": "blue",
+        "items": [
+          "el que <b>recibe</b>: «a quién»",
+          "pregunta: <b>Wem?</b>",
+          "Ich gebe <b>dem Kind</b> ein Eis."
+        ]
+      },
+      {
+        "title": "Artículos",
+        "icon": "📋",
+        "color": "red",
+        "rows": [
+          [
+            "der Mann",
+            "<b>dem</b> Mann"
+          ],
+          [
+            "die Frau",
+            "<b>der</b> Frau"
+          ],
+          [
+            "das Kind",
+            "<b>dem</b> Kind"
+          ],
+          [
+            "die Kinder",
+            "<b>den</b> Kinder<b>n</b>"
+          ]
+        ]
+      },
+      {
+        "title": "ein, kein, mein",
+        "icon": "🧩",
+        "color": "orange",
+        "items": [
+          "ein<b>em</b> Mann · ein<b>er</b> Frau · ein<b>em</b> Kind",
+          "kein, mein, dein… igual: mein<b>er</b> Mutter"
+        ],
+        "after": "plural: mein<b>en</b> Kinder<b>n</b>"
+      },
+      {
+        "title": "Verbos con dativo",
+        "icon": "💜",
+        "color": "purple",
+        "chips": [
+          "helfen",
+          "danken",
+          "antworten",
+          "gefallen",
+          "gehören",
+          "schmecken",
+          "passen"
+        ],
+        "after": "Ich helfe <b>meiner</b> Oma."
+      },
+      {
+        "title": "Dativo + acusativo",
+        "icon": "🎁",
+        "color": "green",
+        "html": "geben, schenken, zeigen: Ich schenke <b>meiner Mutter</b> (¿a quién?) <em>Blumen</em> (¿qué?).",
+        "after": "primero la persona, luego la cosa"
+      },
+      {
+        "title": "La huella: m, r, n",
+        "icon": "🐾",
+        "color": "teal",
+        "html": "dem, einem, meinem → <b>-m</b><br>der, einer, meiner → <b>-r</b><br>den Kinder<b>n</b> → <b>-n</b>",
+        "art": "🐾"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": [
+        "Ich helfe meinen Freund."
+      ],
+      "good": [
+        "Ich helfe <b>meinem</b> Freund."
+      ],
+      "note": "En español «lo ayudo» es directo, pero helfen pide dativo."
+    },
+    "mini": {
+      "es": "Escribe el artículo en dativo:",
+      "de": "Schreib den Artikel im Dativ.",
+      "items": [
+        {
+          "q": "🍦 Ich gebe ___ Kind ein Eis. (das)",
+          "a": "dem"
+        },
+        {
+          "q": "💐 Ich schenke ___ Frau Blumen. (die)",
+          "a": "der"
+        },
+        {
+          "q": "🙏 Wir danken ___ Lehrer. (der)",
+          "a": "dem"
+        },
+        {
+          "q": "⚽ Der Ball gehört ___ Kindern.",
+          "a": "den"
+        },
+        {
+          "q": "🤝 Ich helfe ___ Kollegin. (eine)",
+          "a": "einer"
+        }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el dativo?",
+      "title_de": "Was ist der Dativ?",
+      "icon": "🔎",
+      "es": "Mira esta frase: «Le doy <b>un libro</b> <em>a mi hermano</em>». «Un libro» es <b>lo que</b> doy: el complemento directo, el acusativo (→ A1-21). «A mi hermano» es <b>quien lo recibe</b>: el <mark>complemento indirecto</mark>. En alemán, ese «a quién» va en <b>dativo</b>, y se nota en el artículo: Ich gebe <em>meinem Bruder</em> ein Buch. No hay «a» como en español: el artículo cambia y hace de «a».",
+      "de": "Der Dativ ist meistens die Person, die etwas bekommt. Frage: Wem?",
+      "formula": [
+        "Ich + gebe + *meinem Bruder* + ein Buch",
+        "¿a quién? + → + *Wem?* + → + Dativ"
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · El «a quién»: Wem?",
+      "title_de": "Der Dativ antwortet auf: Wem?",
+      "icon": "🤲",
+      "color": "blue",
+      "es": "Cada caso tiene su pregunta. <b>Wer?</b> (¿quién?) busca el sujeto, el que hace: nominativo. <b>Wen?</b> o <b>Was?</b> (¿a quién?, ¿qué?) busca lo que recibe la acción directamente: acusativo. <b>Wem?</b> (¿a quién?, ¿para quién?) busca al que <mark>recibe algo</mark> o al que le pasa algo: dativo. Truco: imagina una mano abierta 🤲 que recibe: esa mano es el dativo.",
+      "de": "Wer? = Nominativ. Wen? oder Was? = Akkusativ. Wem? = Dativ.",
+      "formula": [
+        "*Wer* + gibt? → Ich",
+        "*Was* + gebe ich? → ein Eis",
+        "*Wem* + gebe ich das Eis? → dem Kind"
+      ],
+      "examples": [
+        {
+          "de": "Ich gebe dem Kind ein Eis.",
+          "say": "iç guéebə deem kint ain ais",
+          "es": "Le doy un helado al niño.",
+          "icon": "🍦"
+        },
+        {
+          "de": "Wem gibst du das Geschenk?",
+          "say": "veem guipst du das gəshénk?",
+          "es": "¿A quién le das el regalo?",
+          "icon": "🎁"
+        },
+        {
+          "de": "Lena schreibt ihrer Mutter eine E-Mail.",
+          "say": "léena shraipt íira múta áinə íimeil",
+          "es": "Lena le escribe un correo a su madre.",
+          "icon": "📧"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Los artículos: dem, der, dem",
+      "title_de": "Der bestimmte Artikel im Dativ",
+      "icon": "📋",
+      "color": "red",
+      "es": "En dativo, el artículo cambia así: <der>der Mann</der> → <der>dem Mann</der>, <die>die Frau</die> → <die>der Frau</die>, <das>das Kind</das> → <das>dem Kind</das>. Masculino y neutro coinciden: <b>dem</b>. El femenino pasa a <b>der</b>. ¡Ojo! «der» puede ser nominativo masculino (der Mann) o dativo femenino (der Frau): el verbo y el sentido te dicen cuál es.",
+      "de": "Dativ: der → dem, die → der, das → dem, die (Plural) → den.",
+      "formula": [
+        "der + → + *dem*",
+        "die + → + *der*",
+        "das + → + *dem*"
+      ],
+      "examples": [
+        {
+          "de": "Ich zeige dem Chef den Bericht.",
+          "say": "iç tsáiguə deem shef deen bəríçt",
+          "es": "Le enseño el informe al jefe.",
+          "icon": "📊"
+        },
+        {
+          "de": "Jonas hilft der Nachbarin.",
+          "say": "yóonas hilft deea nájbaarin",
+          "es": "Jonas ayuda a la vecina.",
+          "icon": "👵"
+        },
+        {
+          "de": "Wir geben dem Baby die Flasche.",
+          "say": "viia guéebən deem béebi dii fláshə",
+          "es": "Le damos el biberón al bebé.",
+          "icon": "🍼"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · El plural: den … -n",
+      "title_de": "Dativ Plural: den … -n",
+      "icon": "👨‍👩‍👧",
+      "color": "orange",
+      "es": "En plural, el artículo es <b>den</b> y además el <mark>sustantivo gana una -n</mark>: <pl>die Kinder</pl> → <pl>den Kindern</pl>, <pl>die Freunde</pl> → <pl>den Freunden</pl>, <pl>die Gäste</pl> → <pl>den Gästen</pl>. Si el plural ya acaba en <b>-n</b> o en <b>-s</b>, no se añade nada: <pl>den Frauen</pl>, <pl>den Eltern</pl>, <pl>den Autos</pl>. Es la única vez que el propio sustantivo cambia en el dativo de A2.",
+      "de": "Dativ Plural: den + Nomen + -n (aber nicht bei Plural auf -n oder -s).",
+      "formula": [
+        "die Kinder + → + *den* Kinder*n*",
+        "die Frauen + → + *den* Frauen"
+      ],
+      "examples": [
+        {
+          "de": "Der Lehrer hilft den Kindern.",
+          "say": "deea léera hilft deen kíndan",
+          "es": "El profesor ayuda a los niños.",
+          "icon": "🧒"
+        },
+        {
+          "de": "Ich danke meinen Freunden.",
+          "say": "iç dánkə máinən fróindən",
+          "es": "Doy las gracias a mis amigos.",
+          "icon": "🙏"
+        },
+        {
+          "de": "Das Essen schmeckt den Gästen.",
+          "say": "das ésən shmekt deen guéstən",
+          "es": "A los invitados les gusta la comida.",
+          "icon": "🍽️"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · ein, kein, mein: -em, -er",
+      "title_de": "ein, kein, mein im Dativ",
+      "icon": "🧩",
+      "color": "yellow",
+      "es": "El artículo indeterminado copia la huella de dem/der: <b>einem</b> Mann, <b>einer</b> Frau, <b>einem</b> Kind. En plural no hay «ein»: el plural va sin artículo (mit Freunden). <b>kein</b> y los posesivos (mein, dein, sein, ihr, unser… → A1-25) llevan las mismas terminaciones, y estos sí tienen plural: <b>keinen</b>, <b>meinen</b> Kinder<b>n</b>.",
+      "de": "einem, einer, einem. Genauso: keinem, meinem, deinem, seinem, ihrem, unserem …",
+      "formula": [
+        "ein + → + ein*em* (m, n)",
+        "eine + → + ein*er* (f)",
+        "meine (pl.) + → + mein*en* … -n"
+      ],
+      "examples": [
+        {
+          "de": "Ich schenke meiner Schwester ein Buch.",
+          "say": "iç shénkə máina shvésta ain buuj",
+          "es": "Le regalo un libro a mi hermana.",
+          "icon": "📚"
+        },
+        {
+          "de": "Jonas gibt einem Freund seinen Schlüssel.",
+          "say": "yóonas guipt áinəm froint <u>s</u>áinən shlüsəl",
+          "es": "Jonas le da su llave a un amigo.",
+          "icon": "🔑"
+        },
+        {
+          "de": "Das Fahrrad gehört keinem Kind.",
+          "say": "das fáaraat gəhööat káinəm kint",
+          "es": "La bici no es de ningún niño.",
+          "icon": "🚲"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · helfen, danken, antworten",
+      "title_de": "Verben mit Dativ",
+      "icon": "💜",
+      "color": "purple",
+      "es": "Algunos verbos piden dativo <b>siempre</b>, aunque no se dé nada. Hay que aprenderlos de memoria. Los más frecuentes: <b>helfen</b> (ayudar), <b>danken</b> (dar las gracias), <b>antworten</b> (contestar). <mark>Trampa española</mark>: decimos «<em>lo</em> ayudo», como si fuera directo, pero en alemán es Ich helfe <b>dem</b> Mann. En cambio, <b>fragen</b> (preguntar) pide acusativo: Ich frage <b>den</b> Lehrer.",
+      "de": "helfen, danken und antworten haben immer Dativ. fragen hat Akkusativ.",
+      "formula": [
+        "Ich + helfe + *meiner* Kollegin",
+        "Ich + frage + *meine* Kollegin <i>(acusativo)</i>"
+      ],
+      "examples": [
+        {
+          "de": "Ich helfe meiner Kollegin.",
+          "say": "iç hélfə máina koléeguin",
+          "es": "Ayudo a mi compañera.",
+          "icon": "🤝"
+        },
+        {
+          "de": "Wir danken dem Team.",
+          "say": "viia dánkən deem tiim",
+          "es": "Damos las gracias al equipo.",
+          "icon": "🙏"
+        },
+        {
+          "de": "Sophie antwortet ihrer Mutter sofort.",
+          "say": "<u>s</u>ofíi ántvortət íira múta <u>s</u>ofórt",
+          "es": "Sophie le contesta a su madre enseguida.",
+          "icon": "💬"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · gefallen, schmecken, gehören, passen",
+      "title_de": "gefallen, schmecken, gehören, passen",
+      "icon": "😍",
+      "color": "pink",
+      "es": "Estos cuatro funcionan <mark>como «gustar» en español</mark>: «A mi novia <b>le</b> gusta la chaqueta». La cosa es el sujeto y la persona va en dativo: Die Jacke gefällt <b>meiner Freundin</b>. Por eso el verbo concuerda con la cosa: die Jacke <b>gefällt</b>, die Schuhe <b>gefallen</b>. <b>gefallen</b> = gustar (cosas, personas, sitios); <b>schmecken</b> = gustar la comida; <b>gehören</b> = ser de alguien; <b>passen</b> = quedar bien (de talla) o venir bien.",
+      "de": "Das Ding ist das Subjekt, die Person steht im Dativ: Die Jacke gefällt meiner Freundin.",
+      "formula": [
+        "Die Jacke + *gefällt* + meiner Freundin",
+        "Die Schuhe + *gefallen* + dem Mann"
+      ],
+      "examples": [
+        {
+          "de": "Die Jacke gefällt meiner Freundin.",
+          "say": "dii yákə gəfélt máina fróindin",
+          "es": "A mi novia le gusta la chaqueta.",
+          "icon": "🧥"
+        },
+        {
+          "de": "Die Schuhe gefallen dem Mann.",
+          "say": "dii shúuə gəfálən deem man",
+          "es": "Al hombre le gustan los zapatos.",
+          "icon": "👞"
+        },
+        {
+          "de": "Die Suppe schmeckt dem Kind nicht.",
+          "say": "dii <u>s</u>úpə shmekt deem kint niçt",
+          "es": "Al niño no le gusta la sopa.",
+          "icon": "🍲"
+        },
+        {
+          "de": "Das Handy gehört dem Chef.",
+          "say": "das héndi gəhööat deem shef",
+          "es": "El móvil es del jefe.",
+          "icon": "📱"
+        },
+        {
+          "de": "Wem gehört der Schlüssel?",
+          "say": "veem gəhööat deea shlüsəl?",
+          "es": "¿De quién es la llave?",
+          "icon": "🔑"
+        },
+        {
+          "de": "Die Hose passt meinem Bruder nicht.",
+          "say": "dii hóo<u>s</u>ə past máinəm brúuda niçt",
+          "es": "A mi hermano no le queda bien el pantalón.",
+          "icon": "👖"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Dar algo a alguien",
+      "title_de": "Dativ und Akkusativ zusammen",
+      "icon": "🎁",
+      "color": "green",
+      "es": "Muchos verbos llevan <b>dos complementos</b>: una cosa (acusativo) y una persona que la recibe (dativo). Son los verbos de «dar algo a alguien»: <b>geben</b> (dar), <b>schenken</b> (regalar), <b>zeigen</b> (enseñar), <b>bringen</b> (traer, llevar), <b>erklären</b> (explicar), <b>schicken</b> (enviar). Pregunta dos veces: ¿<b>qué</b>? → acusativo; ¿<b>a quién</b>? → dativo.",
+      "de": "geben, schenken, zeigen, bringen, erklären, schicken: wem (Dativ) + was (Akkusativ).",
+      "formula": [
+        "Ich + schenke + *meiner Mutter* + Blumen",
+        "¿a quién? + → + Dativ · ¿qué? + → + Akkusativ"
+      ],
+      "examples": [
+        {
+          "de": "Ich schenke meiner Mutter Blumen.",
+          "say": "iç shénkə máina múta blúumən",
+          "es": "Le regalo flores a mi madre.",
+          "icon": "💐"
+        },
+        {
+          "de": "Lena zeigt der Chefin das Büro.",
+          "say": "léena tsaikt deea shéfin das büróo",
+          "es": "Lena le enseña la oficina a la jefa.",
+          "icon": "🏢"
+        },
+        {
+          "de": "Jonas bringt der Nachbarin ein Paket.",
+          "say": "yóonas bringt deea nájbaarin ain pakéet",
+          "es": "Jonas le lleva un paquete a la vecina.",
+          "icon": "📦"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · El orden: persona y luego cosa",
+      "title_de": "Reihenfolge: erst Dativ, dann Akkusativ",
+      "icon": "➡️",
+      "color": "teal",
+      "es": "Cuando los dos complementos son <b>sustantivos</b>, lo normal es: <mark>primero la persona (dativo), después la cosa (acusativo)</mark>. Ich gebe <b>dem Kellner</b> <em>das Geld</em>. Al revés que el español («le doy el dinero al camarero»). Con pronombres (es, ihm, mir…) el orden cambia: lo verás en → A2-10 y → A2-20.",
+      "de": "Zwei Nomen: zuerst Dativ (Person), dann Akkusativ (Sache).",
+      "formula": [
+        "Ich + gebe + *dem Kellner* + das Geld",
+        "verbo + → + persona + → + cosa"
+      ],
+      "examples": [
+        {
+          "de": "Ich gebe dem Kellner das Geld.",
+          "say": "iç guéebə deem kélna das guelt",
+          "es": "Le doy el dinero al camarero.",
+          "icon": "💶"
+        },
+        {
+          "de": "Herr Weber erklärt der Praktikantin die Aufgabe.",
+          "say": "her véeba eakléeat deea praktikántin dii áufgaabə",
+          "es": "El señor Weber le explica la tarea a la becaria.",
+          "icon": "👔"
+        },
+        {
+          "de": "Wir schicken den Eltern ein Foto.",
+          "say": "viia shíkən deen éltan ain fóoto",
+          "es": "Les enviamos una foto a los padres.",
+          "icon": "📸"
+        }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "Rincón de casos raros",
+      "es": "• Algunos masculinos añaden <b>-n</b> también en dativo: dem Kollege<b>n</b>, dem Student<b>en</b>, Herr<b>n</b> Weber. Es la n-Deklination → B1-15. Por ahora, usa Kollegin, Lehrer o nombres propios.<br>• Detrás de mit, bei, zu, von… va siempre dativo → A2-06.<br>• Los pronombres en dativo (mir, dir, ihm, ihr…) y «Das gefällt mir» → A2-10.",
+      "de": "n-Deklination: dem Kollegen, Herrn Weber (→ B1-15). Präpositionen mit Dativ → A2-06. Pronomen im Dativ → A2-10."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "El dativo de un vistazo",
+      "title_de": "Der Dativ auf einen Blick",
+      "icon": "🗺️",
+      "head": [
+        "Caso",
+        "masculino",
+        "femenino",
+        "neutro",
+        "plural"
+      ],
+      "rows": [
+        [
+          "nominativo · <i>wer?</i>",
+          "<der>der / ein Mann</der>",
+          "<die>die / eine Frau</die>",
+          "<das>das / ein Kind</das>",
+          "<pl>die / — Kinder</pl>"
+        ],
+        [
+          "acusativo · <i>wen? was?</i>",
+          "<der>den / einen Mann</der>",
+          "<die>die / eine Frau</die>",
+          "<das>das / ein Kind</das>",
+          "<pl>die / — Kinder</pl>"
+        ],
+        [
+          "<b>dativo</b> · <i>wem?</i>",
+          "<der>dem / einem Mann</der>",
+          "<die>der / einer Frau</die>",
+          "<das>dem / einem Kind</das>",
+          "<pl>den / — Kindern</pl>"
+        ],
+        [
+          "kein / mein (dativo)",
+          "<der>keinem / meinem</der>",
+          "<die>keiner / meiner</die>",
+          "<das>keinem / meinem</das>",
+          "<pl>keinen / meinen</pl>"
+        ]
+      ],
+      "note": "La huella del dativo: masculino y neutro -m, femenino -r, plural -n (y el sustantivo también lleva -n).",
+      "note_de": "Dativ: maskulin und neutral -m, feminin -r, Plural -n (auch das Nomen)."
+    },
+    {
+      "t": "table",
+      "title": "Verbos con dativo",
+      "title_de": "Verben mit Dativ",
+      "icon": "📒",
+      "head": [
+        "Verbo",
+        "Español",
+        "Ejemplo"
+      ],
+      "rows": [
+        [
+          "helfen",
+          "ayudar",
+          "Ich helfe meiner Oma."
+        ],
+        [
+          "danken",
+          "dar las gracias",
+          "Wir danken dem Team."
+        ],
+        [
+          "antworten",
+          "contestar",
+          "Sie antwortet dem Lehrer."
+        ],
+        [
+          "gefallen",
+          "gustar",
+          "Das Bild gefällt dem Kind."
+        ],
+        [
+          "schmecken",
+          "gustar (comida)",
+          "Der Kuchen schmeckt den Gästen."
+        ],
+        [
+          "gehören",
+          "ser de",
+          "Das Auto gehört meinem Vater."
+        ],
+        [
+          "passen",
+          "quedar bien",
+          "Die Schuhe passen meiner Schwester."
+        ]
+      ],
+      "note": "geben, schenken y zeigen llevan además una cosa en acusativo: regla 7.",
+      "note_de": "geben, schenken, zeigen: Dativ (Person) + Akkusativ (Sache)."
+    },
+    {
+      "t": "compare",
+      "title": "¿Wen o wem? Manda el verbo",
+      "title_de": "Wen oder wem? Das Verb entscheidet",
+      "es": "En español decimos «a» con los dos: «pregunto <em>al</em> profe», «contesto <em>al</em> profe». En alemán no manda el español, manda el verbo.",
+      "de": "fragen, besuchen, anrufen: Akkusativ. antworten, helfen, danken: Dativ.",
+      "cols": [
+        {
+          "head": "Acusativo · wen?",
+          "color": "blue",
+          "items": [
+            "fragen: Ich frage <b>den</b> Lehrer.",
+            "besuchen: Ich besuche <b>meine</b> Oma.",
+            "anrufen: Ich rufe <b>den</b> Chef an.",
+            "sehen: Ich sehe <b>den</b> Mann."
+          ]
+        },
+        {
+          "head": "Dativo · wem?",
+          "color": "red",
+          "items": [
+            "antworten: Ich antworte <b>dem</b> Lehrer.",
+            "helfen: Ich helfe <b>meiner</b> Oma.",
+            "danken: Ich danke <b>dem</b> Chef.",
+            "gefallen: Der Film gefällt <b>dem</b> Mann."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Un día de regalos y favores",
+      "title_de": "Ein Tag voller Geschenke und Gefallen",
+      "items": [
+        {
+          "de": "Jonas schenkt seiner Freundin einen Kaktus.",
+          "say": "yóonas shenkt <u>s</u>áina fróindin áinən káktus",
+          "es": "Jonas le regala un cactus a su novia.",
+          "icon": "🌵"
+        },
+        {
+          "de": "Frau Schmidt erklärt dem Mieter die Mülltrennung.",
+          "say": "frau shmit eakléeat deem míita dii mültrenung",
+          "es": "La señora Schmidt le explica al inquilino cómo separar la basura.",
+          "icon": "🗑️"
+        },
+        {
+          "de": "Der Döner schmeckt meinen Eltern.",
+          "say": "deea dööna shmekt máinən éltan",
+          "es": "A mis padres les gusta el döner.",
+          "icon": "🥙"
+        },
+        {
+          "de": "Wem gehört die Tasse im Büro?",
+          "say": "veem gəhööat dii tásə im büróo?",
+          "es": "¿De quién es la taza de la oficina?",
+          "icon": "☕"
+        },
+        {
+          "de": "Ich zeige der Ärztin meinen Arm.",
+          "say": "iç tsáiguə deea éeatstin máinən arm",
+          "es": "Le enseño el brazo a la médica.",
+          "icon": "🩺"
+        },
+        {
+          "de": "Lena hilft der Praktikantin.",
+          "say": "léena hilft deea praktikántin",
+          "es": "Lena ayuda a la becaria.",
+          "icon": "💻"
+        },
+        {
+          "de": "Wir danken Frau Schmidt für den Tipp.",
+          "say": "viia dánkən frau shmit füüa deen tip",
+          "es": "Le damos las gracias a la señora Schmidt por el consejo.",
+          "icon": "💡"
+        },
+        {
+          "de": "Das Kleid passt meiner Schwester perfekt.",
+          "say": "das klait past máina shvésta perfékt",
+          "es": "El vestido le queda perfecto a mi hermana.",
+          "icon": "👗"
+        },
+        {
+          "de": "Mehmet gibt dem Kind einen Lolli.",
+          "say": "méhmet guipt deem kint áinən lóli",
+          "es": "Mehmet le da una piruleta al niño.",
+          "icon": "🍭"
+        },
+        {
+          "de": "Die Wohnung gefällt meinen Eltern nicht.",
+          "say": "dii vóonung gəfélt máinən éltan niçt",
+          "es": "A mis padres no les gusta el piso.",
+          "icon": "🏠"
+        },
+        {
+          "de": "Sophie schickt ihrem Bruder ein Paket.",
+          "say": "<u>s</u>ofíi shikt íirəm brúuda ain pakéet",
+          "es": "Sophie le envía un paquete a su hermano.",
+          "icon": "📦"
+        },
+        {
+          "de": "Gibst du dem Hund Wasser?",
+          "say": "guipst du deem hunt vása?",
+          "es": "¿Le das agua al perro?",
+          "icon": "🐕"
+        }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        {
+          "bad": "Ich helfe meinen Freund.",
+          "good": "Ich helfe <b>meinem</b> Freund.",
+          "why": "helfen pide dativo, aunque en español digas «lo ayudo».",
+          "why_de": "helfen + Dativ."
+        },
+        {
+          "bad": "Ich gebe der Kind ein Eis.",
+          "good": "Ich gebe <b>dem</b> Kind ein Eis.",
+          "why": "das Kind es neutro: en dativo, dem. «der» solo es dativo con femeninos.",
+          "why_de": "Neutrum im Dativ: dem."
+        },
+        {
+          "bad": "Wir danken den Kinder.",
+          "good": "Wir danken den Kinder<b>n</b>.",
+          "why": "En dativo plural el sustantivo gana una -n.",
+          "why_de": "Dativ Plural: Nomen + -n."
+        },
+        {
+          "bad": "Das Auto gehört der Mann.",
+          "good": "Das Auto gehört <b>dem</b> Mann.",
+          "why": "gehören pide dativo: der Mann → dem Mann.",
+          "why_de": "gehören + Dativ."
+        },
+        {
+          "bad": "Ich frage dem Lehrer.",
+          "good": "Ich frage <b>den</b> Lehrer.",
+          "why": "fragen pide acusativo, no dativo.",
+          "why_de": "fragen + Akkusativ."
+        },
+        {
+          "bad": "Die Schuhe gefällt meiner Schwester.",
+          "good": "Die Schuhe <b>gefallen</b> meiner Schwester.",
+          "why": "El sujeto es la cosa (los zapatos, plural): el verbo va en plural, como «le gustan».",
+          "why_de": "Subjekt im Plural: gefallen."
+        },
+        {
+          "bad": "Ich schenke meine Mutter Blumen.",
+          "good": "Ich schenke <b>meiner</b> Mutter Blumen.",
+          "why": "La madre recibe las flores: dativo, meiner.",
+          "why_de": "Wer etwas bekommt, steht im Dativ."
+        },
+        {
+          "bad": "Wen gehört das Handy?",
+          "good": "<b>Wem</b> gehört das Handy?",
+          "why": "Con gehören se pregunta en dativo: Wem? = ¿de quién?",
+          "why_de": "gehören: Frage mit Wem?"
+        }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "El dativo en 5 pasos",
+      "title_de": "Der Dativ in 5 Schritten",
+      "color": "orange",
+      "items": [
+        {
+          "es": "Mira el <b>verbo</b>: ¿pide dativo (helfen, gefallen…) o es de «dar algo a alguien» (geben, schenken…)?",
+          "de": "Welches Verb? Dativ-Verb oder geben/schenken?"
+        },
+        {
+          "es": "Busca quién <b>recibe</b>: pregunta <b>Wem?</b>",
+          "de": "Frag: Wem?"
+        },
+        {
+          "es": "Mira el <b>género</b> de ese sustantivo: der, die, das o plural.",
+          "de": "Welches Genus? der, die, das oder Plural?"
+        },
+        {
+          "es": "Pon la huella: <b>dem/einem</b> (m, n), <b>der/einer</b> (f), <b>den … -n</b> (pl).",
+          "de": "dem/einem, der/einer, den … -n."
+        },
+        {
+          "es": "Con dos sustantivos: <mark>primero la persona</mark> (dativo), luego la cosa (acusativo).",
+          "de": "Erst Dativ, dann Akkusativ."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Un regalo para Jonas",
+      "title_de": "Ein Geschenk für Jonas",
+      "lines": [
+        {
+          "who": "Lena",
+          "de": "Morgen hat Jonas Geburtstag. Hast du schon ein Geschenk?",
+          "say": "mórgən hat yóonas gəbúuatstaak. hast du shoon ain gəshénk?",
+          "es": "Mañana es el cumpleaños de Jonas. ¿Ya tienes regalo?"
+        },
+        {
+          "who": "Tú",
+          "de": "Nein. Was gefällt Jonas denn?",
+          "say": "nain. vas gəfélt yóonas den?",
+          "es": "No. ¿Qué le gusta a Jonas?"
+        },
+        {
+          "who": "Lena",
+          "de": "Er kocht gern. Vielleicht ein Kochbuch?",
+          "say": "eea kojt guern. filáiçt ain kójbuuj?",
+          "es": "Le gusta cocinar. ¿Quizá un libro de cocina?"
+        },
+        {
+          "who": "Tú",
+          "de": "Gute Idee! Und wir backen den Gästen einen Kuchen.",
+          "say": "gúutə idée! unt viia bákən deen guéstən áinən kúujən",
+          "es": "¡Buena idea! Y les hacemos una tarta a los invitados."
+        },
+        {
+          "who": "Lena",
+          "de": "Wir fragen Frau Schmidt. Ihr Kuchen schmeckt allen.",
+          "say": "viia fráagən frau shmit. iia kúujən shmekt álən",
+          "es": "Preguntamos a la señora Schmidt. Su tarta le gusta a todo el mundo."
+        },
+        {
+          "who": "Tú",
+          "de": "Super. Ich schreibe die Karte, und du gibst Jonas das Buch.",
+          "say": "<u>s</u>úupa. iç shráibə dii kártə, unt du guipst yóonas das buuj",
+          "es": "Genial. Yo escribo la tarjeta y tú le das el libro a Jonas."
+        },
+        {
+          "who": "Lena",
+          "de": "Abgemacht! Hoffentlich gefällt das Buch dem Geburtstagskind.",
+          "say": "ápgəmajt! hófəntliç gəfélt das buuj deem gəbúuatstaakskint",
+          "es": "¡Trato hecho! Ojalá le guste el libro al cumpleañero."
+        },
+        {
+          "who": "Tú",
+          "de": "Bestimmt. Und der Kuchen schmeckt bestimmt den Gästen.",
+          "say": "bəshtímt. unt deea kúujən shmekt bəshtímt deen guéstən",
+          "es": "Seguro. Y la tarta seguro que les gusta a los invitados."
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La mano abierta",
+      "title_de": "Die offene Hand",
+      "es": "Cuando alguien <b>da, regala, enseña o explica</b> algo, en la frase hay una <b>mano abierta</b> 🤲 que lo recibe: ese es el dativo. Pregunta «Wem?». Y apréndete esta cancioncilla, que lleva toda la tabla dentro: <mark>«dem Mann, der Frau, dem Kind, den Kindern»</mark>. Repítela tres veces en voz alta antes de cada ejercicio.",
+      "de": "Wer bekommt etwas? Das ist der Dativ: dem Mann, der Frau, dem Kind, den Kindern."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Qué artículo?",
+      "title_de": "Welcher Artikel?",
+      "icon": "⭕",
+      "es": "Rodea la forma correcta. Piensa: ¿el verbo pide dativo o acusativo?",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        {
+          "q": "Ich gebe [den|dem] Kind ein Eis.",
+          "a": "dem"
+        },
+        {
+          "q": "Jonas hilft [die|der] Nachbarin.",
+          "a": "der"
+        },
+        {
+          "q": "Wir danken [dem|das] Team.",
+          "a": "dem"
+        },
+        {
+          "q": "Das Auto gehört [der|dem] Chef.",
+          "a": "dem"
+        },
+        {
+          "q": "Ich frage [den|dem] Lehrer.",
+          "a": "den"
+        },
+        {
+          "q": "Die Pizza schmeckt [den|die] Kindern.",
+          "a": "den"
+        },
+        {
+          "q": "Lena zeigt [die|der] Chefin den Plan.",
+          "a": "der"
+        },
+        {
+          "q": "Ich besuche [meine|meiner] Oma.",
+          "a": "meine"
+        },
+        {
+          "q": "Die Jacke gefällt [mein|meinem] Bruder.",
+          "a": "meinem"
+        },
+        {
+          "q": "Wir schenken [unsere|unserer] Mutter Blumen.",
+          "a": "unserer"
+        }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Qué pide el verbo?",
+      "title_de": "Welchen Kasus braucht das Verb?",
+      "icon": "🗂️",
+      "es": "Escribe cada verbo en su columna.",
+      "de": "Schreib jedes Verb in die richtige Spalte.",
+      "cats": [
+        {
+          "name": "acusativo (wen?)",
+          "words": [
+            "fragen",
+            "besuchen",
+            "anrufen",
+            "sehen"
+          ]
+        },
+        {
+          "name": "dativo (wem?)",
+          "words": [
+            "helfen",
+            "danken",
+            "antworten",
+            "gehören"
+          ]
+        },
+        {
+          "name": "dativo + acusativo",
+          "words": [
+            "geben",
+            "schenken",
+            "zeigen",
+            "erklären"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "¿Qué significa?",
+      "title_de": "Was bedeutet das?",
+      "icon": "🔗",
+      "es": "Une cada verbo con su significado.",
+      "de": "Verbinde Verb und Bedeutung.",
+      "pairs": [
+        [
+          "helfen",
+          "ayudar"
+        ],
+        [
+          "danken",
+          "dar las gracias"
+        ],
+        [
+          "gefallen",
+          "gustar"
+        ],
+        [
+          "gehören",
+          "ser de alguien"
+        ],
+        [
+          "schmecken",
+          "gustar (comida)"
+        ],
+        [
+          "passen",
+          "quedar bien de talla"
+        ],
+        [
+          "antworten",
+          "contestar"
+        ],
+        [
+          "schenken",
+          "regalar"
+        ]
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe la forma en dativo.",
+      "de": "Schreib die Dativform.",
+      "head": [
+        "Nominativo",
+        "masculino",
+        "femenino",
+        "neutro",
+        "plural"
+      ],
+      "rows": [
+        [
+          "der · die · das · die",
+          "?dem",
+          "?der",
+          "?dem",
+          "?den"
+        ],
+        [
+          "ein · eine · ein",
+          "?einem",
+          "?einer",
+          "?einem",
+          "—"
+        ],
+        [
+          "kein · keine · kein · keine",
+          "?keinem",
+          "?keiner",
+          "?keinem",
+          "?keinen"
+        ],
+        [
+          "mein · meine · mein · meine",
+          "?meinem",
+          "?meiner",
+          "?meinem",
+          "?meinen"
+        ],
+        [
+          "dein · deine · dein · deine",
+          "?deinem",
+          "?deiner",
+          "?deinem",
+          "?deinen"
+        ]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El artículo en dativo",
+      "title_de": "Der Artikel im Dativ",
+      "icon": "✏️",
+      "es": "Escribe el artículo determinado en dativo. Entre paréntesis tienes el nominativo.",
+      "de": "Schreib den bestimmten Artikel im Dativ.",
+      "items": [
+        {
+          "q": "Ich gebe ___ Hund Wasser. <i>(der)</i>",
+          "a": "dem"
+        },
+        {
+          "q": "Lena hilft ___ Kollegin. <i>(die)</i>",
+          "a": "der"
+        },
+        {
+          "q": "Wir schenken ___ Kind ein Buch. <i>(das)</i>",
+          "a": "dem"
+        },
+        {
+          "q": "Die Wohnung gefällt ___ Eltern. <i>(die, pl.)</i>",
+          "a": "den"
+        },
+        {
+          "q": "Jonas antwortet ___ Vermieterin nicht. <i>(die)</i>",
+          "a": "der"
+        },
+        {
+          "q": "Das Handy gehört ___ Lehrer. <i>(der)</i>",
+          "a": "dem"
+        },
+        {
+          "q": "Herr Weber zeigt ___ Gästen das Büro. <i>(die, pl.)</i>",
+          "a": "den"
+        },
+        {
+          "q": "Der Brei schmeckt ___ Baby. <i>(das)</i>",
+          "a": "dem"
+        },
+        {
+          "q": "Ich danke ___ Ärztin. <i>(die)</i>",
+          "a": "der"
+        },
+        {
+          "q": "Sophie erklärt ___ Kindern das Spiel. <i>(die, pl.)</i>",
+          "a": "den"
+        }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "ein, kein, mein…",
+      "title_de": "ein, kein, mein … im Dativ",
+      "icon": "🧩",
+      "es": "Escribe la palabra entre paréntesis en dativo.",
+      "de": "Schreib das Wort in Klammern im Dativ.",
+      "items": [
+        {
+          "q": "Ich schenke ____ Schwester ein Buch. <i>(meine)</i>",
+          "a": "meiner"
+        },
+        {
+          "q": "Jonas hilft ____ Freund. <i>(ein)</i>",
+          "a": "einem"
+        },
+        {
+          "q": "Das Fahrrad gehört ____ Kind hier. <i>(kein)</i>",
+          "a": "keinem"
+        },
+        {
+          "q": "Wir danken ____ Eltern. <i>(unsere)</i>",
+          "a": "unseren"
+        },
+        {
+          "q": "Gibst du ____ Bruder das Geld? <i>(dein)</i>",
+          "a": "deinem"
+        },
+        {
+          "q": "Lena schreibt ____ Freundin. <i>(eine)</i>",
+          "a": "einer"
+        },
+        {
+          "q": "Die Schuhe passen ____ Sohn nicht. <i>(mein)</i>",
+          "a": "meinem"
+        },
+        {
+          "q": "Die Musik gefällt ____ Freunden. <i>(meine, pl.)</i>",
+          "a": "meinen"
+        },
+        {
+          "q": "Sophie zeigt ____ Mutter die Fotos. <i>(ihre)</i>",
+          "a": "ihrer"
+        },
+        {
+          "q": "Wir helfen ____ Opa im Garten. <i>(unser)</i>",
+          "a": "unserem"
+        }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿gefällt o gefallen?",
+      "title_de": "gefällt oder gefallen?",
+      "icon": "😍",
+      "es": "Rodea el verbo correcto. Recuerda: concuerda con la cosa, no con la persona.",
+      "de": "Kreise das richtige Verb ein.",
+      "items": [
+        {
+          "q": "Die Jacke [gefällt|gefallen] meiner Mutter.",
+          "a": "gefällt"
+        },
+        {
+          "q": "Die Schuhe [gefällt|gefallen] dem Mann.",
+          "a": "gefallen"
+        },
+        {
+          "q": "Der Kuchen [schmeckt|schmecken] den Kindern.",
+          "a": "schmeckt"
+        },
+        {
+          "q": "Die Äpfel [schmeckt|schmecken] dem Kind.",
+          "a": "schmecken"
+        },
+        {
+          "q": "Das Auto [gehört|gehören] meinem Vater.",
+          "a": "gehört"
+        },
+        {
+          "q": "Die Bücher [gehört|gehören] der Lehrerin.",
+          "a": "gehören"
+        },
+        {
+          "q": "Die Hose [passt|passen] meinem Sohn nicht.",
+          "a": "passt"
+        },
+        {
+          "q": "Berlin [gefällt|gefallen] meinen Freunden.",
+          "a": "gefällt"
+        }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "¿A quién y qué?",
+      "title_de": "Wem und was?",
+      "icon": "🎁",
+      "es": "Completa la frase con las dos palabras: la persona en dativo y la cosa en acusativo, en ese orden.",
+      "de": "Ergänze den Satz: erst Dativ, dann Akkusativ.",
+      "items": [
+        {
+          "q": "Lena schenkt … <i>(ihre Mutter · ein Buch)</i>",
+          "a": "Lena schenkt ihrer Mutter ein Buch."
+        },
+        {
+          "q": "Ich zeige … <i>(der Chef · der Plan)</i>",
+          "a": "Ich zeige dem Chef den Plan."
+        },
+        {
+          "q": "Jonas gibt … <i>(die Nachbarin · der Schlüssel)</i>",
+          "a": "Jonas gibt der Nachbarin den Schlüssel."
+        },
+        {
+          "q": "Wir bringen … <i>(die Kinder · ein Kuchen)</i>",
+          "a": "Wir bringen den Kindern einen Kuchen."
+        },
+        {
+          "q": "Sophie erklärt … <i>(ihr Bruder · die Aufgabe)</i>",
+          "a": "Sophie erklärt ihrem Bruder die Aufgabe."
+        },
+        {
+          "q": "Herr Weber schickt … <i>(das Team · eine E-Mail)</i>",
+          "a": "Herr Weber schickt dem Team eine E-Mail."
+        },
+        {
+          "q": "Ich kaufe … <i>(mein Sohn · ein Fahrrad)</i>",
+          "a": "Ich kaufe meinem Sohn ein Fahrrad."
+        },
+        {
+          "q": "Mehmet gibt … <i>(der Gast · das Wechselgeld)</i>",
+          "a": "Mehmet gibt dem Gast das Wechselgeld."
+        }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. Empieza por la ficha con mayúscula. Con dos sustantivos, primero la persona.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        {
+          "q": "ein Eis / gebe / Ich / dem Kind",
+          "a": "Ich gebe dem Kind ein Eis."
+        },
+        {
+          "q": "gehört / das Handy / Wem / ?",
+          "a": "Wem gehört das Handy?"
+        },
+        {
+          "q": "der Kollegin / hilft / Lena",
+          "a": "Lena hilft der Kollegin."
+        },
+        {
+          "q": "schmeckt / Die Suppe / nicht / dem Kind",
+          "a": "Die Suppe schmeckt dem Kind nicht."
+        },
+        {
+          "q": "meiner Mutter / schenke / Blumen / Ich",
+          "a": "Ich schenke meiner Mutter Blumen."
+        },
+        {
+          "q": "den Plan / zeigt / Herr Weber / dem Team",
+          "a": "Herr Weber zeigt dem Team den Plan."
+        },
+        {
+          "q": "gefallen / Die Schuhe / meinem Bruder",
+          "a": "Die Schuhe gefallen meinem Bruder."
+        },
+        {
+          "q": "dankt / Jonas / den Gästen",
+          "a": "Jonas dankt den Gästen."
+        }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        {
+          "q": "Ich helfe meinen Bruder.",
+          "a": "Ich helfe meinem Bruder."
+        },
+        {
+          "q": "Wir danken die Lehrerin.",
+          "a": "Wir danken der Lehrerin."
+        },
+        {
+          "q": "Das Fahrrad gehört der Mann.",
+          "a": "Das Fahrrad gehört dem Mann."
+        },
+        {
+          "q": "Ich gebe den Kinder Schokolade.",
+          "a": "Ich gebe den Kindern Schokolade."
+        },
+        {
+          "q": "Ich frage dem Chef.",
+          "a": "Ich frage den Chef."
+        },
+        {
+          "q": "Die Blumen gefällt meiner Oma.",
+          "a": "Die Blumen gefallen meiner Oma."
+        },
+        {
+          "q": "Wen gehört der Schlüssel?",
+          "a": "Wem gehört der Schlüssel?"
+        },
+        {
+          "q": "Lena zeigt die Chefin das Foto.",
+          "a": "Lena zeigt der Chefin das Foto."
+        }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {
+          "q": "El dativo responde a la pregunta Wem?",
+          "a": true
+        },
+        {
+          "q": "En dativo, das Kind no cambia: das Kind.",
+          "a": false,
+          "why": "en dativo es dem Kind"
+        },
+        {
+          "q": "En dativo plural, el sustantivo suele ganar una -n: den Kindern.",
+          "a": true
+        },
+        {
+          "q": "fragen pide dativo: Ich frage dem Lehrer.",
+          "a": false,
+          "why": "fragen pide acusativo: Ich frage den Lehrer"
+        },
+        {
+          "q": "En «Die Jacke gefällt dem Mann», el sujeto es die Jacke.",
+          "a": true
+        },
+        {
+          "q": "Con dos sustantivos, lo normal es poner primero la persona (dativo) y luego la cosa.",
+          "a": true
+        },
+        {
+          "q": "«der» puede ser nominativo masculino o dativo femenino.",
+          "a": true
+        },
+        {
+          "q": "En dativo se dice «den Frauen<b>n</b>» y «den Autos<b>n</b>».",
+          "a": false,
+          "why": "si el plural acaba en -n o -s, no se añade nada: den Frauen, den Autos"
+        }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, pregúntate: ¿quién recibe? ¿Qué pide el verbo?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        {
+          "q": "Ayudo a mi madre.",
+          "a": "Ich helfe meiner Mutter."
+        },
+        {
+          "q": "Le doy el libro al profesor.",
+          "a": "Ich gebe dem Lehrer das Buch."
+        },
+        {
+          "q": "¿De quién es la bici?",
+          "a": "Wem gehört das Fahrrad?"
+        },
+        {
+          "q": "A los niños les gusta la pizza.",
+          "a": "Die Pizza schmeckt den Kindern. (o: Den Kindern schmeckt die Pizza.)"
+        },
+        {
+          "q": "Jonas le regala flores a Lena.",
+          "a": "Jonas schenkt Lena Blumen."
+        },
+        {
+          "q": "Damos las gracias al equipo.",
+          "a": "Wir danken dem Team."
+        },
+        {
+          "q": "La chaqueta no le queda bien a mi hermano.",
+          "a": "Die Jacke passt meinem Bruder nicht."
+        },
+        {
+          "q": "Sophie le enseña la ciudad a su amiga.",
+          "a": "Sophie zeigt ihrer Freundin die Stadt."
+        }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Geburtstag in der WG",
+      "text": [
+        "Heute hat Jonas Geburtstag, und die WG feiert. Lena schenkt Jonas ein Kochbuch. Das Buch gefällt dem Geburtstagskind sehr.",
+        "Mehmet bringt den Gästen Döner und Ayran. Der Döner schmeckt allen, aber der Ayran schmeckt Sophie nicht.",
+        "Am Ende hilft Jonas der Vermieterin, Frau Schmidt, in der Küche. Frau Schmidt dankt den Mitbewohnern für die schöne Party."
+      ],
+      "items": [
+        {
+          "q": "Lena le regala a Jonas un libro de cocina.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "A Sophie le gusta el ayran.",
+          "tf": true,
+          "a": false,
+          "why": "Der Ayran schmeckt Sophie nicht."
+        },
+        {
+          "q": "Jonas ayuda a Frau Schmidt.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "¿Qué trae Mehmet y para quién?",
+          "a": "Döner und Ayran, für die Gäste (den Gästen)."
+        },
+        {
+          "q": "Copia los dos dativos plurales con artículo.",
+          "a": "den Gästen, den Mitbewohnern"
+        },
+        {
+          "q": "¿Por qué «der Vermieterin» y no «die Vermieterin»?",
+          "a": "Porque helfen pide dativo y Vermieterin es femenino: die → der."
+        }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de verbos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 10 verbos. Cuando encuentres uno, di una frase con dativo: «Ich helfe dem Mann».",
+      "de": "Finde die 10 Verben und sag einen Satz mit Dativ.",
+      "words": [
+        "helfen",
+        "danken",
+        "gefallen",
+        "gehören",
+        "schmecken",
+        "passen",
+        "antworten",
+        "geben",
+        "schenken",
+        "zeigen"
+      ],
+      "clues": [
+        "ayudar",
+        "dar las gracias",
+        "gustar",
+        "ser de",
+        "gustar (comida)",
+        "quedar bien",
+        "contestar",
+        "dar",
+        "regalar",
+        "enseñar"
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases con dativo. Usa sustantivos, no pronombres.",
+      "de": "Schreib Sätze mit Dativ.",
+      "items": [
+        {
+          "q": "¿Qué regalas a tu familia en Navidad? 3 frases con schenken.",
+          "lines": 2,
+          "a": "Ej.: Ich schenke meiner Mutter ein Buch. Ich schenke meinem Vater einen Kalender. Ich schenke meinen Geschwistern Schokolade."
+        },
+        {
+          "q": "¿De quién son las cosas de tu casa? 2 frases con gehören.",
+          "lines": 2,
+          "a": "Ej.: Das Sofa gehört meinem Mitbewohner. Die Katze gehört meiner Freundin."
+        },
+        {
+          "q": "¿Qué les gusta a tus padres o amigos de Alemania? 2 frases con gefallen o schmecken.",
+          "lines": 2,
+          "a": "Ej.: Berlin gefällt meiner Schwester sehr. Das Brot schmeckt meinen Eltern."
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "es": "Sé que el dativo es el «a quién» y pregunto Wem?",
+      "de": "Der Dativ antwortet auf Wem?"
+    },
+    {
+      "es": "Pongo bien los artículos: dem, der, dem, den … -n.",
+      "de": "Ich kenne dem, der, dem, den … -n."
+    },
+    {
+      "es": "Uso einem, einer y los posesivos en dativo: meiner Mutter, meinem Bruder.",
+      "de": "Ich benutze einem, einer, meinem, meiner."
+    },
+    {
+      "es": "Recuerdo los verbos con dativo: helfen, danken, antworten, gefallen, gehören, schmecken, passen.",
+      "de": "Ich kenne die Verben mit Dativ."
+    },
+    {
+      "es": "Con gefallen y schmecken, el verbo concuerda con la cosa: die Schuhe gefallen.",
+      "de": "Bei gefallen ist die Sache das Subjekt."
+    },
+    {
+      "es": "Con geben, schenken y zeigen pongo primero la persona y luego la cosa.",
+      "de": "Erst Dativ, dann Akkusativ."
+    }
+  ]
+}

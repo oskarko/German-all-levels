@@ -1,0 +1,553 @@
+{
+  "id": "B2-11",
+  "level": "B2",
+  "kind": "grammar",
+  "title": "ER <em>SOLL</em> REICH SEIN",
+  "file_title": "er soll reich sein",
+  "subtitle": "Subjektive Modalverben · rumores, sospechas y certezas",
+  "icon": "🕵️",
+  "map": {
+    "center": "Los modales también <b>opinan</b>: soll = dicen que, will = él asegura, muss = seguro que, kann nicht = imposible.",
+    "listen": "Das kann nicht sein",
+    "nodes": [
+      { "title": "soll = dicen que", "icon": "📰", "color": "blue", "rows": [["Er <b>soll</b> reich sein.", "Dicen que es rico."]], "after": "Lo dicen <b>otros</b>: rumor, noticia, cotilleo." },
+      { "title": "will = él asegura", "icon": "🙄", "color": "purple", "rows": [["Er <b>will</b> nichts gesehen haben.", "Asegura que no vio nada."]], "after": "Lo dice <b>él mismo</b>… y tú lo dudas." },
+      { "title": "muss = seguro que", "icon": "🔍", "color": "orange", "rows": [["Das <b>muss</b> Lena sein.", "Tiene que ser Lena."]], "after": "Deducción con pistas, como Sherlock." },
+      { "title": "El termómetro", "icon": "🌡️", "color": "green", "rows": [["muss", "95 % · seguro que"], ["dürfte", "75 % · seguramente"], ["könnte", "50 % · a lo mejor"], ["kann nicht", "0 % · imposible"]] },
+      { "title": "En pasado", "icon": "⏪", "color": "red", "html": "El modal <b>no se mueve</b>; el pasado va al final: Er soll reich <b>gewesen sein</b>. Sie muss es <b>gewusst haben</b>." },
+      { "title": "Como «deber de»", "icon": "🎭", "color": "teal", "items": ["«Debe estar» = obligación → <b>objetivo</b>", "«Debe <b>de</b> estar» = suposición → <b>subjetivo</b>", "El alemán tiene la misma doble cara."] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Er hat krank sein müssen. <i>(= debió de estar enfermo)</i>"],
+      "good": ["Er <b>muss</b> krank <b>gewesen sein</b>. ✅"],
+      "note": "Para suponer sobre el pasado, el modal se queda en presente y el pasado va en el infinitivo."
+    },
+    "mini": {
+      "es": "Escribe el modal:",
+      "de": "Schreib das Modalverb.",
+      "items": [
+        { "q": "📰 Er ___ sehr reich sein. (dicen)", "a": "soll" },
+        { "q": "🙄 Er ___ nichts gesehen haben. (asegura)", "a": "will" },
+        { "q": "🔔 Das ___ die Pizza sein! (seguro)", "a": "muss" },
+        { "q": "🚫 Das ___ nicht sein! (imposible)", "a": "kann" },
+        { "q": "🏠 Sie ___ schon zu Hause sein. (probable)", "a": "dürfte" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es un modal subjetivo?",
+      "title_de": "Was sind subjektive Modalverben?",
+      "icon": "🔎",
+      "es": "Ya conoces los <b>modales</b> (können, müssen, sollen, wollen, dürfen, mögen: → A1-24, → A2-18). Hasta ahora decían qué <b>hace</b> alguien: obligación, permiso, deseo. Pero tienen una <mark>segunda vida</mark>: sirven para decir <b>cuánto te crees</b> una información y <b>de dónde</b> la sacas. «Er muss arbeiten» = tiene que trabajar (obligación). «Er muss krank sein» = seguro que está enfermo (tu deducción). Es la gramática del cotilleo, de las noticias y de Sherlock Holmes.",
+      "de": "Modalverben können auch subjektiv sein: Der Sprecher zeigt, wie sicher er ist oder woher er die Information hat.",
+      "formula": ["Er *muss* arbeiten → obligación (objetivo)", "Er *muss* krank sein → seguro que (subjetivo)", "Er *soll* reich sein → dicen que (subjetivo)"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Dos caras: hacer u opinar",
+      "title_de": "Objektiv oder subjektiv?",
+      "icon": "🎭",
+      "es": "Uso <b>objetivo</b>: el modal habla del sujeto (lo que puede, debe o quiere hacer él). Uso <b>subjetivo</b>: el modal habla de <mark>ti, el que habla</mark>: lo seguro que estás o quién te lo ha contado. El español hace lo mismo con «deber»: «Debe estar en casa a las diez» (se lo exigen) frente a «Debe <b>de</b> estar en casa» (lo supones). Truco: si puedes añadir «seguramente», «dicen que» o «es imposible que», es subjetivo.",
+      "de": "Objektiv: Was muss, kann oder will das Subjekt tun? Subjektiv: Wie sicher ist der Sprecher?",
+      "formula": ["Sie *kann* gut kochen → sabe cocinar", "Das *kann* nicht stimmen → es imposible que sea verdad"],
+      "examples": [
+        { "de": "Lena muss heute länger arbeiten.", "es": "Lena tiene que trabajar hoy más tiempo. <i>(objetivo)</i>", "icon": "💼" },
+        { "de": "Lena muss noch im Büro sein. Das Licht ist an.", "es": "Lena tiene que estar aún en la oficina: la luz está encendida. <i>(subjetivo)</i>", "icon": "💡" },
+        { "de": "Das kann nicht stimmen!", "say": "das kan niçt shtímən", "es": "¡Eso no puede ser verdad! <i>(subjetivo)</i>", "icon": "🚫" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · soll: «dicen que»",
+      "title_de": "sollen = man sagt, dass …",
+      "icon": "📰",
+      "color": "blue",
+      "es": "<b>soll</b> subjetivo significa que <mark>lo dicen otros</mark>: la prensa, un compañero, el barrio. Tú solo lo repites, sin garantizar nada. En español: «dicen que», «al parecer», «supuestamente», «se rumorea que». Es el modal estrella de las noticias y del <b>Flurfunk</b> (la «radio pasillo» de la oficina). <i>No lo confundas con el soll de los encargos (Du sollst den Chef anrufen = tienes que llamar al jefe, → A2-18).</i>",
+      "de": "Subjektives sollen: Andere sagen es, ich gebe es nur weiter.",
+      "formula": ["Man sagt, dass er reich ist.", "→ Er *soll* reich sein."],
+      "examples": [
+        { "de": "Herr Weber soll ein Haus am See haben.", "es": "Dicen que Herr Weber tiene una casa junto al lago.", "icon": "🏡" },
+        { "de": "Der neue Kollege soll aus Wien kommen.", "es": "Al parecer el nuevo compañero es de Viena.", "icon": "🇦🇹" },
+        { "de": "Die Mieten sollen nächstes Jahr wieder steigen.", "es": "Según dicen, los alquileres volverán a subir el año que viene.", "icon": "📈" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · will: «él asegura que»",
+      "title_de": "wollen = er behauptet, dass …",
+      "icon": "🙄",
+      "color": "purple",
+      "es": "<b>will</b> subjetivo: el sujeto <mark>dice algo de sí mismo</mark> y tú no pones la mano en el fuego. «Er will nichts gesehen haben» = asegura que no vio nada (ya, claro…). Casi siempre va con pasado, como en los interrogatorios de <i>Tatort</i>. Diferencia clave: <b>soll</b> = lo cuentan otros; <b>will</b> = lo cuenta él. <i>Ojo: «Er will Arzt werden» es el querer normal (quiere ser médico).</i>",
+      "de": "Subjektives wollen: Das Subjekt behauptet etwas über sich selbst. Der Sprecher zweifelt.",
+      "formula": ["Er behauptet, dass er nichts gesehen hat.", "→ Er *will* nichts gesehen haben."],
+      "examples": [
+        { "de": "Jonas will die Miete schon bezahlt haben.", "es": "Jonas asegura que ya ha pagado el alquiler.", "icon": "💶" },
+        { "de": "Der Zeuge will nichts gehört haben.", "say": "deea tsóiguə vil niçts gəhöat háabən", "es": "El testigo asegura no haber oído nada.", "icon": "👂" },
+        { "de": "Mehmet will schon mal einen Bären in Berlin gesehen haben.", "es": "Mehmet asegura que una vez vio un oso en Berlín.", "icon": "🐻" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · muss: «seguro que»",
+      "title_de": "müssen = ich bin fast sicher",
+      "icon": "🔍",
+      "color": "orange",
+      "es": "<b>muss</b> subjetivo es una <mark>deducción</mark>: tienes pistas y llegas a una conclusión casi segura (95 %). En español: «tiene que», «debe de», «seguro que». Suena el timbre a las ocho y has pedido comida: «Das muss die Pizza sein!». <i>Trampa: «Er muss nicht krank sein» NO es «seguro que no está enfermo», sino «no tiene por qué estar enfermo». Para el «seguro que no», usa kann nicht (regla 5).</i>",
+      "de": "Subjektives müssen: Der Sprecher ist fast sicher, weil er Indizien hat.",
+      "formula": ["Ich bin sicher, dass er müde ist.", "→ Er *muss* müde sein."],
+      "examples": [
+        { "de": "Es klingelt. Das muss die Pizza sein!", "es": "Llaman al timbre. ¡Tiene que ser la pizza!", "icon": "🍕" },
+        { "de": "Du arbeitest seit sieben Uhr? Du musst ja todmüde sein.", "es": "¿Trabajas desde las siete? Debes de estar muerto de cansancio.", "icon": "😵" },
+        { "de": "Die Straßen sind nass. Es muss geregnet haben.", "es": "Las calles están mojadas: tiene que haber llovido.", "icon": "🌧️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · kann nicht: «imposible»",
+      "title_de": "nicht können = unmöglich",
+      "icon": "🚫",
+      "color": "red",
+      "es": "<b>kann nicht</b> es la certeza negativa: <mark>es imposible que</mark> (0 %). «Das kann nicht sein!» es la frase favorita de cualquier alemán ante un retraso de la Deutsche Bahn. En positivo, <b>Das kann sein</b> = puede ser, es posible. Para hablar de personas y hechos concretos se prefiere könnte (regla 6): «Er könnte krank sein» suena más natural que «Er kann krank sein».",
+      "de": "Nicht können: Der Sprecher hält etwas für unmöglich. Das kann sein = Das ist möglich.",
+      "formula": ["Es ist unmöglich, dass er das war.", "→ Er *kann* das nicht gewesen sein."],
+      "examples": [
+        { "de": "Der Zug hat schon wieder Verspätung? Das kann nicht sein!", "es": "¿El tren lleva retraso otra vez? ¡No puede ser!", "icon": "🚆" },
+        { "de": "Jonas kann nicht im Fitnessstudio sein. Er schläft noch.", "es": "Es imposible que Jonas esté en el gimnasio: todavía duerme.", "icon": "😴" },
+        { "de": "Ist Lena krank? — Das kann sein.", "es": "¿Lena está enferma? — Puede ser.", "icon": "🤒" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · dürfte y könnte: probable y posible",
+      "title_de": "wahrscheinlich, vielleicht",
+      "icon": "🤔",
+      "color": "teal",
+      "es": "Estas dos formas parecen Konjunktiv II, pero aquí hablan del <b>presente</b>. <b>dürfte</b> = «seguramente, lo más probable es que» (75 %): muy típico en el trabajo y la prensa, porque suena prudente. <b>könnte</b> = «podría, a lo mejor» (50 %). Así tienes un termómetro completo: muss › dürfte › könnte › kann nicht. <i>Las otras herramientas para suponer (wohl, vermutlich, werden + infinitivo) están en → B2-10.</i>",
+      "de": "dürfte = wahrscheinlich (ca. 75 %), könnte = vielleicht (ca. 50 %).",
+      "formula": ["Wahrscheinlich ist er schon da. → Er *dürfte* schon da sein.", "Vielleicht ist er krank. → Er *könnte* krank sein."],
+      "examples": [
+        { "de": "Der Bericht dürfte morgen fertig sein.", "say": "deea bəríçt dürftə mórguən fértiç <u>s</u>ain", "es": "Lo más probable es que el informe esté listo mañana.", "icon": "📄" },
+        { "de": "Das dürfte teuer werden.", "es": "Esto seguramente va a salir caro.", "icon": "💸" },
+        { "de": "Sophie antwortet nicht. Sie könnte im Kino sein.", "es": "Sophie no contesta. A lo mejor está en el cine.", "icon": "🎬" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · En pasado: el modal no se mueve",
+      "title_de": "Infinitiv Perfekt",
+      "icon": "⏪",
+      "color": "pink",
+      "es": "Para suponer sobre algo <b>pasado</b>, el modal se queda en presente (soll, muss, will…) y lo pasado va al final, en el <b>infinitivo perfecto</b>: participio + <b>haben</b> o <b>sein</b> (el mismo auxiliar del Perfekt: gegangen <b>sein</b>, gesehen <b>haben</b>). <mark>Lo pasado es el hecho, no la opinión</mark>: la opinión es de ahora.",
+      "de": "Für Vermutungen über die Vergangenheit: Modalverb im Präsens + Partizip II + haben/sein.",
+      "formula": ["Er + *soll* + reich + *gewesen sein*", "Sie + *muss* + den Zug + *verpasst haben*"],
+      "examples": [
+        { "de": "Frau Schmidt soll früher Polizistin gewesen sein.", "es": "Dicen que la señora Schmidt fue policía.", "icon": "👮‍♀️" },
+        { "de": "Sie muss den Zug verpasst haben.", "es": "Debió de perder el tren. / Seguro que ha perdido el tren.", "icon": "🚉" },
+        { "de": "Er kann das nicht gesagt haben.", "es": "Es imposible que él haya dicho eso.", "icon": "🤐" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · ¿Pasado objetivo o subjetivo?",
+      "title_de": "musste oder muss … haben?",
+      "icon": "⚖️",
+      "color": "yellow",
+      "es": "Compara: «Er <b>musste</b> arbeiten» o «Er <b>hat</b> arbeiten <b>müssen</b>» = tuvo que trabajar (obligación real, objetivo). «Er <b>muss</b> gearbeitet <b>haben</b>» = seguro que trabajó (tu deducción). Y en una subordinada, el modal conjugado va <mark>al final del todo</mark>: «…, dass er krank gewesen sein <b>muss</b>». <i>Ojo también con <b>sollte</b>: «Er sollte da sein» es «debería estar ahí» (lo esperado), no «dicen que».</i>",
+      "de": "Er musste arbeiten = objektiv. Er muss gearbeitet haben = subjektiv. Im Nebensatz steht das Modalverb ganz am Ende.",
+      "formula": ["Er *musste* arbeiten → tuvo que", "Er *muss* gearbeitet *haben* → seguro que trabajó", "…, dass er krank gewesen sein *muss*"],
+      "examples": [
+        { "de": "Lena musste gestern bis neun arbeiten.", "es": "Lena tuvo que trabajar ayer hasta las nueve.", "icon": "🕘" },
+        { "de": "Lena muss gestern bis neun gearbeitet haben.", "es": "Seguro que Lena trabajó ayer hasta las nueve.", "icon": "🔍" },
+        { "de": "Ich glaube, dass er den Bus verpasst haben muss.", "es": "Creo que tiene que haber perdido el autobús.", "icon": "🚌" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "El termómetro de los modales",
+      "title_de": "Subjektive Modalverben auf einen Blick",
+      "icon": "🌡️",
+      "head": ["Modal", "Significa", "Certeza", "Presente", "Pasado"],
+      "rows": [
+        ["<b>muss</b>", "seguro que, tiene que", "95 % 🟢", "Er muss krank sein.", "Er muss krank gewesen sein."],
+        ["<b>dürfte</b>", "seguramente, lo más probable", "75 %", "Er dürfte krank sein.", "Er dürfte krank gewesen sein."],
+        ["<b>könnte</b> / kann", "a lo mejor, puede que", "50 %", "Er könnte krank sein.", "Er könnte krank gewesen sein."],
+        ["<b>mag</b>", "puede ser (lo concedo, pero…)", "50 %", "Das mag sein, aber…", "Das mag so gewesen sein, aber…"],
+        ["<b>kann nicht</b>", "es imposible que", "0 % 🔴", "Er kann nicht krank sein.", "Er kann nicht krank gewesen sein."],
+        ["<b>soll</b>", "dicen que, al parecer", "lo cuentan otros", "Er soll krank sein.", "Er soll krank gewesen sein."],
+        ["<b>will</b>", "él asegura que (y yo dudo)", "lo cuenta él", "<i>(raro en presente)</i>", "Er will krank gewesen sein."]
+      ],
+      "note": "Pasado = modal en presente + participio + haben/sein. En subordinada: …, dass er krank gewesen sein muss.",
+      "note_de": "Vergangenheit: Modalverb (Präsens) + Partizip II + haben/sein."
+    },
+    {
+      "t": "compare",
+      "title": "Objetivo frente a subjetivo",
+      "title_de": "Objektiv oder subjektiv",
+      "es": "El mismo verbo, dos mundos. La pista: ¿habla de lo que hace el sujeto o de lo que piensas tú?",
+      "de": "Dasselbe Verb, zwei Bedeutungen.",
+      "cols": [
+        { "head": "🏋️ Objetivo (el sujeto)", "color": "blue", "items": ["Er <b>muss</b> arbeiten. = tiene la obligación", "Er <b>soll</b> anrufen. = se lo han encargado", "Er <b>will</b> kündigen. = quiere dimitir", "Er <b>kann</b> Spanisch. = sabe español", "Er <b>musste</b> gehen. = tuvo que irse"] },
+        { "head": "🧠 Subjetivo (tú, el que habla)", "color": "purple", "items": ["Er <b>muss</b> krank sein. = seguro que", "Er <b>soll</b> reich sein. = dicen que", "Er <b>will</b> nichts gewusst haben. = asegura que", "Das <b>kann</b> nicht sein. = imposible", "Er <b>muss</b> gegangen sein. = seguro que se fue"] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Cotilleo y certeza",
+      "title_de": "Klatsch und Gewissheit",
+      "icon": "🗣️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<das>das Gerücht</das>, -e", "es": "el rumor", "icon": "🗣️", "say": "das gərüçt" },
+        { "de": "<der>der Flurfunk</der>", "es": "la radio pasillo", "icon": "📻", "say": "deea flúuafunk" },
+        { "de": "<der>der Klatsch</der>", "es": "el cotilleo", "icon": "💬", "say": "deea klach" },
+        { "de": "<die>die Behauptung</die>, -en", "es": "la afirmación", "icon": "☝️", "say": "dii bəháuptung" },
+        { "de": "behaupten", "es": "afirmar, asegurar", "icon": "🙄", "say": "bəháuptən" },
+        { "de": "angeblich", "es": "supuestamente (= soll)", "icon": "🤷", "say": "ángueepliç" },
+        { "de": "vermutlich", "es": "probablemente (= dürfte)", "icon": "🤔", "say": "feamúutliç" },
+        { "de": "bestimmt", "es": "seguro (= muss)", "icon": "✅" },
+        { "de": "unmöglich", "es": "imposible (= kann nicht)", "icon": "🚫", "say": "únmöökliç" },
+        { "de": "vielleicht", "es": "quizá (= könnte)", "icon": "🎲" },
+        { "de": "<der>der Zeuge</der>, -n", "es": "el testigo", "icon": "👀", "say": "deea tsóiguə" },
+        { "de": "<die>die Quelle</die>, -n", "es": "la fuente", "icon": "📰", "say": "dii kvélə" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Der neue Chef soll sehr streng sein.", "es": "Dicen que el nuevo jefe es muy estricto.", "icon": "👔" },
+        { "de": "Die Firma soll bald umziehen.", "es": "Se rumorea que la empresa se muda pronto.", "icon": "📦" },
+        { "de": "Laut Polizei soll der Täter über 1,90 Meter groß sein.", "say": "laut polítsai <u>s</u>ol deea téeta üüba ains nóintsiç méeta groos <u>s</u>ain", "es": "Según la policía, el autor mediría más de 1,90.", "icon": "🚓" },
+        { "de": "Jonas will die Küche geputzt haben. Sieht aber nicht so aus.", "es": "Jonas asegura que ha limpiado la cocina. Pues no lo parece.", "icon": "🧽" },
+        { "de": "Der Kaffee ist kalt. Er muss schon lange hier stehen.", "es": "El café está frío: tiene que llevar aquí mucho tiempo.", "icon": "☕" },
+        { "de": "Herr Weber ist nicht im Büro. Er dürfte noch im Meeting sein.", "es": "Herr Weber no está en el despacho. Seguramente siga en la reunión.", "icon": "📅" },
+        { "de": "Wer hat meinen Joghurt gegessen? Das kann nur Jonas gewesen sein!", "es": "¿Quién se ha comido mi yogur? ¡Solo puede haber sido Jonas!", "icon": "🥛" },
+        { "de": "Mehmet hat heute zu. Er könnte im Urlaub sein.", "es": "Mehmet tiene hoy cerrado. A lo mejor está de vacaciones.", "icon": "🏖️" },
+        { "de": "Der Paketbote will zweimal geklingelt haben.", "es": "El repartidor asegura que llamó dos veces al timbre.", "icon": "📦" },
+        { "de": "Sie kann die E-Mail nicht gelesen haben. Sie war im Urlaub.", "es": "Es imposible que haya leído el email: estaba de vacaciones.", "icon": "📧" },
+        { "de": "Das Projekt dürfte etwa drei Monate dauern.", "es": "El proyecto durará probablemente unos tres meses.", "icon": "🗓️" },
+        { "de": "Das mag sein, aber ich glaube es trotzdem nicht.", "es": "Puede ser, pero aun así no me lo creo.", "icon": "🤨" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "Er hat krank sein müssen. <i>(= debió de estar enfermo)</i>", "good": "Er <b>muss</b> krank <b>gewesen sein</b>.", "why": "Con «hat … müssen» dices que tuvo la obligación. Para suponer, el modal se queda en presente y el pasado va al infinitivo.", "why_de": "Vermutung über die Vergangenheit: Modalverb im Präsens + Infinitiv Perfekt." },
+        { "bad": "Er muss nicht da sein. <i>(= seguro que no está)</i>", "good": "Er <b>kann</b> nicht da sein.", "why": "muss nicht = no tiene por qué. El «seguro que no» es kann nicht.", "why_de": "Unmöglich = nicht können, nicht: nicht müssen." },
+        { "bad": "Er sollte reich sein. <i>(= dicen que es rico)</i>", "good": "Er <b>soll</b> reich sein.", "why": "El rumor va con soll en presente. Sollte significa «debería».", "why_de": "Gerücht: soll, nicht sollte." },
+        { "bad": "Sie will reich sein. <i>(= dicen que es rica)</i>", "good": "Sie <b>soll</b> reich sein.", "why": "will = lo dice ella misma. soll = lo dicen otros.", "why_de": "soll = andere sagen es; will = sie sagt es selbst." },
+        { "bad": "Er soll zu Hause sein. <i>(= debe de estar en casa)</i>", "good": "Er <b>muss</b> / <b>dürfte</b> zu Hause sein.", "why": "«Deber de» es tu deducción → muss o dürfte. Soll es «dicen que».", "why_de": "Eigene Vermutung: muss oder dürfte, nicht soll." },
+        { "bad": "Sie muss nach Hause gegangen haben.", "good": "Sie muss nach Hause gegangen <b>sein</b>.", "why": "Usa el auxiliar del Perfekt: ist gegangen → gegangen sein.", "why_de": "gehen: Perfekt mit sein → gegangen sein." },
+        { "bad": "…, weil er krank muss gewesen sein.", "good": "…, weil er krank gewesen sein <b>muss</b>.", "why": "En subordinada, el verbo conjugado va al final del todo.", "why_de": "Im Nebensatz steht das konjugierte Verb am Ende." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Del rumor al modal en 4 pasos",
+      "title_de": "Vom Gerücht zum Modalverb",
+      "color": "orange",
+      "items": [
+        { "es": "¿Quién lo dice? <b>Otros</b> → soll. <b>Él mismo</b> → will. <b>Tú</b> lo deduces → muss, dürfte, könnte, kann nicht.", "de": "Wer sagt es? Andere: soll. Er selbst: will. Ich: muss, dürfte, könnte, kann nicht." },
+        { "es": "Quita «Man sagt, dass…» o «Ich bin sicher, dass…» y pon el sujeto delante: <s>Man sagt, dass</s> <b>er</b>…", "de": "Streich „Man sagt, dass …“ und stell das Subjekt nach vorn." },
+        { "es": "El modal va en <b>posición 2</b>, en presente: Er <b>soll</b>…", "de": "Das Modalverb steht auf Position 2, im Präsens." },
+        { "es": "El verbo de la información va <b>al final</b>: en infinitivo si es presente (reich <b>sein</b>), en participio + haben/sein si es pasado (reich <b>gewesen sein</b>).", "de": "Das Vollverb steht am Ende: Infinitiv oder Partizip II + haben/sein." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Cotilleo en la WG",
+      "title_de": "Klatsch in der WG",
+      "lines": [
+        { "who": "Jonas", "de": "Hast du schon gehört? Frau Schmidt soll im Lotto gewonnen haben!", "es": "¿Te has enterado? ¡Dicen que la señora Schmidt ha ganado la lotería!" },
+        { "who": "Tú", "de": "Frau Schmidt? Das kann nicht sein. Sie spielt doch nie.", "es": "¿La señora Schmidt? No puede ser. Si nunca juega." },
+        { "who": "Jonas", "de": "Mehmet hat es erzählt. Sie soll sogar einen Porsche bestellt haben.", "es": "Lo ha contado Mehmet. Al parecer, hasta ha encargado un Porsche." },
+        { "who": "Tú", "de": "Mehmet will auch schon mal einen Bären in Berlin gesehen haben …", "es": "Mehmet también asegura que una vez vio un oso en Berlín…" },
+        { "who": "Jonas", "de": "Okay, okay. Aber heute Morgen hat sie gelächelt. Gelächelt!", "es": "Vale, vale. Pero esta mañana ha sonreído. ¡Sonreído!" },
+        { "who": "Tú", "de": "Dann muss wirklich etwas passiert sein. Vielleicht hat endlich jemand den Müll richtig getrennt.", "es": "Entonces sí que tiene que haber pasado algo. A lo mejor por fin alguien ha separado bien la basura." },
+        { "who": "Jonas", "de": "Das dürften nicht wir gewesen sein … 😅", "es": "Lo más probable es que no hayamos sido nosotros… 😅" },
+        { "who": "Tú", "de": "Nein. Du bestimmt nicht.", "es": "No. Tú seguro que no." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El termómetro del cotilleo",
+      "title_de": "Das Klatsch-Thermometer",
+      "es": "Imagina un termómetro 🌡️ en la máquina de café de la oficina. Arriba, al rojo vivo, <b>muss</b> (Sherlock está seguro). Después <b>dürfte</b> (el analista prudente), <b>könnte</b> (el «a lo mejor» de Jonas) y abajo, congelado, <b>kann nicht</b> (¡imposible!). Al lado del termómetro hay dos personajes que no miden nada: <b>soll</b>, la radio pasillo que repite lo que oye 📻, y <b>will</b>, el fanfarrón que habla de sí mismo 🦚.",
+      "de": "muss › dürfte › könnte › kann nicht. Daneben: soll (andere sagen es) und will (er sagt es selbst)."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Objetivo o subjetivo?",
+      "title_de": "Objektiv oder subjektiv?",
+      "icon": "🎭",
+      "es": "¿El modal habla de lo que hace el sujeto (objetivo) o de lo que piensa quien habla (subjetivo)?",
+      "de": "Ist das Modalverb objektiv oder subjektiv?",
+      "items": [
+        { "q": "Ich muss heute bis acht arbeiten. → [objetivo|subjetivo]", "a": "objetivo" },
+        { "q": "Es klingelt. Das muss der Paketbote sein. → [objetivo|subjetivo]", "a": "subjetivo" },
+        { "q": "Herr Weber soll sehr streng sein. → [objetivo|subjetivo]", "a": "subjetivo" },
+        { "q": "Du sollst Herrn Weber zurückrufen. → [objetivo|subjetivo]", "a": "objetivo" },
+        { "q": "Jonas will nächstes Jahr nach Spanien ziehen. → [objetivo|subjetivo]", "a": "objetivo" },
+        { "q": "Jonas will den Brief nie bekommen haben. → [objetivo|subjetivo]", "a": "subjetivo" },
+        { "q": "Kann ich das Fenster aufmachen? → [objetivo|subjetivo]", "a": "objetivo" },
+        { "q": "Das kann nicht stimmen! → [objetivo|subjetivo]", "a": "subjetivo" },
+        { "q": "Lena kann sehr gut Spanisch. → [objetivo|subjetivo]", "a": "objetivo" },
+        { "q": "Sie dürfte schon im Büro sein. → [objetivo|subjetivo]", "a": "subjetivo" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Un verbo, ocho matices",
+      "title_de": "Ein Verb, acht Bedeutungen",
+      "icon": "🔗",
+      "es": "Une cada frase con su significado. Todas hablan de una compañera que quizá ha dimitido (kündigen).",
+      "de": "Verbinde jeden Satz mit seiner Bedeutung.",
+      "pairs": [
+        ["Sie soll gekündigt haben.", "Dicen que ha dimitido."],
+        ["Sie will gekündigt haben.", "Ella asegura que ha dimitido."],
+        ["Sie muss gekündigt haben.", "Seguro que ha dimitido."],
+        ["Sie kann nicht gekündigt haben.", "Es imposible que haya dimitido."],
+        ["Sie dürfte gekündigt haben.", "Lo más probable es que haya dimitido."],
+        ["Sie könnte gekündigt haben.", "A lo mejor ha dimitido."],
+        ["Sie muss nicht gekündigt haben.", "No tiene por qué haber dimitido."],
+        ["Sie hat kündigen müssen.", "Tuvo que dimitir."]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "El termómetro",
+      "title_de": "Das Thermometer",
+      "icon": "🌡️",
+      "es": "Clasifica cada frase según lo seguro que está quien habla.",
+      "de": "Wie sicher ist der Sprecher? Sortiere die Sätze.",
+      "cats": [
+        { "name": "🟢 casi seguro", "words": ["Das muss stimmen.", "Er muss es wissen.", "Sie muss krank sein."] },
+        { "name": "🟡 probable", "words": ["Das dürfte stimmen.", "Er dürfte es wissen.", "Sie dürfte krank sein."] },
+        { "name": "🟠 posible", "words": ["Das könnte stimmen.", "Das kann sein.", "Er könnte es wissen."] },
+        { "name": "🔴 imposible", "words": ["Das kann nicht stimmen.", "Sie kann nicht krank sein.", "Das kann nicht sein."] }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "Elige el modal",
+      "title_de": "Wähle das Modalverb",
+      "icon": "⭕",
+      "es": "Lee el contexto y rodea el modal correcto.",
+      "de": "Lies den Kontext und kreise das richtige Modalverb ein.",
+      "items": [
+        { "q": "Alle sagen es: Der neue Chef [soll|will] aus Hamburg kommen.", "a": "soll" },
+        { "q": "Er sagt, er war es nicht. Er [soll|will] nichts davon gewusst haben.", "a": "will" },
+        { "q": "Das Licht ist an. Lena [muss|kann nicht] noch im Büro sein.", "a": "muss" },
+        { "q": "Jonas um sechs Uhr joggen? Das [muss|kann] nicht sein!", "a": "kann" },
+        { "q": "In der Zeitung steht: Die Bahn [soll|will] im Winter teurer werden.", "a": "soll" },
+        { "q": "„Ich habe mit 15 schon Döner verkauft.“ – Mehmet [soll|will] mit 15 schon Döner verkauft haben.", "a": "will" },
+        { "q": "Sie hat nur drei Stunden geschlafen. Sie [muss|kann nicht] todmüde sein.", "a": "muss" },
+        { "q": "Er war die ganze Zeit bei mir. Er [muss|kann] es nicht gewesen sein.", "a": "kann" },
+        { "q": "Man erzählt, Frau Schmidt [soll|will] früher Polizistin gewesen sein.", "a": "soll" },
+        { "q": "Kaffee auf der Tastatur, und Jonas saß als Letzter dran. Er [muss|kann nicht] ihn umgekippt haben.", "a": "muss" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa con el modal",
+      "title_de": "Ergänze das Modalverb",
+      "icon": "✏️",
+      "es": "Completa con un modal de la lista. El paréntesis te dice el sentido.",
+      "de": "Ergänze mit einem Modalverb aus dem Kasten.",
+      "bank": ["soll", "will", "muss", "musst", "kann", "dürfte", "könnte"],
+      "items": [
+        { "q": "Herr Weber ___ im Urlaub sein. <i>(dicen que)</i>", "a": "soll" },
+        { "q": "Jonas ___ das Licht ausgemacht haben. <i>(él asegura)</i>", "a": "will" },
+        { "q": "Es klingelt. Das ___ die Pizza sein! <i>(seguro)</i>", "a": "muss" },
+        { "q": "Das ___ nicht wahr sein! <i>(imposible)</i>", "a": "kann" },
+        { "q": "Der Zug ___ etwa 20 Minuten Verspätung haben. <i>(probablemente)</i>", "a": "dürfte" },
+        { "q": "Sophie ist nicht da. Sie ___ krank sein. <i>(a lo mejor)</i>", "a": "könnte" },
+        { "q": "Die Firma ___ bald neue Leute einstellen. <i>(se rumorea)</i>", "a": "soll" },
+        { "q": "Sie ___ den Chef nie getroffen haben. <i>(ella asegura)</i>", "a": "will" },
+        { "q": "Zwölf Stunden gearbeitet? Du ___ ja total fertig sein! <i>(seguro)</i>", "a": "musst" },
+        { "q": "Es ist 21 Uhr. Die Bäckerei ___ schon geschlossen sein. <i>(probablemente)</i>", "a": "dürfte" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Del presente al pasado",
+      "title_de": "Von der Gegenwart in die Vergangenheit",
+      "icon": "⏪",
+      "wide": true,
+      "es": "Completa la columna que falta. Recuerda: el modal no cambia; cambia el final.",
+      "de": "Ergänze die Tabelle. Das Modalverb bleibt im Präsens.",
+      "head": ["Sentido", "Presente", "Pasado"],
+      "rows": [
+        ["dicen que", "Er soll sehr reich sein.", "?Er soll sehr reich gewesen sein."],
+        ["seguro que", "Sie muss müde sein.", "?Sie muss müde gewesen sein."],
+        ["probablemente", "Das dürfte teuer sein.", "?Das dürfte teuer gewesen sein."],
+        ["imposible", "Das kann nicht stimmen.", "?Das kann nicht gestimmt haben."],
+        ["a lo mejor", "Er könnte zu Hause sein.", "?Er könnte zu Hause gewesen sein."],
+        ["dicen que", "?Sie soll viel arbeiten.", "Sie soll viel gearbeitet haben."],
+        ["seguro que", "?Er muss es wissen.", "Er muss es gewusst haben."],
+        ["dicen que", "Die Wohnung soll billig sein.", "?Die Wohnung soll billig gewesen sein."]
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Dilo con un modal",
+      "title_de": "Sag es mit einem Modalverb",
+      "icon": "🔁",
+      "es": "Reescribe la frase con soll, will, muss, dürfte, könnte o kann nicht.",
+      "de": "Schreib den Satz mit einem subjektiven Modalverb.",
+      "items": [
+        { "q": "Man sagt, dass der neue Kollege aus Wien kommt.", "a": "Der neue Kollege soll aus Wien kommen." },
+        { "q": "Jonas behauptet, dass er die Miete schon bezahlt hat.", "a": "Jonas will die Miete schon bezahlt haben." },
+        { "q": "Ich bin sicher, dass Lena im Meeting ist.", "a": "Lena muss im Meeting sein." },
+        { "q": "Es ist unmöglich, dass Herr Weber das gesagt hat.", "a": "Herr Weber kann das nicht gesagt haben." },
+        { "q": "Wahrscheinlich ist der Zug schon weg.", "a": "Der Zug dürfte schon weg sein." },
+        { "q": "Vielleicht hat Sophie angerufen.", "a": "Sophie könnte angerufen haben." },
+        { "q": "Man erzählt, dass Frau Schmidt einen Mieter rausgeworfen hat.", "a": "Frau Schmidt soll einen Mieter rausgeworfen haben." },
+        { "q": "Ich bin sicher, dass Mehmet den Laden verkauft hat.", "a": "Mehmet muss den Laden verkauft haben." },
+        { "q": "Der Zeuge behauptet, dass er nichts gesehen hat.", "a": "Der Zeuge will nichts gesehen haben." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. Fíjate en el final: infinitivo o participio + haben/sein.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "reich / soll / Er / sein / sehr", "a": "Er soll sehr reich sein." },
+        { "q": "muss / gewesen / Sie / krank / sein", "a": "Sie muss krank gewesen sein." },
+        { "q": "haben / will / nichts / Er / gesehen", "a": "Er will nichts gesehen haben." },
+        { "q": "nicht / Das / sein / kann", "a": "Das kann nicht sein." },
+        { "q": "verpasst / den Zug / muss / haben / Jonas", "a": "Jonas muss den Zug verpasst haben." },
+        { "q": "dürfte / schon / Lena / sein / zu Hause", "a": "Lena dürfte schon zu Hause sein." },
+        { "q": "Ich glaube, / gewesen sein / dass / er / muss / krank", "a": "Ich glaube, dass er krank gewesen sein muss." },
+        { "q": "soll / gewonnen / haben / im Lotto / Mehmet", "a": "Mehmet soll im Lotto gewonnen haben." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. El paréntesis dice lo que se quiere decir. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Er hat krank sein müssen. <i>(= seguro que estuvo enfermo)</i>", "a": "Er muss krank gewesen sein." },
+        { "q": "Sie soll gestern angerufen hat.", "a": "Sie soll gestern angerufen haben." },
+        { "q": "Er will nichts gewusst.", "a": "Er will nichts gewusst haben." },
+        { "q": "Das muss nicht sein! <i>(= ¡imposible!)</i>", "a": "Das kann nicht sein!" },
+        { "q": "Sie muss schon nach Hause gegangen haben.", "a": "Sie muss schon nach Hause gegangen sein." },
+        { "q": "Ich glaube, dass er den Bus verpasst muss haben.", "a": "Ich glaube, dass er den Bus verpasst haben muss." },
+        { "q": "Der Chef sollte sehr streng sein. <i>(= dicen que es)</i>", "a": "Der Chef soll sehr streng sein." },
+        { "q": "Jonas soll die Miete bezahlt haben, sagt Jonas selbst.", "a": "Jonas will die Miete bezahlt haben, sagt Jonas selbst." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "«Er soll reich sein» significa que yo creo que es rico.", "a": false, "why": "lo dicen otros; yo solo lo repito" },
+        { "q": "«Er will das nicht gewusst haben»: él dice que no lo sabía y yo lo dudo.", "a": true },
+        { "q": "«Sie muss nicht krank sein» = seguro que no está enferma.", "a": false, "why": "= no tiene por qué estarlo; «seguro que no» es kann nicht" },
+        { "q": "En pasado, el modal se queda en presente: muss … gewesen sein.", "a": true },
+        { "q": "«dürfte» expresa más seguridad que «muss».", "a": false, "why": "muss ≈ 95 %, dürfte ≈ 75 %" },
+        { "q": "«Er musste arbeiten» significa «seguro que trabajó».", "a": false, "why": "es objetivo: tuvo que trabajar; «seguro que trabajó» = Er muss gearbeitet haben" },
+        { "q": "En subordinada el modal va al final: …, dass er krank gewesen sein muss.", "a": true },
+        { "q": "«Das kann sein» significa «es posible».", "a": true }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce con un modal subjetivo. Antes piensa: ¿quién lo dice y cuánto lo crees?",
+      "de": "Übersetze mit einem subjektiven Modalverb.",
+      "items": [
+        { "q": "Dicen que el nuevo jefe es muy simpático.", "a": "Der neue Chef soll sehr nett sein." },
+        { "q": "Seguro que Lena ya lo sabe.", "a": "Lena muss es schon wissen." },
+        { "q": "Es imposible que haya sido Jonas.", "a": "Jonas kann es nicht gewesen sein. (También: Das kann nicht Jonas gewesen sein.)" },
+        { "q": "Él asegura que no ha recibido el email.", "a": "Er will die E-Mail nicht bekommen haben." },
+        { "q": "Lo más probable es que el tren ya se haya ido.", "a": "Der Zug dürfte schon weg sein. (También: … schon abgefahren sein.)" },
+        { "q": "A lo mejor Sophie se ha olvidado.", "a": "Sophie könnte es vergessen haben." },
+        { "q": "Al parecer, la señora Schmidt ha llamado a la policía.", "a": "Frau Schmidt soll die Polizei gerufen haben." },
+        { "q": "Debió de estar muy cansado.", "a": "Er muss sehr müde gewesen sein." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text und beantworte die Fragen.",
+      "text_title": "Flurfunk am Montagmorgen",
+      "text": [
+        "Montagmorgen in der Kaffeeküche. Lena flüstert: „Hast du schon gehört? Herr Weber soll die Firma verlassen. Er soll ein Angebot aus Hamburg bekommen haben.“",
+        "Ich glaube das nicht. „Das kann nicht stimmen. Er hat doch gerade ein Haus in Berlin gekauft.“ – „Eben!“, sagt Lena. „Das Haus soll viel zu teuer gewesen sein. Er muss dringend Geld brauchen.“",
+        "Um zehn kommt Herr Weber selbst in die Küche und lacht: „Ich habe kein Angebot aus Hamburg bekommen. Und das Haus war ein Schnäppchen!“ Er will also nie ein Angebot bekommen haben. Lena wird rot. Wer hat das Gerücht erfunden? Es dürfte der Kollege aus der IT gewesen sein. Der weiß immer alles – angeblich."
+      ],
+      "items": [
+        { "q": "Lena está segura de que Herr Weber se va.", "tf": true, "a": false, "why": "Usa soll: solo repite un rumor." },
+        { "q": "El narrador cree que el rumor es imposible.", "tf": true, "a": true, "why": "Das kann nicht stimmen." },
+        { "q": "¿Qué significa «Das Haus soll viel zu teuer gewesen sein»?", "a": "Dicen que la casa fue demasiado cara." },
+        { "q": "¿Con qué frase del texto se resume lo que asegura Herr Weber?", "a": "Er will also nie ein Angebot bekommen haben." },
+        { "q": "Está claro quién inventó el rumor.", "tf": true, "a": false, "why": "dürfte: probablemente fue el compañero de IT." },
+        { "q": "Copia la deducción de Lena con muss.", "a": "Er muss dringend Geld brauchen." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa del cotilleo",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 9 palabras. Cuando encuentres una, di qué modal le corresponde.",
+      "de": "Finde die 9 Wörter.",
+      "words": ["Gerücht", "angeblich", "vermutlich", "bestimmt", "Klatsch", "behaupten", "sicher", "unmöglich", "Flurfunk"],
+      "clues": ["das Gerücht · el rumor", "angeblich · supuestamente (soll)", "vermutlich · probablemente (dürfte)", "bestimmt · seguro (muss)", "der Klatsch · el cotilleo", "behaupten · asegurar (will)", "sicher · seguro", "unmöglich · imposible (kann nicht)", "der Flurfunk · la radio pasillo"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe tus propias frases con modales subjetivos.",
+      "de": "Schreib eigene Sätze mit subjektiven Modalverben.",
+      "items": [
+        { "q": "Cuenta dos rumores de tu oficina, tu barrio o una serie con soll (uno en presente y otro en pasado).", "lines": 2, "a": "Ej.: Unser Nachbar soll Schauspieler sein. Er soll in Tatort mitgespielt haben." },
+        { "q": "Tu compañero de piso llega a las 6 de la mañana con gafas de sol. Haz tres deducciones: muss, dürfte, könnte.", "lines": 2, "a": "Ej.: Er muss die ganze Nacht gefeiert haben. Er dürfte todmüde sein. Er könnte im Berghain gewesen sein." },
+        { "q": "Alguien asegura algo que no te crees. Escríbelo con will y contesta con kann nicht.", "lines": 2, "a": "Ej.: Jonas will die Küche geputzt haben. Das kann nicht sein: Alles ist schmutzig!" }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Distingo el uso objetivo (Er muss arbeiten) del subjetivo (Er muss krank sein).", "de": "Ich unterscheide objektive und subjektive Modalverben." },
+    { "es": "Cuento rumores y noticias con soll: Er soll reich sein.", "de": "Ich gebe Gerüchte mit sollen wieder." },
+    { "es": "Expreso dudas sobre lo que alguien asegura con will.", "de": "Ich drücke Zweifel mit wollen aus." },
+    { "es": "Gradúo mi certeza: muss › dürfte › könnte › kann nicht.", "de": "Ich zeige, wie sicher ich bin." },
+    { "es": "Hago suposiciones sobre el pasado: Sie muss den Zug verpasst haben.", "de": "Ich mache Vermutungen über die Vergangenheit." },
+    { "es": "No confundo muss nicht (no tiene por qué) con kann nicht (imposible).", "de": "Ich verwechsle nicht müssen nicht mit nicht können." }
+  ]
+}

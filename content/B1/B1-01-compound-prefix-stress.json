@@ -1,0 +1,333 @@
+{
+  "id": "B1-01",
+  "level": "B1",
+  "kind": "sound",
+  "title": "COMPUESTOS <em>y</em> PREFIJOS",
+  "file_title": "Acento en compuestos y prefijos",
+  "subtitle": "Wortakzent · dónde va el golpe en compuestos, siglas y prefijos",
+  "icon": "🧱",
+  "map": {
+    "center": "En palabras largas el golpe tiene <b>dueño</b>: la 1.ª pieza del compuesto, la última letra de la sigla o el prefijo separable.",
+    "listen": "Krankenversicherung",
+    "nodes": [
+      {"title": "Compuestos: manda la 1.ª", "icon": "🧱", "color": "green", "rows": [["Hauptstadt", "<code>háuptshtat</code>"], ["Krankenhaus", "<code>kránkənhaus</code>"]], "after": "la 1.ª pieza tira del tren"},
+      {"title": "Siglas: la última letra", "icon": "🔤", "color": "blue", "rows": [["BMW", "<code>bee em vée</code>"], ["ICE", "<code>ii tsee ée</code>"]], "after": "pero U-Bahn = <code>úubaan</code>"},
+      {"title": "Mismo prefijo, dos verbos", "icon": "↪️", "color": "purple", "rows": [["UMfahren", "atropellar"], ["umFAHren", "rodear"]], "after": "si se separa, el prefijo es fuerte"},
+      {"title": "-ei e -ieren roban el golpe", "icon": "🧲", "color": "orange", "rows": [["Bäckerei", "<code>bekərái</code>"], ["telefonieren", "<code>telefoníirən</code>"]], "after": "ojo: SPIEgelei"},
+      {"title": "un- y Ur- son fuertes", "icon": "💪", "color": "pink", "items": ["<b>Un</b>glück, <b>Ur</b>laub, <b>Ur</b>sache", "pero er-, ver-, ent- son flojos: er<b>lau</b>ben"]},
+      {"title": "Excepciones", "icon": "⚠️", "color": "yellow", "items": ["Jahr<b>hun</b>dert, Jahr<b>zehnt</b>", "will<b>kom</b>men, zu<b>rück</b>", "Baden-<b>Würt</b>temberg"]}
+    ],
+    "error": {"title": "Error común", "bad": ["Krankenversicherung → <code>krankənfea<u>s</u>içərúng</code>"], "good": ["<code>kránkənfea<u>s</u>içərung</code> 🧱"], "note": "Por instinto español cargas el final. En alemán la 1.ª pieza manda y el resto va cuesta abajo."},
+    "mini": {"es": "¿Qué sílaba lleva el golpe?", "de": "Welche Silbe ist betont?", "items": [
+      {"q": "🏥 Krankenhaus → ____", "a": "Kran"},
+      {"q": "🚉 Hauptbahnhof → ____", "a": "Haupt"},
+      {"q": "🥖 Bäckerei → ____", "a": "rei"},
+      {"q": "🏖️ Urlaub → ____", "a": "Ur"},
+      {"q": "📞 telefonieren → ____", "a": "nie"}
+    ]}
+  },
+  "explain": [
+    {"t": "intro", "title": "¿Por qué importa el golpe?", "title_de": "Warum ist der Akzent wichtig?", "icon": "🔎", "es": "El alemán pega palabras como piezas de Lego 🧱: <b>Kranken</b> + <b>Versicherung</b> = Krankenversicherung (seguro médico). Si no sabes dónde va el golpe, la palabra se te deshace en la boca y el alemán no la reconoce. La buena noticia: hay <mark>pocas reglas y muy fiables</mark>. La 1.ª pieza del compuesto manda; las siglas cargan la última letra; -ei y -ieren se quedan el golpe; y algunos prefijos (um-, über-, durch-) cambian de significado según lleven el golpe o no. Repasa antes el acento básico (→ A2-02) y los verbos separables (→ A1-23).", "de": "In Komposita ist meistens das erste Wort betont. Abkürzungen betont man auf dem letzten Buchstaben. Bei manchen Präfixen ändert der Akzent die Bedeutung."},
+    {"t": "mouth", "title": "Así suena el golpe", "title_de": "So klingt der Akzent", "items": [
+      {"part": "air", "es": "En la sílaba fuerte suelta <b>más aire</b>, como si empujaras la palabra. Las demás piezas salen con menos fuerza.", "de": "Auf der betonten Silbe mehr Luft."},
+      {"part": "jaw", "es": "La mandíbula se abre <b>más</b> en la sílaba fuerte: <b>HAUPT</b>bahnhof con la boca bien abierta y luego «bahnhof» más cerrado.", "de": "Auf der betonten Silbe öffnet sich der Kiefer weiter."},
+      {"part": "voice", "es": "La voz <b>sube un poco</b> en el golpe y después baja, como un tobogán 🛝. No subas otra vez al final de la palabra.", "de": "Die Stimme geht auf der betonten Silbe hoch und dann runter."},
+      {"part": "ear", "es": "Escucha a los locutores de la DB en la estación: «<b>HAUPT</b>bahnhof», «<b>ICE</b>» con golpe en la E. Repite en voz alta lo que oigas.", "de": "Hör auf die Ansagen am Bahnhof und sprich sie nach."}
+    ]},
+    {"t": "rule", "num": 1, "title": "1 · Compuestos: la 1.ª pieza", "title_de": "Komposita: das erste Wort", "icon": "🧱", "es": "Un compuesto es como un tren: la <b>locomotora</b> (la 1.ª pieza) lleva el golpe fuerte y los vagones van detrás con golpes flojos. <mark>Da igual lo largo que sea.</mark> El género lo pone la última pieza (→ A1-15), pero el golpe lo pone la primera.", "de": "In Komposita trägt das erste Wort den Hauptakzent, auch in sehr langen Wörtern.", "formula": ["*Kranken* + versicherung → *KRAN*kenversicherung", "*Haupt* + bahn + hof → *HAUPT*bahnhof"], "examples": [
+      {"de": "die Krankenversicherung", "say": "dii kránkənfea<u>s</u>içərung", "es": "el seguro médico", "icon": "🏥"},
+      {"de": "der Hauptbahnhof", "say": "deea háuptbaanhoof", "es": "la estación central", "icon": "🚉"},
+      {"de": "die Hauptstadt", "say": "dii háuptshtat", "es": "la capital", "icon": "🏛️"},
+      {"de": "die Geburtstagsfeier", "say": "dii gəbúuatstaaksfaia", "es": "la fiesta de cumpleaños", "icon": "🎂"},
+      {"de": "das Verkehrsmittel", "say": "das feakéeasmitəl", "es": "el medio de transporte", "icon": "🚌"},
+      {"de": "die Fußballweltmeisterschaft", "say": "dii fúusbalveltmaistashaft", "es": "el Mundial de fútbol", "icon": "⚽"}
+    ]},
+    {"t": "rule", "num": 2, "title": "2 · Excepciones de memoria", "title_de": "Ausnahmen zum Lernen", "icon": "⚠️", "es": "Unos pocos compuestos llevan el golpe en la <b>2.ª pieza</b>. No hay truco: apréndelos de memoria. Son palabras muy frecuentes, así que te los encontrarás a diario. También van así muchos adverbios de dirección (zu<b>rück</b>, wo<b>her</b>, vor<b>bei</b>).", "de": "Einige Wörter sind auf dem zweiten Teil betont: Jahrhundert, Jahrzehnt, willkommen, zurück.", "formula": ["Jahr + *hun*dert → Jahr*HUN*dert", "will + *kom*men → will*KOM*men"], "examples": [
+      {"de": "das Jahrhundert", "say": "das yaahúndat", "es": "el siglo", "icon": "💯"},
+      {"de": "das Jahrzehnt", "say": "das yaatséent", "es": "la década", "icon": "🔟"},
+      {"de": "willkommen", "say": "vilkómən", "es": "bienvenido", "icon": "👋"},
+      {"de": "Baden-Württemberg", "say": "baadən vürtəmberk", "es": "Baden-Wurtemberg (estado)", "icon": "🗺️"},
+      {"de": "zurück", "say": "tsurük", "es": "de vuelta, atrás", "icon": "🔙"},
+      {"de": "woher", "say": "vohéea", "es": "de dónde", "icon": "❓"}
+    ]},
+    {"t": "rule", "num": 3, "title": "3 · Siglas: la última letra", "title_de": "Abkürzungen: der letzte Buchstabe", "icon": "🔤", "es": "Si la sigla se <b>deletrea</b> letra a letra (con los nombres alemanes de las letras, → A1-01), el golpe va en la <mark>última letra</mark>: ICE = <code>ii tsee ée</code>. Si se lee como una palabra (Kita, Azubi), se acentúa como una palabra normal: <code>kíita</code>, <code>atsúubi</code>. Y en «letra + palabra» (U-Bahn, E-Mail) manda la letra, porque es un compuesto.", "de": "Buchstabierte Abkürzungen betont man auf dem letzten Buchstaben: ICE, DB, WG. In U-Bahn und E-Mail ist der Buchstabe betont.", "formula": ["I + C + *E* → ii tsee *ée*", "*U* + Bahn → *úu*baan"], "examples": [
+      {"de": "der ICE", "say": "deea ii tsee ée", "es": "el tren de alta velocidad", "icon": "🚄"},
+      {"de": "die DB", "say": "dii dee bée", "es": "la Deutsche Bahn", "icon": "🚆"},
+      {"de": "die WG", "say": "dii vee guée", "es": "el piso compartido", "icon": "🏠"},
+      {"de": "die EU", "say": "dii ee úu", "es": "la UE", "icon": "🇪🇺"},
+      {"de": "die U-Bahn", "say": "dii úubaan", "es": "el metro", "icon": "🚇"},
+      {"de": "die E-Mail", "say": "dii íimeil", "es": "el correo electrónico", "icon": "📧"}
+    ]},
+    {"t": "rule", "num": 4, "title": "4 · um-, über-, durch-: dos verbos", "title_de": "um-, über-, durch-: zwei Verben", "icon": "↪️", "es": "Con <b>um-, über-, durch-, unter-</b> y <b>wieder-</b> a veces hay <mark>dos verbos que se escriben igual</mark>. Si el golpe va en el prefijo, es <b>separable</b> (se va al final: fährt … um, → A1-23). Si el golpe va en la raíz, el prefijo se queda pegado. El significado cambia: UMfahren = atropellar; umFAHren = rodear.", "de": "Betontes Präfix = trennbar (fährt … um). Unbetontes Präfix = untrennbar (umfährt). Die Bedeutung ist anders.", "formula": ["*UM*fahren → fährt das Schild *um* (atropellar)", "um*FAH*ren → *umfährt* den Stau (rodear)"], "examples": [
+      {"de": "Der Bus fährt das Schild um.", "say": "deea bus feeat das shilt um", "es": "El autobús atropella la señal.", "icon": "🚧"},
+      {"de": "Der Bus umfährt den Stau.", "say": "deea bus umféeat deen shtau", "es": "El autobús rodea el atasco.", "icon": "↪️"},
+      {"de": "Ich übersetze den Brief.", "say": "iç üüba<u>s</u>étsə deen briif", "es": "Traduzco la carta.", "icon": "📝"},
+      {"de": "Der Fährmann setzt uns über.", "say": "deea féeaman <u>s</u>etst uns üüba", "es": "El barquero nos cruza al otro lado.", "icon": "⛴️"},
+      {"de": "Der ICE fährt bis Berlin durch.", "say": "deea ii tsee ée feeat bis berlíin durç", "es": "El ICE va sin parar hasta Berlín.", "icon": "🚄"},
+      {"de": "Kannst du das wiederholen?", "say": "kanst du das viidahóolən?", "es": "¿Puedes repetirlo?", "icon": "🔁"}
+    ]},
+    {"t": "rule", "num": 5, "title": "5 · -ei, -ieren: golpe al final", "title_de": "-ei und -ieren: betonte Endung", "icon": "🧲", "es": "Algunas terminaciones son <b>imanes</b> 🧲: se quedan siempre el golpe. Son <b>-ei</b> (Bäckerei, Polizei) y <b>-ieren / -ierung</b> (telefonieren, Digitalisierung), como viste en → A1-10. <mark>Trampa:</mark> Spiegelei no lleva -ei de sufijo: es Spiegel + Ei (huevo), un compuesto, así que va <b>SPIE</b>gelei.", "de": "Die Endungen -ei, -ieren und -ierung sind immer betont. Aber: Spiegelei = Spiegel + Ei.", "formula": ["Bäcker + *ei* → Bäcke*REI*", "telefon + *ieren* → telefo*NIE*ren"], "examples": [
+      {"de": "die Bäckerei", "say": "dii bekərái", "es": "la panadería", "icon": "🥖"},
+      {"de": "die Polizei", "say": "dii politsái", "es": "la policía", "icon": "🚓"},
+      {"de": "die Türkei", "say": "dii türkái", "es": "Turquía", "icon": "🇹🇷"},
+      {"de": "telefonieren", "say": "telefoníirən", "es": "hablar por teléfono", "icon": "📞"},
+      {"de": "organisiert", "say": "organi<u>s</u>íiat", "es": "organizado", "icon": "🗂️"},
+      {"de": "die Digitalisierung", "say": "dii diguitali<u>s</u>íirung", "es": "la digitalización", "icon": "💻"}
+    ]},
+    {"t": "rule", "num": 6, "title": "6 · un- y Ur-: prefijos fuertes", "title_de": "un- und Ur-: betonte Präfixe", "icon": "💪", "es": "Los prefijos <b>be-, ge-, er-, ver-, zer-</b> y <b>ent-</b> son siempre flojos (er<b>lau</b>ben, ver<b>ste</b>hen). En cambio, <b>un-</b> (= «in-, des-») y <b>Ur-</b> (= «origen, muy antiguo») se llevan el golpe (en algunos adjetivos largos, como unglaublich, también se oye en la raíz). Ojo con la pareja <b>UR</b>laub (vacaciones) y er<b>LAU</b>ben (permitir): se escriben casi igual, pero el golpe va en sitios distintos.", "de": "un- und Ur- sind betont: Unglück, Urlaub. be-, ge-, er-, ver-, zer-, ent- sind unbetont.", "formula": ["*Ur* + laub → *UR*laub", "er + *lau*ben → er*LAU*ben"], "examples": [
+      {"de": "das Unglück", "say": "das únglük", "es": "la desgracia, el accidente", "icon": "💥"},
+      {"de": "unfreundlich", "say": "únfrointliç", "es": "antipático", "icon": "😠"},
+      {"de": "unbekannt", "say": "únbəkant", "es": "desconocido", "icon": "❔"},
+      {"de": "der Urlaub", "say": "deea úualaup", "es": "las vacaciones", "icon": "🏖️"},
+      {"de": "die Ursache", "say": "dii úua<u>s</u>ajə", "es": "la causa", "icon": "🔍"},
+      {"de": "der Urgroßvater", "say": "deea úuagroosfaata", "es": "el bisabuelo", "icon": "👴"}
+    ]},
+    {"t": "anchors", "title": "Anclas en español", "title_de": "Spanische Anker", "items": [
+      {"de": "Hauptstadt", "ipa": "ˈhaʊ̯ptʃtat", "say": "háuptshtat", "es": "capital", "icon": "🏛️", "anchor": "como <b>PAU</b>sa: golpe en la 1.ª", "tip": "HAUPT fuerte y abierto; «stadt» corto y flojo."},
+      {"de": "Hauptbahnhof", "ipa": "ˈhaʊ̯ptbaːnˌhoːf", "say": "háuptbaanhoof", "es": "estación central", "icon": "🚉", "anchor": "ritmo de <b>MÚ</b>sica: ●••", "tip": "Tres piezas, un solo golpe fuerte al principio. No subas en «hof»."},
+      {"de": "Urlaub", "ipa": "ˈuːɐ̯laʊ̯p", "say": "úualaup", "es": "vacaciones", "icon": "🏖️", "anchor": "como <b>UR</b>na", "tip": "U larga y fuerte; la r casi es una a; b final = p."},
+      {"de": "U-Bahn", "ipa": "ˈuːbaːn", "say": "úubaan", "es": "metro", "icon": "🚇", "anchor": "<b>U</b>va + n", "tip": "La letra U se lleva el golpe; «Bahn» larga pero floja."},
+      {"de": "Kita", "ipa": "ˈkiːta", "say": "kíita", "es": "guardería", "icon": "🧸", "anchor": "como <b>QUI</b>ta", "tip": "Sigla leída como palabra: golpe normal en la 1.ª, i larga."},
+      {"de": "DB", "ipa": "deːˈbeː", "say": "dee bée", "es": "Deutsche Bahn", "icon": "🚆", "anchor": "como be<b>BÉ</b>", "tip": "Golpe en la última letra, como en «bebé». Nunca «DÉ be»."},
+      {"de": "Polizei", "ipa": "poliˈtsaɪ̯", "say": "politsái", "es": "policía", "icon": "🚓", "anchor": "como Uru<b>GUAY</b>", "tip": "El golpe se va al final, a la «ai»."},
+      {"de": "Bäckerei", "ipa": "bɛkəˈʁaɪ̯", "say": "bekərái", "es": "panadería", "icon": "🥖", "anchor": "como Para<b>GUAY</b>", "tip": "Bä-cke flojitos y ¡REI! al final."},
+      {"de": "telefonieren", "ipa": "telefoˈniːʁən", "say": "telefoníirən", "es": "llamar por teléfono", "icon": "📞", "anchor": "como telefo<b>NÍ</b>a", "tip": "Igual que en español, golpe en la «i», pero larga: niiii."},
+      {"de": "wiederholen", "ipa": "viːdɐˈhoːlən", "say": "viidahóolən", "es": "repetir", "icon": "🔁", "anchor": "vida + <b>HO</b>la", "tip": "Repetir = golpe en HO. Con golpe en WIE significa «traer de vuelta»."},
+      {"de": "Spiegelei", "ipa": "ˈʃpiːɡl̩ˌʔaɪ̯", "say": "shpíigəl'ai", "es": "huevo frito", "icon": "🍳", "anchor": "es<b>PI</b>ga + ¡ay!", "tip": "Spiegel + Ei: golpe en SPIE y un cortecito antes de «ei»."},
+      {"de": "Azubi", "ipa": "aˈtsuːbi", "say": "atsúubi", "es": "aprendiz", "icon": "🧑‍🔧", "anchor": "como a<b>ZÚ</b>car", "tip": "Sigla de Auszubildende(r), leída como palabra: golpe en ZU."}
+    ]},
+    {"t": "listen", "items": [
+      {"q": "Krankenhaus", "es": "hospital"},
+      {"q": "Hauptbahnhof", "es": "estación central"},
+      {"q": "übersetzen", "es": "traducir"},
+      {"q": "wiederholen", "es": "repetir"},
+      {"q": "Bäckerei", "es": "panadería"},
+      {"q": "Urlaub", "es": "vacaciones"}
+    ]},
+    {"t": "table", "wide": true, "title": "¿Dónde va el golpe?", "title_de": "Wo ist der Akzent?", "icon": "🧭", "head": ["Tipo de palabra", "Golpe en…", "Ejemplos", "Ojo"], "rows": [
+      ["Compuesto", "1.ª pieza", "Hauptstadt, Krankenhaus", "aunque sea larguísimo"],
+      ["Compuesto de 3+ piezas", "1.ª pieza", "Hauptbahnhof, Krankenversicherung", "el resto, cuesta abajo"],
+      ["Sigla deletreada", "última letra", "ICE, DB, WG, BMW", "nombres alemanes de las letras"],
+      ["Sigla leída como palabra", "como una palabra", "Kita, Azubi", "<code>kíita</code>, <code>atsúubi</code>"],
+      ["Letra + palabra", "la letra", "U-Bahn, E-Mail", "es un compuesto"],
+      ["Sufijo -ei", "-ei", "Bäckerei, Polizei, Türkei", "Spiegelei = Spiegel + Ei"],
+      ["-ieren, -ierung", "-ie-", "telefonieren, Digitalisierung", "también en el participio"],
+      ["Prefijo separable", "el prefijo", "anrufen, aufstehen", "ruft … an"],
+      ["be-, ge-, er-, ver-, zer-, ent-", "la raíz", "erlauben, verstehen", "nunca en el prefijo"],
+      ["um-, über-, durch-, unter-", "depende", "umfahren, übersetzen", "el golpe cambia el significado"],
+      ["un-, Ur-", "el prefijo", "Unglück, Urlaub, Ursache", "frente a erlauben"],
+      ["Excepciones", "2.ª pieza", "Jahrhundert, willkommen, zurück", "de memoria"]
+    ]},
+    {"t": "stress", "title": "Marca el golpe", "title_de": "Wo ist der Akzent?", "es": "La sílaba en color es la fuerte. Dila con más aire y la boca más abierta.", "de": "Die farbige Silbe ist betont.", "cols": 4, "items": [
+      {"syl": ["Bahn", "hof"], "s": 0, "say": "báanhoof", "es": "estación", "icon": "🚉"},
+      {"syl": ["Kran", "ken", "haus"], "s": 0, "say": "kránkənhaus", "es": "hospital", "icon": "🏥"},
+      {"syl": ["Bä", "cke", "rei"], "s": 2, "say": "bekərái", "es": "panadería", "icon": "🥖"},
+      {"syl": ["te", "le", "fo", "nie", "ren"], "s": 3, "say": "telefoníirən", "es": "llamar por teléfono", "icon": "📞"},
+      {"syl": ["Jahr", "hun", "dert"], "s": 1, "say": "yaahúndat", "es": "siglo", "icon": "💯"},
+      {"syl": ["Ur", "laub"], "s": 0, "say": "úualaup", "es": "vacaciones", "icon": "🏖️"},
+      {"syl": ["er", "lau", "ben"], "s": 1, "say": "ealáubən", "es": "permitir", "icon": "✅"},
+      {"syl": ["wie", "der", "ho", "len"], "s": 2, "say": "viidahóolən", "es": "repetir", "icon": "🔁"}
+    ]},
+    {"t": "pairs", "title": "Mismas letras, otro golpe", "title_de": "Gleiche Buchstaben, anderer Akzent", "icon": "👯", "items": [
+      {"a": {"de": "umfahren", "ipa": "ˈʊmfaːʁən", "say": "úmfaarən", "es": "atropellar, derribar", "icon": "🚧"}, "b": {"de": "umfahren", "ipa": "ʊmˈfaːʁən", "say": "umfáarən", "es": "rodear", "icon": "↪️"}, "tip": "Golpe en UM = separable: «fährt … um». Golpe en FAH = se queda pegado: «umfährt»."},
+      {"a": {"de": "übersetzen", "ipa": "ˈyːbɐˌzɛtsn̩", "say": "üüba<u>s</u>etsən", "es": "cruzar (en barca)", "icon": "⛴️"}, "b": {"de": "übersetzen", "ipa": "yːbɐˈzɛtsn̩", "say": "üüba<u>s</u>étsən", "es": "traducir", "icon": "📝"}, "tip": "Traducir es el que usarás casi siempre: golpe en SET."},
+      {"a": {"de": "Urlaub", "ipa": "ˈuːɐ̯laʊ̯p", "say": "úualaup", "es": "vacaciones", "icon": "🏖️"}, "b": {"de": "erlauben", "ipa": "ɛɐ̯ˈlaʊ̯bn̩", "say": "ealáubən", "es": "permitir", "icon": "✅"}, "tip": "Misma familia, golpe distinto: Ur- es fuerte, er- es flojo."},
+      {"a": {"de": "Spiegelei", "ipa": "ˈʃpiːɡl̩ˌʔaɪ̯", "say": "shpíigəl'ai", "es": "huevo frito", "icon": "🍳"}, "b": {"de": "Bäckerei", "ipa": "bɛkəˈʁaɪ̯", "say": "bekərái", "es": "panadería", "icon": "🥖"}, "tip": "Las dos acaban en -ei, pero Spiegelei es Spiegel + Ei: compuesto, golpe en SPIE."},
+      {"a": {"de": "durchfahren", "ipa": "ˈdʊʁçfaːʁən", "say": "dúrçfaarən", "es": "ir sin parar", "icon": "🚄"}, "b": {"de": "durchfahren", "ipa": "dʊʁçˈfaːʁən", "say": "durçfáarən", "es": "atravesar", "icon": "🚇"}, "tip": "«Der Zug fährt durch» (no para) frente a «Der Zug durchfährt den Tunnel»."}
+    ]},
+    {"t": "examples", "title": "Frases para leer en voz alta", "title_de": "Sätze zum lauten Lesen", "items": [
+      {"de": "Wo ist der Hauptbahnhof?", "say": "voo ist deea háuptbaanhoof?", "es": "¿Dónde está la estación central?", "icon": "🚉"},
+      {"de": "Ich brauche eine Krankenversicherung.", "say": "iç bráujə áinə kránkənfea<u>s</u>içərung", "es": "Necesito un seguro médico.", "icon": "🏥"},
+      {"de": "Der ICE hat Verspätung.", "say": "deea ii tsee ée hat feashpéetung", "es": "El ICE lleva retraso.", "icon": "🚄"},
+      {"de": "Lena wohnt in einer WG.", "say": "léena voont in áina vee guée", "es": "Lena vive en un piso compartido.", "icon": "🏠"},
+      {"de": "Die Bäckerei ist neben der Polizei.", "say": "dii bekərái ist néebən deea politsái", "es": "La panadería está al lado de la policía.", "icon": "🥖"},
+      {"de": "Ich telefoniere mit meiner Mutter.", "say": "iç telefoníirə mit máina múta", "es": "Hablo por teléfono con mi madre.", "icon": "📞"},
+      {"de": "Kannst du das bitte wiederholen?", "say": "kanst du das bítə viidahóolən?", "es": "¿Puedes repetirlo, por favor?", "icon": "🔁"},
+      {"de": "Ich übersetze den Text.", "say": "iç üüba<u>s</u>étsə deen tekst", "es": "Traduzco el texto.", "icon": "📝"},
+      {"de": "Der Bus umfährt die Baustelle.", "say": "deea bus umféeat dii báushtelə", "es": "El autobús rodea las obras.", "icon": "🚧"},
+      {"de": "Im Urlaub fahren wir in die Türkei.", "say": "im úualaup fáarən viia in dii türkái", "es": "En vacaciones vamos a Turquía.", "icon": "🏖️"},
+      {"de": "Willkommen in Baden-Württemberg!", "say": "vilkómən in baadən vürtəmberk!", "es": "¡Bienvenido a Baden-Wurtemberg!", "icon": "👋"},
+      {"de": "Ich möchte ein Spiegelei, bitte.", "say": "iç möçtə ain shpíigəl'ai, bítə", "es": "Quiero un huevo frito, por favor.", "icon": "🍳"}
+    ]},
+    {"t": "errors", "monster": "trampas", "title": "¡Caza las trampas!", "title_de": "Finde die Fallen!", "items": [
+      {"bad": "Bäckerei → <code>békərai</code>", "good": "<code>bekərái</code>", "why": "-ei es un imán: se queda el golpe.", "why_de": "Die Endung -ei ist betont."},
+      {"bad": "Hauptbahnhof → <code>hauptbáanhoof</code>", "good": "<code>háuptbaanhoof</code>", "why": "Compuesto: manda la 1.ª pieza, Haupt.", "why_de": "Im Kompositum ist das erste Wort betont."},
+      {"bad": "ICE → <code>íi tsee ee</code>", "good": "<code>ii tsee ée</code>", "why": "Sigla deletreada: golpe en la última letra.", "why_de": "Abkürzungen betont man auf dem letzten Buchstaben."},
+      {"bad": "Jahrhundert → <code>yáahundat</code>", "good": "<code>yaahúndat</code>", "why": "Excepción de memoria: golpe en hun.", "why_de": "Jahrhundert ist eine Ausnahme: Akzent auf -hun-."},
+      {"bad": "Urlaub → <code>uualáup</code>", "good": "<code>úualaup</code>", "why": "Ur- es un prefijo fuerte.", "why_de": "Das Präfix Ur- ist betont."},
+      {"bad": "telefonieren → <code>teléfoniirən</code>", "good": "<code>telefoníirən</code>", "why": "-ieren siempre lleva el golpe en la «ie».", "why_de": "Verben auf -ieren sind auf -ie- betont."},
+      {"bad": "Spiegelei → <code>shpiigəl'ái</code>", "good": "<code>shpíigəl'ai</code>", "why": "No es el sufijo -ei: es Spiegel + Ei, un compuesto.", "why_de": "Spiegelei ist ein Kompositum: Spiegel + Ei."},
+      {"bad": "Der Bus fährt den Stau um.", "good": "Der Bus umfährt den Stau.", "why": "Rodear es umFAHren: el prefijo no se separa.", "why_de": "umfahren (um etwas herum) ist untrennbar."}
+    ]},
+    {"t": "dialogue", "title": "Retraso en la estación", "title_de": "Verspätung am Bahnhof", "lines": [
+      {"who": "Ansage", "de": "Der ICE nach Frankfurt hat heute eine Stunde Verspätung.", "say": "deea ii tsee ée naaj fránkfurt hat hóitə áinə shtúndə feashpéetung", "es": "El ICE a Fráncfort lleva hoy una hora de retraso."},
+      {"who": "Lena", "de": "Typisch DB! Und das Meeting ist um zehn.", "say": "tüüpish dee bée! unt das míiting ist um tseen", "es": "¡Típico de la DB! Y la reunión es a las diez."},
+      {"who": "Tú", "de": "Ruf doch Herrn Weber an!", "say": "ruuf doj hern véeba an!", "es": "¡Llama a Herr Weber!"},
+      {"who": "Lena", "de": "Herr Weber, wir sind noch am Hauptbahnhof.", "say": "her véeba, viia <u>s</u>int noj am háuptbaanhoof", "es": "Herr Weber, todavía estamos en la estación central."},
+      {"who": "Herr Weber", "de": "Kein Problem. Das Meeting ist dann um zwölf im Hauptgebäude.", "say": "kain probléem. das míiting ist dan um tsvölf im háuptgəboidə", "es": "No pasa nada. Entonces la reunión es a las doce en el edificio principal."},
+      {"who": "Tú", "de": "Entschuldigung, können Sie das bitte wiederholen?", "say": "entshúldigung, könən <u>s</u>ii das bítə viidahóolən?", "es": "Perdone, ¿puede repetirlo, por favor?"},
+      {"who": "Herr Weber", "de": "Um zwölf, im Hauptgebäude. Und bitte übersetzen Sie die Präsentation!", "say": "um tsvölf, im háuptgəboidə. unt bítə üüba<u>s</u>étsən <u>s</u>ii dii pre<u>s</u>entatsióon!", "es": "A las doce, en el edificio principal. ¡Y traduzca la presentación, por favor!"},
+      {"who": "Lena", "de": "Na toll. Willkommen bei der Deutschen Bahn!", "say": "na tol. vilkómən bai deea dóichən baan!", "es": "Genial… ¡Bienvenidos a la Deutsche Bahn!"}
+    ]},
+    {"t": "twister", "title": "Trabalenguas", "title_de": "Zungenbrecher", "items": [
+      {"de": "Der Busfahrer umfährt das Schild und fährt es nicht um.", "say": "deea búsfaara umféeat das shilt unt feeat es niçt um", "es": "El conductor rodea la señal y no la atropella."},
+      {"de": "In der Bäckerei bei der Polizei backt man Spiegeleier.", "say": "in deea bekərái bai deea politsái bakt man shpíigəl'aia", "es": "En la panadería junto a la policía hacen huevos fritos."},
+      {"de": "Im Urlaub erlaubt Ursula alles.", "say": "im úualaup ealáupt úua<u>s</u>ula áləs", "es": "En vacaciones, Úrsula lo permite todo."}
+    ]},
+    {"t": "tip", "title": "La locomotora y los vagones", "title_de": "Lok und Waggons", "es": "Imagina cada compuesto como un tren 🚂🚃🚃: la locomotora va delante y tira con fuerza (<b>KRAN</b>ken), los vagones la siguen sin hacer ruido (-versicherung). Si una palabra larga te asusta, busca la 1.ª pieza, dale el golpe y deja que el resto ruede cuesta abajo. Y con -ei, -ieren o una sigla, el golpe se va al <b>final</b>.", "de": "Ein Kompositum ist wie ein Zug: Die Lok (das erste Wort) zieht, die Waggons folgen leise."}
+  ],
+  "exercises": [
+    {"t": "classify", "title": "¿Golpe al principio o al final?", "title_de": "Akzent vorne oder hinten?", "icon": "🗂️", "es": "Di cada palabra en voz alta y escríbela en su columna.", "de": "Sag jedes Wort laut und ordne es zu.", "cats": [
+      {"name": "🚂 Golpe en la 1.ª sílaba", "words": ["Hauptstadt", "Urlaub", "Bahnhof", "Unglück", "Kühlschrank", "Ursache", "Fahrkarte", "Spiegelei"]},
+      {"name": "🎯 Golpe en la última sílaba", "words": ["Bäckerei", "Polizei", "zurück", "Jahrzehnt", "Türkei", "ICE", "Konditorei", "Partei"]}
+    ]},
+    {"t": "choose", "title": "¿Qué sílaba es la fuerte?", "title_de": "Welche Silbe ist betont?", "icon": "🔍", "es": "Rodea la sílaba que lleva el golpe.", "de": "Kreise die betonte Silbe ein.", "items": [
+      {"q": "Bäckerei → [Bä|cke|rei]", "a": "rei"},
+      {"q": "Polizei → [Po|li|zei]", "a": "zei"},
+      {"q": "telefonieren → [te|le|fo|nie|ren]", "a": "nie"},
+      {"q": "Urlaub → [Ur|laub]", "a": "Ur"},
+      {"q": "ICE → [I|C|E]", "a": "E"},
+      {"q": "Hauptbahnhof → [Haupt|bahn|hof]", "a": "Haupt"},
+      {"q": "Jahrhundert → [Jahr|hun|dert]", "a": "hun"},
+      {"q": "Spiegelei → [Spie|gel|ei]", "a": "Spie"},
+      {"q": "erlauben → [er|lau|ben]", "a": "lau"},
+      {"q": "Digitalisierung → [Di|gi|ta|li|sie|rung]", "a": "sie"}
+    ]},
+    {"t": "match", "title": "¿Qué significa la sigla?", "title_de": "Was bedeutet die Abkürzung?", "icon": "🔗", "es": "Une cada sigla con su forma larga. Después di la sigla en voz alta con el golpe en la última letra.", "de": "Verbinde die Abkürzung mit dem langen Wort.", "pairs": [
+      ["ICE", "Intercity-Express"],
+      ["DB", "Deutsche Bahn"],
+      ["WG", "Wohngemeinschaft"],
+      ["EU", "Europäische Union"],
+      ["BMW", "Bayerische Motoren Werke"],
+      ["Kita", "Kindertagesstätte"],
+      ["Azubi", "Auszubildende(r)"],
+      ["U-Bahn", "Untergrundbahn"]
+    ]},
+    {"t": "stressmark", "title": "Rodea la sílaba fuerte", "title_de": "Markiere die betonte Silbe", "icon": "🥁", "es": "Rodea la sílaba fuerte. Piensa: ¿compuesto, sufijo imán, prefijo fuerte o excepción?", "de": "Kreise die betonte Silbe ein.", "items": [
+      {"syl": ["Kran", "ken", "ver", "si", "che", "rung"], "s": 0, "es": "seguro médico"},
+      {"syl": ["Haupt", "bahn", "hof"], "s": 0, "es": "estación central"},
+      {"syl": ["Po", "li", "zei"], "s": 2, "es": "policía"},
+      {"syl": ["or", "ga", "ni", "sie", "ren"], "s": 3, "es": "organizar"},
+      {"syl": ["Ur", "sa", "che"], "s": 0, "es": "causa"},
+      {"syl": ["will", "kom", "men"], "s": 1, "es": "bienvenido"},
+      {"syl": ["zu", "rück"], "s": 1, "es": "de vuelta"},
+      {"syl": ["Jahr", "zehnt"], "s": 1, "es": "década"},
+      {"syl": ["Un", "glück"], "s": 0, "es": "desgracia"},
+      {"syl": ["Ki", "ta"], "s": 0, "es": "guardería"}
+    ]},
+    {"t": "fill", "title": "Escribe cómo suena la sigla", "title_de": "Schreib, wie die Abkürzung klingt", "icon": "✍️", "es": "Escribe la pronunciación figurada con los nombres alemanes de las letras. Pon la tilde en la última letra.", "de": "Schreib die Aussprache der Abkürzung.", "items": [
+      {"q": "🚄 ICE → ___", "a": "ii tsee ée"},
+      {"q": "🚆 DB → ___", "a": "dee bée"},
+      {"q": "🏠 WG → ___", "a": "vee guée"},
+      {"q": "🇪🇺 EU → ___", "a": "ee úu"},
+      {"q": "🚗 BMW → ___", "a": "bee em vée"},
+      {"q": "🚙 VW → ___", "a": "fau vée"},
+      {"q": "💬 SMS → ___", "a": "es em és"},
+      {"q": "💻 PC → ___", "a": "pee tsée"}
+    ]},
+    {"t": "choose", "title": "¿Atropellar o rodear?", "title_de": "Trennbar oder untrennbar?", "icon": "↪️", "es": "Lee la frase y rodea dónde va el golpe del verbo (la sílaba en MAYÚSCULAS es la fuerte).", "de": "Wo ist der Akzent? Kreise ein.", "items": [
+      {"q": "Der Bus fährt das Schild um. → [UMfahren|umFAHren]", "a": "UMfahren"},
+      {"q": "Der Bus umfährt den Stau. → [UMfahren|umFAHren]", "a": "umFAHren"},
+      {"q": "Ich übersetze den Text. → [ÜBERsetzen|überSETzen]", "a": "überSETzen"},
+      {"q": "Der Fährmann setzt uns über. → [ÜBERsetzen|überSETzen]", "a": "ÜBERsetzen"},
+      {"q": "Kannst du das wiederholen? → [WIEderholen|wiederHOlen]", "a": "wiederHOlen"},
+      {"q": "Der Hund holt den Ball wieder. → [WIEderholen|wiederHOlen]", "a": "WIEderholen"},
+      {"q": "Der ICE fährt bis Berlin durch. → [DURCHfahren|durchFAHren]", "a": "DURCHfahren"},
+      {"q": "Der Zug durchfährt den Tunnel. → [DURCHfahren|durchFAHren]", "a": "durchFAHren"},
+      {"q": "Ich unterschreibe den Vertrag. → [UNterschreiben|unterSCHREIben]", "a": "unterSCHREIben"},
+      {"q": "Bei Regen stellen wir uns unter. → [UNterstellen|unterSTELlen]", "a": "UNterstellen"}
+    ]},
+    {"t": "tablefill", "wide": true, "title": "Separable o no", "title_de": "Trennbar oder untrennbar?", "icon": "📋", "es": "Completa la tabla. En «Presente» usa la forma de <b>er</b>; si es separable, escribe «… um», «… über», etc.", "de": "Ergänze die Tabelle.", "head": ["Verbo", "¿Separable?", "Presente (er)", "Participio"], "rows": [
+      ["umfahren (atropellar)", "?sí", "?fährt … um", "?umgefahren"],
+      ["umfahren (rodear)", "?no", "?umfährt", "?umfahren"],
+      ["übersetzen (traducir)", "no", "?übersetzt", "?übersetzt"],
+      ["übersetzen (cruzar)", "?sí", "?setzt … über", "?übergesetzt"],
+      ["wiederholen (repetir)", "?no", "?wiederholt", "?wiederholt"],
+      ["durchfahren (no parar)", "?sí", "fährt … durch", "?durchgefahren"]
+    ]},
+    {"t": "truefalse", "title": "¿Verdadero o falso?", "title_de": "Richtig oder falsch?", "icon": "🤔", "es": "Rodea V (verdadero) o F (falso).", "de": "Richtig oder falsch?", "items": [
+      {"q": "En los compuestos, el golpe va casi siempre en la 1.ª pieza.", "a": true},
+      {"q": "En «Bäckerei» el golpe va en «Bä».", "a": false, "why": "-ei se queda el golpe: <code>bekərái</code>"},
+      {"q": "En las siglas deletreadas, el golpe va en la última letra.", "a": true},
+      {"q": "«Jahrhundert» lleva el golpe en «Jahr».", "a": false, "why": "es una excepción: <code>yaahúndat</code>"},
+      {"q": "Si el prefijo se separa (fährt … um), es el que lleva el golpe.", "a": true},
+      {"q": "Ur- en «Urlaub» es flojo, como er- en «erlauben».", "a": false, "why": "Ur- es fuerte: <code>úualaup</code>; er- es flojo: <code>ealáubən</code>"},
+      {"q": "Los verbos en -ieren llevan el golpe en la «ie».", "a": true},
+      {"q": "«Spiegelei» se acentúa como «Bäckerei».", "a": false, "why": "es Spiegel + Ei: <code>shpíigəl'ai</code>"},
+      {"q": "«U-Bahn» lleva el golpe en la U.", "a": true}
+    ]},
+    {"t": "rewrite", "title": "Construye la frase", "title_de": "Bilde den Satz", "icon": "🔁", "es": "Escribe la frase en presente con el verbo indicado. Ojo: ¿se separa el prefijo o no?", "de": "Bilde Sätze im Präsens.", "items": [
+      {"q": "umfahren (atropellar) · der Bus · das Schild", "a": "Der Bus fährt das Schild um."},
+      {"q": "umfahren (rodear) · der Bus · den Stau", "a": "Der Bus umfährt den Stau."},
+      {"q": "übersetzen (traducir) · Lena · den Brief", "a": "Lena übersetzt den Brief."},
+      {"q": "übersetzen (cruzar) · der Fährmann · uns", "a": "Der Fährmann setzt uns über."},
+      {"q": "wiederholen (repetir) · Herr Weber · die Frage", "a": "Herr Weber wiederholt die Frage."},
+      {"q": "durchfahren (no parar) · der ICE · bis Berlin", "a": "Der ICE fährt bis Berlin durch."},
+      {"q": "durchfahren (atravesar) · der Zug · den Tunnel", "a": "Der Zug durchfährt den Tunnel."},
+      {"q": "unterstellen (resguardarse) · wir · uns", "a": "Wir stellen uns unter."}
+    ]},
+    {"t": "order", "title": "Ordena la frase", "title_de": "Bring die Wörter in Ordnung", "icon": "🧩", "es": "Ordena las fichas y lee la frase con el golpe bien puesto.", "de": "Ordne die Wörter und lies den Satz laut.", "items": [
+      {"q": "fährt / Der / um / Bus / das / Schild", "a": "Der Bus fährt das Schild um."},
+      {"q": "den / Der / umfährt / Stau / Bus", "a": "Der Bus umfährt den Stau."},
+      {"q": "du / das / Kannst / wiederholen / bitte / ?", "a": "Kannst du das bitte wiederholen?"},
+      {"q": "hat / Der / ICE / Verspätung", "a": "Der ICE hat Verspätung."},
+      {"q": "fahren / Im / wir / Urlaub / in / die / Türkei", "a": "Im Urlaub fahren wir in die Türkei."},
+      {"q": "die / Wo / Bäckerei / ist / ?", "a": "Wo ist die Bäckerei?"},
+      {"q": "Lena / den / übersetzt / Brief", "a": "Lena übersetzt den Brief."},
+      {"q": "arbeitet / Jonas / der / bei / Polizei", "a": "Jonas arbeitet bei der Polizei."}
+    ]},
+    {"t": "error", "title": "Corrige el golpe", "title_de": "Korrigiere den Akzent", "icon": "🩹", "es": "Cada figurada tiene el golpe en el sitio equivocado. Escríbela bien.", "de": "Der Akzent ist falsch. Korrigiere ihn.", "items": [
+      {"q": "Bäckerei → <code>békərai</code>", "a": "bekərái"},
+      {"q": "Hauptbahnhof → <code>hauptbáanhoof</code>", "a": "háuptbaanhoof"},
+      {"q": "Urlaub → <code>uualáup</code>", "a": "úualaup"},
+      {"q": "telefonieren → <code>teléfoniirən</code>", "a": "telefoníirən"},
+      {"q": "Jahrhundert → <code>yáahundat</code>", "a": "yaahúndat"},
+      {"q": "Polizei → <code>polítsai</code>", "a": "politsái"},
+      {"q": "Spiegelei → <code>shpiigəl'ái</code>", "a": "shpíigəl'ai"},
+      {"q": "erlauben → <code>éalaubən</code>", "a": "ealáubən"},
+      {"q": "Krankenversicherung → <code>krankənfea<u>s</u>íçərung</code>", "a": "kránkənfea<u>s</u>içərung"}
+    ]},
+    {"t": "readaloud", "title": "Lee en voz alta", "title_de": "Lies laut vor", "icon": "📣", "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez.", "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.", "items": [
+      {"q": "Krankenversicherung", "say": "kránkənfea<u>s</u>içərung"},
+      {"q": "Der ICE fährt vom Hauptbahnhof.", "say": "deea ii tsee ée feeat fom háuptbaanhoof"},
+      {"q": "Die Bäckerei ist neben der Polizei.", "say": "dii bekərái ist néebən deea politsái"},
+      {"q": "Kannst du das bitte wiederholen?", "say": "kanst du das bítə viidahóolən?"},
+      {"q": "Im Urlaub fahre ich in die Türkei.", "say": "im úualaup fáarə iç in dii türkái"},
+      {"q": "Willkommen in Baden-Württemberg!", "say": "vilkómən in baadən vürtəmberk!"},
+      {"q": "Ich wohne in einer WG.", "say": "iç vóonə in áina vee guée"},
+      {"q": "Der Bus fährt das Schild um.", "say": "deea bus feeat das shilt um"}
+    ]},
+    {"t": "translate", "title": "Traduce y dilo", "title_de": "Übersetze und sag es", "icon": "🌍", "es": "Traduce al alemán (los sustantivos, con su artículo). Después dilo en voz alta con el golpe bien puesto.", "de": "Übersetze ins Deutsche und sag es laut.", "items": [
+      {"q": "el hospital", "a": "<das>das Krankenhaus</das> (<code>das kránkənhaus</code>)"},
+      {"q": "la estación central", "a": "<der>der Hauptbahnhof</der> (<code>deea háuptbaanhoof</code>)"},
+      {"q": "la panadería", "a": "<die>die Bäckerei</die> (<code>dii bekərái</code>)"},
+      {"q": "las vacaciones", "a": "<der>der Urlaub</der> (<code>deea úualaup</code>)"},
+      {"q": "el siglo", "a": "<das>das Jahrhundert</das> (<code>das yaahúndat</code>)"},
+      {"q": "¡Bienvenido!", "a": "Willkommen! (<code>vilkómən</code>)"},
+      {"q": "¿Puedes repetirlo?", "a": "Kannst du das wiederholen? (<code>kanst du das viidahóolən?</code>)"},
+      {"q": "el seguro médico", "a": "<die>die Krankenversicherung</die> (<code>dii kránkənfea<u>s</u>içərung</code>)"}
+    ]},
+    {"t": "wordsearch", "title": "Sopa de palabras largas", "title_de": "Buchstabensalat", "icon": "🔎", "es": "Busca 10 palabras. Cada vez que encuentres una, dila en voz alta: ¿dónde va el golpe?", "de": "Finde 10 Wörter.", "words": ["Bahnhof", "Urlaub", "Hauptstadt", "Polizei", "Bäckerei", "Unglück", "Fahrkarte", "Spiegelei", "Ursache", "Jahrzehnt"], "clues": ["Bahnhof · estación", "Urlaub · vacaciones", "Hauptstadt · capital", "Polizei · policía", "Bäckerei · panadería", "Unglück · desgracia", "Fahrkarte · billete", "Spiegelei · huevo frito", "Ursache · causa", "Jahrzehnt · década"]},
+    {"t": "reading", "title": "Lee y busca el golpe", "title_de": "Lies und finde den Akzent", "icon": "📖", "es": "Lee el texto en voz alta. Después contesta.", "de": "Lies den Text laut und beantworte die Fragen.", "text_title": "Ein Tag mit der DB", "text": ["Lena wohnt in einer WG in Berlin. Heute fährt sie mit dem ICE nach Frankfurt. Am Hauptbahnhof kauft sie eine Fahrkarte und in der Bäckerei ein Brötchen.", "Dann kommt die Ansage: „Der ICE hat eine Stunde Verspätung.“ Lena telefoniert mit Herrn Weber. „Typisch DB!“, sagt sie. Herr Weber lacht: „Willkommen bei der Deutschen Bahn!“"], "items": [
+      {"q": "¿Dónde vive Lena?", "a": "En una WG (<code>vee guée</code>) en Berlín."},
+      {"q": "¿Dónde compra el panecillo?", "a": "En la panadería (Bäckerei) de la estación central."},
+      {"q": "Escribe 2 compuestos del texto con golpe en la 1.ª pieza.", "a": "Hauptbahnhof, Fahrkarte."},
+      {"q": "En «telefoniert» el golpe va en la sílaba «-niert».", "tf": true, "a": true},
+      {"q": "«ICE» se dice con el golpe en la I.", "tf": true, "a": false, "why": "va en la última letra: <code>ii tsee ée</code>"},
+      {"q": "Herr Weber se enfada.", "tf": true, "a": false, "why": "se ríe (lacht)"}
+    ]},
+    {"t": "write", "title": "Tu turno", "title_de": "Du bist dran", "icon": "🎤", "es": "Escribe 3 frases tuyas con palabras de esta ficha. Subraya la sílaba fuerte de las palabras largas, léelas en voz alta y grábate.", "de": "Schreib drei Sätze, lies sie laut und nimm dich auf.", "items": [
+      {"q": "Pregunta por un sitio de la ciudad (Hauptbahnhof, Bäckerei, Polizei…).", "lines": 2, "a": "Ej.: Entschuldigung, wo ist die Bäckerei?"},
+      {"q": "Cuenta adónde vas de vacaciones (Urlaub).", "lines": 2, "a": "Ej.: Im Urlaub fahre ich in die Türkei."},
+      {"q": "Pide a alguien que repita o traduzca algo.", "lines": 2, "a": "Ej.: Können Sie das bitte wiederholen?"}
+    ]}
+  ],
+  "checklist": [
+    {"es": "Pongo el golpe en la 1.ª pieza de los compuestos: <code>háuptbaanhoof</code>.", "de": "Ich betone in Komposita das erste Wort."},
+    {"es": "Digo las siglas con el golpe en la última letra: <code>ii tsee ée</code>.", "de": "Ich betone Abkürzungen auf dem letzten Buchstaben."},
+    {"es": "Sé que -ei y -ieren se quedan el golpe: <code>bekərái</code>, <code>telefoníirən</code>.", "de": "Ich betone -ei und -ieren."},
+    {"es": "Distingo UMfahren (atropellar) de umFAHren (rodear).", "de": "Ich kenne trennbare und untrennbare Verben mit um-, über-, durch-."},
+    {"es": "Digo bien <b>Ur</b>laub y er<b>lau</b>ben.", "de": "Ich betone Ur- und un-, aber nicht er- oder ver-."},
+    {"es": "Me sé las excepciones: Jahrhundert, willkommen, zurück.", "de": "Ich kenne die Ausnahmen."}
+  ]
+}

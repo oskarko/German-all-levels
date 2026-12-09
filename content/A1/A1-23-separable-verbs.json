@@ -1,0 +1,555 @@
+{
+  "id": "A1-23",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "VERBOS SEPARABLES",
+  "file_title": "Verbos separables",
+  "subtitle": "Trennbare Verben · el prefijo que se escapa",
+  "icon": "✂️",
+  "map": {
+    "center": "Algunos verbos se parten: el verbo va en <b>posición 2</b> y el <b>prefijo se escapa al final</b>. Ich <b>stehe</b> um 7 <b>auf</b>.",
+    "listen": "Ich rufe dich an",
+    "nodes": [
+      { "title": "Se parte en dos", "icon": "✂️", "color": "blue", "items": ["infinitivo, todo junto: <b>aufstehen</b>", "conjugado: Ich <b>stehe</b> um 7 <b>auf</b>.", "el prefijo, ¡al final!"] },
+      { "title": "Prefijos que se van", "icon": "🏃", "color": "green", "chips": ["an", "auf", "aus", "ein", "mit", "vor", "zu", "zurück", "fern"] },
+      { "title": "Mi rutina", "icon": "⏰", "color": "orange", "rows": [["aufstehen", "levantarse"], ["einkaufen", "hacer la compra"], ["anrufen", "llamar por teléfono"], ["fernsehen", "ver la tele"]] },
+      { "title": "Pegados para siempre", "icon": "🔒", "color": "red", "chips": ["be-", "ver-", "er-"], "after": "Ich <b>verstehe</b> das. Ich <b>bezahle</b>." },
+      { "title": "El acento lo chiva", "icon": "🥁", "color": "purple", "rows": [["<b>AN</b>rufen", "se separa"], ["ver<b>STE</b>hen", "no se separa"]] },
+      { "title": "En preguntas, igual", "icon": "❓", "color": "teal", "items": ["Wann <b>stehst</b> du <b>auf</b>?", "<b>Kommst</b> du <b>mit</b>?"], "art": "🙋" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich aufstehe um 7."],
+      "good": ["Ich <b>stehe</b> um 7 <b>auf</b>."],
+      "note": "En una frase normal, con el verbo conjugado, el prefijo no se queda delante: se va al final."
+    },
+    "mini": {
+      "es": "Escribe el prefijo:",
+      "de": "Schreib das Präfix.",
+      "items": [
+        { "q": "⏰ Ich stehe um 7 Uhr ___. (aufstehen)", "a": "auf" },
+        { "q": "📞 Ich rufe Lena ___. (anrufen)", "a": "an" },
+        { "q": "🛒 Wir kaufen heute ___. (einkaufen)", "a": "ein" },
+        { "q": "📺 Jonas sieht ___. (fernsehen)", "a": "fern" },
+        { "q": "🍻 Kommst du ___? (mitkommen)", "a": "mit" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es un verbo separable?",
+      "title_de": "Was ist ein trennbares Verb?",
+      "icon": "🔎",
+      "es": "Es un verbo con una pieza delante, el <b>prefijo</b>: auf + stehen = <b>aufstehen</b> (levantarse). Cuando lo <b>conjugas</b> (ich, du, er…), <mark>el prefijo se separa</mark> y se va al final: «me levanto a las 7» es Ich <b>stehe</b> um 7 <b>auf</b>. Si sabes inglés, ya lo conoces: <i>turn the TV off</i>, con el off al final. Y ojo, el prefijo cambia el significado: rufen es «llamar a voces»; anrufen, «llamar por teléfono».",
+      "de": "Trennbare Verben haben ein Präfix. Im Satz steht das Verb auf Position 2 und das Präfix am Ende.",
+      "formula": ["auf + stehen → *aufstehen*", "Ich + *stehe* + um 7 Uhr + *auf*"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · El prefijo se va al final",
+      "title_de": "Das Präfix steht am Ende",
+      "icon": "🦀",
+      "color": "blue",
+      "es": "Con el verbo conjugado (stehe, stehst, steht…) la frase se convierte en una <b>pinza</b> 🦀: el verbo va en <mark>posición 2</mark> (→ A1-20) y el prefijo, <mark>al final de todo</mark>. En medio va el relleno: cuándo, dónde, a quién. Da igual lo larga que sea la frase: el prefijo espera al final, como el postre 🍰.",
+      "de": "Das Verb steht auf Position 2, das Präfix ganz am Ende.",
+      "formula": ["Ich + *stehe* + um 7 Uhr + *auf*", "Lena + *ruft* + Jonas + *an*"],
+      "examples": [
+        { "de": "Ich <b>stehe</b> um sieben Uhr <b>auf</b>.", "say": "iç shtéeə um <u>s</u>íibən uua auf", "es": "Me levanto a las siete.", "icon": "⏰" },
+        { "de": "Lena <b>ruft</b> Jonas <b>an</b>.", "say": "léena ruuft yóonas an", "es": "Lena llama a Jonas.", "icon": "📞" },
+        { "de": "Ich <b>kaufe</b> im Supermarkt <b>ein</b>.", "say": "iç káufə im <u>s</u>úupamarkt ain", "es": "Hago la compra en el súper.", "icon": "🛒" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Los prefijos que se van",
+      "title_de": "Trennbare Präfixe",
+      "icon": "🏃",
+      "color": "green",
+      "es": "Los más frecuentes: <b>an, auf, aus, ein, mit, vor, zu, zurück</b> y <b>fern</b>. Truco: <mark>existen como palabra suelta</mark> (mit = con, zurück = de vuelta, fern = lejos). Si el prefijo tiene vida propia, puede irse solo al final. Y cambia el significado: kommen (venir) → mitkommen (venir con alguien); sehen (ver) → fernsehen (ver la tele). <i>Tele-visión es «ver de lejos»… ¡igual que fern-sehen!</i>",
+      "de": "Trennbare Präfixe: an, auf, aus, ein, mit, vor, zu, zurück, fern.",
+      "formula": ["*mit* + kommen → Kommst du *mit*?", "*fern* + sehen → Jonas sieht *fern*."],
+      "examples": [
+        { "de": "<b>Kommst</b> du heute <b>mit</b>?", "say": "komst duu hóitə mit?", "es": "¿Te vienes hoy?", "icon": "🍻" },
+        { "de": "Jonas <b>sieht</b> jeden Abend <b>fern</b>.", "say": "yóonas <u>s</u>iit yéedən áabənt fern", "es": "Jonas ve la tele todas las noches.", "icon": "📺" },
+        { "de": "Ich <b>komme</b> um sechs <b>zurück</b>.", "say": "iç kómə um <u>s</u>eks tsurük", "es": "Vuelvo a las seis.", "icon": "🔙" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · En infinitivo, todo junto",
+      "title_de": "Im Infinitiv zusammen",
+      "icon": "🧲",
+      "color": "purple",
+      "es": "El <b>infinitivo</b> es el verbo sin conjugar, la forma del diccionario (en español, «levantarse», «comprar»). En infinitivo el prefijo va <mark>pegado</mark>: aufstehen. Pasa, por ejemplo, detrás de müssen o möchten: el infinitivo se va al final y entero (→ A1-24). <i>Lo mismo verás en las frases con weil o dass (→ A2-13).</i>",
+      "de": "Im Infinitiv bleibt das Präfix am Verb: Ich muss früh aufstehen.",
+      "formula": ["Ich + *muss* + morgen früh + *aufstehen*", "*Möchtest* + du + *mitkommen*?"],
+      "examples": [
+        { "de": "Ich muss morgen früh <b>aufstehen</b>.", "say": "iç mus mórgən früü áufshteeən", "es": "Mañana tengo que levantarme temprano.", "icon": "😩" },
+        { "de": "Möchtest du <b>mitkommen</b>?", "say": "möçtəst duu mítkomən?", "es": "¿Quieres venir?", "icon": "🙋" },
+        { "de": "Ich möchte heute <b>einkaufen</b>.", "say": "iç möçtə hóitə áinkaufən", "es": "Hoy quiero hacer la compra.", "icon": "🛍️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Preguntas e inversión",
+      "title_de": "Fragen und Inversion",
+      "icon": "🔄",
+      "color": "orange",
+      "es": "El prefijo se va al final <mark>en todos estos tipos de frase</mark> con el verbo conjugado: en las preguntas W (Wann stehst du auf?), en las de sí o no (Kommst du mit?, → A1-19) y en las que empiezan por otra cosa (Morgen kaufe ich ein, → A1-20). <b>El verbo se mueve; el prefijo, no</b>: siempre al final.",
+      "de": "Auch in Fragen und nach Zeitangaben steht das Präfix am Ende.",
+      "formula": ["*Wann* + *stehst* + du + *auf*?", "*Morgen* + *kaufe* + ich + *ein*"],
+      "examples": [
+        { "de": "Wann <b>stehst</b> du <b>auf</b>?", "say": "van shteest duu auf?", "es": "¿Cuándo te levantas?", "icon": "🛏️" },
+        { "de": "<b>Stehst</b> du früh <b>auf</b>?", "say": "shteest duu früü auf?", "es": "¿Te levantas temprano?", "icon": "🌅" },
+        { "de": "Morgen <b>kaufe</b> ich <b>ein</b>.", "say": "mórgən káufə iç ain", "es": "Mañana hago yo la compra.", "icon": "🛒" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · be-, ver-, er-: pegados para siempre",
+      "title_de": "Untrennbare Präfixe",
+      "icon": "🔒",
+      "color": "red",
+      "es": "No todos los prefijos se van. <b>be-, ver-, er-</b> (y también ge-, ent-, emp-, zer-) son <mark>inseparables</mark>: se quedan pegados como un chicle. Pista: no son palabras sueltas, solo sílabas. Estos verbos se conjugan como uno normal: verstehen → Ich <b>verstehe</b> das nicht. <i>Nunca «Ich stehe das nicht ver»: suena a robot roto.</i>",
+      "de": "be-, ver- und er- trennt man nie: Ich verstehe das nicht.",
+      "formula": ["ver + stehen → Ich *verstehe*", "be + zahlen → Ich *bezahle*"],
+      "examples": [
+        { "de": "Ich <b>verstehe</b> das nicht.", "say": "iç feashtéeə das niçt", "es": "No lo entiendo.", "icon": "🤯" },
+        { "de": "Ich <b>bezahle</b>, Mehmet!", "say": "iç bətsáalə, méemet!", "es": "¡Pago yo, Mehmet!", "icon": "💶" },
+        { "de": "Herr Weber <b>erklärt</b> das Projekt.", "say": "her véeba eakléeat das proyékt", "es": "El señor Weber explica el proyecto.", "icon": "👔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · El acento lo chiva",
+      "title_de": "Die Betonung verrät es",
+      "icon": "🥁",
+      "color": "teal",
+      "es": "Tu oído también ayuda. En los separables la fuerza cae en el <mark>prefijo</mark>: <b>ÁN</b>rufen, <b>ÁUF</b>stehen, <b>FERN</b>sehen. En los inseparables el prefijo es átono y la fuerza va a la raíz: ver<b>STÉ</b>hen, be<b>ZÁH</b>len (→ A1-10). Truco: <mark>el prefijo que grita se escapa; el que susurra se queda</mark>.",
+      "de": "Trennbare Präfixe sind betont, untrennbare nicht.",
+      "formula": ["*AN*·ru·fen → se separa", "ver·*STE*·hen → no se separa"],
+      "examples": [
+        { "de": "<b>an</b>rufen", "say": "ánruufən", "es": "llamar por teléfono", "icon": "📢" },
+        { "de": "ver<b>ste</b>hen", "say": "feashtéeən", "es": "entender", "icon": "🤫" },
+        { "de": "be<b>zah</b>len", "say": "bətsáalən", "es": "pagar", "icon": "💳" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Los cambios de vocal se quedan",
+      "title_de": "Der Vokalwechsel bleibt",
+      "icon": "🔤",
+      "color": "yellow",
+      "es": "Un separable se conjuga <mark>igual que su verbo base</mark>, con sus cambios de vocal (→ A1-22): fangen → er <b>fängt</b>, así que anfangen → Der Film <b>fängt</b> um acht <b>an</b>. Igual: fernsehen → er <b>sieht</b> fern, einschlafen → er <b>schläft</b> ein, mitnehmen → er <b>nimmt</b> mit. Receta: quita el prefijo, conjuga el verbo y pon el prefijo al final.",
+      "de": "Trennbare Verben konjugiert man wie das Grundverb: anfangen → er fängt an.",
+      "formula": ["an + *fangen* → er *fängt* … an", "ein + *schlafen* → er *schläft* … ein"],
+      "examples": [
+        { "de": "Der Film <b>fängt</b> um acht <b>an</b>.", "say": "deea film fengt um ajt an", "es": "La película empieza a las ocho.", "icon": "🎬" },
+        { "de": "Jonas <b>schläft</b> sofort <b>ein</b>.", "say": "yóonas shleeft <u>s</u>ofórt ain", "es": "Jonas se duerme enseguida.", "icon": "😴" },
+        { "de": "Lena <b>nimmt</b> einen Kaffee <b>mit</b>.", "say": "léena nimt áinən káfe mit", "es": "Lena se lleva un café (para llevar).", "icon": "☕" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡Ojo! aus, an, auf: ¿prefijo o preposición?",
+      "es": "Algunas de estas palabritas también son <b>preposiciones</b>, y entonces van pegadas a su nombre: Ich komme <b>aus Spanien</b> (de España). Como prefijo, en cambio, van solas al final: Wir gehen heute <b>aus</b> (salimos hoy). <i>Pista: si la palabrita cierra la frase y no lleva nada detrás, es el prefijo fugitivo.</i>",
+      "de": "Ich komme aus Spanien (Präposition). Wir gehen heute aus (Präfix)."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Tres separables conjugados",
+      "title_de": "Drei trennbare Verben",
+      "icon": "🧭",
+      "head": ["Persona", "aufstehen (levantarse)", "anfangen (empezar)", "fernsehen (ver la tele)"],
+      "rows": [
+        ["ich", "stehe … <b>auf</b>", "fange … <b>an</b>", "sehe … <b>fern</b>"],
+        ["du", "stehst … <b>auf</b>", "<em>fängst</em> … <b>an</b>", "<em>siehst</em> … <b>fern</b>"],
+        ["er / sie / es", "steht … <b>auf</b>", "<em>fängt</em> … <b>an</b>", "<em>sieht</em> … <b>fern</b>"],
+        ["wir", "stehen … <b>auf</b>", "fangen … <b>an</b>", "sehen … <b>fern</b>"],
+        ["ihr", "steht … <b>auf</b>", "fangt … <b>an</b>", "seht … <b>fern</b>"],
+        ["sie / Sie", "stehen … <b>auf</b>", "fangen … <b>an</b>", "sehen … <b>fern</b>"]
+      ],
+      "note": "Los «…» son el relleno: Ich stehe <i>um sieben</i> auf. En rojo, los cambios de vocal de du y er (→ A1-22).",
+      "note_de": "Das Präfix steht immer am Satzende."
+    },
+    {
+      "t": "vocab",
+      "title": "Tu rutina en separables",
+      "title_de": "Dein Alltag",
+      "icon": "🗓️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "aufstehen", "es": "levantarse", "icon": "⏰", "say": "áufshteeən" },
+        { "de": "anfangen <i>(fängt an)</i>", "es": "empezar", "icon": "🏁", "say": "ánfang-ən" },
+        { "de": "einkaufen", "es": "hacer la compra", "icon": "🛒", "say": "áinkaufən" },
+        { "de": "anrufen", "es": "llamar por teléfono", "icon": "📞", "say": "ánruufən" },
+        { "de": "fernsehen <i>(sieht fern)</i>", "es": "ver la tele", "icon": "📺", "say": "férn<u>s</u>eeən" },
+        { "de": "mitkommen", "es": "venir (con alguien)", "icon": "👫", "say": "mítkomən" },
+        { "de": "zurückkommen", "es": "volver", "icon": "🔙", "say": "tsurükomən" },
+        { "de": "aufräumen", "es": "recoger, ordenar", "icon": "🧹", "say": "áufroimən" },
+        { "de": "aufmachen", "es": "abrir", "icon": "🔓", "say": "áufmajən" },
+        { "de": "zumachen", "es": "cerrar", "icon": "🔒", "say": "tsúumajən" },
+        { "de": "einschlafen <i>(schläft ein)</i>", "es": "dormirse", "icon": "😴", "say": "áinshlaafən" },
+        { "de": "vorhaben <i>(hat vor)</i>", "es": "tener planes", "icon": "📅", "say": "fóoahaabən" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "¿Se escapa o se queda?",
+      "title_de": "Trennbar oder untrennbar?",
+      "icon": "⚖️",
+      "es": "Dos familias de prefijos, dos comportamientos.",
+      "de": "Zwei Gruppen von Präfixen.",
+      "cols": [
+        { "head": "✂️ Separables", "color": "green", "items": ["an, auf, aus, ein, mit, vor, zu, zurück, fern", "fuerza en el prefijo: <b>ÁN</b>rufen", "Ich rufe Lena <b>an</b>."] },
+        { "head": "🔒 Inseparables", "color": "red", "items": ["be-, ver-, er- (y ge-, ent-, emp-, zer-)", "fuerza en la raíz: ver<b>STÉ</b>hen", "Ich <b>verstehe</b> Lena."] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Un día en Berlín, en voz alta",
+      "title_de": "Ein Tag in Berlin",
+      "items": [
+        { "de": "Jonas <b>steht</b> um zehn Uhr <b>auf</b>.", "say": "yóonas shteet um tseen uua auf", "es": "Jonas se levanta a las diez.", "icon": "🥱" },
+        { "de": "Lena <b>steht</b> schon um sechs <b>auf</b>!", "say": "léena shteet shoon um <u>s</u>eks auf!", "es": "¡Lena se levanta ya a las seis!", "icon": "🌅" },
+        { "de": "Die Arbeit <b>fängt</b> um neun <b>an</b>.", "say": "dii árbait fengt um noin an", "es": "El trabajo empieza a las nueve.", "icon": "💼" },
+        { "de": "Herr Weber <b>ruft</b> mich <b>an</b>.", "say": "her véeba ruuft miç an", "es": "El señor Weber me llama.", "icon": "📞" },
+        { "de": "Mehmet <b>macht</b> um sechs Uhr <b>auf</b>.", "say": "méemet majt um <u>s</u>eks uua auf", "es": "Mehmet abre a las seis.", "icon": "🏪" },
+        { "de": "Der Späti <b>macht</b> nie <b>zu</b>.", "say": "deea shpéeti majt nii tsuu", "es": "El Späti no cierra nunca.", "icon": "🌙" },
+        { "de": "Wir <b>kaufen</b> am Samstag <b>ein</b>.", "say": "viia káufən am <u>s</u>ámstaak ain", "es": "Hacemos la compra el sábado.", "icon": "🛒" },
+        { "de": "Jonas <b>räumt</b> nie <b>auf</b>.", "say": "yóonas roimt nii auf", "es": "Jonas nunca recoge.", "icon": "🧦" },
+        { "de": "Frau Schmidt <b>macht</b> das Fenster <b>zu</b>.", "say": "frau shmit majt das fénsta tsuu", "es": "La señora Schmidt cierra la ventana.", "icon": "🪟" },
+        { "de": "Was <b>hast</b> du heute Abend <b>vor</b>?", "say": "vas hast duu hóitə áabənt fooa?", "es": "¿Qué planes tienes esta noche?", "icon": "🤔" },
+        { "de": "Wir <b>gehen</b> heute Abend <b>aus</b>.", "say": "viia guéeən hóitə áabənt aus", "es": "Esta noche salimos.", "icon": "🍸" },
+        { "de": "Ich <b>mache</b> das Licht <b>aus</b>. Gute Nacht!", "say": "iç májə das liçt aus. gúutə najt!", "es": "Apago la luz. ¡Buenas noches!", "icon": "💡" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "fugitivo",
+      "items": [
+        { "bad": "Ich aufstehe um sechs.", "good": "Ich <b>stehe</b> um sechs <b>auf</b>.", "why": "Conjugado, el prefijo se separa y se va al final.", "why_de": "Das Präfix steht am Ende." },
+        { "bad": "Ich stehe auf um sechs.", "good": "Ich stehe um sechs <b>auf</b>.", "why": "No basta con separarlo: el prefijo va al final de todo, detrás del relleno.", "why_de": "Das Präfix steht ganz am Ende." },
+        { "bad": "Lena ruft an Jonas.", "good": "Lena ruft Jonas <b>an</b>.", "why": "La persona a la que llamas va en medio; an, al final.", "why_de": "Erst Jonas, dann an." },
+        { "bad": "Ich stehe das nicht ver.", "good": "Ich <b>verstehe</b> das nicht.", "why": "ver- es inseparable: no se mueve nunca.", "why_de": "ver- trennt man nicht." },
+        { "bad": "Der Film fangt um acht an.", "good": "Der Film <b>fängt</b> um acht an.", "why": "anfangen cambia la vocal como fangen: er fängt.", "why_de": "fangen → er fängt." },
+        { "bad": "Mitkommst du?", "good": "<b>Kommst</b> du <b>mit</b>?", "why": "En la pregunta el verbo va primero y el prefijo, igualmente al final.", "why_de": "Auch in Fragen: Präfix am Ende." },
+        { "bad": "Ich muss früh stehe auf.", "good": "Ich muss früh <b>aufstehen</b>.", "why": "Con müssen, el segundo verbo va en infinitivo, entero y al final (→ A1-24).", "why_de": "Modalverb + Infinitiv am Ende." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo usar un separable",
+      "title_de": "So benutzt du ein trennbares Verb",
+      "color": "blue",
+      "items": [
+        { "es": "Mira el principio del verbo: ¿empieza por <b>an, auf, aus, ein, mit, vor, zu, zurück, fern</b>? Entonces es separable.", "de": "Hat das Verb ein trennbares Präfix?" },
+        { "es": "¿Empieza por <b>be-, ver-, er-</b>? Entonces no se toca: conjúgalo normal.", "de": "be-, ver-, er-: nicht trennen." },
+        { "es": "Corta el prefijo: auf | stehen.", "de": "Trenn das Präfix ab." },
+        { "es": "Conjuga el verbo base en <b>posición 2</b> (o 1 en preguntas de sí o no), con sus cambios de vocal: ich <b>stehe</b>, er <b>fängt</b>.", "de": "Konjugier das Verb auf Position 2." },
+        { "es": "Pon el relleno y deja el prefijo <mark>al final de todo</mark>: Ich stehe um sieben <b>auf</b>.", "de": "Das Präfix kommt ans Ende." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Lunes por la mañana en la WG",
+      "title_de": "Montagmorgen in der WG",
+      "lines": [
+        { "who": "Tú", "de": "Jonas! Es ist schon acht Uhr. Wann stehst du auf?", "say": "yóonas! es ist shoon ajt uua. van shteest duu auf?", "es": "¡Jonas! Ya son las ocho. ¿Cuándo te levantas?" },
+        { "who": "Jonas", "de": "Hmm… Die Arbeit fängt heute erst um zehn an.", "say": "hm… dii árbait fengt hóitə eeast um tseen an", "es": "Mmm… Hoy el trabajo no empieza hasta las diez." },
+        { "who": "Tú", "de": "Okay. Ich kaufe heute ein. Kommst du mit?", "say": "okéi. iç káufə hóitə ain. komst duu mit?", "es": "Vale. Hoy hago la compra. ¿Te vienes?" },
+        { "who": "Jonas", "de": "Nein, ich räume mein Zimmer auf. Frau Schmidt kommt heute!", "say": "nain, iç róimə main tsíma auf. frau shmit komt hóitə!", "es": "No, recojo mi habitación. ¡Hoy viene la señora Schmidt!" },
+        { "who": "Tú", "de": "Du räumst auf? Wow! Und was hast du heute Abend vor?", "say": "duu roimst auf? vau! unt vas hast duu hóitə áabənt fooa?", "es": "¿Tú recoges? ¡Hala! ¿Y qué planes tienes esta noche?" },
+        { "who": "Jonas", "de": "Ich sehe fern und schlafe auf dem Sofa ein. Wie immer!", "say": "iç <u>s</u>éeə fern unt shláafə auf deem <u>s</u>óofa ain. vii íma!", "es": "Veo la tele y me duermo en el sofá. ¡Como siempre!" },
+        { "who": "Tú", "de": "Typisch Jonas! 😅", "say": "tüüpish yóonas!", "es": "¡Típico de Jonas!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El Prefijo Fugitivo",
+      "title_de": "Das flüchtige Präfix",
+      "es": "Imagina el prefijo como un fugitivo 🏃: en cuanto conjugas el verbo, salta y huye <b>al final de la frase</b>. Solo está esposado al verbo en el infinitivo (Ich muss <b>aufstehen</b>). Y be-, ver-, er- son los guardias 👮: pegados al verbo, nunca escapan. Truco para la rutina: dilo en voz alta mientras lo haces cada mañana: «Ich stehe <b>auf</b>… ich mache das Fenster <b>auf</b>… ich fange <b>an</b>!».",
+      "de": "Das Präfix flieht ans Satzende. be-, ver-, er- bleiben immer am Verb."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "classify",
+      "title": "¿Se escapa o se queda?",
+      "title_de": "Trennbar oder untrennbar?",
+      "icon": "✂️",
+      "es": "Mira el principio de cada verbo y escríbelo en su columna.",
+      "de": "Sortiere die Verben.",
+      "cats": [
+        { "name": "✂️ separable", "words": ["aufstehen", "anrufen", "einkaufen", "fernsehen", "mitkommen", "zurückkommen"] },
+        { "name": "🔒 inseparable", "words": ["verstehen", "bezahlen", "besuchen", "erklären", "bekommen", "vergessen"] }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Cuál está bien?",
+      "title_de": "Was ist richtig?",
+      "icon": "⭕",
+      "wide": true,
+      "es": "Rodea la frase correcta.",
+      "de": "Kreise den richtigen Satz ein.",
+      "items": [
+        { "q": "[Ich stehe um 7 Uhr auf.|Ich aufstehe um 7 Uhr.]", "a": "Ich stehe um 7 Uhr auf." },
+        { "q": "[Lena anruft Jonas.|Lena ruft Jonas an.]", "a": "Lena ruft Jonas an." },
+        { "q": "[Wir einkaufen heute.|Wir kaufen heute ein.]", "a": "Wir kaufen heute ein." },
+        { "q": "[Kommst du mit?|Mitkommst du?]", "a": "Kommst du mit?" },
+        { "q": "[Ich verstehe das nicht.|Ich stehe das nicht ver.]", "a": "Ich verstehe das nicht." },
+        { "q": "[Ich muss früh aufstehen.|Ich muss früh stehe auf.]", "a": "Ich muss früh aufstehen." },
+        { "q": "[Der Film fängt an um acht.|Der Film fängt um acht an.]", "a": "Der Film fängt um acht an." },
+        { "q": "[Jonas fernsieht jeden Abend.|Jonas sieht jeden Abend fern.]", "a": "Jonas sieht jeden Abend fern." }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une verbo y significado",
+      "title_de": "Verbinde Verb und Bedeutung",
+      "icon": "🔗",
+      "es": "Une cada verbo con su traducción.",
+      "de": "Verbinde die Verben mit der Übersetzung.",
+      "pairs": [
+        ["aufstehen", "levantarse"],
+        ["anrufen", "llamar por teléfono"],
+        ["einkaufen", "hacer la compra"],
+        ["fernsehen", "ver la tele"],
+        ["mitkommen", "venir con alguien"],
+        ["aufräumen", "recoger, ordenar"],
+        ["zumachen", "cerrar"],
+        ["einschlafen", "dormirse"]
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "¿Grita o susurra?",
+      "title_de": "Wo ist die Betonung?",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte. Si cae en el prefijo, el verbo es separable.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        { "syl": ["an", "ru", "fen"], "s": 0, "es": "llamar" },
+        { "syl": ["ver", "ste", "hen"], "s": 1, "es": "entender" },
+        { "syl": ["auf", "ste", "hen"], "s": 0, "es": "levantarse" },
+        { "syl": ["be", "zah", "len"], "s": 1, "es": "pagar" },
+        { "syl": ["fern", "se", "hen"], "s": 0, "es": "ver la tele" },
+        { "syl": ["be", "su", "chen"], "s": 1, "es": "visitar" },
+        { "syl": ["ein", "kau", "fen"], "s": 0, "es": "hacer la compra" },
+        { "syl": ["er", "klä", "ren"], "s": 1, "es": "explicar" },
+        { "syl": ["mit", "kom", "men"], "s": 0, "es": "venir con alguien" },
+        { "syl": ["ver", "ges", "sen"], "s": 1, "es": "olvidar" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Conjuga y coloca",
+      "title_de": "Konjugiere und ergänze",
+      "icon": "✏️",
+      "es": "Completa los dos huecos con el verbo entre paréntesis: el verbo conjugado y el prefijo.",
+      "de": "Ergänze Verb und Präfix.",
+      "items": [
+        { "q": "Ich ___ um sieben Uhr ___.", "hint": "aufstehen", "a": "stehe … auf" },
+        { "q": "Lena ___ Sophie ___.", "hint": "anrufen", "a": "ruft … an" },
+        { "q": "Wir ___ am Samstag ___.", "hint": "einkaufen", "a": "kaufen … ein" },
+        { "q": "Jonas ___ jeden Abend ___.", "hint": "fernsehen", "a": "sieht … fern" },
+        { "q": "Der Kurs ___ um neun Uhr ___.", "hint": "anfangen", "a": "fängt … an" },
+        { "q": "___ du heute Abend ___?", "hint": "mitkommen", "a": "Kommst … mit" },
+        { "q": "Ihr ___ nie ___!", "hint": "aufräumen", "a": "räumt … auf" },
+        { "q": "Mehmet ___ den Späti um sechs ___.", "hint": "aufmachen", "a": "macht … auf" },
+        { "q": "Ich ___ um 18 Uhr ___.", "hint": "zurückkommen", "a": "komme … zurück" },
+        { "q": "Du ___ immer sofort ___.", "hint": "einschlafen", "a": "schläfst … ein" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Conjuga los tres verbos. Los «…» son el relleno de la frase.",
+      "de": "Konjugiere die Verben.",
+      "head": ["Persona", "einkaufen", "anrufen", "mitkommen"],
+      "rows": [
+        ["ich", "kaufe … ein", "?rufe … an", "?komme … mit"],
+        ["du", "?kaufst … ein", "rufst … an", "?kommst … mit"],
+        ["er / sie / es", "?kauft … ein", "?ruft … an", "kommt … mit"],
+        ["wir", "kaufen … ein", "?rufen … an", "?kommen … mit"],
+        ["ihr", "?kauft … ein", "ruft … an", "?kommt … mit"],
+        ["sie / Sie", "?kaufen … ein", "?rufen … an", "kommen … mit"]
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Construye la frase",
+      "title_de": "Bilde Sätze",
+      "icon": "🧱",
+      "es": "Conjuga el verbo y pon el prefijo al final. Respeta el orden de las piezas.",
+      "de": "Bilde Sätze mit dem trennbaren Verb.",
+      "items": [
+        { "q": "ich / um 7 Uhr / aufstehen", "a": "Ich stehe um 7 Uhr auf." },
+        { "q": "Lena / Jonas / anrufen", "a": "Lena ruft Jonas an." },
+        { "q": "wir / heute / einkaufen", "a": "Wir kaufen heute ein." },
+        { "q": "der Film / um 20 Uhr / anfangen", "a": "Der Film fängt um 20 Uhr an." },
+        { "q": "du / jeden Abend / fernsehen", "a": "Du siehst jeden Abend fern." },
+        { "q": "Jonas / sein Zimmer / nie / aufräumen", "a": "Jonas räumt sein Zimmer nie auf." },
+        { "q": "ihr / um acht / zurückkommen", "a": "Ihr kommt um acht zurück." },
+        { "q": "Frau Schmidt / das Fenster / zumachen", "a": "Frau Schmidt macht das Fenster zu." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Pregunta y da la vuelta",
+      "title_de": "Frage und Inversion",
+      "icon": "🔄",
+      "es": "Escribe la pregunta de sí o no (❓) y la frase que empieza por la palabra del paréntesis (🔁).",
+      "de": "Mach eine Ja/Nein-Frage und einen Satz mit dem Wort in Klammern.",
+      "labels": ["❓", "🔁"],
+      "items": [
+        { "q": "Du stehst früh auf. <i>(Morgen…)</i>", "a": ["Stehst du früh auf?", "Morgen stehst du früh auf."] },
+        { "q": "Ihr kommt mit. <i>(Heute…)</i>", "a": ["Kommt ihr mit?", "Heute kommt ihr mit."] },
+        { "q": "Lena ruft Jonas an. <i>(Später…)</i>", "a": ["Ruft Lena Jonas an?", "Später ruft Lena Jonas an."] },
+        { "q": "Wir kaufen im Supermarkt ein. <i>(Am Samstag…)</i>", "a": ["Kaufen wir im Supermarkt ein?", "Am Samstag kaufen wir im Supermarkt ein."] },
+        { "q": "Der Kurs fängt um neun an. <i>(Heute…)</i>", "a": ["Fängt der Kurs um neun an?", "Heute fängt der Kurs um neun an."] },
+        { "q": "Du siehst fern. <i>(Am Abend…)</i>", "a": ["Siehst du fern?", "Am Abend siehst du fern."] }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧩",
+      "es": "Ordena las fichas. Recuerda: verbo en posición 2 (o 1) y prefijo al final.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "auf / Ich / um / stehe / sechs", "a": "Ich stehe um sechs auf." },
+        { "q": "an / Lena / mich / ruft", "a": "Lena ruft mich an." },
+        { "q": "du / mit / Kommst / ?", "a": "Kommst du mit?" },
+        { "q": "ein / kaufe / Morgen / ich", "a": "Morgen kaufe ich ein." },
+        { "q": "stehst / Wann / auf / du / ?", "a": "Wann stehst du auf?" },
+        { "q": "Film / fängt / an / Der / um / acht", "a": "Der Film fängt um acht an." },
+        { "q": "Abend / heute / vor / Was / du / hast / ?", "a": "Was hast du heute Abend vor?" },
+        { "q": "nie / Jonas / auf / räumt", "a": "Jonas räumt nie auf." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En «Ich stehe um 7 Uhr auf», auf va al final.", "a": true },
+        { "q": "verstehen es separable: «Ich stehe das ver».", "a": false, "why": "ver- no se separa: Ich verstehe das." },
+        { "q": "Con müssen, el separable va junto y al final: Ich muss aufstehen.", "a": true },
+        { "q": "En los separables la fuerza va en el prefijo: ÁNrufen.", "a": true },
+        { "q": "anfangen no cambia de vocal: «er anfangt».", "a": false, "why": "er fängt an, como fangen → fängt" },
+        { "q": "En una pregunta, el prefijo va al principio: «Mitkommst du?».", "a": false, "why": "Kommst du mit?" },
+        { "q": "fernsehen es, literalmente, «ver de lejos»: ver la tele.", "a": true },
+        { "q": "En «Ich komme aus Spanien», aus es un prefijo separable.", "a": false, "why": "aquí aus es una preposición: aus Spanien = de España" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza al fugitivo",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich aufstehe um sechs Uhr.", "a": "Ich stehe um sechs Uhr auf." },
+        { "q": "Lena ruft an Jonas.", "a": "Lena ruft Jonas an." },
+        { "q": "Ich stehe das nicht ver.", "a": "Ich verstehe das nicht." },
+        { "q": "Der Film fangt um acht an.", "a": "Der Film fängt um acht an." },
+        { "q": "Mitkommst du heute?", "a": "Kommst du heute mit?" },
+        { "q": "Ich muss morgen früh stehe auf.", "a": "Ich muss morgen früh aufstehen." },
+        { "q": "Jonas sieht fern jeden Abend.", "a": "Jonas sieht jeden Abend fern." },
+        { "q": "Wir einkaufen am Samstag.", "a": "Wir kaufen am Samstag ein." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Usa du, salvo cuando ponga «usted».",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Me levanto a las siete.", "a": "Ich stehe um sieben (Uhr) auf." },
+        { "q": "¿Te vienes?", "a": "Kommst du mit?" },
+        { "q": "Lena llama a Sophie.", "a": "Lena ruft Sophie an." },
+        { "q": "Hoy hago la compra.", "a": "Heute kaufe ich ein. (o: Ich kaufe heute ein.)" },
+        { "q": "La película empieza a las ocho.", "a": "Der Film fängt um acht (Uhr) an." },
+        { "q": "Jonas ve la tele.", "a": "Jonas sieht fern." },
+        { "q": "No lo entiendo.", "a": "Ich verstehe das nicht. (o: Ich verstehe es nicht.)" },
+        { "q": "¿Qué planes tienes hoy?", "a": "Was hast du heute vor?" },
+        { "q": "¿Cuándo vuelve usted?", "a": "Wann kommen Sie zurück?" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text und beantworte die Fragen.",
+      "text_title": "Der Montag von Jonas",
+      "text": [
+        "Jonas steht am Montag um zehn Uhr auf. Er ist immer müde. Um elf Uhr ruft Lena an: „Jonas, die Arbeit fängt um zehn an! Wo bist du?“",
+        "Am Nachmittag kauft Jonas im Supermarkt ein: Pizza, Chips und Cola. Dann kommt er nach Hause zurück.",
+        "Am Abend sieht er fern. Er räumt sein Zimmer nicht auf. Frau Schmidt klopft: „Jonas! Der Müll!“ Aber Jonas schläft schon auf dem Sofa ein. 😴"
+      ],
+      "items": [
+        { "q": "Jonas se levanta temprano.", "tf": true, "a": false, "why": "Er steht um zehn Uhr auf." },
+        { "q": "¿A qué hora empieza el trabajo?", "a": "Um zehn (Uhr)." },
+        { "q": "Jonas hace la compra por la tarde.", "tf": true, "a": true },
+        { "q": "Copia tres verbos separables del texto y escribe su infinitivo.", "a": "Ej.: steht … auf → aufstehen · ruft … an → anrufen · fängt … an → anfangen (también kauft … ein, kommt … zurück, sieht … fern, räumt … auf, schläft … ein)" },
+        { "q": "Jonas recoge su habitación.", "tf": true, "a": false, "why": "Er räumt sein Zimmer nicht auf." },
+        { "q": "¿Qué hace Jonas por la noche?", "a": "Er sieht fern und schläft auf dem Sofa ein." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de separables",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 10 verbos. Con cada uno, di una frase en voz alta con el prefijo al final.",
+      "de": "Finde die 10 Verben.",
+      "words": ["aufstehen", "anrufen", "einkaufen", "fernsehen", "mitkommen", "anfangen", "zumachen", "aufmachen", "vorhaben", "verstehen"],
+      "clues": ["aufstehen · levantarse", "anrufen · llamar", "einkaufen · hacer la compra", "fernsehen · ver la tele", "mitkommen · venir con alguien", "anfangen · empezar", "zumachen · cerrar", "aufmachen · abrir", "vorhaben · tener planes", "verstehen · entender (¡no se separa!)"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno: tu rutina",
+      "title_de": "Du bist dran: dein Alltag",
+      "icon": "✍️",
+      "es": "Escribe sobre tu día. Marca cada prefijo fugitivo con un círculo.",
+      "de": "Schreib über deinen Tag.",
+      "items": [
+        { "q": "Cuenta tu mañana con 3 verbos separables (aufstehen, anfangen…).", "lines": 2, "a": "Ej.: Ich stehe um sieben Uhr auf. Die Arbeit fängt um neun an. Ich rufe Lena an." },
+        { "q": "Pregunta a Lena por sus planes con 2 preguntas.", "lines": 2, "a": "Ej.: Was hast du heute Abend vor? Gehst du heute aus?" },
+        { "q": "Escribe 2 cosas que tienes que hacer mañana con «Ich muss…» (→ A1-24).", "lines": 2, "a": "Ej.: Ich muss früh aufstehen. Ich muss einkaufen." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé que en los separables el prefijo se va al final: Ich stehe um 7 <b>auf</b>.", "de": "Das Präfix steht am Satzende." },
+    { "es": "Conozco los prefijos separables: an, auf, aus, ein, mit, vor, zu, zurück, fern.", "de": "Ich kenne die trennbaren Präfixe." },
+    { "es": "Sé que be-, ver- y er- nunca se separan: Ich verstehe das.", "de": "be-, ver-, er- trenne ich nie." },
+    { "es": "Pongo el prefijo al final también en preguntas: Kommst du mit?", "de": "Auch in Fragen steht das Präfix am Ende." },
+    { "es": "Con müssen o möchten dejo el verbo junto: Ich muss aufstehen.", "de": "Mit Modalverb: Infinitiv zusammen am Ende." },
+    { "es": "Cuento mi rutina: aufstehen, anfangen, einkaufen, anrufen, fernsehen.", "de": "Ich kann meinen Alltag beschreiben." }
+  ]
+}

@@ -1,0 +1,1352 @@
+{
+  "id": "B1-09",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "ORACIONES DE RELATIVO",
+  "file_title": "Oraciones de relativo",
+  "subtitle": "Relativsätze · el «que» que describe",
+  "icon": "🔗",
+  "map": {
+    "center": "Una relativa describe a un sustantivo: der Kollege, <b>der</b> in Berlin <b>wohnt</b>. Género de fuera, caso de dentro.",
+    "listen": "der Mann, der",
+    "nodes": [
+      {
+        "title": "Parece un artículo",
+        "icon": "🪞",
+        "color": "blue",
+        "rows": [
+          [
+            "<der>der</der> · <die>die</die> · <das>das</das>",
+            "sujeto"
+          ],
+          [
+            "<pl>die</pl>",
+            "plural"
+          ]
+        ],
+        "after": "Solo se alargan tres: <b>denen</b>, <b>dessen</b>, <b>deren</b>."
+      },
+      {
+        "title": "Género: mira atrás",
+        "icon": "👈",
+        "color": "red",
+        "rows": [
+          [
+            "<der>der Tisch</der>, <b>den</b>…",
+            "la mesa que…"
+          ],
+          [
+            "<die>die Firma</die>, <b>die</b>…",
+            "la empresa que…"
+          ],
+          [
+            "<das>das Mädchen</das>, <b>das</b>…",
+            "la chica que…"
+          ]
+        ]
+      },
+      {
+        "title": "Caso: mira dentro",
+        "icon": "🔍",
+        "color": "purple",
+        "items": [
+          "sujeto: der Mann, <b>der</b> mich kennt",
+          "acusativo: der Mann, <b>den</b> ich kenne",
+          "dativo: der Mann, <b>dem</b> ich helfe"
+        ]
+      },
+      {
+        "title": "Verbo al final",
+        "icon": "🏁",
+        "color": "green",
+        "html": "Der Zug, der um acht <b>ankommt</b>, ist voll.",
+        "after": "Relativa en medio = <mark>dos comas</mark> 🥪"
+      },
+      {
+        "title": "Con preposición",
+        "icon": "🧷",
+        "color": "orange",
+        "rows": [
+          [
+            "<b>mit dem</b> ich wohne",
+            "con el que vivo"
+          ],
+          [
+            "<b>für die</b> ich arbeite",
+            "para la que trabajo"
+          ]
+        ],
+        "after": "La preposición, siempre delante."
+      },
+      {
+        "title": "dessen / deren = cuyo",
+        "icon": "🐕",
+        "color": "teal",
+        "rows": [
+          [
+            "der Nachbar, <b>dessen</b> Hund…",
+            "der, das"
+          ],
+          [
+            "die Nachbarin, <b>deren</b> Katze…",
+            "die, plural"
+          ]
+        ],
+        "art": "🐈"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": [
+        "der Film, <s>dass</s> ich sehe"
+      ],
+      "good": [
+        "der Film, <b>den</b> ich sehe"
+      ],
+      "note": "El «que» que describe a un sustantivo no es dass: es der, die, das… con su género y su caso."
+    },
+    "mini": {
+      "es": "Escribe el relativo:",
+      "de": "Schreib das Relativpronomen.",
+      "items": [
+        {
+          "q": "👨 der Mann, ___ dort steht",
+          "a": "der"
+        },
+        {
+          "q": "🎬 der Film, ___ ich sehe",
+          "a": "den"
+        },
+        {
+          "q": "📖 das Buch, ___ ich lese",
+          "a": "das"
+        },
+        {
+          "q": "👔 der Chef, ___ ich helfe",
+          "a": "dem"
+        },
+        {
+          "q": "👫 die Leute, ___ ich helfe",
+          "a": "denen"
+        }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es una relativa?",
+      "title_de": "Was ist ein Relativsatz?",
+      "icon": "🔎",
+      "es": "En «el compañero <b>que</b> vive en Berlín» hay una frase metida dentro de otra para <b>describir</b> a alguien: «que vive en Berlín». Es una <b>oración de relativo</b>. En español casi todo es «que». En alemán ese «que» es el <b>pronombre relativo</b> y se parece muchísimo al artículo: <der>der</der>, <die>die</die>, <das>das</das>… Tiene dos jefes: el sustantivo que describe le da el <mark>género</mark>, y su propia frase le da el <mark>caso</mark>. Y, como toda subordinada, manda el verbo al final (→ A2-13).",
+      "de": "Ein Relativsatz beschreibt ein Nomen. Das Relativpronomen hat das Genus des Nomens und den Kasus aus dem Relativsatz. Das Verb steht am Ende.",
+      "formula": [
+        "Das ist der Kollege, + *der* + in Berlin + *wohnt*.",
+        "Das ist die Kollegin, + *die* + in Berlin + *wohnt*."
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · El «que» parece un artículo",
+      "title_de": "Relativpronomen = fast der Artikel",
+      "icon": "🪞",
+      "es": "Buena noticia: ya conoces casi todas las formas. Cuando el relativo es el <b>sujeto</b> de su frase (el que hace la acción), es idéntico al artículo: <der>der</der>, <die>die</die>, <das>das</das> y, en plural, <pl>die</pl>. El sustantivo al que se refiere se llama <b>antecedente</b> («el que va antes»): en «el libro que leo», el antecedente es «libro». Ojo: detrás del relativo <em>no</em> va el sustantivo otra vez. El relativo lo sustituye entero.",
+      "de": "Im Nominativ ist das Relativpronomen wie der Artikel: der, die, das, Plural die.",
+      "formula": [
+        "der Kollege → *der*",
+        "die Kollegin → *die*",
+        "das Team → *das*",
+        "die Kollegen → *die*"
+      ],
+      "examples": [
+        {
+          "de": "Das ist <der>der Kollege</der>, der mir immer hilft.",
+          "es": "Este es el compañero que siempre me ayuda.",
+          "icon": "🤝"
+        },
+        {
+          "de": "Wo ist <die>die Tasche</die>, die hier lag?",
+          "es": "¿Dónde está el bolso que estaba aquí?",
+          "icon": "👜"
+        },
+        {
+          "de": "<das>Das Handy</das>, das auf dem Tisch liegt, ist von Jonas.",
+          "es": "El móvil que está en la mesa es de Jonas.",
+          "icon": "📱"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Género: mira hacia atrás",
+      "title_de": "Genus und Zahl: vom Nomen davor",
+      "icon": "👈",
+      "color": "red",
+      "es": "El relativo copia el <b>género y el número</b> (singular o plural) del antecedente <mark>en alemán</mark>, no en español. «La mesa que compré» empieza con <der>der Tisch</der>, así que el relativo es masculino. Y das Mädchen, aunque sea una chica, pide <b>das</b>. Truco: busca el sustantivo que está justo antes de la coma y pregúntate «¿der, die, das o plural?».",
+      "de": "Das Relativpronomen hat dasselbe Genus und dieselbe Zahl wie das Nomen davor.",
+      "formula": [
+        "*der* Tisch, + *den* + ich gekauft habe",
+        "*die* Lampe, + *die* + ich gekauft habe",
+        "*das* Sofa, + *das* + ich gekauft habe"
+      ],
+      "examples": [
+        {
+          "de": "<der>Der Tisch</der>, den ich gekauft habe, ist zu groß.",
+          "es": "La mesa que compré es demasiado grande.",
+          "icon": "🍽️"
+        },
+        {
+          "de": "<das>Das Mädchen</das>, das neben mir wohnt, spielt Klavier.",
+          "es": "La chica que vive a mi lado toca el piano.",
+          "icon": "🎹"
+        },
+        {
+          "de": "<pl>Die Getränke</pl>, die Mehmet verkauft, sind immer kalt.",
+          "es": "Las bebidas que vende Mehmet siempre están frías.",
+          "icon": "🥤"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Caso: mira hacia dentro",
+      "title_de": "Der Kasus kommt aus dem Relativsatz",
+      "icon": "🔍",
+      "color": "purple",
+      "es": "El <b>caso</b> es el papel de una palabra en la frase: <b>sujeto</b>, el que hace (nominativo); <b>complemento directo</b>, lo que recibe la acción (acusativo, → A1-21); o «a quién», el indirecto (dativo, → A2-05). Para el relativo cuenta <mark>su papel dentro de la relativa</mark>, no el del antecedente en la principal. Truco: convierte la relativa en una frase normal. «…, den ich kenne» → Ich kenne <b>den Mann</b>. Si ahí iría en acusativo, el relativo también.",
+      "de": "Der Kasus des Relativpronomens hängt vom Verb im Relativsatz ab.",
+      "formula": [
+        "Der Mann, + *der* + mich kennt → er kennt mich (Nom.)",
+        "Der Mann, + *den* + ich kenne → ich kenne ihn (Akk.)",
+        "Der Mann, + *dem* + ich helfe → ich helfe ihm (Dat.)"
+      ],
+      "examples": [
+        {
+          "de": "Das ist der Kollege, <b>der</b> mich angerufen hat.",
+          "es": "Este es el compañero que me ha llamado.",
+          "icon": "📞"
+        },
+        {
+          "de": "Das ist der Kollege, <b>den</b> ich nicht mag.",
+          "es": "Este es el compañero que no me cae bien.",
+          "icon": "😒"
+        },
+        {
+          "de": "Das ist der Kollege, <b>dem</b> ich immer helfe.",
+          "es": "Este es el compañero al que siempre ayudo.",
+          "icon": "🤝"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Verbo al final, coma siempre",
+      "title_de": "Verb am Ende, immer mit Komma",
+      "icon": "🏁",
+      "color": "green",
+      "es": "La relativa es una subordinada: el <b>verbo conjugado</b> se va <mark>al final</mark>, como con weil (→ A2-13). Los separables se juntan (…, der morgen <b>ankommt</b>) y, si hay dos verbos, el conjugado va el último (…, den ich gesehen <b>habe</b>). Y siempre lleva <b>coma</b>. Si la relativa cae en medio de la frase, lleva <em>dos</em>: una al entrar y otra al salir, como el pan de un sándwich 🥪.",
+      "de": "Im Relativsatz steht das konjugierte Verb am Ende. Vor und nach dem Relativsatz steht ein Komma.",
+      "formula": [
+        "Der Zug, + *der* + um acht Uhr + *ankommt*, + hat Verspätung."
+      ],
+      "examples": [
+        {
+          "de": "Der Zug, der um acht Uhr <b>ankommt</b>, hat wieder Verspätung.",
+          "es": "El tren que llega a las ocho vuelve a llevar retraso.",
+          "icon": "🚆"
+        },
+        {
+          "de": "Das ist der Film, den ich gestern gesehen <b>habe</b>.",
+          "es": "Esta es la película que vi ayer.",
+          "icon": "🎬"
+        },
+        {
+          "de": "Ich suche eine Wohnung, die nicht so teuer <b>ist</b>.",
+          "es": "Busco un piso que no sea tan caro.",
+          "icon": "🏠"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Las tres alargadas",
+      "title_de": "denen, dessen, deren",
+      "icon": "📏",
+      "color": "orange",
+      "es": "Comparado con el artículo, el relativo solo cambia en <b>tres</b> formas, y las tres son el artículo <mark>alargado</mark>: dativo plural <b>denen</b> (artículo: den), y los genitivos <b>dessen</b> (des) y <b>deren</b> (der). Todo lo demás es igual que el artículo. La que más se olvida es <b>denen</b>: «los vecinos a los que ayudo» = die Nachbarn, <b>denen</b> ich helfe. Truco: el plural es más gente, así que pide más letras: den → de<b>nen</b>.",
+      "de": "Nur drei Formen sind anders als der Artikel: denen (Dativ Plural), dessen und deren (Genitiv).",
+      "formula": [
+        "den Nachbarn (artículo) → *denen* (relativo)",
+        "des → *dessen* · der → *deren*"
+      ],
+      "examples": [
+        {
+          "de": "Das sind die Nachbarn, <b>denen</b> ich manchmal helfe.",
+          "es": "Estos son los vecinos a los que a veces ayudo.",
+          "icon": "🏘️"
+        },
+        {
+          "de": "Die Kunden, <b>denen</b> wir geschrieben haben, antworten nicht.",
+          "es": "Los clientes a los que hemos escrito no contestan.",
+          "icon": "📧"
+        },
+        {
+          "de": "Die Kollegen, mit <b>denen</b> ich arbeite, sind super.",
+          "es": "Los compañeros con los que trabajo son geniales.",
+          "icon": "👥"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Con preposición: delante",
+      "title_de": "Präposition + Relativpronomen",
+      "icon": "🧷",
+      "color": "teal",
+      "es": "Si el verbo va con preposición (arbeiten <b>für</b>, sprechen <b>mit</b>, wohnen <b>in</b>), la preposición se pone <mark>delante del relativo</mark>, al principio de la relativa: <b>für die</b>, <b>mit dem</b>, <b>in der</b>. ¡Igual que en español: «la empresa <b>para la que</b> trabajo»! El caso lo decide la preposición (für + acusativo, mit + dativo); el género, el antecedente. <em>Nunca</em> la dejes colgando al final, como en inglés.",
+      "de": "Die Präposition steht vor dem Relativpronomen. Sie bestimmt den Kasus.",
+      "formula": [
+        "die Firma, + *für die* + ich arbeite",
+        "der Freund, + *mit dem* + ich wohne"
+      ],
+      "examples": [
+        {
+          "de": "Das ist die Firma, <b>für die</b> ich arbeite.",
+          "es": "Esta es la empresa para la que trabajo.",
+          "icon": "🏢"
+        },
+        {
+          "de": "Jonas ist der Freund, <b>mit dem</b> ich in einer WG wohne.",
+          "es": "Jonas es el amigo con el que comparto piso.",
+          "icon": "🛋️"
+        },
+        {
+          "de": "Die Stadt, <b>in der</b> ich wohne, ist sehr grün.",
+          "es": "La ciudad en la que vivo es muy verde.",
+          "icon": "🌳"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · dessen y deren = cuyo",
+      "title_de": "dessen und deren",
+      "icon": "🐕",
+      "color": "pink",
+      "es": "Para «cuyo» (o «del que», «de la que»), usa <b>dessen</b> si el antecedente es <der>der</der> o <das>das</das>, y <b>deren</b> si es <die>die</die> o plural. Funcionan como «su»: miran al <mark>dueño</mark>, no a la cosa. Y el sustantivo de detrás va <b>sin artículo</b>: der Nachbar, dessen Hund… (no <s>dessen der Hund</s>). Suena algo formal; al hablar, mucha gente da la vuelta a la frase. Lo verás a fondo en → B2-13.",
+      "de": "dessen für der und das, deren für die und Plural. Danach kommt kein Artikel.",
+      "formula": [
+        "der Nachbar, + *dessen* + Hund + bellt",
+        "die Nachbarin, + *deren* + Katze + miaut"
+      ],
+      "examples": [
+        {
+          "de": "Das ist der Nachbar, <b>dessen</b> Hund immer bellt.",
+          "es": "Este es el vecino cuyo perro siempre ladra.",
+          "icon": "🐕"
+        },
+        {
+          "de": "Frau Schmidt ist die Vermieterin, <b>deren</b> Regeln alle kennen.",
+          "es": "La señora Schmidt es la casera cuyas normas conoce todo el mundo.",
+          "icon": "🗑️"
+        },
+        {
+          "de": "Das ist das Kind, <b>dessen</b> Eltern in Spanien leben.",
+          "es": "Este es el niño cuyos padres viven en España.",
+          "icon": "🇪🇸"
+        }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¿Dónde va la relativa?",
+      "es": "Lo normal es pegarla <b>justo detrás</b> de su sustantivo, aunque parta la frase en dos. Pero si detrás de ella solo quedaría un trocito (un participio o un infinitivo), el alemán prefiere ponerla <b>al final</b>: Ich habe den Film <b>gesehen</b>, den du mir empfohlen hast. <i>Para «lo que» (alles, was…), «donde» (wo) y «quien» (wer) hay otros relativos: → B2-13.</i>",
+      "de": "Der Relativsatz steht meistens direkt nach dem Nomen. Ist danach nur noch ein Partizip oder Infinitiv, steht er oft am Satzende."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los pronombres relativos",
+      "title_de": "Die Relativpronomen",
+      "icon": "🧭",
+      "head": [
+        "Caso",
+        "<der>masculino</der>",
+        "<die>femenino</die>",
+        "<das>neutro</das>",
+        "<pl>plural</pl>"
+      ],
+      "rows": [
+        [
+          "Nominativo (sujeto)",
+          "der",
+          "die",
+          "das",
+          "die"
+        ],
+        [
+          "Acusativo (directo)",
+          "den",
+          "die",
+          "das",
+          "die"
+        ],
+        [
+          "Dativo (a quién)",
+          "dem",
+          "der",
+          "dem",
+          "<b>denen</b>"
+        ],
+        [
+          "Genitivo (cuyo)",
+          "<b>dessen</b>",
+          "<b>deren</b>",
+          "<b>dessen</b>",
+          "<b>deren</b>"
+        ]
+      ],
+      "note": "En negrita, las tres formas que no son iguales al artículo. Todo lo demás, idéntico a der/die/das.",
+      "note_de": "Fett: die Formen, die anders als der Artikel sind."
+    },
+    {
+      "t": "compare",
+      "title": "¿dass o der/die/das?",
+      "title_de": "dass oder Relativpronomen?",
+      "icon": "⚖️",
+      "es": "Truco: si puedes cambiar el «que» por <b>el cual / la cual / los cuales</b>, es relativo. Si no, es dass.",
+      "de": "Kann man „que“ durch „el cual“ ersetzen? Dann Relativpronomen.",
+      "cols": [
+        {
+          "head": "dass · «que» conjunción",
+          "color": "red",
+          "items": [
+            "va tras decir, pensar, saber…",
+            "no describe a ningún sustantivo",
+            "no cambia nunca",
+            "Ich weiß, <b>dass</b> er kommt."
+          ]
+        },
+        {
+          "head": "der/die/das · «que» relativo",
+          "color": "blue",
+          "items": [
+            "va justo tras un sustantivo",
+            "lo describe: «el cual, la cual»",
+            "cambia con género y caso",
+            "der Mann, <b>der</b> kommt"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Gente y cosas para describir",
+      "title_de": "Menschen und Dinge im Alltag",
+      "icon": "🗂️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        {
+          "de": "<der>der Kollege</der>, -n",
+          "es": "el compañero (de trabajo)",
+          "icon": "🧑‍💼",
+          "say": "deea koléegə"
+        },
+        {
+          "de": "<die>die Kollegin</die>, -nen",
+          "es": "la compañera",
+          "icon": "👩‍💼",
+          "say": "dii koléeguin"
+        },
+        {
+          "de": "<der>der Kunde</der>, -n",
+          "es": "el cliente",
+          "icon": "🛍️",
+          "say": "deea kúndə"
+        },
+        {
+          "de": "<der>der Mitbewohner</der>, -",
+          "es": "el compañero de piso",
+          "icon": "🛋️",
+          "say": "deea mítbəvoona"
+        },
+        {
+          "de": "<die>die Vermieterin</die>, -nen",
+          "es": "la casera",
+          "icon": "🔑",
+          "say": "dii feamíitərin"
+        },
+        {
+          "de": "<der>der Nachbar</der>, -n",
+          "es": "el vecino",
+          "icon": "🏘️",
+          "say": "deea nájbaa"
+        },
+        {
+          "de": "<der>der Vertrag</der>, ¨-e",
+          "es": "el contrato",
+          "icon": "📝",
+          "say": "deea featráak"
+        },
+        {
+          "de": "<die>die Rechnung</die>, -en",
+          "es": "la factura, la cuenta",
+          "icon": "🧾",
+          "say": "dii réçnung"
+        },
+        {
+          "de": "<der>der Termin</der>, -e",
+          "es": "la cita",
+          "icon": "📅",
+          "say": "deea termíin"
+        },
+        {
+          "de": "<die>die Abteilung</die>, -en",
+          "es": "el departamento",
+          "icon": "🏢",
+          "say": "dii aptáilung"
+        },
+        {
+          "de": "<das>das Angebot</das>, -e",
+          "es": "la oferta",
+          "icon": "🏷️",
+          "say": "das ángəboot"
+        },
+        {
+          "de": "<das>das Gerät</das>, -e",
+          "es": "el aparato",
+          "icon": "🔌",
+          "say": "das gəréet"
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {
+          "de": "Ich habe einen Mitbewohner, der nie den Müll rausbringt.",
+          "es": "Tengo un compañero de piso que nunca saca la basura.",
+          "icon": "🗑️"
+        },
+        {
+          "de": "Frau Schmidt ist eine Vermieterin, die alles kontrolliert.",
+          "es": "La señora Schmidt es una casera que lo controla todo.",
+          "icon": "🧐"
+        },
+        {
+          "de": "Wie heißt die Serie, die in Berlin spielt?",
+          "es": "¿Cómo se llama la serie que pasa en Berlín?",
+          "icon": "📺"
+        },
+        {
+          "de": "Das ist der Späti, in dem ich abends mein Bier kaufe.",
+          "es": "Este es el Späti en el que compro mi cerveza por la noche.",
+          "icon": "🍺"
+        },
+        {
+          "de": "Sophie ist die Tandempartnerin, mit der ich Deutsch übe.",
+          "es": "Sophie es la compañera de tándem con la que practico alemán.",
+          "icon": "🗣️"
+        },
+        {
+          "de": "Der Termin, den ich beim Bürgeramt habe, ist erst im März.",
+          "es": "La cita que tengo en el Bürgeramt no es hasta marzo.",
+          "icon": "🏛️"
+        },
+        {
+          "de": "Die Kollegen, denen ich Kuchen mitgebracht habe, lieben mich jetzt.",
+          "es": "Los compañeros a los que les traje pastel ahora me adoran.",
+          "icon": "🍰"
+        },
+        {
+          "de": "Hast du die E-Mail gelesen, die Herr Weber geschickt hat?",
+          "es": "¿Has leído el correo que ha mandado el señor Weber?",
+          "icon": "📧"
+        },
+        {
+          "de": "Eichhörnchen ist ein Wort, das ich nie richtig aussprechen kann.",
+          "es": "«Eichhörnchen» (ardilla, <code>áiçhörnçən</code>) es una palabra que nunca consigo pronunciar bien.",
+          "icon": "🐿️"
+        },
+        {
+          "de": "Die Stadt, in der ich geboren bin, liegt am Meer.",
+          "es": "La ciudad en la que nací está junto al mar.",
+          "icon": "🌊"
+        },
+        {
+          "de": "Ich suche jemanden, der Spanisch spricht.",
+          "es": "Busco a alguien que hable español.",
+          "icon": "🔎"
+        },
+        {
+          "de": "Kennst du den Mann, dessen Fahrrad hier steht?",
+          "es": "¿Conoces al hombre cuya bici está aquí?",
+          "icon": "🚲"
+        }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        {
+          "bad": "der Mann, dass ich kenne",
+          "good": "der Mann, <b>den</b> ich kenne",
+          "why": "El «que» que describe a un sustantivo no es dass. Es un relativo, con su género y su caso.",
+          "why_de": "Nach einem Nomen: Relativpronomen, nicht dass."
+        },
+        {
+          "bad": "der Tisch, die ich gekauft habe",
+          "good": "der Tisch, <b>den</b> ich gekauft habe",
+          "why": "En español es «la mesa», pero Tisch es der. Y es complemento directo: den.",
+          "why_de": "der Tisch → maskulin, Akkusativ → den."
+        },
+        {
+          "bad": "der Kollege, der ich helfe",
+          "good": "der Kollege, <b>dem</b> ich helfe",
+          "why": "Mira dentro: helfen pide dativo (ich helfe ihm). Masculino dativo = dem.",
+          "why_de": "helfen + Dativ → dem."
+        },
+        {
+          "bad": "die Kinder, den ich helfe",
+          "good": "die Kinder, <b>denen</b> ich helfe",
+          "why": "Dativo plural del relativo: denen, la forma alargada.",
+          "why_de": "Dativ Plural: denen."
+        },
+        {
+          "bad": "die Frau, die wohnt oben",
+          "good": "die Frau, die oben <b>wohnt</b>",
+          "why": "La relativa es subordinada: verbo conjugado al final.",
+          "why_de": "Im Relativsatz steht das Verb am Ende."
+        },
+        {
+          "bad": "die Firma, die ich für arbeite",
+          "good": "die Firma, <b>für die</b> ich arbeite",
+          "why": "La preposición va delante del relativo, no al final como en inglés.",
+          "why_de": "Die Präposition steht vor dem Relativpronomen."
+        },
+        {
+          "bad": "der Nachbar, dessen der Hund bellt",
+          "good": "der Nachbar, <b>dessen Hund</b> bellt",
+          "why": "Tras dessen y deren, el sustantivo va sin artículo.",
+          "why_de": "Nach dessen/deren kein Artikel."
+        },
+        {
+          "bad": "Der Film den ich gesehen habe ist gut.",
+          "good": "Der Film<b>,</b> den ich gesehen habe<b>,</b> ist gut.",
+          "why": "Relativa en medio: coma al entrar y coma al salir.",
+          "why_de": "Der Relativsatz steht zwischen zwei Kommas."
+        }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "La receta en 4 pasos",
+      "title_de": "In 4 Schritten zum Relativsatz",
+      "color": "orange",
+      "items": [
+        {
+          "es": "<b>Mira atrás:</b> ¿qué sustantivo describes y qué género tiene? <der>der Kollege</der> → masculino.",
+          "de": "Welches Nomen? Welches Genus?"
+        },
+        {
+          "es": "<b>Haz la frase normal:</b> escribe la relativa como frase suelta. Ich helfe <b>dem Kollegen</b>.",
+          "de": "Mach einen normalen Satz."
+        },
+        {
+          "es": "<b>Mira dentro:</b> ¿qué caso tiene ahí el sustantivo? ¿Hay preposición? → dativo: <b>dem</b>.",
+          "de": "Welcher Kasus? Gibt es eine Präposition?"
+        },
+        {
+          "es": "<b>Monta:</b> coma + (preposición) + relativo + resto + <mark>verbo al final</mark>: …, dem ich helfe. Si la frase sigue, otra coma.",
+          "de": "Komma, Relativpronomen, Verb am Ende."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Primer día en la oficina",
+      "title_de": "Der erste Tag im Büro",
+      "lines": [
+        {
+          "who": "Lena",
+          "de": "Willkommen! Siehst du den Mann, der dort am Fenster sitzt?",
+          "es": "¡Bienvenido! ¿Ves al hombre que está sentado junto a la ventana?"
+        },
+        {
+          "who": "Tú",
+          "de": "Den mit der Brille? Ist das Herr Weber?",
+          "es": "¿El de las gafas? ¿Es el señor Weber?"
+        },
+        {
+          "who": "Lena",
+          "de": "Genau. Das ist der Chef, dem du jeden Montag deinen Bericht schickst.",
+          "es": "Exacto. Es el jefe al que le mandas el informe cada lunes."
+        },
+        {
+          "who": "Tú",
+          "de": "Und die Frau, mit der er gerade spricht?",
+          "es": "¿Y la mujer con la que está hablando ahora?"
+        },
+        {
+          "who": "Lena",
+          "de": "Das ist Anna, deren Team das neue Projekt macht.",
+          "es": "Es Anna, cuyo equipo lleva el proyecto nuevo."
+        },
+        {
+          "who": "Tú",
+          "de": "Und wo ist die Kaffeemaschine, von der alle reden?",
+          "es": "¿Y dónde está la cafetera de la que habla todo el mundo?"
+        },
+        {
+          "who": "Lena",
+          "de": "Die ist leider kaputt. Das ist das Problem, das wir seit Wochen haben!",
+          "es": "Por desgracia, está rota. ¡Es el problema que tenemos desde hace semanas!"
+        },
+        {
+          "who": "Tú",
+          "de": "Ein Büro, in dem es keinen Kaffee gibt? Das ist wirklich ein Problem! 😅",
+          "es": "¿Una oficina en la que no hay café? ¡Eso sí que es un problema!"
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El espía de los dos pasaportes",
+      "title_de": "Der Spion mit zwei Pässen",
+      "es": "El relativo es un espía 🕵️ con dos pasaportes. El sustantivo de <b>atrás</b> le da el <b>género</b>: «¿quién eres?» → der, die, das o plural. Su frase de <b>dentro</b> le da el <b>caso</b>: «¿qué haces aquí?» → sujeto, acusativo, dativo o preposición. Dos preguntas, siempre en ese orden: <mark>mira atrás, mira dentro</mark>. Y antes de entregar la misión: verbo al fondo y comas en su sitio.",
+      "de": "Schau nach hinten (Genus) und nach innen (Kasus). Dann: Verb ans Ende und Kommas setzen."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿der, den o dem?",
+      "title_de": "der, den oder dem?",
+      "icon": "⭕",
+      "es": "Todos los antecedentes son masculinos. Mira dentro de la relativa y rodea el caso correcto.",
+      "de": "Kreise das richtige Relativpronomen ein.",
+      "items": [
+        {
+          "q": "Das ist der Kollege, [der|den|dem] neben mir sitzt.",
+          "a": "der"
+        },
+        {
+          "q": "Das ist der Kollege, [der|den|dem] ich jeden Tag sehe.",
+          "a": "den"
+        },
+        {
+          "q": "Das ist der Kollege, [der|den|dem] ich oft helfe.",
+          "a": "dem"
+        },
+        {
+          "q": "Der Döner, [der|den|dem] Mehmet macht, ist der beste.",
+          "a": "den"
+        },
+        {
+          "q": "Der Chef, [der|den|dem] ich die E-Mail geschickt habe, antwortet nicht.",
+          "a": "dem"
+        },
+        {
+          "q": "Der Zug, [der|den|dem] um neun abfährt, ist voll.",
+          "a": "der"
+        },
+        {
+          "q": "Jonas ist ein Mitbewohner, [der|den|dem] ich vertraue. <i>(vertrauen + Dat.)</i>",
+          "a": "dem"
+        },
+        {
+          "q": "Der Film, [der|den|dem] wir gestern gesehen haben, war zu lang.",
+          "a": "den"
+        },
+        {
+          "q": "Der Nachbar, [der|den|dem] immer laut Musik hört, ist eigentlich nett.",
+          "a": "der"
+        },
+        {
+          "q": "Der Termin, [der|den|dem] ich morgen habe, ist wichtig.",
+          "a": "den"
+        }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Qué caso?",
+      "title_de": "Welcher Kasus?",
+      "icon": "🗂️",
+      "es": "Mira quién es el sujeto en cada trozo de relativa y clasifica el relativo por su caso.",
+      "de": "Ordne die Relativsätze nach dem Kasus.",
+      "cats": [
+        {
+          "name": "Nominativo (sujeto)",
+          "words": [
+            "der mich anruft",
+            "die mir hilft",
+            "das hier liegt",
+            "die laut sind"
+          ]
+        },
+        {
+          "name": "Acusativo",
+          "words": [
+            "den ich kenne",
+            "die ich liebe",
+            "das ich lese",
+            "die wir einladen"
+          ]
+        },
+        {
+          "name": "Dativo",
+          "words": [
+            "dem ich helfe",
+            "der ich danke",
+            "denen wir schreiben",
+            "dem ich glaube"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une español y alemán",
+      "title_de": "Verbinde Spanisch und Deutsch",
+      "icon": "🔗",
+      "es": "Une cada trozo español con su versión alemana. ¡Fíjate en el caso!",
+      "de": "Verbinde die Satzteile.",
+      "pairs": [
+        [
+          "el hombre que me conoce",
+          "der Mann, der mich kennt"
+        ],
+        [
+          "el hombre al que conozco",
+          "der Mann, den ich kenne"
+        ],
+        [
+          "el hombre al que ayudo",
+          "der Mann, dem ich helfe"
+        ],
+        [
+          "la mujer con la que hablo",
+          "die Frau, mit der ich spreche"
+        ],
+        [
+          "los niños a los que ayudo",
+          "die Kinder, denen ich helfe"
+        ],
+        [
+          "el vecino cuyo perro ladra",
+          "der Nachbar, dessen Hund bellt"
+        ],
+        [
+          "la vecina cuyo gato maúlla",
+          "die Nachbarin, deren Katze miaut"
+        ],
+        [
+          "la casa en la que vivo",
+          "das Haus, in dem ich wohne"
+        ]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa con el relativo",
+      "title_de": "Ergänze das Relativpronomen",
+      "icon": "✏️",
+      "es": "Mira atrás (género) y mira dentro (caso). Escribe el relativo.",
+      "de": "Ergänze das Relativpronomen.",
+      "items": [
+        {
+          "q": "Die Frau, ___ dort steht, ist meine Chefin.",
+          "a": "die"
+        },
+        {
+          "q": "Das Buch, ___ du mir gegeben hast, ist super.",
+          "a": "das"
+        },
+        {
+          "q": "Die Kollegen, ___ ich geholfen habe, sind nett.",
+          "a": "denen"
+        },
+        {
+          "q": "Die Wohnung, ___ wir gefunden haben, ist hell.",
+          "a": "die"
+        },
+        {
+          "q": "Das Mädchen, ___ ich Nachhilfe gebe, ist zwölf.",
+          "a": "dem"
+        },
+        {
+          "q": "Die Leute, ___ in der WG wohnen, sind laut.",
+          "a": "die"
+        },
+        {
+          "q": "Die Nachbarin, ___ ich meinen Schlüssel gegeben habe, ist im Urlaub.",
+          "a": "der",
+          "hint": "geben: ¿a quién? → dativo"
+        },
+        {
+          "q": "Der Laptop, ___ ich gekauft habe, ist schon kaputt.",
+          "a": "den"
+        },
+        {
+          "q": "Die Freunde, ___ wir die Fotos zeigen, lachen.",
+          "a": "denen"
+        },
+        {
+          "q": "Das Restaurant, ___ neben dem Bahnhof ist, ist billig.",
+          "a": "das"
+        }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa los pronombres relativos. Marca las tres formas «alargadas».",
+      "de": "Ergänze die Relativpronomen.",
+      "head": [
+        "Caso",
+        "masculino",
+        "femenino",
+        "neutro",
+        "plural"
+      ],
+      "rows": [
+        [
+          "Nominativo",
+          "der",
+          "?die",
+          "?das",
+          "die"
+        ],
+        [
+          "Acusativo",
+          "?den",
+          "die",
+          "?das",
+          "?die"
+        ],
+        [
+          "Dativo",
+          "?dem",
+          "?der",
+          "dem",
+          "?denen"
+        ],
+        [
+          "Genitivo",
+          "?dessen",
+          "?deren",
+          "?dessen",
+          "deren"
+        ]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Preposición + relativo",
+      "title_de": "Präposition + Relativpronomen",
+      "icon": "🧷",
+      "es": "Escribe la preposición y el relativo. La pista te dice qué preposición pide el verbo.",
+      "de": "Ergänze Präposition und Relativpronomen.",
+      "items": [
+        {
+          "q": "Das ist die Firma, ____ ich arbeite. <i>(arbeiten für)</i>",
+          "a": "für die"
+        },
+        {
+          "q": "Jonas ist der Freund, ____ ich zusammenwohne. <i>(mit)</i>",
+          "a": "mit dem"
+        },
+        {
+          "q": "Das ist die Stadt, ____ ich geboren bin. <i>(in + Dat.)</i>",
+          "a": "in der"
+        },
+        {
+          "q": "Der Bus, ____ ich warte, kommt nicht. <i>(warten auf)</i>",
+          "a": "auf den"
+        },
+        {
+          "q": "Das Projekt, ____ wir sprechen, ist geheim. <i>(sprechen über)</i>",
+          "a": "über das"
+        },
+        {
+          "q": "Die Kollegen, ____ ich Mittag esse, sind lustig. <i>(mit)</i>",
+          "a": "mit denen"
+        },
+        {
+          "q": "Das ist das Café, ____ ich jeden Tag vorbeigehe. <i>(an + Dat.)</i>",
+          "a": "an dem"
+        },
+        {
+          "q": "Die Party, ____ ich mich freue, ist am Samstag. <i>(sich freuen auf)</i>",
+          "a": "auf die"
+        }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿dessen o deren?",
+      "title_de": "dessen oder deren?",
+      "icon": "🐕",
+      "es": "Mira al dueño, no a la cosa: der/das → dessen; die/plural → deren.",
+      "de": "Kreise dessen oder deren ein.",
+      "items": [
+        {
+          "q": "Der Kollege, [dessen|deren] Auto kaputt ist, kommt mit dem Bus.",
+          "a": "dessen"
+        },
+        {
+          "q": "Die Nachbarin, [dessen|deren] Katze miaut, ist im Urlaub.",
+          "a": "deren"
+        },
+        {
+          "q": "Das Kind, [dessen|deren] Mutter Ärztin ist, heißt Leo.",
+          "a": "dessen"
+        },
+        {
+          "q": "Die Studenten, [dessen|deren] Prüfung morgen ist, lernen viel.",
+          "a": "deren"
+        },
+        {
+          "q": "Herr Weber, [dessen|deren] Tochter in Madrid lebt, spricht etwas Spanisch.",
+          "a": "dessen"
+        },
+        {
+          "q": "Die Firma, [dessen|deren] Chef Herr Weber ist, sucht Leute.",
+          "a": "deren"
+        },
+        {
+          "q": "Das Restaurant, [dessen|deren] Pizza so gut ist, ist heute zu.",
+          "a": "dessen"
+        },
+        {
+          "q": "Lena, [dessen|deren] Bruder in Spanien wohnt, fliegt oft nach Valencia.",
+          "a": "deren"
+        }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {
+          "q": "El relativo toma el género del sustantivo al que describe.",
+          "a": true
+        },
+        {
+          "q": "El caso del relativo lo decide el verbo de la frase principal.",
+          "a": false,
+          "why": "lo decide su propia frase, la relativa"
+        },
+        {
+          "q": "En la relativa, el verbo conjugado va al final.",
+          "a": true
+        },
+        {
+          "q": "«Der Mann, dass ich kenne» es correcto.",
+          "a": false,
+          "why": "es den: el «que» relativo no es dass"
+        },
+        {
+          "q": "El dativo plural del relativo es denen.",
+          "a": true
+        },
+        {
+          "q": "La preposición puede ir al final de la relativa, como en inglés.",
+          "a": false,
+          "why": "va delante: für die, mit dem"
+        },
+        {
+          "q": "Tras dessen y deren, el sustantivo va sin artículo.",
+          "a": true
+        },
+        {
+          "q": "Una relativa en medio de la frase lleva dos comas.",
+          "a": true
+        },
+        {
+          "q": "Como en inglés, se puede omitir: «Der Mann ich kenne…».",
+          "a": false,
+          "why": "el relativo es obligatorio: der Mann, den ich kenne"
+        }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Une las dos frases",
+      "title_de": "Verbinde die Sätze",
+      "icon": "🔁",
+      "es": "Convierte la segunda frase en una relativa que describa la palabra subrayada.",
+      "de": "Mach aus dem zweiten Satz einen Relativsatz.",
+      "items": [
+        {
+          "q": "Das ist mein <u>Kollege</u>. Er kommt aus Wien.",
+          "a": "Das ist mein Kollege, der aus Wien kommt."
+        },
+        {
+          "q": "Das ist die <u>Wohnung</u>. Ich habe sie gemietet.",
+          "a": "Das ist die Wohnung, die ich gemietet habe."
+        },
+        {
+          "q": "Ich habe einen <u>Freund</u>. Ich helfe ihm beim Umzug.",
+          "a": "Ich habe einen Freund, dem ich beim Umzug helfe."
+        },
+        {
+          "q": "Der <u>Zug</u> hat Verspätung. Ich warte auf ihn.",
+          "a": "Der Zug, auf den ich warte, hat Verspätung."
+        },
+        {
+          "q": "Das ist <u>Frau Schmidt</u>. Ihr Hund ist sehr laut.",
+          "a": "Das ist Frau Schmidt, deren Hund sehr laut ist."
+        },
+        {
+          "q": "Wo ist das <u>Buch</u>? Du hast es mir geschenkt.",
+          "a": "Wo ist das Buch, das du mir geschenkt hast?"
+        },
+        {
+          "q": "Das sind die <u>Kollegen</u>. Ich esse oft mit ihnen zu Mittag.",
+          "a": "Das sind die Kollegen, mit denen ich oft zu Mittag esse."
+        },
+        {
+          "q": "Die <u>Kinder</u> sind laut. Ihre Eltern wohnen über uns.",
+          "a": "Die Kinder, deren Eltern über uns wohnen, sind laut."
+        }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. No olvides las comas.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        {
+          "q": "Kollege / der / Das / aus / ist / kommt / Spanien / der",
+          "a": "Das ist der Kollege, der aus Spanien kommt."
+        },
+        {
+          "q": "billig / eine / die / Ich / Wohnung / ist / suche",
+          "a": "Ich suche eine Wohnung, die billig ist."
+        },
+        {
+          "q": "den / ist / geschrieben / Brief / Wo / habe / der / ich / ?",
+          "a": "Wo ist der Brief, den ich geschrieben habe?"
+        },
+        {
+          "q": "Frau / mit / ist / gesprochen / der / Das / habe / ich / die",
+          "a": "Das ist die Frau, mit der ich gesprochen habe."
+        },
+        {
+          "q": "denen / sind / Nachbarn / Die / helfe / ich / alt",
+          "a": "Die Nachbarn, denen ich helfe, sind alt."
+        },
+        {
+          "q": "dessen / den / Kennst / Auto / Mann / steht / dort / du / ?",
+          "a": "Kennst du den Mann, dessen Auto dort steht?"
+        },
+        {
+          "q": "ankommt / Zug / hat / der / Der / Verspätung / Uhr / um / acht",
+          "a": "Der Zug, der um acht Uhr ankommt, hat Verspätung."
+        }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        {
+          "q": "Das ist der Mann, dass ich kenne.",
+          "a": "Das ist der Mann, den ich kenne."
+        },
+        {
+          "q": "Die Frau, die wohnt oben, ist nett.",
+          "a": "Die Frau, die oben wohnt, ist nett."
+        },
+        {
+          "q": "Das ist der Kollege, der ich helfe.",
+          "a": "Das ist der Kollege, dem ich helfe."
+        },
+        {
+          "q": "Die Kinder, den ich helfe, sind klein.",
+          "a": "Die Kinder, denen ich helfe, sind klein."
+        },
+        {
+          "q": "Der Tisch, die ich gekauft habe, ist groß.",
+          "a": "Der Tisch, den ich gekauft habe, ist groß."
+        },
+        {
+          "q": "Das ist die Firma, die ich für arbeite.",
+          "a": "Das ist die Firma, für die ich arbeite."
+        },
+        {
+          "q": "Das ist mein Nachbar, deren Hund bellt.",
+          "a": "Das ist mein Nachbar, dessen Hund bellt."
+        },
+        {
+          "q": "Der Film, den ich gesehen habe war lang.",
+          "a": "Der Film, den ich gesehen habe, war lang."
+        }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, haz las dos preguntas: ¿género? ¿caso?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        {
+          "q": "La mujer que vive arriba es la casera.",
+          "a": "Die Frau, die oben wohnt, ist die Vermieterin."
+        },
+        {
+          "q": "¿Es este el libro que buscas?",
+          "a": "Ist das das Buch, das du suchst?"
+        },
+        {
+          "q": "Es el jefe al que mando el informe. <i>(Bericht)</i>",
+          "a": "Das ist der Chef, dem ich den Bericht schicke."
+        },
+        {
+          "q": "Los amigos con los que viajo son de Múnich.",
+          "a": "Die Freunde, mit denen ich reise, sind aus München. (También: kommen aus München.)"
+        },
+        {
+          "q": "Busco un piso que no sea caro.",
+          "a": "Ich suche eine Wohnung, die nicht teuer ist."
+        },
+        {
+          "q": "La empresa para la que trabajo es pequeña.",
+          "a": "Die Firma, für die ich arbeite, ist klein."
+        },
+        {
+          "q": "Este es el vecino cuyo perro ladra toda la noche.",
+          "a": "Das ist der Nachbar, dessen Hund die ganze Nacht bellt."
+        },
+        {
+          "q": "El tren al que esperamos lleva retraso.",
+          "a": "Der Zug, auf den wir warten, hat Verspätung."
+        }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el correo en voz alta. Subraya todas las relativas. Después contesta.",
+      "de": "Lies die E-Mail und unterstreiche alle Relativsätze.",
+      "text_title": "Meine neue Abteilung",
+      "text": [
+        "Liebe Sophie, seit Montag arbeite ich in einer neuen Abteilung. Mein Chef ist Herr Weber, der sehr formell, aber fair ist. Die Kollegin, mit der ich das Büro teile, heißt Lena. Sie ist die Person, die mir am meisten hilft.",
+        "Dann gibt es Tim, dessen Witze leider niemand versteht, und zwei Praktikanten, denen ich gerade alles zeige. Das Projekt, an dem wir arbeiten, ist eine App für die Deutsche Bahn. Eine App für Züge, die nie pünktlich sind! 😅",
+        "Das Beste ist der Späti, der direkt neben dem Büro ist. Mehmet, dem der Späti gehört, kennt schon meine Lieblingsschokolade. Bis bald!"
+      ],
+      "items": [
+        {
+          "q": "Herr Weber es muy informal.",
+          "tf": true,
+          "a": false,
+          "why": "Er ist sehr formell, aber fair."
+        },
+        {
+          "q": "Lena comparte despacho con quien escribe.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "El Späti es de Mehmet.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "¿Por qué pone dessen delante de Witze?",
+          "a": "Porque el dueño es Tim (masculino): «cuyos chistes». No mira a Witze."
+        },
+        {
+          "q": "Copia del texto dos relativas con preposición.",
+          "a": "mit der ich das Büro teile · an dem wir arbeiten"
+        },
+        {
+          "q": "En «denen ich gerade alles zeige», ¿por qué denen?",
+          "a": "Se refiere a zwei Praktikanten (plural) y zeigen pide dativo para la persona: dativo plural = denen."
+        }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre tu gente. Usa una relativa en cada frase.",
+      "de": "Schreib über deine Leute. Benutze Relativsätze.",
+      "items": [
+        {
+          "q": "Describe a un compañero de trabajo o de piso con dos relativas (una en nominativo y otra en acusativo o dativo).",
+          "lines": 2,
+          "a": "Ej.: Jonas ist ein Mitbewohner, der immer gut gelaunt ist und dem ich alles erzählen kann."
+        },
+        {
+          "q": "Describe tu ciudad con una relativa con preposición.",
+          "lines": 2,
+          "a": "Ej.: Valencia ist die Stadt, in der ich geboren bin."
+        },
+        {
+          "q": "Escribe una frase con dessen o deren sobre un vecino.",
+          "lines": 2,
+          "a": "Ej.: Ich habe eine Nachbarin, deren Katze jeden Morgen auf meinem Balkon sitzt."
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "es": "Elijo <b>der</b>, <b>die</b>, <b>das</b> o plural según el sustantivo de atrás.",
+      "de": "Ich wähle das Relativpronomen nach dem Genus des Nomens."
+    },
+    {
+      "es": "Elijo el caso según el papel en la relativa: der, den, dem.",
+      "de": "Der Kasus kommt aus dem Relativsatz."
+    },
+    {
+      "es": "Pongo el verbo conjugado al final y las comas en su sitio.",
+      "de": "Ich stelle das Verb ans Ende und setze die Kommas."
+    },
+    {
+      "es": "Uso <b>denen</b> en dativo plural: die Leute, denen ich helfe.",
+      "de": "Im Dativ Plural sage ich denen."
+    },
+    {
+      "es": "Pongo la preposición delante: <b>mit dem</b>, <b>für die</b>, <b>in der</b>.",
+      "de": "Die Präposition steht vor dem Relativpronomen."
+    },
+    {
+      "es": "Uso <b>dessen</b> y <b>deren</b> como «cuyo».",
+      "de": "Ich kann dessen und deren benutzen."
+    }
+  ]
+}

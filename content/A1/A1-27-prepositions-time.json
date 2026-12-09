@@ -1,0 +1,573 @@
+{
+  "id": "A1-27",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "<em>AM</em>, <em>UM</em>, <em>IM</em>",
+  "file_title": "am um im",
+  "subtitle": "Temporale Präpositionen · decir cuándo: a las, el, en",
+  "icon": "⏰",
+  "map": {
+    "center": "<b>um</b> para la hora, <b>am</b> para el día y <b>im</b> para el mes: tres palabritas para decir <b>cuándo</b>.",
+    "listen": "am Wochenende",
+    "nodes": [
+      { "title": "UM · la hora", "icon": "⏰", "color": "green", "rows": [["um 8 Uhr", "a las 8"], ["um halb neun", "a las 8 y media"], ["um Mitternacht", "a medianoche"]], "after": "<b>U</b>m de <b>U</b>hr: ¡las dos con U!" },
+      { "title": "AM · el día", "icon": "📅", "color": "blue", "rows": [["am Montag", "el lunes"], ["am Wochenende", "el fin de semana"], ["am 3. Mai", "el 3 de mayo"]] },
+      { "title": "AM · parte del día", "icon": "🌇", "color": "purple", "chips": ["am Morgen", "am Mittag", "am Nachmittag", "am Abend"], "after": "<em>¡Pero!</em> in der Nacht 🌙" },
+      { "title": "IM · mes y estación", "icon": "🏖️", "color": "orange", "rows": [["im Juli", "en julio"], ["im Sommer", "en verano"]], "after": "¿Un año? Sin nada: 2026 ✓" },
+      { "title": "Desde, hasta, hacia", "icon": "↔️", "color": "teal", "rows": [["von 9 bis 17 Uhr", "de 9 a 17 h"], ["ab Montag", "a partir del lunes"], ["gegen 8 Uhr", "hacia las 8"]] },
+      { "title": "Sin preposición", "icon": "🚫", "color": "pink", "chips": ["heute", "morgen", "jeden Tag", "nächste Woche", "montags"], "art": "🗓️" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["am 8 Uhr", "in Montag"],
+      "good": ["<b>um</b> 8 Uhr", "<b>am</b> Montag"],
+      "note": "La hora exacta va con um; el día, con am. Para los días nunca se usa in."
+    },
+    "mini": {
+      "es": "Escribe um, am o im:",
+      "de": "Schreib um, am oder im.",
+      "items": [
+        { "q": "⏰ ___ 9 Uhr", "a": "um" },
+        { "q": "📅 ___ Freitag", "a": "am" },
+        { "q": "🏖️ ___ Juli", "a": "im" },
+        { "q": "☀️ ___ Sommer", "a": "im" },
+        { "q": "🌆 ___ Abend", "a": "am" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Cuándo? Tres palabritas",
+      "title_de": "Wann? Drei kleine Wörter",
+      "icon": "🔎",
+      "es": "Una <b>preposición</b> es una palabrita que va delante de otra para unirla a la frase: «<b>a</b> las ocho», «<b>en</b> julio». Para decir <b>cuándo</b> pasa algo, el español usa «a las», «el» y «en». El alemán también tiene su trío: <mark>um, am, im</mark>. La buena noticia: casi no hay excepciones. La mala: no copian al español (el lunes no es «der Montag», sino <b>am Montag</b>). Hoy montas tu agenda alemana.",
+      "de": "Für die Zeit brauchst du drei kleine Wörter: um (Uhrzeit), am (Tag) und im (Monat, Jahreszeit).",
+      "formula": ["*um* 8 Uhr → a las 8 ⏰", "*am* Montag → el lunes 📅", "*im* Juli → en julio 🏖️"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · UM + la hora del reloj",
+      "title_de": "um + Uhrzeit",
+      "icon": "⏰",
+      "color": "green",
+      "es": "Si hay <b>hora de reloj</b>, va <mark>um</mark>: es nuestro «a las». Truco: <b>U</b>m va con <b>U</b>hr (hora). Y otro: um significa también «alrededor», como las agujas que dan vueltas al reloj 🔄. Vale para todas las horas que viste en → A1-26: um halb neun, um Viertel nach drei. Y para <b>Mitternacht</b> (medianoche), que es un punto exacto del reloj.",
+      "de": "Bei der Uhrzeit sagt man um: um 8 Uhr, um halb neun, um Mitternacht.",
+      "formula": ["*um* + 8 Uhr", "*um* + halb neun", "*um* + Mitternacht"],
+      "examples": [
+        { "de": "Ich komme um acht Uhr.", "say": "iç kómə um ajt uua", "es": "Vengo a las ocho.", "icon": "🚪" },
+        { "de": "Der Film beginnt um halb neun.", "say": "deea film bəguínt um halp noin", "es": "La peli empieza a las ocho y media.", "icon": "🎬" },
+        { "de": "Um Mitternacht bin ich müde.", "say": "um mítanajt bin iç müüdə", "es": "A medianoche estoy cansado.", "icon": "🥱" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · AM + el día y la fecha",
+      "title_de": "am + Tag und Datum",
+      "icon": "📅",
+      "color": "blue",
+      "es": "Para un <b>día</b> va <mark>am</mark>: am Montag (el lunes), am Freitag (el viernes). También <b>am Wochenende</b> (el fin de semana) y las <b>fechas</b>: am 3. Mai, que se lee «am dritten Mai» (las fechas, en → A1-26). Ojo: donde el español dice «<b>el</b> lunes voy», el alemán no pone der: <s>Der Montag gehe ich</s> → <b>Am Montag</b> gehe ich.",
+      "de": "Bei Tagen, beim Datum und für das Wochenende sagt man am: am Montag, am Wochenende, am 3. Mai.",
+      "formula": ["*am* + Montag", "*am* + Wochenende", "*am* + 3. Mai"],
+      "examples": [
+        { "de": "Am Montag habe ich einen Termin.", "say": "am móontaak háabə iç áinən termíin", "es": "El lunes tengo una cita.", "icon": "📌" },
+        { "de": "Am Wochenende schlafe ich lange.", "say": "am vójən'endə shláafə iç láng-ə", "es": "El fin de semana duermo mucho.", "icon": "😴" },
+        { "de": "Mein Geburtstag ist am 3. Mai.", "say": "main gəbúuatstaak ist am drítən mai", "es": "Mi cumpleaños es el 3 de mayo.", "icon": "🎂" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · AM + mañana, tarde… ¡y la Nacht!",
+      "title_de": "am Morgen, am Abend, aber: in der Nacht",
+      "icon": "🌇",
+      "color": "purple",
+      "es": "Las <b>partes del día</b> también van con <mark>am</mark>: am Morgen, am Vormittag, am Mittag, am Nachmittag, am Abend. La única rebelde es la noche: <em>in der Nacht</em>. Y ojo con el horario español: si cenas a las 21 h, para un alemán eso ya es <b>Abend</b>. <b>Nacht</b> es la noche de dormir (más o menos de las 23 h a las 5 h) 😴.",
+      "de": "Bei Tageszeiten sagt man am: am Morgen, am Mittag, am Abend. Aber: in der Nacht!",
+      "formula": ["*am* + Morgen · Mittag · Abend", "*in der* + Nacht 🌙"],
+      "examples": [
+        { "de": "Am Morgen trinke ich Kaffee.", "say": "am mórgən trínkə iç káfe", "es": "Por la mañana tomo café.", "icon": "☕" },
+        { "de": "Am Vormittag habe ich zwei Meetings.", "say": "am fóoamitaak háabə iç tsvai míitings", "es": "Por la mañana tengo dos reuniones.", "icon": "💼" },
+        { "de": "Am Mittag ist die Kantine voll.", "say": "am mítaak ist dii kantíinə fol", "es": "A mediodía el comedor está lleno.", "icon": "🍽️" },
+        { "de": "Am Nachmittag bin ich müde.", "say": "am náajmitaak bin iç müüdə", "es": "Por la tarde estoy cansado.", "icon": "🥱" },
+        { "de": "Am Abend gehe ich ins Kino.", "say": "am áabənt guéeə iç ins kíino", "es": "Por la tarde-noche voy al cine.", "icon": "🍿" },
+        { "de": "In der Nacht schläft Jonas nicht.", "say": "in deea najt shleeft yóonas niçt", "es": "Por la noche Jonas no duerme.", "icon": "🌙" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · IM + el mes y la estación",
+      "title_de": "im + Monat und Jahreszeit",
+      "icon": "🏖️",
+      "color": "orange",
+      "es": "Los <b>meses</b> y las <b>estaciones</b> son «cajas» grandes de tiempo: estás <i>dentro</i> de ellas, así que va <mark>im</mark> («en»): im Juli, im Sommer. ¿Y los <b>años</b>? <em>Sin nada</em>: «2026 ziehe ich nach Berlin», o con más cuerpo «im Jahr 2026». <s>In 2026</s> es un calco del inglés: lo oirás, pero no es el alemán correcto.",
+      "de": "Bei Monaten und Jahreszeiten sagt man im: im Juli, im Sommer. Jahre ohne Präposition: 2026 oder im Jahr 2026.",
+      "formula": ["*im* + Juli · Dezember", "*im* + Sommer · Winter", "2026 · *im Jahr* 2026"],
+      "examples": [
+        { "de": "Im August habe ich Urlaub.", "say": "im augúst háabə iç úurlaup", "es": "En agosto tengo vacaciones.", "icon": "🏝️" },
+        { "de": "Im Winter ist Berlin grau.", "say": "im vínta ist berlíin grau", "es": "En invierno Berlín es gris.", "icon": "🌥️" },
+        { "de": "Im Dezember ist Weihnachten.", "say": "im detsémba ist váinajtən", "es": "En diciembre es Navidad.", "icon": "🎄" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · VON … BIS y AB",
+      "title_de": "von … bis und ab",
+      "icon": "↔️",
+      "color": "teal",
+      "es": "Para un tramo: <mark>von … bis</mark> = «de … a» (von 9 bis 17 Uhr; la palabra Uhr va solo al final). <b>bis</b> solo = «hasta»: Bis morgen! (¡Hasta mañana!). <b>ab</b> = «a partir de», mirando hacia delante: ab Montag, ab 18 Uhr. <i>¿Y «desde hace»? Eso es seit, en → A2-06.</i>",
+      "de": "von … bis = Anfang und Ende. bis = Ende. ab = Anfang, ab jetzt in die Zukunft.",
+      "formula": ["*von* 9 *bis* 17 Uhr", "*bis* morgen", "*ab* Montag"],
+      "examples": [
+        { "de": "Ich arbeite von 9 bis 17 Uhr.", "say": "iç árbaitə fon noin bis <u>s</u>íiptseen uua", "es": "Trabajo de 9 a 17 h.", "icon": "🏢" },
+        { "de": "Ab Montag habe ich Urlaub!", "say": "ap móontaak háabə iç úurlaup!", "es": "¡A partir del lunes tengo vacaciones!", "icon": "🎉" },
+        { "de": "Tschüss, bis morgen!", "say": "chüs, bis mórgən!", "es": "¡Adiós, hasta mañana!", "icon": "👋" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · GEGEN = más o menos",
+      "title_de": "gegen = ungefähr",
+      "icon": "🤷",
+      "color": "yellow",
+      "es": "<b>gegen</b> + hora = «hacia», «sobre», «a eso de». Es el um de la gente relajada (o de la Deutsche Bahn 🚆). Um 8 Uhr es a las 8 en punto; <mark>gegen 8 Uhr</mark> es «sobre las 8, más o menos». También vale con partes del día: gegen Mittag, gegen Abend.",
+      "de": "gegen + Uhrzeit = ungefähr um diese Zeit: gegen 8 Uhr, gegen Mittag.",
+      "formula": ["um 8 Uhr → *8:00*", "gegen 8 Uhr → *7:50… 8:10*"],
+      "examples": [
+        { "de": "Ich komme gegen acht.", "say": "iç kómə guéegən ajt", "es": "Vengo sobre las ocho.", "icon": "🚶" },
+        { "de": "Gegen Mittag hat Lena Hunger.", "say": "guéegən mítaak hat léena húng-a", "es": "Hacia el mediodía Lena tiene hambre.", "icon": "🍔" },
+        { "de": "Der Zug kommt gegen zehn… vielleicht.", "say": "deea tsuuk komt guéegən tseen… filáiçt", "es": "El tren llega hacia las diez… quizá.", "icon": "🚆" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Sin preposición",
+      "title_de": "Ohne Präposition",
+      "icon": "🚫",
+      "color": "pink",
+      "es": "Algunas palabras de tiempo van <mark>solas</mark>: heute (hoy), morgen (mañana), übermorgen (pasado mañana), jeden Tag (cada día), nächste Woche (la semana que viene). Y las que acaban en <b>-s</b> dicen «siempre»: <b>montags</b> = los lunes, <b>abends</b> = por las tardes. Van en <em>minúscula</em>. Trampa: <b>morgen</b> = mañana (el día siguiente), pero <b>am Morgen</b> = por la mañana. Recuerda que el verbo va segundo (→ A1-20): Heute <b>arbeite</b> ich.",
+      "de": "Ohne Präposition: heute, morgen, jeden Tag, nächste Woche, montags, abends.",
+      "formula": ["*Heute* + arbeite + ich", "*Montags* + spiele + ich + Fußball"],
+      "examples": [
+        { "de": "Heute arbeite ich nicht.", "say": "hóitə árbaitə iç niçt", "es": "Hoy no trabajo.", "icon": "🛋️" },
+        { "de": "Morgen habe ich frei.", "say": "mórgən háabə iç frai", "es": "Mañana tengo el día libre.", "icon": "🥳" },
+        { "de": "Ich lerne jeden Tag Deutsch.", "say": "iç lérnə yéedən taak doich", "es": "Estudio alemán todos los días.", "icon": "📚" },
+        { "de": "Nächste Woche fliege ich nach Madrid.", "say": "néeçstə vójə flíigə iç naaj madrít", "es": "La semana que viene vuelo a Madrid.", "icon": "✈️" },
+        { "de": "Montags spiele ich Fußball.", "say": "móontaaks shpíilə iç fúusbal", "es": "Los lunes juego al fútbol.", "icon": "⚽" },
+        { "de": "Abends sehe ich Serien.", "say": "áabənts <u>s</u>éeə iç <u>s</u>éeriən", "es": "Por las noches veo series.", "icon": "📺" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Preguntar: Wann? Um wie viel Uhr?",
+      "title_de": "Fragen: Wann? Um wie viel Uhr?",
+      "icon": "❓",
+      "color": "blue",
+      "es": "<b>Wann?</b> = ¿cuándo? (respuesta con lo que sea: am Freitag, im Mai, morgen). <b>Um wie viel Uhr?</b> = ¿a qué hora? (respuesta con um). <b>Bis wann?</b> = ¿hasta cuándo? <b>Ab wann?</b> = ¿desde cuándo, a partir de cuándo? <em>Ojo:</em> «¿qué hora es?» es otra cosa: Wie spät ist es? — Es ist acht. <s>Um acht</s>: sin um, porque no es «a las», es «son las».",
+      "de": "Wann? Um wie viel Uhr? Bis wann? Ab wann? Aber: Wie spät ist es? — Es ist acht (ohne um).",
+      "formula": ["*Wann?* → am Freitag", "*Um wie viel Uhr?* → um 7", "*Wie spät ist es?* → Es ist 7"],
+      "examples": [
+        { "de": "Wann hast du Zeit? — Am Freitag.", "say": "van hast du tsait? am fráitaak", "es": "¿Cuándo tienes tiempo? — El viernes.", "icon": "🗓️" },
+        { "de": "Um wie viel Uhr beginnt der Kurs? — Um sieben.", "say": "um vii fiil uua bəguínt deea kurs? um <u>s</u>íibən", "es": "¿A qué hora empieza el curso? — A las siete.", "icon": "🎓" },
+        { "de": "Bis wann ist der Späti offen? — Bis Mitternacht!", "say": "bis van ist deea shpéeti ófən? bis mítanajt!", "es": "¿Hasta cuándo está abierto el Späti? — ¡Hasta medianoche!", "icon": "🏪" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¿Por qué «am» e «im»?",
+      "es": "Son dos palabras pegadas: <b>am</b> = an + dem y <b>im</b> = in + dem. Ese dem sale de der (o de das), y casi todo el tiempo es masculino: <der>der Montag</der>, <der>der Abend</der>, <der>der Juli</der>, <der>der Sommer</der>; o neutro: <das>das Wochenende</das>, <das>das Jahr</das>. ¿Quién no lo es? <die>die Nacht</die>, que es femenina. ¡Por eso hace rancho aparte con «in der Nacht»! Más sobre estas fusiones, en → A2-08.",
+      "de": "am = an dem, im = in dem. Tage, Monate und Tageszeiten sind maskulin, das Wochenende ist neutral. Die Nacht ist feminin: in der Nacht."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Tu chuleta del tiempo",
+      "title_de": "Zeitangaben auf einen Blick",
+      "icon": "🧭",
+      "head": ["¿Qué es?", "Palabra", "Ejemplos", "En español"],
+      "rows": [
+        ["hora exacta", "<b>um</b>", "um 8 Uhr, um halb neun, um Mitternacht", "a las 8, a las 8 y media, a medianoche"],
+        ["día de la semana", "<b>am</b>", "am Montag, am Freitag", "el lunes, el viernes"],
+        ["fin de semana", "<b>am</b>", "am Wochenende", "el fin de semana"],
+        ["fecha", "<b>am</b>", "am 3. Mai (am dritten Mai)", "el 3 de mayo"],
+        ["parte del día", "<b>am</b>", "am Morgen, am Mittag, am Abend", "por la mañana, a mediodía, por la tarde-noche"],
+        ["la noche de dormir", "<em>in der</em>", "in der Nacht", "por la noche, de madrugada"],
+        ["mes", "<b>im</b>", "im Januar, im Juli", "en enero, en julio"],
+        ["estación", "<b>im</b>", "im Frühling, im Winter", "en primavera, en invierno"],
+        ["año", "—", "2026 · im Jahr 2026", "en 2026"],
+        ["tramo", "<b>von … bis</b>", "von 9 bis 17 Uhr, von Montag bis Freitag", "de 9 a 17 h, de lunes a viernes"],
+        ["inicio", "<b>ab</b>", "ab Montag, ab 18 Uhr", "a partir del lunes, desde las 18 h"],
+        ["más o menos", "<b>gegen</b>", "gegen 8 Uhr, gegen Mittag", "hacia las 8, sobre el mediodía"],
+        ["palabras de tiempo", "—", "heute, morgen, jeden Tag, nächste Woche, montags", "hoy, mañana, cada día, la semana que viene, los lunes"]
+      ],
+      "note": "Escalera: hora → um · día → am · mes → im · año → nada.",
+      "note_de": "Uhrzeit → um, Tag → am, Monat → im, Jahr → nichts."
+    },
+    {
+      "t": "vocab",
+      "title": "Las piezas del tiempo",
+      "title_de": "Die Zeit in Stücken",
+      "icon": "🕰️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Morgen</der>, -", "es": "la mañana (temprano)", "icon": "🌅", "say": "deea mórgən" },
+        { "de": "<der>der Vormittag</der>, -e", "es": "la mañana (9-12 h)", "icon": "💼", "say": "deea fóoamitaak" },
+        { "de": "<der>der Mittag</der>, -e", "es": "el mediodía", "icon": "🕛", "say": "deea mítaak" },
+        { "de": "<der>der Nachmittag</der>, -e", "es": "la tarde", "icon": "🌤️", "say": "deea náajmitaak" },
+        { "de": "<der>der Abend</der>, -e", "es": "la tarde-noche", "icon": "🌆", "say": "deea áabənt" },
+        { "de": "<die>die Nacht</die>, ¨-e", "es": "la noche", "icon": "🌙", "say": "dii najt" },
+        { "de": "<der>der Tag</der>, -e", "es": "el día", "icon": "☀️", "say": "deea taak" },
+        { "de": "<die>die Woche</die>, -n", "es": "la semana", "icon": "📆", "say": "dii vójə" },
+        { "de": "<das>das Wochenende</das>, -n", "es": "el fin de semana", "icon": "🛋️", "say": "das vójən'endə" },
+        { "de": "<der>der Monat</der>, -e", "es": "el mes", "icon": "🗓️", "say": "deea móonat" },
+        { "de": "<das>das Jahr</das>, -e", "es": "el año", "icon": "🎆", "say": "das yaa" },
+        { "de": "<die>die Uhr</die>, -en", "es": "el reloj; la hora (8 Uhr)", "icon": "⏰", "say": "dii uua" },
+        { "de": "<der>der Frühling</der>, -e", "es": "la primavera", "icon": "🌷", "say": "deea früüling" },
+        { "de": "<der>der Sommer</der>, -", "es": "el verano", "icon": "☀️", "say": "deea <u>s</u>óma" },
+        { "de": "<der>der Herbst</der>, -e", "es": "el otoño", "icon": "🍂", "say": "deea herpst" },
+        { "de": "<der>der Winter</der>, -", "es": "el invierno", "icon": "❄️", "say": "deea vínta" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Español frente a alemán",
+      "title_de": "Spanisch und Deutsch",
+      "es": "Fíjate en que el «el» español de los días se convierte en <b>am</b>, y el «en» de los años desaparece.",
+      "de": "Spanisch „el lunes“ = am Montag. Spanisch „en 2026“ = 2026.",
+      "cols": [
+        { "head": "🇪🇸 Español", "color": "red", "items": ["<b>a las</b> ocho", "<b>el</b> lunes", "<b>el</b> 3 de mayo", "<b>por</b> la mañana", "<b>en</b> julio", "<b>en</b> 2026", "<b>todos</b> los días"] },
+        { "head": "🇩🇪 Deutsch", "color": "blue", "items": ["<b>um</b> acht", "<b>am</b> Montag", "<b>am</b> 3. Mai", "<b>am</b> Morgen", "<b>im</b> Juli", "2026 <i>(¡nada!)</i>", "jeden Tag <i>(¡nada!)</i>"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Um wie viel Uhr kommst du? — Um sieben.", "say": "um vii fiil uua komst du? um <u>s</u>íibən", "es": "¿A qué hora vienes? — A las siete.", "icon": "⏰" },
+        { "de": "Am Freitag gehen wir tanzen.", "say": "am fráitaak guéeən viia tántsən", "es": "El viernes nos vamos a bailar.", "icon": "💃" },
+        { "de": "Im Sommer fahre ich nach Spanien.", "say": "im <u>s</u>óma fáarə iç naaj shpáaniən", "es": "En verano voy a España.", "icon": "🇪🇸" },
+        { "de": "Herr Weber, haben Sie am Donnerstag Zeit?", "say": "her véeba, háabən <u>s</u>ii am dónastaak tsait?", "es": "Señor Weber, ¿tiene tiempo el jueves?", "icon": "👔" },
+        { "de": "Der Kurs ist von Montag bis Donnerstag.", "say": "deea kurs ist fon móontaak bis dónastaak", "es": "El curso es de lunes a jueves.", "icon": "🎓" },
+        { "de": "Ab Januar wohne ich in Berlin.", "say": "ap yánuaa vóonə iç in berlíin", "es": "A partir de enero vivo en Berlín.", "icon": "🏙️" },
+        { "de": "Am Dienstag kommt die Müllabfuhr!", "say": "am díinstaak komt dii mül'apfuua!", "es": "¡El martes pasa el camión de la basura!", "icon": "🗑️" },
+        { "de": "Jonas schläft am Sonntag bis Mittag.", "say": "yóonas shleeft am <u>s</u>óntaak bis mítaak", "es": "Jonas duerme el domingo hasta mediodía.", "icon": "😴" },
+        { "de": "Mehmets Späti ist bis Mitternacht offen.", "say": "méhmets shpéeti ist bis mítanajt ófən", "es": "El Späti de Mehmet está abierto hasta medianoche.", "icon": "🏪" },
+        { "de": "Im Dezember ist es um vier Uhr schon dunkel.", "say": "im detsémba ist es um fiia uua shoon dúnkəl", "es": "En diciembre a las cuatro ya es de noche.", "icon": "🌑" },
+        { "de": "Wir telefonieren gegen sechs, okay?", "say": "viia telefoníirən guéegən <u>s</u>eks, okéi?", "es": "Hablamos por teléfono sobre las seis, ¿vale?", "icon": "📞" },
+        { "de": "In der Nacht ist die Stadt ruhig.", "say": "in deea najt ist dii shtat rúuiç", "es": "Por la noche la ciudad está tranquila.", "icon": "🌃" },
+        { "de": "Morgen früh habe ich einen Termin.", "say": "mórgən früü háabə iç áinən termíin", "es": "Mañana por la mañana tengo una cita.", "icon": "📌" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "am 8 Uhr", "good": "<b>um</b> 8 Uhr", "why": "La hora exacta va siempre con um. Um de Uhr.", "why_de": "Uhrzeit: immer um." },
+        { "bad": "in Montag", "good": "<b>am</b> Montag", "why": "Los días van con am, nunca con in.", "why_de": "Tage: immer am." },
+        { "bad": "Der Montag arbeite ich.", "good": "<b>Am</b> Montag arbeite ich.", "why": "El «el» de «el lunes trabajo» no es der: es am.", "why_de": "„el lunes“ = am Montag." },
+        { "bad": "in Juli", "good": "<b>im</b> Juli", "why": "Con meses y estaciones va im (in + dem), no in solo.", "why_de": "Monate und Jahreszeiten: im." },
+        { "bad": "in 2026", "good": "2026 · im Jahr 2026", "why": "Calco del inglés. El año va solo o con «im Jahr».", "why_de": "Jahre ohne Präposition oder mit „im Jahr“." },
+        { "bad": "am Nacht", "good": "<b>in der</b> Nacht", "why": "La noche es la rebelde: die Nacht → in der Nacht.", "why_de": "Die Nacht ist feminin: in der Nacht." },
+        { "bad": "Am Morgen fliege ich nach Rom. <i>(= mañana)</i>", "good": "<b>Morgen</b> fliege ich nach Rom.", "why": "morgen = mañana (el día siguiente). Am Morgen = por la mañana.", "why_de": "morgen = der nächste Tag; am Morgen = früh am Tag." },
+        { "bad": "Wie spät ist es? — Um acht.", "good": "Es ist acht.", "why": "«¿Qué hora es?» se contesta sin um: «son las», no «a las».", "why_de": "Wie spät ist es? — Es ist … (ohne um)." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo elegir la palabra correcta",
+      "title_de": "So findest du die richtige Präposition",
+      "color": "orange",
+      "items": [
+        { "es": "¿Hay una <b>hora de reloj</b>? → <mark>um</mark>. ¿Es aproximada? → gegen.", "de": "Uhrzeit → um. Ungefähr → gegen." },
+        { "es": "¿Es un <b>día</b>, una fecha o una parte del día? → <mark>am</mark>. Excepción: in der Nacht.", "de": "Tag, Datum, Tageszeit → am. Aber: in der Nacht." },
+        { "es": "¿Es un <b>mes</b> o una <b>estación</b>? → <mark>im</mark>.", "de": "Monat, Jahreszeit → im." },
+        { "es": "¿Es un año, o una palabra como heute, morgen, jeden Tag, montags? → <b>nada</b>.", "de": "Jahr, heute, morgen, jeden Tag → keine Präposition." },
+        { "es": "Si empiezas por el tiempo, el verbo va <b>segundo</b>: Am Montag <b>arbeite</b> ich (→ A1-20).", "de": "Zeit am Anfang? Das Verb steht auf Position 2." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Una reunión con Herr Weber",
+      "title_de": "Ein Termin mit Herrn Weber",
+      "lines": [
+        { "who": "Herr Weber", "de": "Haben Sie am Montag Zeit? Wir brauchen ein Meeting.", "say": "háabən <u>s</u>ii am móontaak tsait? viia bráujən ain míiting", "es": "¿Tiene tiempo el lunes? Necesitamos una reunión." },
+        { "who": "Tú", "de": "Am Montag? Ja, aber nur am Nachmittag.", "say": "am móontaak? yaa, áaba nuua am náajmitaak", "es": "¿El lunes? Sí, pero solo por la tarde." },
+        { "who": "Herr Weber", "de": "Gut. Um wie viel Uhr?", "say": "guut. um vii fiil uua?", "es": "Bien. ¿A qué hora?" },
+        { "who": "Tú", "de": "Um drei? Am Vormittag habe ich schon zwei Meetings.", "say": "um drai? am fóoamitaak háabə iç shoon tsvai míitings", "es": "¿A las tres? Por la mañana ya tengo dos reuniones." },
+        { "who": "Herr Weber", "de": "Perfekt: am Montag von drei bis vier.", "say": "perfékt: am móontaak fon drai bis fiia", "es": "Perfecto: el lunes de tres a cuatro." },
+        { "who": "Tú", "de": "Und Lena? Kommt sie auch?", "say": "unt léena? komt <u>s</u>ii auj?", "es": "¿Y Lena? ¿Viene también?" },
+        { "who": "Herr Weber", "de": "Nein, Lena hat ab Montag zwei Wochen Urlaub.", "say": "nain, léena hat ap móontaak tsvai vójən úurlaup", "es": "No, Lena tiene vacaciones dos semanas a partir del lunes." },
+        { "who": "Tú", "de": "Zwei Wochen? Wow! Dann bis Montag, Herr Weber.", "say": "tsvai vójən? vau! dan bis móontaak, her véeba", "es": "¿Dos semanas? ¡Hala! Entonces hasta el lunes, señor Weber." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La escalera del tiempo",
+      "title_de": "Die Zeittreppe",
+      "es": "Imagina una escalera que sube del trozo de tiempo más pequeño al más grande: ⏰ la <b>hora</b> (um) → 📅 el <b>día</b> (am) → 🏖️ el <b>mes</b> y la estación (im) → 🎆 el <b>año</b> (nada, ¡ya no quedan palabras!). Y para que no se te mezclen: <b>U</b>m-<b>U</b>hr, d<b>A</b>y-<b>A</b>m (como «day» en inglés)… e <b>I</b>m = «<b>I</b>n», dentro de una caja grande.",
+      "de": "Die Zeittreppe: Uhrzeit → um, Tag → am, Monat und Jahreszeit → im, Jahr → nichts."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Rodea la palabra",
+      "title_de": "Kreise das richtige Wort ein",
+      "icon": "⭕",
+      "es": "¿Hora, día, mes o nada? Rodea la opción correcta.",
+      "de": "Kreise das richtige Wort ein.",
+      "items": [
+        { "q": "[um|am|im] 7 Uhr", "a": "um" },
+        { "q": "[um|am|im] Dienstag", "a": "am" },
+        { "q": "[um|am|im] September", "a": "im" },
+        { "q": "[um|am|im] Frühling", "a": "im" },
+        { "q": "[um|am|im] Abend", "a": "am" },
+        { "q": "[um|am|im] halb zehn", "a": "um" },
+        { "q": "[am|im|in der] Nacht", "a": "in der" },
+        { "q": "[um|am|im] Wochenende", "a": "am" },
+        { "q": "[Morgen|Am Morgen] fliege ich nach Rom. <i>(mañana, el día siguiente)</i>", "a": "Morgen" },
+        { "q": "Ich komme [um|gegen] acht. <i>(más o menos)</i>", "a": "gegen" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Um, am, im o nada?",
+      "title_de": "Um, am, im oder nichts?",
+      "icon": "🗂️",
+      "es": "Escribe cada expresión en su columna.",
+      "de": "Schreib jedes Wort in die richtige Spalte.",
+      "cats": [
+        { "name": "⏰ um", "words": ["8 Uhr", "halb zehn", "Mitternacht", "Viertel nach drei"] },
+        { "name": "📅 am", "words": ["Montag", "Wochenende", "Abend", "Nachmittag", "5. Juni"] },
+        { "name": "🏖️ im", "words": ["März", "Herbst", "Winter", "Oktober"] },
+        { "name": "🚫 nada", "words": ["heute", "morgen", "jeden Tag", "2026"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une español y alemán",
+      "title_de": "Verbinde Spanisch und Deutsch",
+      "icon": "🔗",
+      "es": "Une cada expresión con su traducción.",
+      "de": "Verbinde die Ausdrücke.",
+      "pairs": [
+        ["a las 8", "um 8 Uhr"],
+        ["el viernes", "am Freitag"],
+        ["en agosto", "im August"],
+        ["de madrugada", "in der Nacht"],
+        ["a partir del lunes", "ab Montag"],
+        ["hacia las 6", "gegen 6 Uhr"],
+        ["todos los días", "jeden Tag"],
+        ["los domingos", "sonntags"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "La agenda de la semana",
+      "title_de": "Der Wochenplan",
+      "icon": "📅",
+      "es": "Completa con um, am, im o in der.",
+      "de": "Ergänze um, am, im oder in der.",
+      "bank": ["um", "am", "im", "in der"],
+      "items": [
+        { "q": "Der Kurs beginnt ___ 18 Uhr.", "a": "um" },
+        { "q": "___ Sonntag schläft Jonas lange.", "a": "Am" },
+        { "q": "___ Mai ist Berlin wunderschön.", "a": "Im" },
+        { "q": "____ Nacht ist es hier sehr ruhig.", "a": "In der" },
+        { "q": "___ Mittag ist die Kantine voll.", "a": "Am" },
+        { "q": "Mein Geburtstag ist ___ 12. Oktober.", "a": "am" },
+        { "q": "___ Winter ist es um fünf schon dunkel.", "a": "Im" },
+        { "q": "Das Meeting ist ___ halb zehn.", "a": "um" },
+        { "q": "___ Wochenende fahren wir nach Hamburg.", "a": "Am" },
+        { "q": "___ Herbst regnet es oft.", "a": "Im" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Desde, hasta, hacia",
+      "title_de": "von, bis, ab, gegen",
+      "icon": "↔️",
+      "es": "Completa con von, bis, ab o gegen. La pista en español te dice cuál.",
+      "de": "Ergänze von, bis, ab oder gegen.",
+      "bank": ["von", "bis", "ab", "gegen"],
+      "items": [
+        { "q": "Ich arbeite ___ 9 ___ 17 Uhr.", "a": "von … bis", "hint": "de… a…" },
+        { "q": "___ Montag habe ich Urlaub!", "a": "Ab", "hint": "a partir del" },
+        { "q": "Tschüss, ___ morgen!", "a": "bis", "hint": "hasta" },
+        { "q": "Ich komme ___ acht, nicht genau um acht.", "a": "gegen", "hint": "hacia" },
+        { "q": "Der Späti ist ___ Mitternacht offen.", "a": "bis", "hint": "hasta" },
+        { "q": "___ Januar wohne ich in Berlin.", "a": "Ab", "hint": "a partir de" },
+        { "q": "Das Fitnessstudio ist ___ 6 Uhr offen.", "a": "ab", "hint": "desde las" },
+        { "q": "Der Zug kommt ___ zehn. Vielleicht…", "a": "gegen", "hint": "sobre las" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Tu agenda en alemán",
+      "title_de": "Dein Kalender auf Deutsch",
+      "icon": "🗓️",
+      "wide": true,
+      "es": "Traduce cada expresión de tiempo al alemán.",
+      "de": "Übersetze die Zeitangaben.",
+      "head": ["Español", "Deutsch", "Español", "Deutsch"],
+      "rows": [
+        ["el martes", "?am Dienstag", "en marzo", "?im März"],
+        ["a las 10", "?um 10 Uhr", "por la tarde (a las 15 h)", "?am Nachmittag"],
+        ["en invierno", "?im Winter", "de madrugada (a las 3 h)", "?in der Nacht"],
+        ["el fin de semana", "?am Wochenende", "hoy", "?heute"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "La hora exacta va con um.", "a": true },
+        { "q": "Los meses van con am: am Juli.", "a": false, "why": "van con im: im Juli" },
+        { "q": "Se dice «in der Nacht», no «am Nacht».", "a": true },
+        { "q": "En alemán correcto se dice «in 2026».", "a": false, "why": "2026 solo, o im Jahr 2026" },
+        { "q": "«morgen» y «am Morgen» significan lo mismo.", "a": false, "why": "morgen = mañana (el día); am Morgen = por la mañana" },
+        { "q": "«montags» significa «los lunes» (cada lunes).", "a": true },
+        { "q": "«¿Qué hora es?» se dice «Um wie viel Uhr?».", "a": false, "why": "eso es «¿a qué hora?»; «¿qué hora es?» = Wie spät ist es?" },
+        { "q": "«gegen 8 Uhr» significa «más o menos a las 8».", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cambia el cuándo",
+      "title_de": "Ändere die Zeit",
+      "icon": "🔁",
+      "es": "Cambia la palabra de tiempo por la del paréntesis. El resto de la frase no se mueve.",
+      "de": "Ersetze die Zeitangabe.",
+      "items": [
+        { "q": "Ich arbeite heute. <i>(el sábado)</i>", "a": "Ich arbeite am Samstag." },
+        { "q": "Der Kurs beginnt heute. <i>(a las 6)</i>", "a": "Der Kurs beginnt um 6 Uhr." },
+        { "q": "Wir fahren heute nach Köln. <i>(en junio)</i>", "a": "Wir fahren im Juni nach Köln." },
+        { "q": "Lena hat heute Zeit. <i>(el fin de semana)</i>", "a": "Lena hat am Wochenende Zeit." },
+        { "q": "Ich bin heute in Madrid. <i>(en verano)</i>", "a": "Ich bin im Sommer in Madrid." },
+        { "q": "Das Konzert ist heute. <i>(el 5 de julio)</i>", "a": "Das Konzert ist am 5. Juli." },
+        { "q": "Jonas kommt heute. <i>(hacia las 9)</i>", "a": "Jonas kommt gegen 9 Uhr." },
+        { "q": "Der Späti ist heute offen. <i>(de 7 a 24 h)</i>", "a": "Der Späti ist von 7 bis 24 Uhr offen." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. La mayúscula te dice cuál va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "Montag / Am / ich / arbeite", "a": "Am Montag arbeite ich." },
+        { "q": "um / Der / beginnt / Uhr / Film / 8", "a": "Der Film beginnt um 8 Uhr." },
+        { "q": "Sommer / Im / ich / fahre / Spanien / nach", "a": "Im Sommer fahre ich nach Spanien." },
+        { "q": "Uhr / wie / Um / viel / kommst / du / ?", "a": "Um wie viel Uhr kommst du?" },
+        { "q": "Nacht / In / schläft / der / Jonas / nicht", "a": "In der Nacht schläft Jonas nicht." },
+        { "q": "habe / Wochenende / Am / ich / frei", "a": "Am Wochenende habe ich frei." },
+        { "q": "von / arbeite / Ich / 9 / bis / 17 / Uhr", "a": "Ich arbeite von 9 bis 17 Uhr." },
+        { "q": "Zeit / Sie / Haben / Freitag / am / ?", "a": "Haben Sie am Freitag Zeit?" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich komme am 8 Uhr.", "a": "Ich komme um 8 Uhr." },
+        { "q": "In Montag habe ich frei.", "a": "Am Montag habe ich frei." },
+        { "q": "Am Juli ist es heiß.", "a": "Im Juli ist es heiß." },
+        { "q": "Am Nacht schlafe ich.", "a": "In der Nacht schlafe ich." },
+        { "q": "Ich fliege in 2027 nach Berlin.", "a": "Ich fliege 2027 nach Berlin. (o: im Jahr 2027)" },
+        { "q": "Der Freitag gehe ich tanzen.", "a": "Am Freitag gehe ich tanzen." },
+        { "q": "Im Wochenende besuche ich Sophie.", "a": "Am Wochenende besuche ich Sophie." },
+        { "q": "Ich lerne am jeden Tag Deutsch.", "a": "Ich lerne jeden Tag Deutsch." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, sube a la escalera: ¿hora, día, mes o nada?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "El lunes trabajo.", "a": "Am Montag arbeite ich." },
+        { "q": "El curso empieza a las 7.", "a": "Der Kurs beginnt um 7 Uhr." },
+        { "q": "En invierno hace frío.", "a": "Im Winter ist es kalt." },
+        { "q": "A medianoche estoy cansado.", "a": "Um Mitternacht bin ich müde." },
+        { "q": "Trabajo de lunes a viernes.", "a": "Ich arbeite von Montag bis Freitag." },
+        { "q": "¿A qué hora vienes?", "a": "Um wie viel Uhr kommst du?" },
+        { "q": "A partir de mañana estudio alemán todos los días.", "a": "Ab morgen lerne ich jeden Tag Deutsch." },
+        { "q": "Señor Weber, ¿tiene usted tiempo el jueves?", "a": "Herr Weber, haben Sie am Donnerstag Zeit?" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje de Lena en voz alta. Después marca V o F y contesta.",
+      "de": "Lies Lenas Nachricht laut und beantworte die Fragen.",
+      "text_title": "Lenas Woche",
+      "text": [
+        "Hallo Sophie! Meine Woche ist total voll. Am Montag um 9 Uhr ist das Team-Meeting. Von Dienstag bis Donnerstag arbeite ich von 8 bis 18 Uhr.",
+        "Aber am Freitag habe ich frei! Am Vormittag schlafe ich lange und am Abend gehe ich mit Jonas zu Mehmet. Sein Späti ist bis Mitternacht offen.",
+        "Im Juli habe ich Urlaub und ich komme nach München. Hast du am Wochenende Zeit? Liebe Grüße, Lena"
+      ],
+      "items": [
+        { "q": "El lunes a las 9 Lena tiene una reunión.", "tf": true, "a": true },
+        { "q": "De martes a jueves Lena trabaja de 9 a 18 h.", "tf": true, "a": false, "why": "von 8 bis 18 Uhr" },
+        { "q": "El viernes Lena trabaja.", "tf": true, "a": false, "why": "Am Freitag habe ich frei!" },
+        { "q": "¿Qué hace Lena el viernes por la tarde-noche?", "a": "Va con Jonas a ver a Mehmet (a su Späti)." },
+        { "q": "¿Hasta cuándo está abierto el Späti? Contesta en alemán.", "a": "Bis Mitternacht." },
+        { "q": "¿Cuándo tiene Lena vacaciones? Contesta en alemán.", "a": "Im Juli." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa del tiempo",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, dila con am o im.",
+      "de": "Finde die 10 Wörter und sag sie mit am oder im.",
+      "words": ["Montag", "Freitag", "Wochenende", "Abend", "Nacht", "Mittag", "Sommer", "Winter", "Herbst", "August"],
+      "clues": ["der Montag · el lunes", "der Freitag · el viernes", "das Wochenende · el fin de semana", "der Abend · la tarde-noche", "die Nacht · la noche", "der Mittag · el mediodía", "der Sommer · el verano", "der Winter · el invierno", "der Herbst · el otoño", "der August · agosto"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre tu semana y tu año.",
+      "de": "Schreib über deine Woche und dein Jahr.",
+      "items": [
+        { "q": "Escribe tu horario de trabajo o de clase con von … bis.", "lines": 2, "a": "Ej.: Ich arbeite von Montag bis Freitag von 9 bis 17 Uhr." },
+        { "q": "¿Qué haces el fin de semana? Usa am y una parte del día.", "lines": 2, "a": "Ej.: Am Samstag schlafe ich lange. Am Abend gehe ich ins Kino." },
+        { "q": "¿Cuándo tienes vacaciones? ¿Y tu cumpleaños?", "lines": 2, "a": "Ej.: Im August habe ich Urlaub. Mein Geburtstag ist am 3. Mai." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Digo la hora con um: um 8 Uhr, um halb neun.", "de": "Ich sage die Uhrzeit mit um." },
+    { "es": "Digo días, fechas y partes del día con am… y sé que es in der Nacht.", "de": "Ich sage am Montag, am Abend und in der Nacht." },
+    { "es": "Digo meses y estaciones con im, y los años sin nada.", "de": "Ich sage im Juli, im Sommer und 2026." },
+    { "es": "Uso von … bis, ab y gegen para horarios.", "de": "Ich benutze von … bis, ab und gegen." },
+    { "es": "Sé qué palabras van solas: heute, morgen, jeden Tag, montags.", "de": "Ich kenne Zeitangaben ohne Präposition." },
+    { "es": "Pregunto Wann? y Um wie viel Uhr? y sé contestar.", "de": "Ich frage nach der Zeit und antworte." }
+  ]
+}

@@ -1,0 +1,1591 @@
+{
+  "id": "A1-12",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "<em>SEIN</em> y LOS PRONOMBRES",
+  "file_title": "sein y los pronombres",
+  "subtitle": "Personalpronomen und sein · yo, tú, él… y el verbo ser y estar",
+  "icon": "🧍",
+  "map": {
+    "center": "<b>sein</b> = ser y estar. Y en alemán el sujeto <b>nunca</b> se calla: Ich bin müde. Es regnet.",
+    "listen": "Ich bin müde.",
+    "nodes": [
+      {
+        "title": "Los pronombres",
+        "icon": "🧍",
+        "color": "blue",
+        "rows": [
+          [
+            "ich · du",
+            "yo · tú"
+          ],
+          [
+            "er · sie · es",
+            "él · ella · (ello)"
+          ],
+          [
+            "wir · ihr · sie",
+            "nosotros · vosotros · ellos"
+          ]
+        ],
+        "after": "<b>Sie</b> = usted / ustedes"
+      },
+      {
+        "title": "sein = ser y estar",
+        "icon": "🟰",
+        "color": "orange",
+        "rows": [
+          [
+            "ich bin",
+            "yo soy · estoy"
+          ],
+          [
+            "du bist",
+            "tú eres · estás"
+          ],
+          [
+            "er/sie/es ist",
+            "él/ella es · está"
+          ]
+        ],
+        "after": "wir <b>sind</b> · ihr <b>seid</b> · sie/Sie <b>sind</b>"
+      },
+      {
+        "title": "Sujeto obligatorio",
+        "icon": "🚫",
+        "color": "red",
+        "items": [
+          "<s>Bin müde.</s> ✗",
+          "<b>Ich</b> bin müde. ✓",
+          "El verbo nunca va solo."
+        ]
+      },
+      {
+        "title": "es, el sujeto fantasma",
+        "icon": "👻",
+        "color": "teal",
+        "rows": [
+          [
+            "Es regnet.",
+            "llueve"
+          ],
+          [
+            "Es ist spät.",
+            "es tarde"
+          ]
+        ],
+        "art": "🌧️"
+      },
+      {
+        "title": "Sie, sie, sie",
+        "icon": "🔤",
+        "color": "purple",
+        "rows": [
+          [
+            "sie ist",
+            "ella es"
+          ],
+          [
+            "sie sind",
+            "ellos son"
+          ],
+          [
+            "Sie sind",
+            "usted es"
+          ]
+        ]
+      },
+      {
+        "title": "Profesión y país",
+        "icon": "💼",
+        "color": "green",
+        "items": [
+          "Ich bin <b>Lehrer</b>.",
+          "Ich bin <b>Spanierin</b>."
+        ],
+        "after": "¡Sin «un» ni «una»!"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": [
+        "Bin aus Spanien.",
+        "Ich bin ein Lehrer."
+      ],
+      "good": [
+        "Ich bin aus Spanien.",
+        "Ich bin Lehrer."
+      ],
+      "note": "El sujeto siempre se dice. Y la profesión va sin artículo."
+    },
+    "mini": {
+      "es": "Completa con sein:",
+      "de": "Ergänze sein.",
+      "items": [
+        {
+          "q": "😴 Ich ___ müde.",
+          "a": "bin"
+        },
+        {
+          "q": "😊 Du ___ sehr nett.",
+          "a": "bist"
+        },
+        {
+          "q": "🐻 Wir ___ in Berlin.",
+          "a": "sind"
+        },
+        {
+          "q": "🛋️ Ihr ___ zu Hause.",
+          "a": "seid"
+        },
+        {
+          "q": "🌧️ ___ regnet.",
+          "a": "Es"
+        }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "El verbo más importante",
+      "title_de": "Das wichtigste Verb",
+      "icon": "🔎",
+      "es": "Hoy aprendes las <b>personas</b> (yo, tú, él…) y el verbo <b>sein</b>, que es <mark>ser y estar a la vez</mark>. Es irregular, como en español (soy, eres, es), así que toca memorizarlo. Y una regla que a los españoles nos cuesta: en alemán <b>el sujeto siempre se dice</b>. Nosotros decimos «estoy cansado» sin «yo»; un alemán no puede: Ich bin müde. Incluso «llueve» lleva sujeto: <b>Es</b> regnet.",
+      "de": "Heute lernst du die Personalpronomen und das Verb sein. Das Subjekt ist im Deutschen immer da.",
+      "formula": [
+        "sujeto + *sein* + resto",
+        "*Ich* bin müde. · *Es* regnet."
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · ich, du, er, sie, es",
+      "title_de": "Die Personen im Singular",
+      "icon": "🧍",
+      "es": "<b>ich</b> = yo (con minúscula, salvo al empezar frase). <b>du</b> = tú. <b>er</b> = él, <b>sie</b> = ella. Y <b>es</b> es una tercera opción que el español no tiene: un «ello» que se usa para cosas neutras y para frases sin sujeto real, como Es regnet (llueve). <i>Para cosas, er/sie/es depende del género de la palabra: → A1-15.</i>",
+      "de": "ich, du, er, sie, es: die Personen im Singular.",
+      "formula": [
+        "yo *ich* · tú *du*",
+        "él *er* · ella *sie* · ello *es*"
+      ],
+      "examples": [
+        {
+          "de": "Ich bin Ana.",
+          "say": "iç bin áana",
+          "es": "Yo soy Ana.",
+          "icon": "🙋‍♀️"
+        },
+        {
+          "de": "Du bist Jonas.",
+          "say": "duu bist yóonas",
+          "es": "Tú eres Jonas.",
+          "icon": "👉"
+        },
+        {
+          "de": "Er ist Koch.",
+          "say": "eea ist koj",
+          "es": "Él es cocinero.",
+          "icon": "👨‍🍳"
+        },
+        {
+          "de": "Sie ist Lehrerin.",
+          "say": "<u>s</u>ii ist léerərin",
+          "es": "Ella es profesora.",
+          "icon": "👩‍🏫"
+        },
+        {
+          "de": "Es ist spät.",
+          "say": "es ist shpeet",
+          "es": "Es tarde.",
+          "icon": "🕙"
+        },
+        {
+          "de": "Ich bin hier!",
+          "say": "iç bin hiia!",
+          "es": "¡Estoy aquí!",
+          "icon": "📍"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · wir, ihr, sie",
+      "title_de": "Die Personen im Plural",
+      "icon": "👨‍👩‍👧",
+      "es": "<b>wir</b> = nosotros/as. <b>ihr</b> = <mark>vosotros/as</mark> (¡buena noticia para un español: el alemán también tiene vosotros!). <b>sie</b> = ellos/ellas, sin diferencia de género. Ojo con dos trampas de sonido: <b>wir</b> suena «viia» (la w es nuestra v) e <b>ihr</b> suena «iia», con una i larga.",
+      "de": "wir, ihr, sie: die Personen im Plural. ihr = vosotros.",
+      "formula": [
+        "nosotros *wir* · vosotros *ihr*",
+        "ellos / ellas *sie*"
+      ],
+      "examples": [
+        {
+          "de": "Wir sind aus Spanien.",
+          "say": "viia <u>s</u>int aus shpáaniən",
+          "es": "Somos de España.",
+          "icon": "🇪🇸"
+        },
+        {
+          "de": "Ihr seid sehr nett!",
+          "say": "iia <u>s</u>ait <u>s</u>eea net!",
+          "es": "¡Sois muy majos!",
+          "icon": "😊"
+        },
+        {
+          "de": "Sie sind in Hamburg.",
+          "say": "<u>s</u>ii <u>s</u>int in hámburk",
+          "es": "Están en Hamburgo. (ellos)",
+          "icon": "⚓"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · sein = ser y estar",
+      "title_de": "sein: bin, bist, ist",
+      "icon": "🟰",
+      "es": "En español elegimos entre ser y estar; en alemán <mark>sein lo hace todo</mark>: Ich bin Ana (soy), Ich bin müde (estoy cansado), Ich bin in Berlin (estoy en Berlín). En singular: <b>ich bin, du bist, er/sie/es ist</b>. Truco si sabes inglés: <i>is</i> → <b>ist</b>, y bin se parece a <i>been</i>.",
+      "de": "sein heißt ser und estar. ich bin, du bist, er/sie/es ist.",
+      "formula": [
+        "ich *bin* · du *bist*",
+        "er / sie / es *ist*"
+      ],
+      "examples": [
+        {
+          "de": "Ich bin Spanierin.",
+          "say": "iç bin shpáaniərin",
+          "es": "Soy española.",
+          "icon": "🇪🇸"
+        },
+        {
+          "de": "Ich bin müde.",
+          "say": "iç bin müüdə",
+          "es": "Estoy cansada.",
+          "icon": "😴"
+        },
+        {
+          "de": "Bist du in Berlin?",
+          "say": "bist duu in berlíin?",
+          "es": "¿Estás en Berlín?",
+          "icon": "🐻"
+        },
+        {
+          "de": "Du bist super!",
+          "say": "duu bist súupa!",
+          "es": "¡Eres genial!",
+          "icon": "⭐"
+        },
+        {
+          "de": "Lena ist krank.",
+          "say": "léena ist krank",
+          "es": "Lena está enferma.",
+          "icon": "🤒"
+        },
+        {
+          "de": "Jonas ist zu Hause.",
+          "say": "yóonas ist tsuu háu<u>s</u>ə",
+          "es": "Jonas está en casa.",
+          "icon": "🏠"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · wir sind, ihr seid, sie sind",
+      "title_de": "sein im Plural",
+      "icon": "👥",
+      "es": "En plural: <b>wir sind, ihr seid, sie sind</b>, y el usted también: <b>Sie sind</b>. <mark>wir, sie y Sie comparten sind</mark>: solo tienes que aprender una forma para tres personas. No confundas <b>sind</b> <code><u>s</u>int</code> con <b>seid</b> <code><u>s</u>ait</code>: seid es solo para ihr (vosotros).",
+      "de": "wir sind, ihr seid, sie sind, Sie sind.",
+      "formula": [
+        "wir / sie / Sie *sind*",
+        "ihr *seid*"
+      ],
+      "examples": [
+        {
+          "de": "Wir sind müde.",
+          "say": "viia <u>s</u>int müüdə",
+          "es": "Estamos cansados.",
+          "icon": "😴"
+        },
+        {
+          "de": "Seid ihr zu Hause?",
+          "say": "<u>s</u>ait iia tsuu háu<u>s</u>ə?",
+          "es": "¿Estáis en casa?",
+          "icon": "🏠"
+        },
+        {
+          "de": "Sind Sie Herr Weber?",
+          "say": "<u>s</u>int <u>s</u>ii her véeba?",
+          "es": "¿Es usted el señor Weber?",
+          "icon": "👔"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · El sujeto no se calla",
+      "title_de": "Das Subjekt ist Pflicht",
+      "icon": "🚫",
+      "es": "En español la terminación ya dice quién: «soy» solo puede ser yo. En alemán no: <mark>el sujeto se dice siempre</mark>. <s>Bin müde</s> o <s>Ist in Berlin</s> suenan a telegrama roto. Esto vale para todos los verbos, no solo para sein. Si ya has dicho el nombre, repite con el pronombre: Lena ist neu. <b>Sie</b> ist nett.",
+      "de": "Im Deutschen braucht jeder Satz ein Subjekt: Ich bin müde, nicht: Bin müde.",
+      "formula": [
+        "✗ Bin müde.",
+        "✓ *Ich* bin müde."
+      ],
+      "examples": [
+        {
+          "de": "Ich bin müde.",
+          "say": "iç bin müüdə",
+          "es": "Estoy cansado.",
+          "icon": "😴"
+        },
+        {
+          "de": "Lena ist neu. Sie ist nett.",
+          "say": "léena ist noi. <u>s</u>ii ist net",
+          "es": "Lena es nueva. Es maja.",
+          "icon": "👩"
+        },
+        {
+          "de": "Wo ist Jonas? — Er ist hier.",
+          "say": "voo ist yóonas? eea ist hiia",
+          "es": "¿Dónde está Jonas? — Está aquí.",
+          "icon": "📍"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · es, el sujeto fantasma",
+      "title_de": "Das Wetter und die Zeit: es",
+      "icon": "👻",
+      "es": "¿Y si no hay nadie que haga la acción? «Llueve», «es tarde», «hace frío»… En español no hay sujeto. En alemán hay que poner uno de relleno: <b>es</b>, un sujeto fantasma 👻 que no significa nada, pero ocupa su sitio. Se usa para el <mark>tiempo</mark>, la <mark>hora</mark> y frases como Es ist schön (qué bonito). <i>«Hay» no es es ist, sino es gibt: → A1-14.</i>",
+      "de": "Beim Wetter und bei der Uhrzeit steht es als Subjekt: Es regnet. Es ist spät.",
+      "formula": [
+        "llueve → *Es* regnet.",
+        "es tarde → *Es* ist spät."
+      ],
+      "examples": [
+        {
+          "de": "Es regnet.",
+          "say": "es réegnət",
+          "es": "Llueve.",
+          "icon": "🌧️"
+        },
+        {
+          "de": "Es schneit.",
+          "say": "es shnait",
+          "es": "Nieva.",
+          "icon": "❄️"
+        },
+        {
+          "de": "Es ist kalt.",
+          "say": "es ist kalt",
+          "es": "Hace frío.",
+          "icon": "🥶"
+        },
+        {
+          "de": "Es ist warm.",
+          "say": "es ist varm",
+          "es": "Hace calor.",
+          "icon": "☀️"
+        },
+        {
+          "de": "Es ist zehn Uhr.",
+          "say": "es ist tseen uua",
+          "es": "Son las diez.",
+          "icon": "🕙"
+        },
+        {
+          "de": "Es ist schön hier!",
+          "say": "es ist shöön hiia!",
+          "es": "¡Qué bonito es esto!",
+          "icon": "🏞️"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Sie, sie, sie",
+      "title_de": "Drei Mal sie",
+      "icon": "🔤",
+      "es": "La palabra sie tiene <b>tres</b> significados. Los distingues con dos pistas: <mark>el verbo</mark> y <mark>la mayúscula</mark>. <b>sie ist</b> = ella es (verbo en singular). <b>sie sind</b> = ellos son (plural, minúscula). <b>Sie sind</b> = usted es / ustedes son (mayúscula siempre, → A1-11). Al principio de frase todo va con mayúscula: ahí manda el contexto.",
+      "de": "sie ist = ella; sie sind = ellos; Sie sind = usted. Das Verb und der große Buchstabe helfen.",
+      "formula": [
+        "sie + *ist* = ella",
+        "sie + *sind* = ellos",
+        "*S*ie + sind = usted"
+      ],
+      "examples": [
+        {
+          "de": "Lena? Sie ist im Büro.",
+          "say": "léena? <u>s</u>ii ist im büróo",
+          "es": "¿Lena? Está en la oficina.",
+          "icon": "👩"
+        },
+        {
+          "de": "Lena und Jonas? Sie sind zu Hause.",
+          "say": "léena unt yóonas? <u>s</u>ii <u>s</u>int tsuu háu<u>s</u>ə",
+          "es": "¿Lena y Jonas? Están en casa.",
+          "icon": "👫"
+        },
+        {
+          "de": "Herr Weber, sind Sie müde?",
+          "say": "her véeba, <u>s</u>int <u>s</u>ii müüdə?",
+          "es": "Señor Weber, ¿está usted cansado?",
+          "icon": "👔"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Profesiones sin artículo",
+      "title_de": "Berufe ohne Artikel",
+      "icon": "💼",
+      "es": "Igual que en español («soy profesor», no «soy un profesor»): <mark>Ich bin Lehrer</mark>, sin ein. Y casi todas las profesiones tienen forma femenina con <b>-in</b>: Lehrer → Lehrer<b>in</b>, Student → Student<b>in</b>. A veces cambia una vocal: Arzt → <b>Ä</b>rztin, Koch → K<b>ö</b>chin. <i>Más sobre ein y cuándo no se pone: → A1-17.</i>",
+      "de": "Berufe ohne Artikel: Ich bin Lehrer. Frauen: -in (Lehrerin).",
+      "formula": [
+        "Ich bin + *Lehrer*",
+        "♀ Lehrer + *in* → Lehrerin"
+      ],
+      "examples": [
+        {
+          "de": "Ich bin Ingenieurin.",
+          "say": "iç bin inzheniöörin",
+          "es": "Soy ingeniera.",
+          "icon": "👷‍♀️"
+        },
+        {
+          "de": "Jonas ist Kellner.",
+          "say": "yóonas ist kélna",
+          "es": "Jonas es camarero.",
+          "icon": "🍺"
+        },
+        {
+          "de": "Sophie ist Studentin.",
+          "say": "<u>s</u>ofíi ist shtudéntin",
+          "es": "Sophie es estudiante.",
+          "icon": "🎓"
+        },
+        {
+          "de": "Er ist Arzt.",
+          "say": "eea ist aatst",
+          "es": "Él es médico.",
+          "icon": "🩺"
+        },
+        {
+          "de": "Sie ist Ärztin.",
+          "say": "<u>s</u>ii ist éeatstin",
+          "es": "Ella es médica.",
+          "icon": "👩‍⚕️"
+        },
+        {
+          "de": "Mehmet ist Koch.",
+          "say": "méemet ist koj",
+          "es": "Mehmet es cocinero.",
+          "icon": "👨‍🍳"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 9,
+      "title": "9 · Nacionalidades",
+      "title_de": "Nationalitäten",
+      "icon": "🌍",
+      "es": "La nacionalidad funciona como la profesión: sin artículo y con <b>-in</b> para ellas. Ich bin <b>Spanier</b> (él) / Ich bin <b>Spanierin</b> (ella). Hay un caso raro: <mark>Deutscher (él) / Deutsche (ella)</mark>, porque funciona como adjetivo. Si prefieres no complicarte, di el país: Ich komme aus Spanien (→ A1-11).",
+      "de": "Ich bin Spanier / Spanierin. Achtung: Deutscher / Deutsche.",
+      "formula": [
+        "♂ Ich bin *Spanier*.",
+        "♀ Ich bin *Spanierin*."
+      ],
+      "examples": [
+        {
+          "de": "Ich bin Spanier.",
+          "say": "iç bin shpáania",
+          "es": "Soy español.",
+          "icon": "🇪🇸"
+        },
+        {
+          "de": "Lena ist Deutsche.",
+          "say": "léena ist dóichə",
+          "es": "Lena es alemana.",
+          "icon": "🇩🇪"
+        },
+        {
+          "de": "Herr Weber ist Deutscher.",
+          "say": "her véeba ist dóicha",
+          "es": "El señor Weber es alemán.",
+          "icon": "👔"
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "sein y los pronombres",
+      "title_de": "sein: die Konjugation",
+      "icon": "🧾",
+      "head": [
+        "Persona",
+        "sein",
+        "Español",
+        "Ejemplo"
+      ],
+      "rows": [
+        [
+          "ich",
+          "<b>bin</b>",
+          "yo soy / estoy",
+          "Ich bin Ana."
+        ],
+        [
+          "du",
+          "<b>bist</b>",
+          "tú eres / estás",
+          "Du bist nett."
+        ],
+        [
+          "er · sie · es",
+          "<b>ist</b>",
+          "él / ella es · está",
+          "Er ist Koch. Es ist spät."
+        ],
+        [
+          "wir",
+          "<b>sind</b>",
+          "nosotros somos / estamos",
+          "Wir sind aus Spanien."
+        ],
+        [
+          "ihr",
+          "<b>seid</b>",
+          "vosotros sois / estáis",
+          "Seid ihr müde?"
+        ],
+        [
+          "sie",
+          "<b>sind</b>",
+          "ellos son / están",
+          "Sie sind in Hamburg."
+        ],
+        [
+          "Sie",
+          "<b>sind</b>",
+          "usted es / ustedes son",
+          "Sind Sie Herr Weber?"
+        ]
+      ],
+      "note": "Tres personas comparten sind: wir, sie y Sie. Solo ihr dice seid.",
+      "note_de": "wir, sie und Sie: sind. ihr: seid."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Países y nacionalidades",
+      "title_de": "Länder und Nationalitäten",
+      "icon": "🗺️",
+      "head": [
+        "País",
+        "👨 él (Er ist…)",
+        "👩 ella (Sie ist…)"
+      ],
+      "rows": [
+        [
+          "Spanien",
+          "Spanier",
+          "Spanierin"
+        ],
+        [
+          "Deutschland",
+          "Deutscher",
+          "Deutsche"
+        ],
+        [
+          "Österreich",
+          "Österreicher",
+          "Österreicherin"
+        ],
+        [
+          "die Schweiz",
+          "Schweizer",
+          "Schweizerin"
+        ],
+        [
+          "Italien",
+          "Italiener",
+          "Italienerin"
+        ],
+        [
+          "Frankreich",
+          "Franzose",
+          "Französin"
+        ],
+        [
+          "Mexiko",
+          "Mexikaner",
+          "Mexikanerin"
+        ],
+        [
+          "die Türkei",
+          "Türke",
+          "Türkin"
+        ]
+      ],
+      "note": "Casi siempre: él + -in = ella. Deutscher / Deutsche es la excepción.",
+      "note_de": "Meistens: + -in. Ausnahme: Deutscher / Deutsche."
+    },
+    {
+      "t": "vocab",
+      "title": "Profesiones",
+      "title_de": "Berufe",
+      "icon": "💼",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        {
+          "de": "Lehrer · Lehrerin",
+          "es": "profesor/a",
+          "icon": "👩‍🏫",
+          "say": "léera · léerərin"
+        },
+        {
+          "de": "Student · Studentin",
+          "es": "estudiante",
+          "icon": "🎓",
+          "say": "shtudént · shtudéntin"
+        },
+        {
+          "de": "Arzt · Ärztin",
+          "es": "médico/a",
+          "icon": "🩺",
+          "say": "aatst · éeatstin"
+        },
+        {
+          "de": "Koch · Köchin",
+          "es": "cocinero/a",
+          "icon": "👨‍🍳",
+          "say": "koj · köçin"
+        },
+        {
+          "de": "Kellner · Kellnerin",
+          "es": "camarero/a",
+          "icon": "🍺",
+          "say": "kélna · kélnərin"
+        },
+        {
+          "de": "Ingenieur · Ingenieurin",
+          "es": "ingeniero/a",
+          "icon": "👷",
+          "say": "inzheniööa · inzheniöörin"
+        },
+        {
+          "de": "Verkäufer · Verkäuferin",
+          "es": "dependiente/a",
+          "icon": "🛍️",
+          "say": "ferkóifa · ferkóifərin"
+        },
+        {
+          "de": "Programmierer · Programmiererin",
+          "es": "programador/a",
+          "icon": "💻",
+          "say": "programíira · programíirərin"
+        }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "El español calla, el alemán no",
+      "title_de": "Spanisch ohne, Deutsch mit Subjekt",
+      "icon": "🗣️",
+      "es": "Mira dónde el español se ahorra el sujeto y el alemán lo pone siempre.",
+      "de": "Im Deutschen steht immer ein Subjekt.",
+      "cols": [
+        {
+          "head": "🇪🇸 Español",
+          "color": "orange",
+          "items": [
+            "Estoy cansado.",
+            "Somos de Madrid.",
+            "Llueve.",
+            "Es tarde.",
+            "Soy profesora."
+          ]
+        },
+        {
+          "head": "🇩🇪 Deutsch",
+          "color": "blue",
+          "items": [
+            "<b>Ich</b> bin müde.",
+            "<b>Wir</b> sind aus Madrid.",
+            "<b>Es</b> regnet.",
+            "<b>Es</b> ist spät.",
+            "<b>Ich</b> bin Lehrerin."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {
+          "de": "Ich bin Ana und ich bin Spanierin.",
+          "say": "iç bin áana unt iç bin shpáaniərin",
+          "es": "Soy Ana y soy española.",
+          "icon": "🇪🇸"
+        },
+        {
+          "de": "Du bist sehr nett!",
+          "say": "duu bist <u>s</u>eea net!",
+          "es": "¡Eres muy majo!",
+          "icon": "😊"
+        },
+        {
+          "de": "Jonas ist Kellner. Er ist oft müde.",
+          "say": "yóonas ist kélna. eea ist oft müüdə",
+          "es": "Jonas es camarero. A menudo está cansado.",
+          "icon": "🍺"
+        },
+        {
+          "de": "Mehmet ist Türke, aber er wohnt in Köln.",
+          "say": "méemet ist türkə, áaba eea voont in köln",
+          "es": "Mehmet es turco, pero vive en Colonia.",
+          "icon": "🇹🇷"
+        },
+        {
+          "de": "Es regnet. Schon wieder!",
+          "say": "es réegnət. shoon víida!",
+          "es": "Llueve. ¡Otra vez!",
+          "icon": "🌧️"
+        },
+        {
+          "de": "Es ist schon elf Uhr!",
+          "say": "es ist shoon elf uua!",
+          "es": "¡Ya son las once!",
+          "icon": "🕚"
+        },
+        {
+          "de": "Wir sind in Berlin, aber Lena ist in Hamburg.",
+          "say": "viia <u>s</u>int in berlíin, áaba léena ist in hámburk",
+          "es": "Estamos en Berlín, pero Lena está en Hamburgo.",
+          "icon": "🚆"
+        },
+        {
+          "de": "Seid ihr müde?",
+          "say": "<u>s</u>ait iia müüdə?",
+          "es": "¿Estáis cansados?",
+          "icon": "🥱"
+        },
+        {
+          "de": "Sind Sie Frau Schmidt? — Ja, das bin ich.",
+          "say": "<u>s</u>int <u>s</u>ii frau shmit? yaa, das bin iç",
+          "es": "¿Es usted la señora Schmidt? — Sí, soy yo.",
+          "icon": "👩‍💼"
+        },
+        {
+          "de": "Wo bist du? — Ich bin zu Hause.",
+          "say": "voo bist duu? iç bin tsuu háu<u>s</u>ə",
+          "es": "¿Dónde estás? — Estoy en casa.",
+          "icon": "🏠"
+        },
+        {
+          "de": "Lena und Sophie sind Studentinnen.",
+          "say": "léena unt <u>s</u>ofíi <u>s</u>int shtudéntinən",
+          "es": "Lena y Sophie son estudiantes.",
+          "icon": "🎓"
+        },
+        {
+          "de": "Es ist kalt, aber es ist schön.",
+          "say": "es ist kalt, áaba es ist shöön",
+          "es": "Hace frío, pero es bonito.",
+          "icon": "❄️"
+        }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "fugitivo",
+      "items": [
+        {
+          "bad": "Bin müde.",
+          "good": "<b>Ich</b> bin müde.",
+          "why": "El sujeto no puede escaparse: siempre hay que decirlo.",
+          "why_de": "Das Subjekt muss da sein."
+        },
+        {
+          "bad": "Regnet.",
+          "good": "<b>Es</b> regnet.",
+          "why": "Sin sujeto real, se pone el fantasma es.",
+          "why_de": "Beim Wetter: es."
+        },
+        {
+          "bad": "Ist spät.",
+          "good": "<b>Es</b> ist spät.",
+          "why": "«Es tarde» también necesita es.",
+          "why_de": "Bei der Zeit: es."
+        },
+        {
+          "bad": "Ich bin ein Lehrer.",
+          "good": "Ich bin Lehrer.",
+          "why": "La profesión va sin artículo, como en español.",
+          "why_de": "Berufe ohne Artikel."
+        },
+        {
+          "bad": "Wir seid aus Spanien.",
+          "good": "Wir <b>sind</b> aus Spanien.",
+          "why": "seid es solo para ihr. wir va con sind.",
+          "why_de": "wir sind, ihr seid."
+        },
+        {
+          "bad": "Ihr sind in Berlin.",
+          "good": "Ihr <b>seid</b> in Berlin.",
+          "why": "ihr (vosotros) va con seid.",
+          "why_de": "ihr seid."
+        },
+        {
+          "bad": "Ana: «Ich bin Spanier.»",
+          "good": "Ana: «Ich bin Spanier<b>in</b>.»",
+          "why": "Ana es mujer: añade -in.",
+          "why_de": "Frauen: Spanierin."
+        },
+        {
+          "bad": "Herr Weber, sind sie müde?",
+          "good": "Herr Weber, sind <b>S</b>ie müde?",
+          "why": "Usted es Sie, con mayúscula.",
+          "why_de": "Das höfliche Sie schreibt man groß."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Fiesta en la WG",
+      "title_de": "Party in der WG",
+      "lines": [
+        {
+          "who": "Jonas",
+          "de": "Ana, das ist Mehmet. Er ist Koch!",
+          "say": "áana, das ist méemet. eea ist koj!",
+          "es": "Ana, este es Mehmet. ¡Es cocinero!"
+        },
+        {
+          "who": "Tú",
+          "de": "Hallo, Mehmet! Koch? Super!",
+          "say": "hálo, méemet! koj? súupa!",
+          "es": "¡Hola, Mehmet! ¿Cocinero? ¡Genial!"
+        },
+        {
+          "who": "Mehmet",
+          "de": "Hallo, Ana! Und du? Bist du Studentin?",
+          "say": "hálo, áana! unt duu? bist duu shtudéntin?",
+          "es": "¡Hola, Ana! ¿Y tú? ¿Eres estudiante?"
+        },
+        {
+          "who": "Tú",
+          "de": "Nein, ich bin Ingenieurin. Ich bin Spanierin.",
+          "say": "nain, iç bin inzheniöörin. iç bin shpáaniərin",
+          "es": "No, soy ingeniera. Soy española."
+        },
+        {
+          "who": "Mehmet",
+          "de": "Toll! Und wo sind Lena und Sophie?",
+          "say": "tol! unt voo <u>s</u>int léena unt <u>s</u>ofíi?",
+          "es": "¡Genial! ¿Y dónde están Lena y Sophie?"
+        },
+        {
+          "who": "Jonas",
+          "de": "Sie sind noch im Büro. Es ist Freitag!",
+          "say": "<u>s</u>ii <u>s</u>int noj im büróo. es ist fráitaak!",
+          "es": "Todavía están en la oficina. ¡Es viernes!"
+        },
+        {
+          "who": "Mehmet",
+          "de": "Und ihr? Seid ihr müde?",
+          "say": "unt iia? <u>s</u>ait iia müüdə?",
+          "es": "¿Y vosotros? ¿Estáis cansados?"
+        },
+        {
+          "who": "Tú",
+          "de": "Ja, ein bisschen. Es ist schon spät!",
+          "say": "yaa, ain bísçən. es ist shoon shpeet!",
+          "es": "Sí, un poco. ¡Ya es tarde!"
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El fantasma educado",
+      "title_de": "Das höfliche Gespenst",
+      "es": "Piensa que cada frase alemana es una silla 🪑 con un hueco para el sujeto, y <b>el hueco nunca puede quedar vacío</b>. Si hay alguien (ich, du, Lena…), se sienta él. Si no hay nadie (llueve, es tarde), se sienta el fantasma <b>es</b> 👻. Cuando vayas a decir una frase, pregúntate: «¿quién se sienta en la silla?».",
+      "de": "Jeder Satz braucht ein Subjekt. Wenn niemand da ist, kommt es."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Qué pronombre?",
+      "title_de": "Welches Pronomen?",
+      "icon": "🧍",
+      "es": "Hablas DE estas personas (no con ellas). Rodea el pronombre.",
+      "de": "Kreise das richtige Pronomen ein.",
+      "items": [
+        {
+          "q": "Lena → [er|sie|es]",
+          "a": "sie"
+        },
+        {
+          "q": "Jonas → [er|sie|es]",
+          "a": "er"
+        },
+        {
+          "q": "Herr Weber → [er|sie|wir]",
+          "a": "er"
+        },
+        {
+          "q": "Frau Schmidt → [er|sie|ihr]",
+          "a": "sie"
+        },
+        {
+          "q": "Jonas und ich → [wir|ihr|sie]",
+          "a": "wir"
+        },
+        {
+          "q": "Lena und Jonas → [wir|ihr|sie]",
+          "a": "sie"
+        },
+        {
+          "q": "du und Mehmet → [wir|ihr|sie]",
+          "a": "ihr"
+        },
+        {
+          "q": "Sophie und Ana → [wir|ihr|sie]",
+          "a": "sie"
+        },
+        {
+          "q": "🌧️ ___ regnet. → [Er|Sie|Es]",
+          "a": "Es"
+        },
+        {
+          "q": "Ana: «___ bin Spanierin.» → [Ich|Du|Sie]",
+          "a": "Ich"
+        }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa con sein",
+      "title_de": "Ergänze sein",
+      "icon": "🟰",
+      "es": "Escribe la forma correcta de sein.",
+      "de": "Ergänze die richtige Form von sein.",
+      "bank": [
+        "bin",
+        "bist",
+        "ist",
+        "sind",
+        "seid"
+      ],
+      "items": [
+        {
+          "q": "Ich ___ Ana.",
+          "a": "bin"
+        },
+        {
+          "q": "Du ___ sehr nett.",
+          "a": "bist"
+        },
+        {
+          "q": "Lena ___ in Hamburg.",
+          "a": "ist"
+        },
+        {
+          "q": "Wir ___ aus Spanien.",
+          "a": "sind"
+        },
+        {
+          "q": "Ihr ___ zu spät!",
+          "a": "seid"
+        },
+        {
+          "q": "Jonas und Lena ___ zu Hause.",
+          "a": "sind"
+        },
+        {
+          "q": "Herr Weber, ___ Sie müde?",
+          "a": "sind"
+        },
+        {
+          "q": "Es ___ schon spät.",
+          "a": "ist"
+        },
+        {
+          "q": "___ du Student?",
+          "a": "Bist"
+        },
+        {
+          "q": "Mehmet ___ Koch.",
+          "a": "ist"
+        }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "La tabla de sein",
+      "title_de": "Die Tabelle von sein",
+      "icon": "📋",
+      "es": "Completa la tabla.",
+      "de": "Ergänze die Tabelle.",
+      "head": [
+        "Persona",
+        "sein",
+        "Español"
+      ],
+      "rows": [
+        [
+          "ich",
+          "?bin",
+          "yo soy"
+        ],
+        [
+          "du",
+          "?bist",
+          "tú eres"
+        ],
+        [
+          "er · sie · es",
+          "?ist",
+          "él / ella es"
+        ],
+        [
+          "wir",
+          "?sind",
+          "nosotros somos"
+        ],
+        [
+          "ihr",
+          "?seid",
+          "vosotros sois"
+        ],
+        [
+          "sie",
+          "?sind",
+          "ellos son"
+        ],
+        [
+          "?Sie",
+          "sind",
+          "usted es"
+        ]
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une los pronombres",
+      "title_de": "Verbinde die Pronomen",
+      "icon": "🔗",
+      "es": "Une cada pronombre con su traducción.",
+      "de": "Verbinde.",
+      "pairs": [
+        [
+          "ich",
+          "yo"
+        ],
+        [
+          "du",
+          "tú"
+        ],
+        [
+          "er",
+          "él"
+        ],
+        [
+          "sie ist",
+          "ella es"
+        ],
+        [
+          "wir",
+          "nosotros"
+        ],
+        [
+          "ihr",
+          "vosotros"
+        ],
+        [
+          "sie sind",
+          "ellos son"
+        ],
+        [
+          "Sie sind",
+          "usted es"
+        ]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Ella, ellos o usted?",
+      "title_de": "sie, sie oder Sie?",
+      "icon": "🔤",
+      "es": "¿Qué significa sie/Sie en cada frase? Mira el verbo y la mayúscula.",
+      "de": "Was bedeutet sie / Sie?",
+      "items": [
+        {
+          "q": "Wo ist Lena? — Sie ist im Büro. → [ella|ellos|usted]",
+          "a": "ella"
+        },
+        {
+          "q": "Herr Weber, sind Sie müde? → [ella|ellos|usted]",
+          "a": "usted"
+        },
+        {
+          "q": "Jonas und Lena? Sie sind in Köln. → [ella|ellos|usted]",
+          "a": "ellos"
+        },
+        {
+          "q": "Frau Ruiz, kommen Sie aus Spanien? → [ella|ellos|usted]",
+          "a": "usted"
+        },
+        {
+          "q": "Sophie ist neu. Ist sie nett? → [ella|ellos|usted]",
+          "a": "ella"
+        },
+        {
+          "q": "Mehmet und Jonas sind hier. Sind sie müde? → [ella|ellos|usted]",
+          "a": "ellos"
+        },
+        {
+          "q": "Ana ist Spanierin, aber sie wohnt in Berlin. → [ella|ellos|usted]",
+          "a": "ella"
+        },
+        {
+          "q": "Guten Tag! Sind Sie Frau Schmidt? → [ella|ellos|usted]",
+          "a": "usted"
+        }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cambia la persona",
+      "title_de": "Ändere die Person",
+      "icon": "🔄",
+      "es": "Escribe la frase con el sujeto entre paréntesis.",
+      "de": "Schreib den Satz mit dem neuen Subjekt.",
+      "items": [
+        {
+          "q": "Ich bin müde. <i>(wir)</i>",
+          "a": "Wir sind müde."
+        },
+        {
+          "q": "Du bist nett. <i>(ihr)</i>",
+          "a": "Ihr seid nett."
+        },
+        {
+          "q": "Er ist in Berlin. <i>(ellos)</i>",
+          "a": "Sie sind in Berlin."
+        },
+        {
+          "q": "Wir sind aus Spanien. <i>(ich)</i>",
+          "a": "Ich bin aus Spanien."
+        },
+        {
+          "q": "Ihr seid hier. <i>(du)</i>",
+          "a": "Du bist hier."
+        },
+        {
+          "q": "Er ist Lehrer. <i>(ella)</i>",
+          "a": "Sie ist Lehrerin."
+        },
+        {
+          "q": "Bist du müde? <i>(usted)</i>",
+          "a": "Sind Sie müde?"
+        },
+        {
+          "q": "Ist er zu Hause? <i>(ihr)</i>",
+          "a": "Seid ihr zu Hause?"
+        }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler.",
+      "items": [
+        {
+          "q": "Bin aus Madrid.",
+          "a": "Ich bin aus Madrid."
+        },
+        {
+          "q": "Regnet schon wieder.",
+          "a": "Es regnet schon wieder."
+        },
+        {
+          "q": "Ist zehn Uhr.",
+          "a": "Es ist zehn Uhr."
+        },
+        {
+          "q": "Ich bin ein Lehrer.",
+          "a": "Ich bin Lehrer."
+        },
+        {
+          "q": "Wir seid in Berlin.",
+          "a": "Wir sind in Berlin."
+        },
+        {
+          "q": "Ihr sind sehr nett.",
+          "a": "Ihr seid sehr nett."
+        },
+        {
+          "q": "Ana: «Ich bin Spanier.»",
+          "a": "Ich bin Spanierin."
+        },
+        {
+          "q": "Frau Schmidt, sind sie Ärztin?",
+          "a": "Frau Schmidt, sind Sie Ärztin?"
+        }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {
+          "q": "sein significa «ser» y también «estar».",
+          "a": true
+        },
+        {
+          "q": "En alemán se puede decir «Bin müde» sin ich.",
+          "a": false,
+          "why": "el sujeto es obligatorio"
+        },
+        {
+          "q": "ihr significa «vosotros».",
+          "a": true
+        },
+        {
+          "q": "«Sie sind» puede significar «ellos son» o «usted es».",
+          "a": true
+        },
+        {
+          "q": "La profesión lleva ein: Ich bin ein Lehrer.",
+          "a": false,
+          "why": "sin artículo: Ich bin Lehrer"
+        },
+        {
+          "q": "En «Es regnet», es es un sujeto de relleno.",
+          "a": true
+        },
+        {
+          "q": "wir, sie y Sie usan la misma forma: sind.",
+          "a": true
+        },
+        {
+          "q": "Lena, alemana, dice: «Ich bin Deutscher».",
+          "a": false,
+          "why": "ella dice Deutsche"
+        }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La palabra con mayúscula que no es un sustantivo va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        {
+          "q": "bin / Ich / müde",
+          "a": "Ich bin müde."
+        },
+        {
+          "q": "regnet / Es",
+          "a": "Es regnet."
+        },
+        {
+          "q": "spät / ist / Es / schon",
+          "a": "Es ist schon spät."
+        },
+        {
+          "q": "du / Bist / müde / ?",
+          "a": "Bist du müde?"
+        },
+        {
+          "q": "aus / Wir / Spanien / sind",
+          "a": "Wir sind aus Spanien."
+        },
+        {
+          "q": "nett / sehr / bist / Du",
+          "a": "Du bist sehr nett."
+        },
+        {
+          "q": "ist / Er / Kellner",
+          "a": "Er ist Kellner."
+        },
+        {
+          "q": "seid / ihr / Wo / ?",
+          "a": "Wo seid ihr?"
+        }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. ¡No te olvides del sujeto!",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        {
+          "q": "Estoy cansada.",
+          "a": "Ich bin müde."
+        },
+        {
+          "q": "Llueve.",
+          "a": "Es regnet."
+        },
+        {
+          "q": "Soy profesora.",
+          "a": "Ich bin Lehrerin."
+        },
+        {
+          "q": "¿Sois de Madrid?",
+          "a": "Seid ihr aus Madrid?"
+        },
+        {
+          "q": "Ella es médica.",
+          "a": "Sie ist Ärztin."
+        },
+        {
+          "q": "Es tarde.",
+          "a": "Es ist spät."
+        },
+        {
+          "q": "¿Es usted el señor Weber?",
+          "a": "Sind Sie Herr Weber?"
+        },
+        {
+          "q": "Jonas está en casa.",
+          "a": "Jonas ist zu Hause."
+        }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Él o ella?",
+      "title_de": "Er oder sie?",
+      "icon": "🗂️",
+      "es": "Escribe cada palabra en su columna.",
+      "de": "Sortiere die Wörter.",
+      "cats": [
+        {
+          "name": "👨 Er ist…",
+          "words": [
+            "Lehrer",
+            "Arzt",
+            "Koch",
+            "Spanier",
+            "Deutscher",
+            "Kellner"
+          ]
+        },
+        {
+          "name": "👩 Sie ist…",
+          "words": [
+            "Lehrerin",
+            "Ärztin",
+            "Köchin",
+            "Spanierin",
+            "Deutsche",
+            "Kellnerin"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "Ahora, en femenino",
+      "title_de": "Jetzt die weibliche Form",
+      "icon": "👩",
+      "es": "Escribe la forma femenina. ¡Ojo con los puntitos!",
+      "de": "Schreib die weibliche Form.",
+      "items": [
+        {
+          "q": "Lehrer →",
+          "a": "Lehrerin"
+        },
+        {
+          "q": "Student →",
+          "a": "Studentin"
+        },
+        {
+          "q": "Arzt →",
+          "a": "Ärztin"
+        },
+        {
+          "q": "Koch →",
+          "a": "Köchin"
+        },
+        {
+          "q": "Spanier →",
+          "a": "Spanierin"
+        },
+        {
+          "q": "Italiener →",
+          "a": "Italienerin"
+        },
+        {
+          "q": "Österreicher →",
+          "a": "Österreicherin"
+        },
+        {
+          "q": "Franzose →",
+          "a": "Französin"
+        }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Sonntag in der WG",
+      "text": [
+        "Hallo! Ich bin Jonas und ich bin Kellner. Ich wohne in Berlin, in einer WG.",
+        "Mehmet ist Koch. Er ist Türke, aber er wohnt schon lange in Deutschland. Ana ist neu hier. Sie ist Spanierin und sie ist Ingenieurin.",
+        "Heute ist Sonntag. Es regnet und es ist kalt. Wir sind alle zu Hause."
+      ],
+      "items": [
+        {
+          "q": "Jonas es cocinero.",
+          "tf": true,
+          "a": false,
+          "why": "es camarero (Kellner)"
+        },
+        {
+          "q": "Mehmet es turco.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "Ana es ingeniera.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "Hoy hace sol.",
+          "tf": true,
+          "a": false,
+          "why": "llueve y hace frío"
+        },
+        {
+          "q": "¿Dónde están todos hoy?",
+          "a": "En casa (zu Hause)."
+        },
+        {
+          "q": "Copia una frase con el sujeto fantasma es.",
+          "a": "Es regnet. / Es ist kalt."
+        }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de profesiones",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, dila en voz alta.",
+      "de": "Finde die 10 Wörter und sag sie laut.",
+      "words": [
+        "Lehrer",
+        "Arzt",
+        "Koch",
+        "Kellner",
+        "Student",
+        "Spanier",
+        "Italiener",
+        "Schweizer",
+        "sind",
+        "seid"
+      ],
+      "clues": [
+        "Lehrer · profesor",
+        "Arzt · médico",
+        "Koch · cocinero",
+        "Kellner · camarero",
+        "Student · estudiante",
+        "Spanier · español",
+        "Italiener · italiano",
+        "Schweizer · suizo",
+        "sind · somos / son",
+        "seid · sois"
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe y después dilo en voz alta.",
+      "de": "Schreib und sag es dann laut.",
+      "items": [
+        {
+          "q": "¿Quién eres? Nombre, nacionalidad y profesión.",
+          "lines": 2,
+          "a": "Ej.: Ich bin Ana. Ich bin Spanierin und ich bin Ingenieurin."
+        },
+        {
+          "q": "Presenta a un amigo o amiga (él / ella).",
+          "lines": 2,
+          "a": "Ej.: Das ist Jonas. Er ist Deutscher und er ist Kellner."
+        },
+        {
+          "q": "¿Qué tiempo hace hoy y qué hora es?",
+          "lines": 2,
+          "a": "Ej.: Es regnet und es ist kalt. Es ist zehn Uhr."
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "es": "Conozco los pronombres: ich, du, er, sie, es, wir, ihr, sie, Sie.",
+      "de": "Ich kenne die Personalpronomen."
+    },
+    {
+      "es": "Conjugo sein: bin, bist, ist, sind, seid, sind.",
+      "de": "Ich kann sein konjugieren."
+    },
+    {
+      "es": "Siempre digo el sujeto: Ich bin müde.",
+      "de": "Ich sage immer das Subjekt."
+    },
+    {
+      "es": "Uso es para el tiempo y la hora: Es regnet. Es ist spät.",
+      "de": "Ich benutze es beim Wetter und bei der Uhrzeit."
+    },
+    {
+      "es": "Distingo sie (ella), sie (ellos) y Sie (usted).",
+      "de": "Ich unterscheide sie, sie und Sie."
+    },
+    {
+      "es": "Digo mi profesión y nacionalidad sin artículo: Ich bin Lehrerin.",
+      "de": "Ich sage Beruf und Nationalität ohne Artikel."
+    }
+  ]
+}

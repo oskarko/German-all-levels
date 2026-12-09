@@ -1,0 +1,897 @@
+{
+  "id": "A1-06",
+  "level": "A1",
+  "kind": "sound",
+  "title": "CH: <em>ICH</em> y <em>ACH</em>",
+  "file_title": "CH ich y ach",
+  "subtitle": "Ich-Laut und Ach-Laut · las dos ch alemanas",
+  "icon": "🐱",
+  "map": {
+    "center": "El alemán tiene <b>dos ch</b>: la suave <code>ç</code> de <b>ich</b> 🐱 y la ronca <code>j</code> de <b>Buch</b> 🐻.",
+    "listen": "ich",
+    "nodes": [
+      {
+        "title": "ç suave (ich)",
+        "icon": "🐱",
+        "color": "green",
+        "items": [
+          "tras <b>e i ä ö ü</b>",
+          "tras <b>ei eu äu</b>",
+          "tras <b>l n r</b> y en <b>-chen</b>"
+        ]
+      },
+      {
+        "title": "j ronca (ach)",
+        "icon": "🐻",
+        "color": "blue",
+        "rows": [
+          ["acht", "<code>ajt</code>"],
+          ["Buch", "<code>buuj</code>"],
+          ["auch", "<code>auj</code>"]
+        ],
+        "after": "solo tras <b>a o u au</b>"
+      },
+      {
+        "title": "-ig al final",
+        "icon": "🔚",
+        "color": "purple",
+        "rows": [
+          ["zwanzig", "<code>tsvántsiç</code>"],
+          ["richtig", "<code>ríçtiç</code>"]
+        ],
+        "after": "la g final suena <code>ç</code>"
+      },
+      {
+        "title": "chs = ks",
+        "icon": "🦊",
+        "color": "orange",
+        "rows": [
+          ["sechs", "<code><u>s</u>eks</code>"],
+          ["Fuchs", "<code>fuks</code>"]
+        ],
+        "after": "y <b>Chef</b> = <code>shef</code>"
+      },
+      {
+        "title": "El diminutivo -chen",
+        "icon": "🥐",
+        "color": "pink",
+        "rows": [
+          ["Mädchen", "<code>méetçən</code>"],
+          ["Brötchen", "<code>bröötçən</code>"]
+        ],
+        "after": "siempre <code>çən</code>"
+      },
+      {
+        "title": "Receta rápida",
+        "icon": "⚡",
+        "color": "yellow",
+        "html": "Pon la boca de <b>i</b> y sopla <b>sin voz</b>, fuerte: sale <code>ççç</code>, como un gato que bufa.",
+        "art": "🐈"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["ich → <code>ij</code> (con jota)"],
+      "good": ["<code>iç</code> 🐱"],
+      "note": "Con jota suena ronco y muy español. La ç es aire suave con sonrisa de i."
+    },
+    "mini": {
+      "es": "Escribe cómo suena:",
+      "de": "Schreib, wie es klingt.",
+      "items": [
+        { "q": "🙋 ich → ____", "a": "iç" },
+        { "q": "📖 Buch → ____", "a": "buuj" },
+        { "q": "🥛 Milch → ____", "a": "milç" },
+        { "q": "8️⃣ acht → ____", "a": "ajt" },
+        { "q": "🦊 Fuchs → ____", "a": "fuks" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es la ch alemana?",
+      "title_de": "Was ist das deutsche ch?",
+      "icon": "🔎",
+      "es": "Si dices «ich» con jota, cualquier alemán sabrá que eres español 🇪🇸. El alemán escribe <b>ch</b>, pero tiene <b>dos sonidos</b>: la ronca <code>j</code> (casi tu jota de «ajo») tras a, o, u y au, y la suave <code>ç</code> (un soplido de gato 🐱) en casi todo lo demás. <mark>La ç no existe en español, pero se aprende en cinco minutos.</mark> Aquí verás cuál toca, cómo se hace y las trampas: chs, -ig, -chen y la ch del principio.",
+      "de": "Das deutsche ch hat zwei Laute: den Ach-Laut /x/ nach a, o, u, au (Buch) und den Ich-Laut /ç/ nach allen anderen Lauten (ich).",
+      "formula": [
+        "a · o · u · au + *ch* → *j* (Buch)",
+        "todo lo demás + *ch* → *ç* (ich)"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {
+          "part": "tongue",
+          "es": "Para la <b>ç</b>: el centro de la lengua sube hasta casi tocar el paladar, en la misma posición que para decir «i». Para la <b>j</b>: sube la parte de atrás de la lengua, como en «ajo».",
+          "de": "Ich-Laut: Zunge vorne oben wie bei i. Ach-Laut: Zunge hinten oben."
+        },
+        {
+          "part": "lips",
+          "es": "Para la ç, labios <b>estirados en sonrisa</b>, como en «i». ¡No los redondees! Si los redondeas, te sale <code>sh</code>.",
+          "de": "Lippen breit wie beim Lächeln, nicht rund."
+        },
+        {
+          "part": "air",
+          "es": "Sopla <b>fuerte</b> por el hueco entre la lengua y el paladar: un siseo largo, como un gato enfadado o una tetera.",
+          "de": "Viel Luft durch die enge Stelle blasen."
+        },
+        {
+          "part": "voice",
+          "es": "Las dos ch van <b>sin voz</b>: la garganta no vibra (pon la mano en el cuello para comprobarlo).",
+          "de": "Beide Laute sind stimmlos."
+        },
+        {
+          "part": "throat",
+          "es": "La <code>j</code> raspa un poco al fondo, como tu jota (o un poco más suave). La <code>ç</code> <b>no raspa nada</b>: es aire limpio.",
+          "de": "Der Ach-Laut kratzt hinten ein bisschen, der Ich-Laut gar nicht."
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · ç tras e, i, ä, ö, ü",
+      "title_de": "Ich-Laut nach hellen Vokalen",
+      "icon": "🐱",
+      "es": "Cuando la ch va detrás de una vocal «de sonrisa» (<b>e, i, ä, ö, ü</b>) o de los diptongos <b>ei, eu, äu</b>, suena <code>ç</code>. Tiene lógica: la lengua ya está arriba por la vocal, así que solo tienes que soplar.",
+      "de": "Nach e, i, ä, ö, ü, ei, eu und äu spricht man den Ich-Laut /ç/.",
+      "formula": [
+        "i + *ch* → i*ç* (ich)",
+        "ei + *ch* + t → lai*ç*t (leicht)"
+      ],
+      "examples": [
+        { "de": "ich", "say": "iç", "es": "yo", "icon": "🙋" },
+        { "de": "echt", "say": "eçt", "es": "de verdad, en serio", "icon": "😮" },
+        { "de": "Küche", "say": "küçə", "es": "cocina", "icon": "🍳" },
+        { "de": "leicht", "say": "laiçt", "es": "fácil, ligero", "icon": "🪶" },
+        { "de": "euch", "say": "oiç", "es": "os, a vosotros", "icon": "👥" },
+        { "de": "Bücher", "say": "büüça", "es": "libros", "icon": "📚" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · j tras a, o, u, au",
+      "title_de": "Ach-Laut nach a, o, u, au",
+      "icon": "🐻",
+      "es": "Detrás de <b>a, o, u</b> y <b>au</b> (vocales que se dicen con la boca abierta o redonda), la ch suena <code>j</code>: tu jota de «ajo», quizá un pelín más suave. <mark>Solo estas cuatro llevan jota.</mark> Con todo lo demás, ç.",
+      "de": "Nach a, o, u und au spricht man den Ach-Laut /x/, fast wie das spanische j.",
+      "formula": [
+        "a + *ch* + t → a*j*t (acht)",
+        "u + *ch* → buu*j* (Buch)"
+      ],
+      "examples": [
+        { "de": "acht", "say": "ajt", "es": "ocho", "icon": "8️⃣" },
+        { "de": "noch", "say": "noj", "es": "todavía", "icon": "⏳" },
+        { "de": "das Buch", "say": "das buuj", "es": "el libro", "icon": "📖" },
+        { "de": "auch", "say": "auj", "es": "también", "icon": "➕" },
+        { "de": "die Nacht", "say": "dii najt", "es": "la noche", "icon": "🌙" },
+        { "de": "der Kuchen", "say": "deea kúujən", "es": "el pastel", "icon": "🍰" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Tras l, n, r y en -chen",
+      "title_de": "Nach l, n, r und in -chen",
+      "icon": "🥐",
+      "es": "Detrás de consonante (<b>l, n, r</b>) la ch es <code>ç</code>. Y el diminutivo <b>-chen</b> (como nuestro «-ito») <mark>siempre</mark> suena <code>çən</code>, aunque delante haya una t: Mädchen = <code>méetçən</code>. Nunca la ch de «chocolate».",
+      "de": "Nach Konsonanten und in der Endung -chen spricht man immer den Ich-Laut.",
+      "formula": [
+        "l + *ch* → mil*ç* (Milch)",
+        "Brot + *chen* → bröötçən (Brötchen)"
+      ],
+      "examples": [
+        { "de": "die Milch", "say": "dii milç", "es": "la leche", "icon": "🥛" },
+        { "de": "manchmal", "say": "mánçmaal", "es": "a veces", "icon": "🔁" },
+        { "de": "welche?", "say": "vélçə", "es": "¿cuáles?", "icon": "🤔" },
+        { "de": "das Mädchen", "say": "das méetçən", "es": "la chica", "icon": "👧" },
+        { "de": "das Brötchen", "say": "das bröötçən", "es": "el panecillo", "icon": "🥐" },
+        { "de": "München", "say": "münçən", "es": "Múnich", "icon": "🍺" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · -ig al final = iç",
+      "title_de": "-ig am Wortende",
+      "icon": "🔚",
+      "es": "La terminación <b>-ig</b> al final de palabra se pronuncia <code>iç</code> (en el estándar de Alemania). Pero si detrás viene una vocal, la g vuelve a ser g: König = <code>kööniç</code>, Könige = <code>köönigə</code>. <i>En el sur de Alemania, Austria 🇦🇹 y Suiza 🇨🇭 oirás <code>ik</code>; también es correcto.</i>",
+      "de": "Die Endung -ig spricht man am Wortende wie -ich. Im Süden hört man auch -ik.",
+      "formula": [
+        "zwanz + *ig* → tsvánts*iç*",
+        "König + *e* → köönigə (¡la g vuelve!)"
+      ],
+      "examples": [
+        { "de": "zwanzig", "say": "tsvántsiç", "es": "veinte", "icon": "2️⃣" },
+        { "de": "richtig", "say": "ríçtiç", "es": "correcto", "icon": "✅" },
+        { "de": "wichtig", "say": "víçtiç", "es": "importante", "icon": "❗" },
+        { "de": "billig", "say": "bíliç", "es": "barato", "icon": "💶" },
+        { "de": "ruhig", "say": "rúuiç", "es": "tranquilo", "icon": "😌" },
+        { "de": "der König", "say": "deea kööniç", "es": "el rey", "icon": "👑" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Casos raros: chs y Ch-",
+      "title_de": "Sonderfälle: chs und Ch-",
+      "icon": "🦊",
+      "es": "<b>chs</b> dentro de la palabra suena <code>ks</code>: sechs = <code><u>s</u>eks</code>. <i>Ojo: sechzig y nächste son ch + otra pieza, así que van con ç: <code><u>s</u>éçtsiç</code>, <code>néeçstə</code>.</i> La <b>ch al principio</b> depende del origen: ante e/i, <code>ç</code> (China); del francés, <code>sh</code> (Chef); del griego, <code>k</code> (Chor).",
+      "de": "chs spricht man meistens wie ks. Am Wortanfang: China mit /ç/, Chef mit /ʃ/, Chor mit /k/.",
+      "examples": [
+        { "de": "sechs", "say": "<u>s</u>eks", "es": "seis", "icon": "6️⃣" },
+        { "de": "der Fuchs", "say": "deea fuks", "es": "el zorro", "icon": "🦊" },
+        { "de": "wachsen", "say": "váksən", "es": "crecer", "icon": "🌱" },
+        { "de": "China", "say": "çíina", "es": "China", "icon": "🇨🇳" },
+        { "de": "der Chef", "say": "deea shef", "es": "el jefe", "icon": "👔" },
+        { "de": "der Chor", "say": "deea kooa", "es": "el coro", "icon": "🎶" }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {
+          "de": "ich",
+          "ipa": "ɪç",
+          "say": "iç",
+          "es": "yo",
+          "icon": "🙋",
+          "anchor": "<b>i</b> + bufido de gato 🐱",
+          "tip": "Di «iiii» y, sin mover la lengua, quita la voz y sopla: iiiççç. ¡Nunca «ij»!"
+        },
+        {
+          "de": "Milch",
+          "ipa": "mɪlç",
+          "say": "milç",
+          "es": "leche",
+          "icon": "🥛",
+          "anchor": "<b>mil</b> + bufido 🐱",
+          "tip": "Di «mil» y añade el soplido de gato: milç. Ni «milj» ni «milsh»."
+        },
+        {
+          "de": "nicht",
+          "ipa": "nɪçt",
+          "say": "niçt",
+          "es": "no",
+          "icon": "🙅",
+          "anchor": "<b>ni</b> + bufido + t",
+          "tip": "«Ni» de «ni hablar», un soplido y una t suave. La palabra que más vas a decir."
+        },
+        {
+          "de": "Buch",
+          "ipa": "buːx",
+          "say": "buuj",
+          "es": "libro",
+          "icon": "📖",
+          "anchor": "<b>buj</b>ía 🕯️",
+          "tip": "Di «bujía» y córtala tras la jota, alargando la u: buuj."
+        },
+        {
+          "de": "acht",
+          "ipa": "axt",
+          "say": "ajt",
+          "es": "ocho",
+          "icon": "8️⃣",
+          "anchor": "<b>aj</b>o 🧄 + t",
+          "tip": "«Ajo» sin la o, más una t: ajt. A las ocho, sopa de ajo."
+        },
+        {
+          "de": "Bach",
+          "ipa": "bax",
+          "say": "baj",
+          "es": "arroyo",
+          "icon": "🎼",
+          "anchor": "<b>baj</b>o 🎸",
+          "tip": "Tocas el bajo junto al arroyo: «bajo» sin la o."
+        },
+        {
+          "de": "Koch",
+          "ipa": "kɔx",
+          "say": "koj",
+          "es": "cocinero",
+          "icon": "👨‍🍳",
+          "anchor": "<b>coj</b>ín 🛋️",
+          "tip": "Un cocinero sentado en un cojín. Koch = «coj», con la o corta."
+        },
+        {
+          "de": "machen",
+          "ipa": "ˈmaxn̩",
+          "say": "májən",
+          "es": "hacer",
+          "icon": "🛠️",
+          "anchor": "<b>maj</b>a 😊",
+          "tip": "Di «maja» y cambia la a final por una ə relajada con n: MÁ-jən."
+        },
+        {
+          "de": "ach",
+          "ipa": "ax",
+          "say": "aj",
+          "es": "¡ah! / ¡ay!",
+          "icon": "💡",
+          "anchor": "¡pu<b>aj</b>! 🤢",
+          "tip": "El «¡puaj!» de asco, sin el «pu». «Ach so!» = «¡Ah, vale!»."
+        },
+        {
+          "de": "sechs",
+          "ipa": "zɛks",
+          "say": "<u>s</u>eks",
+          "es": "seis",
+          "icon": "6️⃣",
+          "anchor": "<b>sex</b>to 6️⃣",
+          "tip": "Seis y sexto: ¡casi lo mismo! Di «sexto» sin «-to» y haz zumbar la s como una abeja."
+        },
+        {
+          "de": "Fuchs",
+          "ipa": "fʊks",
+          "say": "fuks",
+          "es": "zorro",
+          "icon": "🦊",
+          "anchor": "<b>fucs</b>ia 🌸",
+          "tip": "Un zorro fucsia. Di «fucsia» y córtala tras la s: fuks."
+        },
+        {
+          "de": "Chef",
+          "ipa": "ʃɛf",
+          "say": "shef",
+          "es": "jefe",
+          "icon": "👔",
+          "anchor": "<s>chef</s> 👨‍🍳 → <b>shef</b>",
+          "tip": "Como el chef de cocina, pero con «sh». En alemán, Chef es tu jefe: Herr Weber."
+        },
+        {
+          "de": "Kirche",
+          "ipa": "ˈkɪʁçə",
+          "say": "kírçə",
+          "es": "iglesia",
+          "icon": "⛪",
+          "anchor": "<s>kírshə</s> 🍒 → <b>kírçə</b> ⛪",
+          "tip": "Ancla de aviso: con sh dices Kirsche, «cereza». Sonríe y sopla: kír-çə."
+        }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        { "q": "ich", "es": "yo" },
+        { "q": "nicht", "es": "no" },
+        { "q": "Buch", "es": "libro" },
+        { "q": "Milch", "es": "leche" },
+        { "q": "sechs", "es": "seis" },
+        { "q": "Mädchen", "es": "chica" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "¿ç, j o algo raro?",
+      "title_de": "Ich-Laut, Ach-Laut oder anders?",
+      "icon": "🧭",
+      "head": ["Delante de la ch", "Sonido", "Se escribe", "Ejemplos"],
+      "rows": [
+        ["a, o, u, au", "ach-Laut (ronca)", "<code>j</code>", "acht, noch, Buch, auch"],
+        ["e, i, ä, ö, ü", "ich-Laut (suave)", "<code>ç</code>", "echt, ich, Bäche, Köche, Küche"],
+        ["ei, eu, äu", "ich-Laut", "<code>ç</code>", "leicht, euch, Bäuche"],
+        ["l, n, r", "ich-Laut", "<code>ç</code>", "Milch, manchmal, durch"],
+        ["-chen (diminutivo)", "ich-Laut", "<code>çən</code>", "Mädchen, Brötchen"],
+        ["-ig al final", "ich-Laut", "<code>iç</code>", "zwanzig, richtig, König"],
+        ["chs en la misma pieza", "ks", "<code>ks</code>", "sechs, Fuchs, wachsen"],
+        ["Ch- + e, i", "ich-Laut", "<code>ç</code>", "China, Chemie"],
+        ["Ch- francesa", "sh", "<code>sh</code>", "Chef, Chance"],
+        ["Ch- griega", "k", "<code>k</code>", "Chor, Christ, Chaos"]
+      ],
+      "note": "La regla de oro: <b>mira la letra de delante</b>. Si es a, o, u o au, jota. Con todo lo demás, ç. <i>Curiosidad: en Suiza 🇨🇭 casi toda ch es jota, ¡hasta en ich!</i>",
+      "note_de": "Goldene Regel: Schau auf den Laut davor. Nach a, o, u, au: Ach-Laut. Sonst: Ich-Laut."
+    },
+    {
+      "t": "pairs",
+      "title": "El plural cambia la ch",
+      "title_de": "Der Plural ändert das ch",
+      "icon": "👯",
+      "items": [
+        {
+          "a": { "de": "Bach", "ipa": "bax", "say": "baj", "es": "arroyo", "icon": "🏞️" },
+          "b": { "de": "Bäche", "ipa": "ˈbɛçə", "say": "béçə", "es": "arroyos", "icon": "🏞️" },
+          "tip": "Los puntitos de la ä cambian la vocal… y con ella, la ch."
+        },
+        {
+          "a": { "de": "Buch", "ipa": "buːx", "say": "buuj", "es": "libro", "icon": "📖" },
+          "b": { "de": "Bücher", "ipa": "ˈbyːçɐ", "say": "büüça", "es": "libros", "icon": "📚" },
+          "tip": "Un libro ronco, muchos libros suaves."
+        },
+        {
+          "a": { "de": "Nacht", "ipa": "naxt", "say": "najt", "es": "noche", "icon": "🌙" },
+          "b": { "de": "Nächte", "ipa": "ˈnɛçtə", "say": "néçtə", "es": "noches", "icon": "🌃" },
+          "tip": "«Gute Nacht» con jota; «tausend Nächte» con ç."
+        },
+        {
+          "a": { "de": "Kirche", "ipa": "ˈkɪʁçə", "say": "kírçə", "es": "iglesia", "icon": "⛪" },
+          "b": { "de": "Kirsche", "ipa": "ˈkɪʁʃə", "say": "kírshə", "es": "cereza", "icon": "🍒" },
+          "tip": "ç con sonrisa, sh con labios redondos. ¿Vas a la iglesia o a la cereza?"
+        }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "j, ç y sh: tres soplidos",
+      "title_de": "Drei Zischlaute",
+      "icon": "🌬️",
+      "es": "Los tres son aire sin voz. Lo que cambia es <b>dónde</b> se estrecha el paso del aire.",
+      "de": "Alle drei sind stimmlos. Der Unterschied ist die Stelle im Mund.",
+      "cols": [
+        {
+          "head": "🐻 j (Bach)",
+          "color": "blue",
+          "items": [
+            "lengua atrás, al fondo",
+            "raspa un poco",
+            "como la jota de «ajo»",
+            "acht, Buch, auch"
+          ]
+        },
+        {
+          "head": "🐱 ç (ich)",
+          "color": "green",
+          "items": [
+            "lengua arriba, como en «i»",
+            "labios en sonrisa",
+            "aire limpio, sin raspar",
+            "ich, Milch, echt"
+          ]
+        },
+        {
+          "head": "🤫 sh (Schule)",
+          "color": "purple",
+          "items": [
+            "lengua más adelante",
+            "labios redondos, hacia fuera",
+            "el «¡shhh!» de silencio",
+            "Schule, Tisch, Kirsche"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich möchte ein Brötchen, bitte.", "say": "iç möçtə ain bröötçən, bítə", "es": "Quiero un panecillo, por favor.", "icon": "🥐" },
+        { "de": "Ich spreche ein bisschen Deutsch.", "say": "iç shpréçə ain bísçən doich", "es": "Hablo un poco de alemán.", "icon": "🗣️" },
+        { "de": "Das ist echt wichtig!", "say": "das ist eçt víçtiç", "es": "¡Esto es muy importante!", "icon": "❗" },
+        { "de": "Ich lese ein Buch.", "say": "iç lée<u>s</u>ə ain buuj", "es": "Leo un libro.", "icon": "📖" },
+        { "de": "Ich komme um acht.", "say": "iç kómə um ajt", "es": "Vengo a las ocho.", "icon": "⏰" },
+        { "de": "Gute Nacht!", "say": "gúutə najt", "es": "¡Buenas noches!", "icon": "🌙" },
+        { "de": "Ich habe auch sechs Bücher.", "say": "iç háabə auj <u>s</u>eks büüça", "es": "Yo también tengo seis libros.", "icon": "📚" },
+        { "de": "Die Milch ist in der Küche.", "say": "dii milç ist in deea küçə", "es": "La leche está en la cocina.", "icon": "🥛" },
+        { "de": "Nicht schlecht!", "say": "niçt shleçt", "es": "¡No está mal!", "icon": "👍" },
+        { "de": "Der Koch macht einen Kuchen.", "say": "deea koj majt áinən kúujən", "es": "El cocinero hace un pastel.", "icon": "🍰" },
+        { "de": "Ach so, das ist richtig.", "say": "aj <u>s</u>oo, das ist ríçtiç", "es": "Ah, vale, eso es correcto.", "icon": "💡" },
+        { "de": "Das Mädchen lacht.", "say": "das méetçən lajt", "es": "La chica se ríe.", "icon": "😂" },
+        { "de": "Herr Weber ist mein Chef.", "say": "her véeba ist main shef", "es": "El señor Weber es mi jefe.", "icon": "👔" },
+        { "de": "Wir sehen uns nächste Woche.", "say": "viia <u>s</u>éeən uns néeçstə vójə", "es": "Nos vemos la semana que viene.", "icon": "📅" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "carraspeo",
+      "title": "¡Caza al Carraspeo!",
+      "title_de": "Fang das Räuspern!",
+      "items": [
+        {
+          "bad": "ich → <code>ij</code>",
+          "good": "<code>iç</code>",
+          "why": "Tras i, nunca jota. La jota aquí suena ronca y muy «de guiri». La ç es un soplido suave.",
+          "why_de": "Nach i kommt der Ich-Laut, nie der Ach-Laut."
+        },
+        {
+          "bad": "ich → <code>ish</code>",
+          "good": "<code>iç</code>",
+          "why": "Eso es sh con labios redondos. Así hablan en Colonia 😉, pero el estándar es ç: labios en sonrisa.",
+          "why_de": "/ʃ/ ist regional. Standard ist /ç/."
+        },
+        {
+          "bad": "Buch → <code>buç</code>",
+          "good": "<code>buuj</code>",
+          "why": "Tras u, jota. Y la u es larga.",
+          "why_de": "Nach u kommt der Ach-Laut."
+        },
+        {
+          "bad": "sechs → <code>séjs</code>",
+          "good": "<code><u>s</u>eks</code>",
+          "why": "chs = ks. Seis suena casi como «sexto».",
+          "why_de": "chs spricht man wie ks."
+        },
+        {
+          "bad": "Chef → <code>chef</code> (ch de «chocolate»)",
+          "good": "<code>shef</code>",
+          "why": "Chef viene del francés: sh suave.",
+          "why_de": "Chef kommt aus dem Französischen: /ʃ/."
+        },
+        {
+          "bad": "zwanzig → <code>tsvántsig</code>",
+          "good": "<code>tsvántsiç</code>",
+          "why": "-ig al final = iç. (En el sur oirás -ik, pero nunca una g.)",
+          "why_de": "-ig am Ende spricht man /ɪç/."
+        },
+        {
+          "bad": "Mädchen → <code>médchen</code>",
+          "good": "<code>méetçən</code>",
+          "why": "-chen nunca es la ch española. Y la ä es larga.",
+          "why_de": "-chen spricht man /çən/."
+        },
+        {
+          "bad": "Kirche → <code>kírshə</code>",
+          "good": "<code>kírçə</code>",
+          "why": "Con sh dices Kirsche, «cereza» 🍒.",
+          "why_de": "Kirche mit /ç/, Kirsche mit /ʃ/."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Pastel en la oficina",
+      "title_de": "Kuchen im Büro",
+      "lines": [
+        { "who": "Lena", "de": "Hallo! Möchtest du ein Stück Kuchen?", "say": "hálo! möçtəst du ain shtük kúujən?", "es": "¡Hola! ¿Quieres un trozo de pastel?" },
+        { "who": "Tú", "de": "Ach, ja! Ist der Kuchen von dir?", "say": "aj, yaa! ist deea kúujən fon diia?", "es": "¡Ah, sí! ¿El pastel es tuyo?" },
+        { "who": "Lena", "de": "Nein, vom Chef. Herr Weber hat heute Geburtstag.", "say": "nain, fom shef. her véeba hat hóitə gəbúuatstaak", "es": "No, del jefe. El señor Weber cumple años hoy." },
+        { "who": "Tú", "de": "Echt? Wie alt ist er?", "say": "eçt? vii alt ist eea?", "es": "¿En serio? ¿Cuántos años tiene?" },
+        { "who": "Lena", "de": "Ich weiß es nicht. Vielleicht fünfzig?", "say": "iç vais es niçt. filáiçt fünftsiç?", "es": "No lo sé. ¿Quizá cincuenta?" },
+        { "who": "Tú", "de": "Ich glaube, sechzig. Psst, da kommt er!", "say": "iç gláubə, <u>s</u>éçtsiç. pst, daa kómt eea!", "es": "Creo que sesenta. ¡Chis, que viene!" },
+        { "who": "Herr Weber", "de": "Guten Morgen! Ach, Kuchen! Wie nett!", "say": "gúutən mórgən! aj, kúujən! vii net!", "es": "¡Buenos días! ¡Ah, pastel! ¡Qué detalle!" },
+        { "who": "Lena", "de": "Alles Gute zum Geburtstag, Herr Weber!", "say": "áləs gúutə tsum gəbúuatstaak, her véeba!", "es": "¡Feliz cumpleaños, señor Weber!" }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo entrenarlo en 5 pasos",
+      "title_de": "In 5 Schritten trainieren",
+      "items": [
+        {
+          "es": "Di una «i» larga: <code>iiii</code>. Fíjate en la lengua: está arriba, casi tocando el paladar.",
+          "de": "Sag ein langes i und spür die Zunge oben."
+        },
+        {
+          "es": "Sin mover nada, <b>quita la voz y sopla fuerte</b>: <code>iiiççç</code>. Tiene que sonar a gato enfadado 🐱.",
+          "de": "Stimme weg, stark blasen: iiiççç."
+        },
+        {
+          "es": "Ahora solo el soplido: <code>ççç</code>. Después: ich, nicht, echt, Milch.",
+          "de": "Jetzt nur der Laut, dann: ich, nicht, echt, Milch."
+        },
+        {
+          "es": "Para la jota, di «ajo» y quédate con «aj». Luego: acht, Buch, auch, Nacht.",
+          "de": "Für den Ach-Laut: acht, Buch, auch, Nacht."
+        },
+        {
+          "es": "Alterna parejas: Buch/Bücher, Nacht/Nächte. Escanea los QR, escucha y <b>grábate</b>. Compara.",
+          "de": "Paare üben, zuhören, dich aufnehmen und vergleichen."
+        }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas",
+      "title_de": "Zungenbrecher",
+      "items": [
+        {
+          "de": "Ich mache acht Kuchen in der Küche.",
+          "say": "iç májə ajt kúujən in deea küçə",
+          "es": "Hago ocho pasteles en la cocina."
+        },
+        {
+          "de": "Echt? Nicht acht, sondern sechs Bücher!",
+          "say": "eçt? niçt ajt, <u>s</u>óndan <u>s</u>eks büüça!",
+          "es": "¿En serio? ¡No ocho, sino seis libros!"
+        },
+        {
+          "de": "Der Koch kocht noch, doch die Köche lachen.",
+          "say": "deea koj kojt noj, doj dii köçə lájən",
+          "es": "El cocinero aún cocina, pero los cocineros se ríen."
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El oso y el gato",
+      "title_de": "Bär und Katze",
+      "es": "Piensa en dos animales. Tras <b>a, o, u, au</b> (boca abierta y redonda, como un oso que bosteza 🐻) gruñe: <code>j</code>. Con <b>todo lo demás</b>, bufa como un gato 🐱: <code>ç</code>. Y si dudas, apuesta por el gato: es el que más sale.",
+      "de": "Nach a, o, u, au brummt der Bär (Ach-Laut). Sonst faucht die Katze (Ich-Laut)."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Gato o oso?",
+      "title_de": "Ich-Laut oder Ach-Laut?",
+      "icon": "🔍",
+      "es": "Mira la letra de delante de la ch y rodea cómo suena: <b>ç</b> (gato) o <b>j</b> (oso).",
+      "de": "Kreise ein: ç oder j?",
+      "items": [
+        { "q": "ich → [ç|j]", "a": "ç" },
+        { "q": "Buch → [ç|j]", "a": "j" },
+        { "q": "Milch → [ç|j]", "a": "ç" },
+        { "q": "acht → [ç|j]", "a": "j" },
+        { "q": "Küche → [ç|j]", "a": "ç" },
+        { "q": "Kuchen → [ç|j]", "a": "j" },
+        { "q": "Bücher → [ç|j]", "a": "ç" },
+        { "q": "Nacht → [ç|j]", "a": "j" },
+        { "q": "euch → [ç|j]", "a": "ç" },
+        { "q": "auch → [ç|j]", "a": "j" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Clasifica",
+      "title_de": "Ordne zu",
+      "icon": "🗂️",
+      "es": "Di cada palabra en voz alta y escríbela en su columna.",
+      "de": "Sag jedes Wort laut und schreib es in die richtige Spalte.",
+      "cats": [
+        { "name": "🐱 ç (ich-Laut)", "words": ["ich", "Milch", "echt", "Küche", "Mädchen", "zwanzig", "leicht", "München"] },
+        { "name": "🐻 j (ach-Laut)", "words": ["Buch", "acht", "noch", "auch", "Nacht", "Kuchen", "Koch", "lachen"] },
+        { "name": "🦊 ks (chs)", "words": ["sechs", "Fuchs", "wachsen", "Lachs"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une cada palabra con su sonido",
+      "title_de": "Verbinde Wort und Klang",
+      "icon": "🔗",
+      "es": "Une la palabra con su pronunciación figurada. ¡Cuidado con Küche y Kuchen!",
+      "de": "Verbinde jedes Wort mit seiner Aussprache.",
+      "pairs": [
+        ["ich", "<code>iç</code>"],
+        ["Buch", "<code>buuj</code>"],
+        ["Milch", "<code>milç</code>"],
+        ["acht", "<code>ajt</code>"],
+        ["Küche", "<code>küçə</code>"],
+        ["Kuchen", "<code>kúujən</code>"],
+        ["sechs", "<code><u>s</u>eks</code>"],
+        ["Chef", "<code>shef</code>"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Escribe cómo suena",
+      "title_de": "Schreib, wie es klingt",
+      "icon": "✍️",
+      "es": "Escribe la pronunciación figurada. Usa <b>ç</b> para el gato y <b>j</b> para el oso. Vocal larga = doble (uu, ee).",
+      "de": "Schreib die Aussprache auf.",
+      "items": [
+        { "q": "🙅 nicht → ____", "a": "niçt" },
+        { "q": "🌙 Nacht → ____", "a": "najt" },
+        { "q": "😮 echt → ____", "a": "eçt" },
+        { "q": "⏳ noch → ____", "a": "noj" },
+        { "q": "📚 Bücher → ____", "a": "büüça" },
+        { "q": "🍺 München → ____", "a": "münçən" },
+        { "q": "✅ richtig → ____", "a": "ríçtiç" },
+        { "q": "🦊 Fuchs → ____", "a": "fuks" },
+        { "q": "👨‍🍳 Koch → ____", "a": "koj" },
+        { "q": "🥐 Brötchen → ____", "a": "bröötçən" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "Casos raros",
+      "title_de": "Sonderfälle",
+      "icon": "🧩",
+      "es": "Rodea cómo suena la parte en cuestión.",
+      "de": "Wie klingt es? Kreise ein.",
+      "items": [
+        { "q": "sechs → [ks|ç|j]", "a": "ks" },
+        { "q": "sechzig → [ks|ç|j]", "a": "ç" },
+        { "q": "Chef → [sh|ç|k]", "a": "sh" },
+        { "q": "China → [sh|ç|k]", "a": "ç" },
+        { "q": "Chor → [sh|ç|k]", "a": "k" },
+        { "q": "zwanzig, el final → [iç|ig|ij]", "a": "iç" },
+        { "q": "wachsen → [ks|j]", "a": "ks" },
+        { "q": "nächste → [ks|ç]", "a": "ç" },
+        { "q": "Mädchen, el final → [çən|chen|jən]", "a": "çən" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Completa los huecos. En la última columna escribe ç, j o ks.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Alemán", "Español", "Suena", "¿ç, j o ks?"],
+      "rows": [
+        ["ich", "yo", "?iç", "?ç"],
+        ["Buch", "?libro", "buuj", "?j"],
+        ["?Milch", "leche", "milç", "ç"],
+        ["acht", "?ocho", "?ajt", "j"],
+        ["Fuchs", "zorro", "?fuks", "?ks"],
+        ["?Küche", "cocina", "küçə", "?ç"],
+        ["Kuchen", "?pastel", "?kúujən", "j"],
+        ["Mädchen", "?chica", "méetçən", "?ç"]
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte. Pista: casi siempre es la primera, salvo en palabras con ge-/be- o de origen extranjero.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        { "syl": ["zwan", "zig"], "s": 0, "es": "veinte" },
+        { "syl": ["Mäd", "chen"], "s": 0, "es": "chica" },
+        { "syl": ["Bü", "cher"], "s": 0, "es": "libros" },
+        { "syl": ["Ku", "chen"], "s": 0, "es": "pastel" },
+        { "syl": ["Che", "mie"], "s": 1, "es": "química" },
+        { "syl": ["Cha", "rak", "ter"], "s": 1, "es": "carácter" },
+        { "syl": ["viel", "leicht"], "s": 1, "es": "quizá" },
+        { "syl": ["rich", "tig"], "s": 0, "es": "correcto" },
+        { "syl": ["Ge", "burts", "tag"], "s": 1, "es": "cumpleaños" },
+        { "syl": ["Bröt", "chen"], "s": 0, "es": "panecillo" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Tras a, o, u y au, la ch suena como una jota.", "a": true },
+        { "q": "En «ich» la ch suena como la jota de «ajo».", "a": false, "why": "es <code>ç</code>, un soplido suave" },
+        { "q": "En «Bücher» la ch suena distinta que en «Buch».", "a": true },
+        { "q": "«sechs» se pronuncia con ç.", "a": false, "why": "chs = ks: <code><u>s</u>eks</code>" },
+        { "q": "El diminutivo -chen siempre suena <code>çən</code>.", "a": true },
+        { "q": "«Chef» se dice como en español, con la ch de «chocolate».", "a": false, "why": "con sh: <code>shef</code>" },
+        { "q": "La ç no existe en español.", "a": true },
+        { "q": "En el sur de Alemania y en Austria, -ig suele sonar -ik.", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Del singular al plural",
+      "title_de": "Vom Singular zum Plural",
+      "icon": "🔁",
+      "es": "Escribe el plural y cómo suena. ¡Fíjate: el umlaut del plural cambia la <code>j</code> por <code>ç</code>!",
+      "de": "Schreib den Plural und die Aussprache.",
+      "items": [
+        { "q": "der Bach (arroyo)", "a": "die Bäche · <code>béçə</code>" },
+        { "q": "das Buch (libro)", "a": "die Bücher · <code>büüça</code>" },
+        { "q": "die Nacht (noche)", "a": "die Nächte · <code>néçtə</code>" },
+        { "q": "der Koch (cocinero)", "a": "die Köche · <code>köçə</code>" },
+        { "q": "die Tochter (hija)", "a": "die Töchter · <code>töçta</code>" },
+        { "q": "der Bauch (barriga)", "a": "die Bäuche · <code>bóiçə</code>" },
+        { "q": "das Loch (agujero)", "a": "die Löcher · <code>löça</code>" },
+        { "q": "das Dach (tejado)", "a": "die Dächer · <code>déça</code>" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la pronunciación",
+      "title_de": "Korrigiere die Aussprache",
+      "icon": "🩹",
+      "es": "Cada pronunciación figurada tiene un fallo. Escríbela bien.",
+      "de": "Jede Aussprache hat einen Fehler. Korrigiere sie.",
+      "items": [
+        { "q": "ich → <code>ij</code>", "a": "iç" },
+        { "q": "Buch → <code>buç</code>", "a": "buuj" },
+        { "q": "Milch → <code>milj</code>", "a": "milç" },
+        { "q": "sechs → <code>séjs</code>", "a": "<u>s</u>eks" },
+        { "q": "Chef → <code>chef</code>", "a": "shef" },
+        { "q": "zwanzig → <code>tsvántsig</code>", "a": "tsvántsiç" },
+        { "q": "Mädchen → <code>médchen</code>", "a": "méetçən" },
+        { "q": "Kuchen → <code>kúuçən</code>", "a": "kúujən" },
+        { "q": "Kirche (iglesia) → <code>kírshə</code>", "a": "kírçə (kírshə es Kirsche, cereza)" }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez.",
+      "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        { "q": "Ich nicht!", "say": "iç niçt" },
+        { "q": "Ach so!", "say": "aj <u>s</u>oo" },
+        { "q": "Echt?", "say": "eçt" },
+        { "q": "Gute Nacht!", "say": "gúutə najt" },
+        { "q": "Noch ein Buch?", "say": "noj ain buuj" },
+        { "q": "Ich möchte Milch.", "say": "iç möçtə milç" },
+        { "q": "Sechs Brötchen, bitte.", "say": "<u>s</u>eks bröötçən, bítə" },
+        { "q": "Der Koch lacht in der Küche.", "say": "deea koj lajt in deea küçə" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán (los sustantivos, con su artículo). Después dilo en voz alta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        { "q": "yo", "a": "ich (<code>iç</code>)" },
+        { "q": "el libro", "a": "das Buch (<code>das buuj</code>)" },
+        { "q": "la leche", "a": "die Milch (<code>dii milç</code>)" },
+        { "q": "ocho", "a": "acht (<code>ajt</code>)" },
+        { "q": "la noche", "a": "die Nacht (<code>dii najt</code>)" },
+        { "q": "la cocina", "a": "die Küche (<code>dii küçə</code>)" },
+        { "q": "el pastel", "a": "der Kuchen (<code>deea kúujən</code>)" },
+        { "q": "seis", "a": "sechs (<code><u>s</u>eks</code>)" },
+        { "q": "la chica", "a": "das Mädchen (<code>das méetçən</code>)" },
+        { "q": "¿En serio?", "a": "Echt? (<code>eçt</code>)" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de ch",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 palabras con ch. Dila en voz alta cada vez que encuentres una: ¿gato, oso o zorro?",
+      "de": "Finde 10 Wörter mit ch.",
+      "words": ["Milch", "Buch", "Nacht", "Kuchen", "Koch", "Küche", "Mädchen", "sechs", "Fuchs", "Licht"],
+      "clues": [
+        "Milch · leche",
+        "Buch · libro",
+        "Nacht · noche",
+        "Kuchen · pastel",
+        "Koch · cocinero",
+        "Küche · cocina",
+        "Mädchen · chica",
+        "sechs · seis",
+        "Fuchs · zorro",
+        "Licht · luz"
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y caza las ch",
+      "title_de": "Lies und finde die ch",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Sonntag in München",
+      "text": [
+        "Lena besucht Sophie in München. Am Sonntag kocht Sophie. Sie macht acht Brötchen und einen Kuchen.",
+        "Lena lacht: „Acht Brötchen? Das ist echt viel!“ Am Abend lesen Lena und Sophie ein Buch in der Küche."
+      ],
+      "items": [
+        { "q": "¿Cuántos panecillos hace Sophie?", "a": "Acht (<code>ajt</code>): ocho." },
+        { "q": "Escribe 3 palabras del texto con ç.", "a": "München, Brötchen, echt, Küche (tres cualesquiera)." },
+        { "q": "Escribe 3 palabras del texto con j.", "a": "kocht, macht, acht, Kuchen, lacht, Buch (tres cualesquiera)." },
+        { "q": "Sophie vive en Múnich.", "tf": true, "a": true },
+        { "q": "En «München» la ch suena <code>j</code>.", "tf": true, "a": false, "why": "tras n es ç: <code>münçən</code>" },
+        { "q": "Lena y Sophie leen en la cocina.", "tf": true, "a": true }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe 3 frases tuyas con palabras de esta ficha. Léelas en voz alta y grábate.",
+      "de": "Schreib drei Sätze und nimm dich auf.",
+      "items": [
+        { "q": "Pide algo en la panadería (Brötchen, Kuchen, Milch…).", "lines": 2, "a": "Ej.: Ich möchte sechs Brötchen, bitte." },
+        { "q": "Una frase con ich y nicht.", "lines": 2, "a": "Ej.: Ich lese heute nicht." },
+        { "q": "Una frase con un número: acht, sechs, zwanzig…", "lines": 2, "a": "Ej.: Ich komme um acht." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé decir <b>ich</b> con <code>iç</code> (¡nada de «ij»!).", "de": "Ich kann „ich“ richtig sagen." },
+    { "es": "Sé que tras a, o, u y au la ch es <code>j</code>: Buch, acht, auch.", "de": "Nach a, o, u, au spreche ich den Ach-Laut." },
+    { "es": "Digo bien <b>-ig</b> y <b>-chen</b>: <code>tsvántsiç</code>, <code>méetçən</code>.", "de": "Ich kann -ig und -chen sagen." },
+    { "es": "Sé que <b>chs</b> suena ks: <code><u>s</u>eks</code>.", "de": "chs klingt wie ks." },
+    { "es": "Oigo la diferencia entre Buch y Bücher, Nacht y Nächte.", "de": "Ich höre den Unterschied: Buch – Bücher." },
+    { "es": "No confundo Kirche ⛪ con Kirsche 🍒.", "de": "Ich verwechsle Kirche und Kirsche nicht." }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "id": "A1-14",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "<em>HABEN</em>",
+  "file_title": "haben",
+  "subtitle": "Das Verb haben · tener (y cuándo NO)",
+  "icon": "🎒",
+  "map": {
+    "center": "<b>haben</b> = tener: Ich habe Zeit, du hast Hunger. ¡Pero la edad y el frío no se «tienen»!",
+    "listen": "Ich habe Hunger",
+    "nodes": [
+      { "title": "La conjugación", "icon": "🧮", "color": "blue", "rows": [["ich · wir · sie · Sie", "habe · haben"], ["du", "<em>hast</em>"], ["er · sie · es", "<em>hat</em>"], ["ihr", "habt <code>haapt</code>"]], "after": "en hast y hat <b>se escapa la b</b>" },
+      { "title": "Cosas y familia", "icon": "👨‍👩‍👧", "color": "green", "items": ["Ich habe <das>ein Auto</das>. 🚗", "Hast du <pl>Geschwister</pl>?", "Lena hat <die>eine Katze</die>. 🐱"] },
+      { "title": "Igual que en español", "icon": "🤝", "color": "purple", "chips": ["Hunger", "Durst", "Zeit", "Lust", "Angst", "Fieber", "Glück"], "after": "sin artículo: Ich habe Hunger." },
+      { "title": "¡La edad, con sein!", "icon": "🎂", "color": "red", "html": "<s>Ich habe 30 Jahre</s><br>→ <b>Ich bin dreißig</b> (Jahre alt).", "art": "🎂" },
+      { "title": "¡El frío, tampoco!", "icon": "🥶", "color": "orange", "rows": [["<s>Ich habe kalt</s>", "<b>Mir ist kalt.</b>"], ["<s>Ich habe Schlaf</s>", "<b>Ich bin müde.</b>"]] },
+      { "title": "Hay = es gibt", "icon": "📍", "color": "teal", "items": ["Hier <b>gibt es</b> <das>ein Café</das>.", "<b>Gibt es</b> hier WLAN?", "nunca cambia: es gibt"], "art": "☕" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich habe dreißig Jahre."],
+      "good": ["Ich <b>bin</b> dreißig. 🎂"],
+      "note": "En alemán la edad se «es», no se «tiene». Con haben suena rarísimo."
+    },
+    "mini": {
+      "es": "Escribe la forma de haben:",
+      "de": "Schreib die richtige Form von haben.",
+      "items": [
+        { "q": "🙋 Ich ___ Hunger.", "a": "habe" },
+        { "q": "⏰ ___ du heute Zeit?", "a": "Hast" },
+        { "q": "🚲 Lena ___ ein Fahrrad.", "a": "hat" },
+        { "q": "🥤 Wir ___ Durst.", "a": "haben" },
+        { "q": "🍀 Ihr ___ Glück!", "a": "habt" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es haben?",
+      "title_de": "Was ist haben?",
+      "icon": "🔎",
+      "es": "Un <b>verbo</b> es la palabra de la acción: comer, vivir, tener. <b>Conjugarlo</b> es cambiarlo según quién lo hace: yo tengo, tú tienes, ella tiene. <b>haben</b> es «tener» y lo vas a usar a todas horas: para tus cosas, tu familia, tu tiempo y tu hambre. <mark>Tiene dos formas raras (du hast, er hat) y tres trampas españolas</mark>: la edad, el frío y el «hay». Aquí las desactivamos una a una.",
+      "de": "Haben ist eines der wichtigsten Verben. Man braucht es für Dinge, Familie, Zeit und Gefühle wie Hunger.",
+      "formula": ["ich + *habe*", "du + *hast*", "er / sie / es + *hat*"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · ich habe, du hast, er hat",
+      "title_de": "Singular: habe, hast, hat",
+      "icon": "🧮",
+      "es": "En singular: <b>ich habe</b> (yo tengo), <b>du hast</b> (tú tienes), <b>er / sie / es hat</b> (él / ella tiene). Fíjate: con du y er <mark>la b desaparece</mark>. No es <s>habst</s> ni <s>habt</s>: es <b>hast</b> y <b>hat</b>. Son las dos formas raras de haben; todo lo demás es regular (→ A1-13). <i>Recuerda: en alemán el sujeto (quién lo hace) es obligatorio: «Habe Hunger» a secas no es la forma normal (→ A1-12).</i>",
+      "de": "Singular: ich habe, du hast, er/sie/es hat. Bei du und er fällt das b weg.",
+      "formula": ["hab + *e* → ich habe", "ha(b) + *st* → du hast", "ha(b) + *t* → er hat"],
+      "examples": [
+        { "de": "Ich habe Zeit.", "say": "iç háabə tsait", "es": "Tengo tiempo.", "icon": "⏰" },
+        { "de": "Du hast Glück!", "say": "du hast glük", "es": "¡Tienes suerte!", "icon": "🍀" },
+        { "de": "Lena hat <das>ein Fahrrad</das>.", "say": "léena hat ain fáaraat", "es": "Lena tiene una bici.", "icon": "🚲" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · wir haben, ihr habt, Sie haben",
+      "title_de": "Plural: haben, habt, haben",
+      "icon": "👥",
+      "es": "En plural todo es regular: <b>wir haben</b> (tenemos), <b>ihr habt</b> (tenéis), <b>sie haben</b> (ellos o ellas tienen). Y <b>Sie haben</b>, con mayúscula, es «usted tiene» o «ustedes tienen»: la forma educada para tu jefe, Herr Weber. <mark>Ojo con ihr habt: la b final suena p y la a es larga: <code>haapt</code>.</mark> Truco: wir, sie y Sie llevan la misma forma que el infinitivo, haben.",
+      "de": "Plural: wir haben, ihr habt, sie haben. Höflich: Sie haben.",
+      "formula": ["wir + *haben*", "ihr + *habt* → haapt", "sie / Sie + *haben*"],
+      "examples": [
+        { "de": "Wir haben Durst.", "say": "viia háabən durst", "es": "Tenemos sed.", "icon": "🥤" },
+        { "de": "Habt ihr Hunger?", "say": "haapt iia húng-a?", "es": "¿Tenéis hambre?", "icon": "🍕" },
+        { "de": "Haben Sie morgen Zeit, Herr Weber?", "say": "háabən <u>s</u>ii mórgən tsait, her véeba?", "es": "¿Tiene usted tiempo mañana, señor Weber?", "icon": "👔" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "haben, persona a persona",
+      "title_de": "Konjugation von haben",
+      "icon": "📋",
+      "head": ["Persona", "haben", "Suena", "Español"],
+      "rows": [
+        ["ich", "habe", "<code>háabə</code>", "yo tengo"],
+        ["du", "<em>hast</em>", "<code>hast</code>", "tú tienes"],
+        ["er / sie / es", "<em>hat</em>", "<code>hat</code>", "él / ella tiene"],
+        ["wir", "haben", "<code>háabən</code>", "nosotros tenemos"],
+        ["ihr", "habt", "<code>haapt</code>", "vosotros tenéis"],
+        ["sie", "haben", "<code>háabən</code>", "ellos / ellas tienen"],
+        ["Sie", "haben", "<code>háabən</code>", "usted tiene / ustedes tienen"]
+      ],
+      "note": "Las dos rojas son las raras: <b>hast</b> y <b>hat</b>, sin b. Hablando, ich habe se acorta a menudo: <b>ich hab'</b> (<code>iç haap</code>).",
+      "note_de": "Unregelmäßig sind nur du hast und er/sie/es hat. Gesprochen oft: ich hab'."
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Tener cosas",
+      "title_de": "Dinge haben",
+      "icon": "🎒",
+      "es": "Para decir lo que tienes: <b>haben + la cosa</b>. Con femeninos y neutros, sin sorpresas: <die>eine Wohnung</die>, <das>ein Auto</das>. <mark>Con los masculinos, ein se convierte en einen</mark>: Ich habe <der>einen Hund</der>. De momento apréndelo como bloque; el porqué (el acusativo) está en → A1-21. En una tienda pregunta con <b>Haben Sie…?</b>: «¿Tiene…?».",
+      "de": "Haben + Ding. Maskulin: einen (Ich habe einen Hund).",
+      "formula": ["Ich habe + *eine* Katze 🔴", "Ich habe + *ein* Auto 🟢", "Ich habe + *einen* Hund 🔵"],
+      "examples": [
+        { "de": "Jonas hat <die>eine Katze</die>.", "say": "yóonas hat áinə kátsə", "es": "Jonas tiene un gato (una gata).", "icon": "🐱" },
+        { "de": "Ich habe <der>einen Hund</der>.", "say": "iç háabə áinən hunt", "es": "Tengo un perro.", "icon": "🐶" },
+        { "de": "Haben Sie <pl>Brötchen</pl>?", "say": "háabən <u>s</u>ii bröötçən?", "es": "¿Tiene panecillos?", "icon": "🥐" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Tener familia",
+      "title_de": "Familie haben",
+      "icon": "👨‍👩‍👧",
+      "es": "La pregunta estrella en un tándem: <b>Hast du <pl>Geschwister</pl>?</b> (¿tienes hermanos?). <pl>Geschwister</pl> son «hermanos y hermanas» juntos, y solo existe en plural. Para contestar: Ich habe <die>eine Schwester</die> / <der>einen Bruder</der> / zwei <pl>Brüder</pl>. Y si no tienes: <i>Ich habe keine Geschwister</i> (kein → A1-17).",
+      "de": "Hast du Geschwister? Ich habe eine Schwester und zwei Brüder.",
+      "formula": ["Hast du + *Geschwister* ?", "Ich habe + *eine* Schwester"],
+      "examples": [
+        { "de": "Hast du <pl>Geschwister</pl>?", "say": "hast du gəshvísta?", "es": "¿Tienes hermanos?", "icon": "❓" },
+        { "de": "Ich habe <die>eine Schwester</die>.", "say": "iç háabə áinə shvésta", "es": "Tengo una hermana.", "icon": "👧" },
+        { "de": "Sophie hat zwei <pl>Brüder</pl>.", "say": "<u>s</u>ofíi hat tsvai brüüda", "es": "Sophie tiene dos hermanos.", "icon": "👦" },
+        { "de": "Herr Weber hat drei <pl>Kinder</pl>.", "say": "her véeba hat drai kínda", "es": "El señor Weber tiene tres hijos.", "icon": "👨‍👧‍👦" },
+        { "de": "Hast du <pl>Kinder</pl>?", "say": "hast du kínda?", "es": "¿Tienes hijos?", "icon": "🧒" },
+        { "de": "Wir haben <das>ein Kind</das>.", "say": "viia háabən ain kint", "es": "Tenemos un hijo (una hija).", "icon": "👶" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Hambre, sed, tiempo…",
+      "title_de": "Hunger, Durst, Zeit",
+      "icon": "🤝",
+      "color": "green",
+      "es": "¡Buenas noticias! Aquí el alemán funciona <mark>igual que el español</mark>: tengo hambre = <b>Ich habe Hunger</b>. Y van <b>sin artículo</b>, como en español («tengo hambre», no «tengo el hambre»). Apúntate el lote: <b>Hunger</b> (hambre), <b>Durst</b> (sed), <b>Zeit</b> (tiempo), <b>Angst</b> (miedo), <b>Fieber</b> (fiebre), <b>Glück</b> (suerte), <b>Kopfschmerzen</b> (dolor de cabeza) y <b>Lust</b>: <i>Hast du Lust?</i> = ¿te apetece?",
+      "de": "Ich habe Hunger, Durst, Zeit, Angst, Fieber, Glück, Lust: wie im Spanischen und ohne Artikel.",
+      "formula": ["tengo hambre → Ich habe *Hunger*", "¿te apetece? → Hast du *Lust* ?"],
+      "examples": [
+        { "de": "Ich habe Hunger!", "say": "iç háabə húng-a!", "es": "¡Tengo hambre!", "icon": "🍔" },
+        { "de": "Hast du heute Zeit?", "say": "hast du hóitə tsait?", "es": "¿Tienes tiempo hoy?", "icon": "📅" },
+        { "de": "Hast du Lust auf Pizza?", "say": "hast du lust auf pítsa?", "es": "¿Te apetece pizza?", "icon": "🍕" },
+        { "de": "Das Kind hat Angst.", "say": "das kint hat angst", "es": "El niño tiene miedo.", "icon": "😨" },
+        { "de": "Jonas hat Kopfschmerzen.", "say": "yóonas hat kópfshmertsən", "es": "Jonas tiene dolor de cabeza.", "icon": "🤕" },
+        { "de": "Ich habe Fieber.", "say": "iç háabə fíiba", "es": "Tengo fiebre.", "icon": "🤒" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · La edad: con sein",
+      "title_de": "Alter: mit sein",
+      "icon": "🎂",
+      "color": "red",
+      "es": "Primera trampa: <mark>la edad no se «tiene», se «es»</mark>. «Tengo treinta años» es <b>Ich bin dreißig</b> (yo soy treinta), con <b>sein</b> (→ A1-12). Puedes añadir <i>Jahre alt</i> (años de viejo): Ich bin dreißig Jahre alt. Pero <s>Ich habe dreißig Jahre</s> no lo dice nadie. La pregunta también va con sein: <b>Wie alt bist du?</b> (¿cuántos años tienes?). <i>Los números, en → A1-26.</i>",
+      "de": "Das Alter sagt man mit sein: Ich bin dreißig (Jahre alt). Wie alt bist du?",
+      "formula": ["Ich *bin* + dreißig", "Ich *bin* + dreißig + Jahre alt"],
+      "examples": [
+        { "de": "Wie alt bist du?", "say": "vii alt bist du?", "es": "¿Cuántos años tienes?", "icon": "🎂" },
+        { "de": "Ich bin dreißig.", "say": "iç bin dráisiç", "es": "Tengo treinta años.", "icon": "3️⃣" },
+        { "de": "Jonas ist zwanzig Jahre alt.", "say": "yóonas ist tsvántsiç yáarə alt", "es": "Jonas tiene veinte años.", "icon": "🧑" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Frío, calor y sueño",
+      "title_de": "Mir ist kalt",
+      "icon": "🥶",
+      "color": "orange",
+      "es": "Segunda trampa: <s>Ich habe kalt</s> no existe. Y cuidado, porque <b>Ich bin kalt</b> significa «soy frío» (una persona fría… o un cadáver 🧟). Lo correcto es <mark>Mir ist kalt</mark>, literalmente «a mí me es frío». Apréndelo como frase hecha; el mir lo verás en → A2-10. Igual con el calor: <b>Mir ist warm / heiß</b>. Y «tengo sueño» es <b>Ich bin müde</b> (estoy cansado).",
+      "de": "Man sagt nicht „Ich habe kalt“, sondern „Mir ist kalt“. Und: Ich bin müde.",
+      "formula": ["tengo frío → *Mir ist* kalt", "tengo sueño → Ich *bin* müde"],
+      "examples": [
+        { "de": "Mir ist kalt.", "say": "miia ist kalt", "es": "Tengo frío.", "icon": "🥶" },
+        { "de": "Ist dir warm?", "say": "ist diia varm?", "es": "¿Tienes calor?", "icon": "🥵" },
+        { "de": "Ich bin müde.", "say": "iç bin müüdə", "es": "Tengo sueño. Estoy cansado.", "icon": "😴" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · «Hay» = es gibt",
+      "title_de": "Es gibt",
+      "icon": "📍",
+      "color": "teal",
+      "es": "Tercera trampa: «hay» no es <s>es hat</s>. Se dice <mark>es gibt</mark> (de geben, dar: «ello da»). Y es fijo: <b>no cambia</b> aunque haya muchas cosas: es gibt ein Café, es gibt zwei Cafés. Para preguntar, gira: <b>Gibt es…?</b> Con masculinos, otra vez <b>einen</b>: Es gibt <der>einen Park</der> (→ A1-21). <i>En Suiza 🇨🇭 y en el suroeste de Alemania se oye «es hat», pero el estándar es es gibt.</i>",
+      "de": "Spanisch „hay“ = es gibt. Es gibt ändert sich nie: es gibt ein Café, es gibt zwei Cafés.",
+      "formula": ["*Es gibt* + ein Café", "*Es gibt* + zwei Cafés", "*Gibt es* + hier WLAN ?"],
+      "examples": [
+        { "de": "Hier gibt es <das>ein Café</das>.", "say": "hiia guipt es ain kafée", "es": "Aquí hay una cafetería.", "icon": "☕" },
+        { "de": "Gibt es hier <das>WLAN</das>?", "say": "guipt es hiia véelaan?", "es": "¿Hay wifi aquí?", "icon": "📶" },
+        { "de": "In Berlin gibt es viele <pl>Spätis</pl>.", "say": "in berlíin guipt es fíilə shpéetis", "es": "En Berlín hay muchas tiendas de noche.", "icon": "🏪" },
+        { "de": "Es gibt <die>eine Bäckerei</die> um die Ecke.", "say": "es guipt áinə bekərái um dii ékə", "es": "Hay una panadería a la vuelta de la esquina.", "icon": "🥨" },
+        { "de": "Es gibt <das>ein Problem</das>.", "say": "es guipt ain probléem", "es": "Hay un problema.", "icon": "⚠️" },
+        { "de": "Was gibt's?", "say": "vas guipts?", "es": "¿Qué pasa? / ¿Qué hay?", "icon": "👋" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "«Tengo…»: ¿haben o no?",
+      "title_de": "Haben oder nicht?",
+      "icon": "🧭",
+      "head": ["En español", "En alemán", "Suena", "¿haben?"],
+      "rows": [
+        ["tengo un coche", "Ich habe ein Auto.", "<code>iç háabə ain áuto</code>", "✅ sí"],
+        ["tengo hambre / sed", "Ich habe Hunger / Durst.", "<code>iç háabə húng-a / durst</code>", "✅ sí"],
+        ["tengo tiempo / suerte", "Ich habe Zeit / Glück.", "<code>iç háabə tsait / glük</code>", "✅ sí"],
+        ["tengo prisa", "Ich habe es eilig.", "<code>iç háabə es áiliç</code>", "✅ sí, con es"],
+        ["tengo razón", "Ich habe recht.", "<code>iç háabə reçt</code>", "✅ sí"],
+        ["tengo treinta años", "Ich bin dreißig.", "<code>iç bin dráisiç</code>", "❌ sein"],
+        ["tengo frío / calor", "Mir ist kalt / warm.", "<code>miia ist kalt / varm</code>", "❌ mir ist"],
+        ["tengo sueño", "Ich bin müde.", "<code>iç bin müüdə</code>", "❌ sein"],
+        ["tengo que trabajar", "Ich muss arbeiten.", "<code>iç mus árbaitən</code>", "❌ müssen (→ A1-24)"],
+        ["hay un café", "Es gibt ein Café.", "<code>es guipt ain kafée</code>", "❌ es gibt"]
+      ],
+      "note": "Regla rápida: lo que <b>posees</b> o <b>sientes por dentro</b> (hambre, miedo) va con haben. La edad, el frío y el «hay», no.",
+      "note_de": "Besitz und Hunger, Durst, Angst: haben. Alter: sein. Kälte: mir ist kalt. Spanisch „hay“: es gibt."
+    },
+    {
+      "t": "note",
+      "title": "¡Ojo! hab' y hast du",
+      "es": "En la calle oirás formas cortas: <b>Ich hab' Hunger</b> (<code>iç haap húng-a</code>) y <b>Hab' ich!</b> (¡lo tengo!). Puedes usarlas tú también. Y <b>Hast du…?</b> rápido suena casi «haste»: lo verás en → A2-03. Para escribir, mejor la forma completa: ich habe.",
+      "de": "Gesprochen sagt man oft „ich hab'“. Schriftlich besser: ich habe."
+    },
+    {
+      "t": "vocab",
+      "title": "Lo que tienes y lo que sientes",
+      "title_de": "Was du hast und was du fühlst",
+      "icon": "🎒",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Bruder</der>, ¨-", "es": "el hermano", "icon": "👦", "say": "deea brúuda" },
+        { "de": "<die>die Schwester</die>, -n", "es": "la hermana", "icon": "👧", "say": "dii shvésta" },
+        { "de": "<pl>die Geschwister</pl> (pl.)", "es": "los hermanos", "icon": "👫", "say": "dii gəshvísta" },
+        { "de": "<das>das Kind</das>, -er", "es": "el niño, el hijo", "icon": "🧒", "say": "das kint" },
+        { "de": "<der>der Hund</der>, -e", "es": "el perro", "icon": "🐶", "say": "deea hunt" },
+        { "de": "<die>die Katze</die>, -n", "es": "el gato", "icon": "🐱", "say": "dii kátsə" },
+        { "de": "<das>das Auto</das>, -s", "es": "el coche", "icon": "🚗", "say": "das áuto" },
+        { "de": "<das>das Fahrrad</das>, ¨-er", "es": "la bici", "icon": "🚲", "say": "das fáaraat" },
+        { "de": "<der>der Hunger</der>", "es": "el hambre", "icon": "🍔", "say": "deea húng-a" },
+        { "de": "<der>der Durst</der>", "es": "la sed", "icon": "🥤", "say": "deea durst" },
+        { "de": "<die>die Zeit</die>", "es": "el tiempo", "icon": "⏰", "say": "dii tsait" },
+        { "de": "<die>die Lust</die>", "es": "las ganas", "icon": "😋", "say": "dii lust" },
+        { "de": "<die>die Angst</die>, ¨-e", "es": "el miedo", "icon": "😨", "say": "dii angst" },
+        { "de": "<das>das Fieber</das>", "es": "la fiebre", "icon": "🤒", "say": "das fíiba" },
+        { "de": "<das>das Glück</das>", "es": "la suerte", "icon": "🍀", "say": "das glük" },
+        { "de": "<pl>die Kopfschmerzen</pl> (pl.)", "es": "el dolor de cabeza", "icon": "🤕", "say": "dii kópfshmertsən" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich habe heute frei.", "say": "iç háabə hóitə frai", "es": "Hoy tengo el día libre.", "icon": "🎉" },
+        { "de": "Jonas hat immer Hunger.", "say": "yóonas hat íma húng-a", "es": "Jonas siempre tiene hambre.", "icon": "🍔" },
+        { "de": "Habt ihr Durst?", "say": "haapt iia durst?", "es": "¿Tenéis sed?", "icon": "🥤" },
+        { "de": "Wir haben <die>eine Katze</die>.", "say": "viia háabən áinə kátsə", "es": "Tenemos un gato.", "icon": "🐱" },
+        { "de": "Frau Schmidt hat vier <pl>Mülltonnen</pl>.", "say": "frau shmit hat fiia mültonən", "es": "La señora Schmidt tiene cuatro cubos de basura.", "icon": "🗑️" },
+        { "de": "Lena, du hast recht!", "say": "léena, du hast reçt!", "es": "¡Lena, tienes razón!", "icon": "👍" },
+        { "de": "Herr Weber hat es eilig.", "say": "her véeba hat es áiliç", "es": "El señor Weber tiene prisa.", "icon": "🏃" },
+        { "de": "Mir ist kalt. Hast du <die>eine Jacke</die>?", "say": "miia ist kalt. hast du áinə yákə?", "es": "Tengo frío. ¿Tienes una chaqueta?", "icon": "🧥" },
+        { "de": "Ich bin dreißig und habe zwei <pl>Kinder</pl>.", "say": "iç bin dráisiç unt háabə tsvai kínda", "es": "Tengo treinta años y dos hijos.", "icon": "👨‍👧‍👦" },
+        { "de": "Gibt es hier <die>eine Toilette</die>?", "say": "guipt es hiia áinə toalétə?", "es": "¿Hay un baño aquí?", "icon": "🚻" },
+        { "de": "Haben Sie <das>ein Zimmer</das> frei?", "say": "háabən <u>s</u>ii ain tsíma frai?", "es": "¿Tiene una habitación libre?", "icon": "🏨" },
+        { "de": "Hast du Lust auf Kino?", "say": "hast du lust auf kíino?", "es": "¿Te apetece ir al cine?", "icon": "🎬" },
+        { "de": "Ich bin müde und mir ist kalt.", "say": "iç bin müüdə unt miia ist kalt", "es": "Tengo sueño y tengo frío.", "icon": "🥶" },
+        { "de": "In München gibt es viele <pl>Biergärten</pl>.", "say": "in münçən guipt es fíilə bíiaguertən", "es": "En Múnich hay muchas cervecerías al aire libre.", "icon": "🍺" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        { "bad": "Ich habe dreißig Jahre.", "good": "Ich <b>bin</b> dreißig (Jahre alt).", "why": "La edad va con sein: «soy treinta».", "why_de": "Das Alter sagt man mit sein." },
+        { "bad": "Ich habe kalt.", "good": "<b>Mir ist</b> kalt.", "why": "El frío no se tiene: «a mí me es frío».", "why_de": "Man sagt: Mir ist kalt." },
+        { "bad": "Ich bin kalt. (= tengo frío)", "good": "<b>Mir ist</b> kalt.", "why": "Ich bin kalt = soy una persona fría. 🧊", "why_de": "„Ich bin kalt“ heißt: Ich bin ein kalter Mensch." },
+        { "bad": "Ich habe Schlaf.", "good": "Ich <b>bin müde</b>.", "why": "Tener sueño = estar cansado.", "why_de": "Man sagt: Ich bin müde." },
+        { "bad": "Du habst Hunger.", "good": "Du <b>hast</b> Hunger.", "why": "Con du, la b se escapa: hast.", "why_de": "du hast, nicht du habst." },
+        { "bad": "Er habt ein Auto.", "good": "Er <b>hat</b> ein Auto.", "why": "Con er / sie / es: hat. Habt es de ihr.", "why_de": "er hat, ihr habt." },
+        { "bad": "Hier hat ein Café.", "good": "Hier <b>gibt es</b> ein Café.", "why": "«Hay» = es gibt, nunca «hat».", "why_de": "Spanisch „hay“ = es gibt." },
+        { "bad": "Es geben zwei Cafés.", "good": "Es <b>gibt</b> zwei Cafés.", "why": "Es gibt no cambia, ni en plural.", "why_de": "Es gibt ändert sich nie." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Hambre a medianoche",
+      "title_de": "Hunger um Mitternacht",
+      "lines": [
+        { "who": "Jonas", "de": "Ich habe Hunger! Hast du Lust auf Döner?", "say": "iç háabə húng-a! hast du lust auf dööna?", "es": "¡Tengo hambre! ¿Te apetece un döner?" },
+        { "who": "Tú", "de": "Ja, aber mir ist kalt. Gibt es hier <der>einen Späti</der>?", "say": "yaa, áaba miia ist kalt. guipt es hiia áinən shpéeti?", "es": "Sí, pero tengo frío. ¿Hay alguna tienda de noche por aquí?" },
+        { "who": "Jonas", "de": "Klar, um die Ecke. Da gibt es auch Döner.", "say": "klaa, um dii ékə. daa guipt es auj dööna", "es": "Claro, a la vuelta de la esquina. Allí también hay döner." },
+        { "who": "Mehmet", "de": "Hallo, ihr zwei! Habt ihr Hunger?", "say": "hálo, iia tsvai! haapt iia húng-a?", "es": "¡Hola, vosotros dos! ¿Tenéis hambre?" },
+        { "who": "Tú", "de": "Ja! Hast du noch Döner?", "say": "yaa! hast du noj dööna?", "es": "¡Sí! ¿Todavía tienes döner?" },
+        { "who": "Mehmet", "de": "Klar! Und es gibt Tee. Ist dir kalt?", "say": "klaa! unt es guipt tee. ist diia kalt?", "es": "¡Claro! Y hay té. ¿Tienes frío?" },
+        { "who": "Tú", "de": "Ja, sehr! Und ich bin müde.", "say": "yaa, <u>s</u>eea! unt iç bin müüdə", "es": "¡Sí, mucho! Y tengo sueño." },
+        { "who": "Jonas", "de": "Kein Problem. Wir haben Zeit… und Döner! 🥙", "say": "kain probléem. viia háabən tsait… unt dööna!", "es": "No pasa nada. Tenemos tiempo… ¡y döner!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La b tímida y el detector de «tengo»",
+      "title_de": "Das schüchterne b",
+      "es": "La <b>b</b> de haben es tímida: cuando hablas <b>con</b> una persona (du) o <b>de</b> una persona (er, sie, es), se esconde: <b>du ha·st, er ha·t</b>. Con todos los demás sale sin miedo: habe, haben, habt. Y antes de soltar un «tengo», pasa el detector 🚨: ¿años? → <b>bin</b>. ¿frío o calor? → <b>mir ist</b>. ¿sueño? → <b>bin müde</b>. ¿«hay»? → <b>es gibt</b>. ¿Lo demás? ¡Adelante con haben!",
+      "de": "Bei du und er versteckt sich das b: du hast, er hat. Alter: sein. Kälte: mir ist kalt. Hay: es gibt."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Rodea la forma correcta",
+      "title_de": "Kreise die richtige Form ein",
+      "icon": "⭕",
+      "es": "Mira quién lo hace y rodea la forma correcta. ¡Ojo con la última!",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich [habe|hast|hat] Hunger.", "a": "habe" },
+        { "q": "Du [habe|hast|hat] Glück.", "a": "hast" },
+        { "q": "Lena [haben|hast|hat] ein Fahrrad.", "a": "hat" },
+        { "q": "Wir [haben|habt|hat] Durst.", "a": "haben" },
+        { "q": "Ihr [haben|habt|hat] Zeit.", "a": "habt" },
+        { "q": "Die Kinder [haben|habt|hat] Hunger.", "a": "haben" },
+        { "q": "[Haben|Hast|Hat] Sie morgen Zeit, Herr Weber?", "a": "Haben" },
+        { "q": "[Habe|Hast|Hat] du Geschwister?", "a": "Hast" },
+        { "q": "Das Kind [haben|hast|hat] Fieber.", "a": "hat" },
+        { "q": "Ich [habe|bin|hat] dreißig.", "a": "bin" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une español y alemán",
+      "title_de": "Verbinde Spanisch und Deutsch",
+      "icon": "🔗",
+      "es": "Une cada «tengo» con su frase alemana. ¡No todos llevan haben!",
+      "de": "Verbinde die Sätze.",
+      "pairs": [
+        ["tengo hambre", "Ich habe Hunger."],
+        ["tengo sed", "Ich habe Durst."],
+        ["tengo tiempo", "Ich habe Zeit."],
+        ["me apetece", "Ich habe Lust."],
+        ["tengo miedo", "Ich habe Angst."],
+        ["tengo treinta años", "Ich bin dreißig."],
+        ["tengo frío", "Mir ist kalt."],
+        ["tengo sueño", "Ich bin müde."]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Con haben o sin haben?",
+      "title_de": "Mit haben oder ohne?",
+      "icon": "🗂️",
+      "es": "Piensa cómo se dice en alemán y escribe cada expresión en su columna.",
+      "de": "Mit haben oder ohne? Ordne zu.",
+      "cats": [
+        { "name": "✅ con haben", "words": ["tengo hambre", "tengo sed", "tengo fiebre", "tengo suerte", "tengo miedo", "tengo un perro"] },
+        { "name": "❌ sin haben", "words": ["tengo 30 años", "tengo frío", "tengo sueño", "tengo calor", "tengo que ir", "hay un bar"] }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa los huecos: la forma de haben, cómo suena y qué significa.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Persona", "haben", "Suena", "Español"],
+      "rows": [
+        ["ich", "?habe", "?háabə", "yo tengo"],
+        ["du", "?hast", "hast", "?tú tienes"],
+        ["er / sie / es", "hat", "?hat", "?él / ella tiene"],
+        ["wir", "?haben", "háabən", "?nosotros tenemos"],
+        ["ihr", "?habt", "?haapt", "vosotros tenéis"],
+        ["Sie", "?haben", "háabən", "?usted tiene"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa con haben",
+      "title_de": "Ergänze haben",
+      "icon": "✍️",
+      "es": "Escribe la forma correcta de haben. Al principio de la frase, con mayúscula.",
+      "de": "Schreib die richtige Form von haben.",
+      "bank": ["habe", "hast", "hat", "haben", "habt"],
+      "items": [
+        { "q": "Ich ___ eine Schwester.", "a": "habe" },
+        { "q": "___ du Lust auf Kino?", "a": "Hast" },
+        { "q": "Herr Weber ___ drei Kinder.", "a": "hat" },
+        { "q": "Wir ___ heute frei.", "a": "haben" },
+        { "q": "___ ihr Hunger?", "a": "Habt" },
+        { "q": "Sophie ___ zwei Brüder.", "a": "hat" },
+        { "q": "Die Kinder ___ Fieber.", "a": "haben" },
+        { "q": "___ Sie Brötchen? <i>(en la panadería)</i>", "a": "Haben" },
+        { "q": "Jonas, du ___ recht!", "a": "hast" },
+        { "q": "Frau Schmidt ___ vier Mülltonnen.", "a": "hat" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿haben, sein o es gibt?",
+      "title_de": "Haben, sein oder es gibt?",
+      "icon": "🚨",
+      "es": "Pasa el detector de «tengo» y rodea la opción correcta.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich [habe|bin] dreißig Jahre alt.", "a": "bin" },
+        { "q": "Ich [habe|bin] Durst.", "a": "habe" },
+        { "q": "Jonas [hat|ist] müde.", "a": "ist" },
+        { "q": "Mir [ist|hat] kalt.", "a": "ist" },
+        { "q": "Hier [gibt es|hat es] ein Café.", "a": "gibt es" },
+        { "q": "Das Kind [hat|ist] Angst.", "a": "hat" },
+        { "q": "In Berlin [gibt es|haben] viele Spätis.", "a": "gibt es" },
+        { "q": "[Gibt es|Hat es] hier WLAN?", "a": "Gibt es" },
+        { "q": "Lena [hat|ist] Glück.", "a": "hat" },
+        { "q": "[Ist|Hat] dir warm?", "a": "Ist" }
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "Escribe la palabra",
+      "title_de": "Schreib das Wort",
+      "icon": "🔤",
+      "es": "Escribe la palabra alemana. Los sustantivos, con mayúscula.",
+      "de": "Schreib das deutsche Wort.",
+      "items": [
+        { "q": "🐶 perro", "a": "Hund" },
+        { "q": "🐱 gato", "a": "Katze" },
+        { "q": "👦 hermano", "a": "Bruder" },
+        { "q": "👧 hermana", "a": "Schwester" },
+        { "q": "🍔 hambre", "a": "Hunger" },
+        { "q": "🥤 sed", "a": "Durst" },
+        { "q": "⏰ tiempo", "a": "Zeit" },
+        { "q": "🚲 bici", "a": "Fahrrad" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En «du hast» y «er hat» desaparece la b.", "a": true },
+        { "q": "«ihr habt» se pronuncia <code>haapt</code>.", "a": true },
+        { "q": "La edad se dice con haben: Ich habe dreißig Jahre.", "a": false, "why": "con sein: Ich bin dreißig" },
+        { "q": "«Ich habe Hunger» funciona igual que «tengo hambre».", "a": true },
+        { "q": "«Ich bin kalt» significa «tengo frío».", "a": false, "why": "significa «soy frío»; tengo frío = Mir ist kalt" },
+        { "q": "En plural se dice «es geben»: Es geben zwei Cafés.", "a": false, "why": "siempre gibt: Es gibt zwei Cafés" },
+        { "q": "«Haben Sie Zeit?» es la forma de usted.", "a": true },
+        { "q": "Geschwister significa «hermanos y hermanas».", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cambia el sujeto",
+      "title_de": "Ändere das Subjekt",
+      "icon": "🔁",
+      "es": "Escribe la frase con el sujeto entre paréntesis. Cambia la forma de haben.",
+      "de": "Schreib den Satz mit dem neuen Subjekt.",
+      "items": [
+        { "q": "Ich habe Hunger. (wir)", "a": "Wir haben Hunger." },
+        { "q": "Du hast Zeit. (ihr)", "a": "Ihr habt Zeit." },
+        { "q": "Wir haben ein Auto. (Lena)", "a": "Lena hat ein Auto." },
+        { "q": "Ich habe Fieber. (das Kind)", "a": "Das Kind hat Fieber." },
+        { "q": "Er hat Glück. (du)", "a": "Du hast Glück." },
+        { "q": "Ihr habt Durst. (ich)", "a": "Ich habe Durst." },
+        { "q": "Hast du Lust? (Sie, usted)", "a": "Haben Sie Lust?" },
+        { "q": "Jonas hat eine Katze. (wir)", "a": "Wir haben eine Katze." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras y escribe la frase.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "habe / Ich / Hunger", "a": "Ich habe Hunger." },
+        { "q": "du / Hast / Zeit / ?", "a": "Hast du Zeit?" },
+        { "q": "hat / zwei / Sophie / Brüder", "a": "Sophie hat zwei Brüder." },
+        { "q": "es / Gibt / WLAN / ?", "a": "Gibt es WLAN?" },
+        { "q": "ist / kalt / Mir", "a": "Mir ist kalt." },
+        { "q": "Sie / Haben / Brötchen / ?", "a": "Haben Sie Brötchen?" },
+        { "q": "gibt / Es / Problem / ein", "a": "Es gibt ein Problem." },
+        { "q": "ihr / Habt / Durst / ?", "a": "Habt ihr Durst?" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich habe dreißig.", "a": "Ich bin dreißig." },
+        { "q": "Du habst Hunger.", "a": "Du hast Hunger." },
+        { "q": "Er habt ein Auto.", "a": "Er hat ein Auto." },
+        { "q": "Wir hat Zeit.", "a": "Wir haben Zeit." },
+        { "q": "Ich habe müde.", "a": "Ich bin müde." },
+        { "q": "Hier hat es eine Bäckerei.", "a": "Hier gibt es eine Bäckerei." },
+        { "q": "Es geben viele Cafés.", "a": "Es gibt viele Cafés." },
+        { "q": "Hast Sie Zeit, Herr Weber?", "a": "Haben Sie Zeit, Herr Weber?" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, pasa el detector: ¿haben, sein, mir ist o es gibt?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Tengo hambre.", "a": "Ich habe Hunger." },
+        { "q": "¿Tienes tiempo?", "a": "Hast du Zeit?" },
+        { "q": "Lena tiene una bici. <i>(das Fahrrad)</i>", "a": "Lena hat ein Fahrrad." },
+        { "q": "Tenemos un gato. <i>(die Katze)</i>", "a": "Wir haben eine Katze." },
+        { "q": "Tengo treinta años.", "a": "Ich bin dreißig (Jahre alt)." },
+        { "q": "Tengo frío.", "a": "Mir ist kalt." },
+        { "q": "¿Hay wifi aquí?", "a": "Gibt es hier WLAN?" },
+        { "q": "Señor Weber, ¿tiene usted tiempo?", "a": "Herr Weber, haben Sie Zeit?" },
+        { "q": "Tengo sueño.", "a": "Ich bin müde." },
+        { "q": "¿Os apetece pizza?", "a": "Habt ihr Lust auf Pizza?" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje de Sophie en voz alta. Después contesta y marca V o F.",
+      "de": "Lies die Nachricht und beantworte die Fragen.",
+      "text_title": "Hallo aus München!",
+      "text": [
+        "Hallo! Ich bin Sophie, deine Tandempartnerin. Ich bin dreißig Jahre alt und wohne in München. Ich habe zwei Brüder und eine Katze. Die Katze heißt Mia.",
+        "Die Wohnung ist klein, aber schön. Hier gibt es einen Park und eine Bäckerei. Am Wochenende habe ich Zeit. Hast du Lust auf einen Kaffee? Liebe Grüße, Sophie"
+      ],
+      "items": [
+        { "q": "¿Cuántos años tiene Sophie?", "a": "Treinta: «Ich bin dreißig Jahre alt»." },
+        { "q": "Sophie tiene dos hermanas.", "tf": true, "a": false, "why": "zwei Brüder: dos hermanos" },
+        { "q": "Sophie tiene un gato.", "tf": true, "a": true },
+        { "q": "Cerca de su casa hay una panadería.", "tf": true, "a": true },
+        { "q": "Copia la frase del texto con «es gibt».", "a": "Hier gibt es einen Park und eine Bäckerei." },
+        { "q": "¿Qué te propone Sophie?", "a": "Tomar un café el fin de semana: «Hast du Lust auf einen Kaffee?»" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de cosas que se tienen",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, di una frase: «Ich habe…».",
+      "de": "Finde die 10 Wörter und sag: „Ich habe …“.",
+      "words": ["Hunger", "Durst", "Zeit", "Lust", "Angst", "Fieber", "Bruder", "Schwester", "Katze", "Hund"],
+      "clues": ["der Hunger · el hambre", "der Durst · la sed", "die Zeit · el tiempo", "die Lust · las ganas", "die Angst · el miedo", "das Fieber · la fiebre", "der Bruder · el hermano", "die Schwester · la hermana", "die Katze · el gato", "der Hund · el perro"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe sobre ti con haben. Léelo en voz alta.",
+      "de": "Schreib über dich.",
+      "items": [
+        { "q": "Preséntate: tu edad, tus hermanos y una cosa que tienes.", "lines": 2, "a": "Ej.: Ich bin dreißig. Ich habe eine Schwester und ein Fahrrad." },
+        { "q": "Pregunta a Sophie por su familia y su tiempo libre.", "lines": 2, "a": "Ej.: Hast du Geschwister? Hast du am Wochenende Zeit?" },
+        { "q": "Di qué hay en tu barrio con «es gibt».", "lines": 2, "a": "Ej.: Hier gibt es eine Bäckerei und ein Café." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Conjugo haben sin dudar: habe, <b>hast</b>, <b>hat</b>, haben, habt, haben.", "de": "Ich kann haben konjugieren." },
+    { "es": "Digo lo que tengo: cosas, familia y mascotas (Ich habe <die>eine Katze</die>).", "de": "Ich kann sagen, was ich habe." },
+    { "es": "Uso Hunger, Durst, Zeit, Lust y Angst con haben y sin artículo.", "de": "Ich sage: Ich habe Hunger, Durst, Zeit." },
+    { "es": "Digo mi edad con sein: Ich bin dreißig.", "de": "Ich sage mein Alter mit sein." },
+    { "es": "Digo que tengo frío o sueño: Mir ist kalt, Ich bin müde.", "de": "Ich sage: Mir ist kalt. Ich bin müde." },
+    { "es": "Uso es gibt para «hay» y pregunto Gibt es…?", "de": "Ich benutze es gibt." }
+  ]
+}

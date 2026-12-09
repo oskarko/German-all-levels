@@ -1,0 +1,592 @@
+{
+  "id": "B1-17",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "LASSEN, SEHEN, HÖREN",
+  "file_title": "lassen sehen hoeren",
+  "subtitle": "lassen + Infinitiv · mandar hacer, dejar, ver y oír",
+  "icon": "✂️",
+  "map": {
+    "center": "<b>lassen</b> + infinitivo = <b>dejar</b> o <b>mandar hacer</b>. Con <b>sehen</b> y <b>hören</b>: ver u oír a alguien hacer algo. ¡Sin zu!",
+    "listen": "reparieren lassen",
+    "nodes": [
+      { "title": "Dejar, permitir", "icon": "🙌", "color": "green", "rows": [["Lass mich schlafen!", "¡Déjame dormir!"], ["Lass uns gehen!", "¡Vámonos!"]], "after": "lassen = dejar que alguien haga algo" },
+      { "title": "Mandar hacer", "icon": "🔧", "color": "blue", "rows": [["Ich lasse das Auto reparieren.", "Me arreglan el coche."]], "after": "Lo hace <b>otro</b> (el taller, el peluquero), no tú." },
+      { "title": "¿mir o mich?", "icon": "🪞", "color": "purple", "items": ["Hay otra cosa: <b>mir</b> die Haare schneiden", "Te lo hacen a ti: <b>mich</b> untersuchen"] },
+      { "title": "Ver y oír + infinitivo", "icon": "👀", "color": "orange", "rows": [["Ich sehe den Bus kommen.", "Veo venir el bus."], ["Ich höre Jonas singen.", "Oigo a Jonas cantar."]] },
+      { "title": "Perfekt: doble infinitivo", "icon": "⏪", "color": "pink", "html": "Ich habe das Auto reparieren <b>lassen</b>. <s>gelassen</s> ❌<br>Dos infinitivos al final, como un sándwich doble.", "art": "🥪" },
+      { "title": "lassen sich = se puede", "icon": "✅", "color": "teal", "rows": [["Das lässt sich machen.", "Eso se puede hacer."], ["Die Tür lässt sich nicht öffnen.", "La puerta no se abre."]] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich schneide mir die Haare. <i>(en la peluquería)</i>"],
+      "good": ["Ich <b>lasse</b> mir die Haare <b>schneiden</b>. ✂️"],
+      "note": "«Me corto el pelo» en alemán significa que coges tú las tijeras. Si lo hace el peluquero: lassen."
+    },
+    "mini": {
+      "es": "Completa con lassen o el infinitivo:",
+      "de": "Ergänze.",
+      "items": [
+        { "q": "✂️ Ich ___ mir die Haare schneiden.", "a": "lasse" },
+        { "q": "🚗 Du ___ das Auto reparieren.", "a": "lässt" },
+        { "q": "🔧 Ich habe es reparieren ___.", "a": "lassen" },
+        { "q": "🚌 Ich sehe den Bus ___. (kommen)", "a": "kommen" },
+        { "q": "👍 Das ___ sich machen.", "a": "lässt" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué hace lassen?",
+      "title_de": "Was macht lassen?",
+      "icon": "🔎",
+      "es": "<b>lassen</b> <code>lásən</code> es una navaja suiza 🇨🇭: significa <b>dejar</b> (Lass mich! = ¡déjame!), <b>dejar algo en un sitio</b> y, sobre todo, <mark>mandar hacer</mark>: que <b>otro</b> haga algo por ti (el mecánico, el peluquero). Va con un <b>infinitivo</b> (la forma del diccionario: reparieren, schneiden) <em>sin zu</em>, igual que sehen y hören, que ya traen su propio truco: «veo venir el tren» se dice casi como en español.",
+      "de": "lassen heißt erlauben oder veranlassen: Ich lasse das Auto reparieren. Mit sehen und hören: Ich sehe den Zug kommen. Immer ohne zu.",
+      "formula": ["Ich + *lasse* + das Auto + *reparieren*", "Ich + *sehe* + den Zug + *kommen*"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · lassen = dejar, permitir",
+      "title_de": "lassen = erlauben",
+      "icon": "🙌",
+      "color": "green",
+      "es": "El primer sentido es el de «dejar que alguien haga algo». Fórmula: <b>lassen</b> en posición 2 + <b>a quién dejas</b> (en acusativo: mich, dich, ihn…) + <b>infinitivo al final</b>. El imperativo <b>Lass…!</b> sale a todas horas: Lass mich in Ruhe! (¡déjame en paz!). Y <mark>Lass uns…!</mark> es la forma de proponer algo entre amigos: «¡vamos a…!».",
+      "de": "lassen = erlauben: Herr Weber lässt mich früher gehen. Lass uns … = Vorschlag.",
+      "formula": ["Herr Weber + *lässt* + mich + früher + *gehen*", "*Lass* + uns + ins Kino + *gehen*!"],
+      "examples": [
+        { "de": "Herr Weber lässt mich heute früher gehen.", "es": "El señor Weber me deja irme antes hoy.", "icon": "🏃" },
+        { "de": "Lass mich bitte ausschlafen!", "say": "las miç bítə 'áusshlaafən", "es": "¡Déjame dormir hasta tarde, por favor!", "icon": "😴" },
+        { "de": "Lass uns am Samstag grillen!", "es": "¡Hagamos una barbacoa el sábado!", "icon": "🍖" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · lassen = mandar hacer",
+      "title_de": "lassen = machen lassen",
+      "icon": "🔧",
+      "color": "blue",
+      "es": "El sentido estrella. <b>Tú no lo haces</b>: pagas o pides a otro que lo haga. En español decimos «me arreglan el coche» o «llevo el coche a arreglar». En alemán: <mark>Ich lasse das Auto reparieren</mark>. El que trabaja (el mecánico) casi nunca aparece. Si quieres decirlo, va con <b>von</b>: …vom Mechaniker reparieren.",
+      "de": "lassen = jemand anderes macht es für mich: Ich lasse das Auto reparieren.",
+      "formula": ["Ich + *lasse* + das Auto + *reparieren*", "Frau Schmidt + *lässt* + die Treppe + *putzen*"],
+      "examples": [
+        { "de": "Ich lasse das Auto in der Werkstatt reparieren.", "say": "reparíirən", "es": "Me arreglan el coche en el taller.", "icon": "🚗" },
+        { "de": "Frau Schmidt lässt die Treppe putzen.", "es": "La señora Schmidt manda limpiar la escalera.", "icon": "🧹" },
+        { "de": "Herr Weber lässt den Vertrag übersetzen.", "say": "üüba<u>s</u>étsən", "es": "El señor Weber manda traducir el contrato.", "icon": "📄" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · ¿mir o mich?",
+      "title_de": "mir oder mich?",
+      "icon": "🪞",
+      "color": "purple",
+      "es": "Cuando te lo hacen <b>a ti</b>, añades un pronombre reflexivo (→ A2-14). La pregunta clave: <mark>¿hay otra cosa (pelo, uñas, pizza)?</mark> Si la hay, esa cosa es el acusativo y tú vas en <b>dativo: mir</b>. Si no la hay, <b>tú</b> eres el que recibe la acción: <b>acusativo: mich</b>. Ich lasse <b>mir</b> die Haare schneiden (el pelo es la cosa). Ich lasse <b>mich</b> untersuchen (te examinan a ti).",
+      "de": "Mit Objekt: mir (Ich lasse mir die Haare schneiden). Ohne Objekt: mich (Ich lasse mich untersuchen).",
+      "formula": ["Ich lasse *mir* + die Haare + schneiden", "Ich lasse *mich* + untersuchen"],
+      "examples": [
+        { "de": "Ich lasse mir die Haare schneiden.", "say": "iç lásə miia dii háarə shnáidən", "es": "Me corto el pelo (en la peluquería).", "icon": "💇" },
+        { "de": "Lässt du dir die Pizza bringen?", "es": "¿Te traen la pizza a casa?", "icon": "🍕" },
+        { "de": "Ich lasse mich vom Arzt untersuchen.", "say": "unta<u>s</u>úujən", "es": "Voy a que me vea el médico.", "icon": "🩺" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · lassen sin infinitivo",
+      "title_de": "lassen ohne Infinitiv",
+      "icon": "🎒",
+      "color": "orange",
+      "es": "Sin infinitivo, lassen significa <b>dejar algo en un sitio</b> (Ich lasse das Handy zu Hause) o <b>dejar de hacer algo</b>: <mark>Lass das!</mark> = ¡para ya! / ¡déjalo! Y el clásico del despiste: <b>liegen lassen</b> = olvidarse algo en un sitio. Jonas se deja el paraguas en todos los trenes de la Deutsche Bahn ☂️.",
+      "de": "lassen ohne Infinitiv: etwas irgendwo lassen, mit etwas aufhören. liegen lassen = vergessen.",
+      "formula": ["Ich *lasse* + das Handy + zu Hause", "Jonas *hat* + den Schirm + im Zug *liegen lassen*"],
+      "examples": [
+        { "de": "Ich lasse das Handy heute zu Hause.", "es": "Hoy me dejo el móvil en casa (a propósito).", "icon": "📵" },
+        { "de": "Lass das! Das ist mein Kuchen!", "es": "¡Deja eso! ¡Es mi tarta!", "icon": "🍰" },
+        { "de": "Jonas hat seinen Schirm im Zug liegen lassen.", "es": "Jonas se ha dejado el paraguas en el tren.", "icon": "☂️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · lassen sich = se puede",
+      "title_de": "sich lassen = man kann",
+      "icon": "✅",
+      "color": "teal",
+      "es": "Con <b>sich</b> y una cosa como sujeto, lassen significa <mark>«se puede»</mark>: Das Fenster lässt sich nicht öffnen = la ventana no se puede abrir (no hay manera). Es lo mismo que «man kann das Fenster nicht öffnen», y se usa muchísimo. La frase mágica de la oficina: <b>Das lässt sich machen</b> (eso se puede arreglar). <i>Más a fondo, como alternativa a la pasiva, en → B2-05.</i>",
+      "de": "sich lassen + Infinitiv = man kann: Das Fenster lässt sich nicht öffnen.",
+      "formula": ["Das Fenster + *lässt sich* + nicht + *öffnen*", "= Man kann das Fenster nicht öffnen."],
+      "examples": [
+        { "de": "Das lässt sich machen.", "say": "das lest <u>s</u>iç májən", "es": "Eso se puede hacer.", "icon": "👍" },
+        { "de": "Die Tür lässt sich nicht öffnen.", "es": "La puerta no se abre (no hay manera).", "icon": "🚪" },
+        { "de": "Der Fehler lässt sich leicht finden.", "es": "El error se encuentra fácilmente.", "icon": "🐞" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Ver, oír y sentir + infinitivo",
+      "title_de": "sehen, hören, fühlen + Infinitiv",
+      "icon": "👀",
+      "color": "red",
+      "es": "Los verbos de <b>percepción</b> (los de los sentidos: <b>sehen</b> ver, <b>hören</b> oír, <b>fühlen</b> / <b>spüren</b> <code>shpüürən</code> sentir) funcionan igual que en español: «oigo a los vecinos discutir». Fórmula: verbo de sentido + <b>a quién</b> (acusativo) + <b>infinitivo al final</b>. <mark>Sin zu</mark>, aunque te pida el cuerpo ponerlo (→ B1-12).",
+      "de": "sehen, hören, fühlen, spüren + Akkusativ + Infinitiv ohne zu: Ich höre die Nachbarn streiten.",
+      "formula": ["Ich + *höre* + die Nachbarn + *streiten*", "Ich + *sehe* + den Zug + *kommen*"],
+      "examples": [
+        { "de": "Ich höre die Nachbarn streiten.", "say": "iç höörə dii nájbaan shtráitən", "es": "Oigo a los vecinos discutir.", "icon": "🗯️" },
+        { "de": "Ich sehe den Zug kommen. Endlich!", "es": "Veo venir el tren. ¡Por fin!", "icon": "🚆" },
+        { "de": "Ich spüre mein Herz schlagen.", "es": "Siento latir mi corazón.", "icon": "💓" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Perfekt: el doble infinitivo",
+      "title_de": "Perfekt mit Ersatzinfinitiv",
+      "icon": "⏪",
+      "color": "pink",
+      "es": "Aquí viene la sorpresa. Si lassen lleva otro infinitivo, en Perfekt <em>no</em> usas el participio gelassen: pones <mark>dos infinitivos al final</mark>. Ich habe das Auto reparieren <b>lassen</b>. Es como con los modales (Ich habe das nicht machen können). <b>Sin</b> infinitivo, el participio normal: Ich habe das Handy zu Hause <b>gelassen</b>. Con sehen y hören se oyen las dos formas: Ich habe ihn kommen <b>sehen</b> / kommen <b>gesehen</b>. Ambas son correctas.",
+      "de": "lassen + Infinitiv im Perfekt: habe … reparieren lassen (nicht gelassen). Ohne Infinitiv: gelassen.",
+      "formula": ["Ich + *habe* + das Auto + reparieren + *lassen*", "Ich + *habe* + das Handy + zu Hause + *gelassen*"],
+      "examples": [
+        { "de": "Ich habe mir die Haare schneiden lassen.", "es": "Me he cortado el pelo (en la peluquería).", "icon": "💇" },
+        { "de": "Lena hat die Wohnung streichen lassen.", "say": "shtráiçən lásən", "es": "Lena ha mandado pintar el piso.", "icon": "🎨" },
+        { "de": "Ich habe den Schlüssel im Büro gelassen.", "say": "gəlásən", "es": "Me he dejado la llave en la oficina.", "icon": "🔑" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "Bonus: con modal y en subordinada",
+      "es": "Con un modal, también dos infinitivos al final: Ich <b>muss</b> das Auto reparieren <b>lassen</b>. Y una rareza de nivel alto: en una subordinada con doble infinitivo, el auxiliar <mark>no va al final del todo</mark>, se pone <b>delante</b> de los dos infinitivos: …, weil ich das Auto <b>habe</b> reparieren lassen. No lo vas a necesitar a menudo, pero así no te asustas cuando lo leas.",
+      "de": "Ich muss das Auto reparieren lassen. Im Nebensatz: …, weil ich das Auto habe reparieren lassen."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "lassen, conjugado",
+      "title_de": "lassen: Konjugation",
+      "icon": "📋",
+      "head": ["Persona", "Präsens", "Präteritum", "Perfekt (+ infinitivo)", "Perfekt (solo)"],
+      "rows": [
+        ["ich", "lasse", "ließ", "habe … machen lassen", "habe … gelassen"],
+        ["du", "<em>lässt</em>", "ließt", "hast … machen lassen", "hast … gelassen"],
+        ["er / sie / es", "<em>lässt</em>", "ließ", "hat … machen lassen", "hat … gelassen"],
+        ["wir", "lassen", "ließen", "haben … machen lassen", "haben … gelassen"],
+        ["ihr", "lasst", "ließt", "habt … machen lassen", "habt … gelassen"],
+        ["sie / Sie", "lassen", "ließen", "haben … machen lassen", "haben … gelassen"],
+        ["imperativo", "Lass! · Lasst! · Lassen Sie!", "", "", ""]
+      ],
+      "note": "Ojo a la a con puntitos en du lässt y er lässt (como fahren → fährt). Präteritum ließ <code>liis</code>, con ß porque la vocal es larga.",
+      "note_de": "du lässt, er lässt (mit ä). Präteritum: ließ."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los seis usos de un vistazo",
+      "title_de": "Die sechs Bedeutungen auf einen Blick",
+      "icon": "🧭",
+      "head": ["Uso", "Fórmula", "Ejemplo", "En español"],
+      "rows": [
+        ["dejar, permitir", "lassen + persona + infinitivo", "Er lässt mich gehen.", "Me deja irme."],
+        ["proponer", "Lass uns + infinitivo!", "Lass uns gehen!", "¡Vámonos!"],
+        ["mandar hacer", "lassen + cosa + infinitivo", "Ich lasse das Auto reparieren.", "Me arreglan el coche."],
+        ["dejar algo, dejar de", "lassen + cosa (sin infinitivo)", "Ich lasse das Handy hier. · Lass das!", "Dejo aquí el móvil. · ¡Para!"],
+        ["se puede", "cosa + lässt sich + infinitivo", "Das lässt sich machen.", "Eso se puede hacer."],
+        ["ver, oír, sentir", "sehen/hören + persona + infinitivo", "Ich höre ihn singen.", "Lo oigo cantar."]
+      ],
+      "note": "En todos los casos con infinitivo: el infinitivo va al final y nunca lleva zu.",
+      "note_de": "Der Infinitiv steht am Ende, ohne zu."
+    },
+    {
+      "t": "vocab",
+      "title": "Cosas que mandas hacer",
+      "title_de": "Was man machen lässt",
+      "icon": "🛠️",
+      "wide": true,
+      "cols": 3,
+      "items": [
+        { "de": "sich die Haare schneiden lassen", "es": "cortarse el pelo (peluquería)", "icon": "💇" },
+        { "de": "das Auto reparieren lassen", "es": "llevar el coche al taller", "icon": "🚗" },
+        { "de": "die Wohnung streichen lassen", "es": "mandar pintar el piso", "icon": "🎨", "say": "shtráiçən" },
+        { "de": "einen Anzug reinigen lassen", "es": "llevar un traje al tinte", "icon": "👔", "say": "ráinigən" },
+        { "de": "sich eine Pizza liefern lassen", "es": "pedir una pizza a domicilio", "icon": "🍕", "say": "líifan" },
+        { "de": "einen Schlüssel nachmachen lassen", "es": "hacer una copia de una llave", "icon": "🔑", "say": "nájmajən" },
+        { "de": "ein Passfoto machen lassen", "es": "hacerse una foto de carné", "icon": "📸" },
+        { "de": "sich impfen lassen", "es": "vacunarse", "icon": "💉", "say": "ímpfən" },
+        { "de": "sich beraten lassen", "es": "pedir asesoramiento", "icon": "💬", "say": "bəráatən" },
+        { "de": "einen Text übersetzen lassen", "es": "mandar traducir un texto", "icon": "📄" },
+        { "de": "die Reifen wechseln lassen", "es": "cambiar las ruedas (en el taller)", "icon": "🛞", "say": "ráifən véksəln" },
+        { "de": "<die>die Werkstatt</die>, Werkstätten", "es": "el taller", "icon": "🔧", "say": "vérkshtat" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "¿Lo haces tú o te lo hacen?",
+      "title_de": "Selbst machen oder machen lassen?",
+      "es": "El español dice «me corto el pelo» aunque lo haga el peluquero. El alemán es literal: si no dices lassen, lo has hecho <b>tú</b>.",
+      "de": "Ohne lassen machst du es selbst.",
+      "cols": [
+        { "head": "🙋 Lo hago yo", "color": "orange", "items": ["Ich schneide mir die Haare. <i>(yo con las tijeras 😬)</i>", "Ich repariere das Auto. <i>(soy mecánico)</i>", "Ich streiche die Wohnung. <i>(con mi rodillo)</i>", "Ich untersuche den Patienten. <i>(soy el médico)</i>"] },
+        { "head": "🧑‍🔧 Me lo hacen", "color": "blue", "items": ["Ich <b>lasse</b> mir die Haare <b>schneiden</b>.", "Ich <b>lasse</b> das Auto <b>reparieren</b>.", "Ich <b>lasse</b> die Wohnung <b>streichen</b>.", "Ich <b>lasse</b> mich <b>untersuchen</b>."] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich lasse mir morgen die Haare schneiden.", "es": "Mañana voy a la peluquería.", "icon": "✂️" },
+        { "de": "Wo lässt du dein Fahrrad reparieren?", "es": "¿Dónde te arreglan la bici?", "icon": "🚲" },
+        { "de": "Lass uns nach der Arbeit ein Bier trinken!", "es": "¡Vamos a tomar una cerveza después del trabajo!", "icon": "🍺" },
+        { "de": "Meine Eltern ließen mich nie allein reisen.", "say": "líisən", "es": "Mis padres nunca me dejaban viajar solo.", "icon": "🧳" },
+        { "de": "Lassen Sie mich kurz erklären…", "es": "Déjeme explicarle un momento…", "icon": "👔" },
+        { "de": "Ich habe meinen Laptop im Büro gelassen.", "es": "Me he dejado el portátil en la oficina.", "icon": "💻" },
+        { "de": "Ich habe mich beraten lassen.", "es": "He pedido asesoramiento.", "icon": "💬" },
+        { "de": "Das Problem lässt sich leicht lösen.", "say": "löö<u>s</u>ən", "es": "El problema se soluciona fácilmente.", "icon": "🧩" },
+        { "de": "Ich höre Jonas in der Dusche singen. Leider.", "es": "Oigo a Jonas cantar en la ducha. Por desgracia.", "icon": "🚿" },
+        { "de": "Wir sahen die Sonne untergehen.", "es": "Vimos ponerse el sol.", "icon": "🌅" },
+        { "de": "Hast du das Paket schon abholen lassen?", "es": "¿Ya has mandado recoger el paquete?", "icon": "📦" },
+        { "de": "Lass dich nicht stressen!", "es": "¡No dejes que te agobien!", "icon": "😌" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "Ich schneide mir die Haare. <i>(en la peluquería)</i>", "good": "Ich <b>lasse</b> mir die Haare <b>schneiden</b>.", "why": "Sin lassen, lo haces tú. Calco de «me corto el pelo».", "why_de": "Beim Friseur: schneiden lassen." },
+        { "bad": "Ich lasse das Auto zu reparieren.", "good": "Ich lasse das Auto reparieren.", "why": "lassen, sehen y hören nunca llevan zu.", "why_de": "lassen + Infinitiv ohne zu." },
+        { "bad": "Ich habe das Auto reparieren gelassen.", "good": "Ich habe das Auto reparieren <b>lassen</b>.", "why": "Con otro infinitivo: doble infinitivo, no participio.", "why_de": "Ersatzinfinitiv: reparieren lassen." },
+        { "bad": "Ich lasse mich die Haare schneiden.", "good": "Ich lasse <b>mir</b> die Haare schneiden.", "why": "Hay otra cosa (die Haare) en acusativo, así que tú vas en dativo: mir.", "why_de": "Mit Akkusativobjekt: mir." },
+        { "bad": "Du lasst das Auto reparieren.", "good": "Du <b>lässt</b> das Auto reparieren.", "why": "du y er/sie/es llevan ä: lässt.", "why_de": "du lässt, er lässt." },
+        { "bad": "Ich lasse reparieren das Auto.", "good": "Ich lasse das Auto <b>reparieren</b>.", "why": "El infinitivo se va al final, como con los modales.", "why_de": "Der Infinitiv steht am Ende." },
+        { "bad": "Ich sehe den Bus zu kommen.", "good": "Ich sehe den Bus kommen.", "why": "sehen + infinitivo, sin zu. Igual que «veo venir el bus».", "why_de": "sehen + Infinitiv ohne zu." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo construir una frase con lassen",
+      "title_de": "So baust du einen Satz mit lassen",
+      "color": "orange",
+      "items": [
+        { "es": "Pregúntate: ¿lo hago yo o lo hace otro? Si lo hace otro, toca <b>lassen</b>.", "de": "Machst du es selbst? Nein? Dann lassen." },
+        { "es": "Conjuga lassen en <b>posición 2</b> (¡ojo: du lässt, er lässt!).", "de": "lassen steht auf Position 2." },
+        { "es": "¿Te lo hacen a ti? Añade <b>mir</b> (si hay otra cosa) o <b>mich</b> (si no la hay).", "de": "mir mit Objekt, mich ohne Objekt." },
+        { "es": "Pon la cosa (das Auto, die Haare) y los detalles (morgen, in der Werkstatt).", "de": "Dann das Objekt und die Angaben." },
+        { "es": "Cierra con el <b>infinitivo</b>, sin zu. En Perfekt: <mark>…reparieren lassen</mark>.", "de": "Am Ende der Infinitiv, im Perfekt zwei Infinitive." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Lunes en la oficina",
+      "title_de": "Montag im Büro",
+      "lines": [
+        { "who": "Lena", "de": "Hey, neue Frisur? Hast du dir die Haare schneiden lassen?", "es": "¡Ey! ¿Peinado nuevo? ¿Has ido a la peluquería?" },
+        { "who": "Tú", "de": "Ja, am Samstag. Und du? Wie war dein Wochenende?", "es": "Sí, el sábado. ¿Y tú? ¿Qué tal el fin de semana?" },
+        { "who": "Lena", "de": "Stressig. Ich habe die Wohnung streichen lassen und die Maler waren total laut.", "say": "máala", "es": "Estresante. He mandado pintar el piso y los pintores hacían un ruido tremendo." },
+        { "who": "Tú", "de": "Ich höre auch jeden Morgen meinen Nachbarn bohren. Furchtbar!", "say": "bóorən", "es": "Yo también oigo a mi vecino taladrar todas las mañanas. ¡Horrible!" },
+        { "who": "Herr Weber", "de": "Guten Morgen! Könnten Sie den Bericht bis Mittwoch übersetzen lassen?", "es": "¡Buenos días! ¿Podría mandar traducir el informe para el miércoles?" },
+        { "who": "Tú", "de": "Das lässt sich machen, Herr Weber.", "es": "Eso se puede hacer, señor Weber." },
+        { "who": "Lena", "de": "Lass uns erst mal einen Kaffee trinken.", "es": "Vamos a tomarnos primero un café." },
+        { "who": "Tú", "de": "Gute Idee! Oh nein… ich habe meinen Becher zu Hause gelassen.", "es": "¡Buena idea! Oh, no… me he dejado la taza en casa." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El truco del jefe 🤴",
+      "title_de": "Der Chef-Trick",
+      "es": "Piensa en lassen como un <b>rey perezoso</b>: nunca hace nada con sus manos, lo <em>manda</em> hacer. «Ich <b>lasse</b> das Schloss putzen, die Krone polieren und mir die Haare schneiden.» Cada vez que en español digas «me lo hacen», «llevo a…» o «mando…», ponte la corona 👑 y di lassen. Y recuerda que los reyes no se rebajan a usar zu.",
+      "de": "lassen ist wie ein fauler König: Er macht nichts selbst, er lässt alles machen."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Rodea la forma de lassen",
+      "title_de": "Kreise die Form von lassen ein",
+      "icon": "⭕",
+      "es": "Rodea la forma correcta. Fíjate en el sujeto.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich [lasse|lässt|lassen] das Auto reparieren.", "a": "lasse" },
+        { "q": "Du [lasse|lässt|lasst] dir die Haare schneiden.", "a": "lässt" },
+        { "q": "Lena [lasse|lässt|lassen] die Wohnung streichen.", "a": "lässt" },
+        { "q": "Wir [lassen|lasst|lässt] uns eine Pizza liefern.", "a": "lassen" },
+        { "q": "Ihr [lassen|lasst|lässt] die Kinder im Garten spielen.", "a": "lasst" },
+        { "q": "Gestern [lässt|ließ|lassen] ich mein Fahrrad reparieren.", "a": "ließ" },
+        { "q": "[Lass|Lässt|Lasse] uns ins Kino gehen!", "a": "Lass" },
+        { "q": "Herr Weber, [lass|lasst|lassen] Sie mich kurz erklären.", "a": "lassen" },
+        { "q": "Ich habe den Text übersetzen [gelassen|lassen|lässt].", "a": "lassen" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Qué significa lassen aquí?",
+      "title_de": "Was bedeutet lassen hier?",
+      "icon": "🗂️",
+      "es": "Clasifica cada frase según el sentido de lassen.",
+      "de": "Ordne die Sätze zu.",
+      "cats": [
+        { "name": "🙌 dejar, permitir", "words": ["Er lässt mich gehen.", "Lass mich schlafen!", "Sie lässt die Kinder spielen."] },
+        { "name": "🔧 mandar hacer", "words": ["Ich lasse das Auto reparieren.", "Er lässt sich die Haare schneiden.", "Wir lassen die Wohnung streichen."] },
+        { "name": "✅ se puede", "words": ["Das lässt sich machen.", "Die Tür lässt sich nicht öffnen.", "Das Problem lässt sich lösen."] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde",
+      "icon": "🔗",
+      "es": "Une cada frase con su traducción.",
+      "de": "Verbinde die Sätze.",
+      "pairs": [
+        ["Lass uns gehen!", "¡Vámonos!"],
+        ["Lass das!", "¡Deja eso!"],
+        ["Lass mich in Ruhe!", "¡Déjame en paz!"],
+        ["Das lässt sich machen.", "Eso se puede hacer."],
+        ["Ich lasse mich impfen.", "Me vacuno."],
+        ["Ich habe den Schirm liegen lassen.", "Me he dejado el paraguas."],
+        ["Ich sehe den Zug kommen.", "Veo venir el tren."],
+        ["Lass dich nicht stressen!", "¡No dejes que te agobien!"]
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la conjugación",
+      "title_de": "Ergänze die Konjugation",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa la tabla de lassen.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Persona", "Präsens", "Präteritum", "Perfekt: das Auto reparieren…"],
+      "rows": [
+        ["ich", "?lasse", "ließ", "?habe das Auto reparieren lassen"],
+        ["du", "?lässt", "?ließt", "hast das Auto reparieren lassen"],
+        ["er / sie", "lässt", "?ließ", "?hat das Auto reparieren lassen"],
+        ["wir", "?lassen", "ließen", "?haben das Auto reparieren lassen"],
+        ["ihr", "?lasst", "?ließt", "habt das Auto reparieren lassen"],
+        ["sie / Sie", "lassen", "?ließen", "?haben das Auto reparieren lassen"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿mir o mich?",
+      "title_de": "mir oder mich?",
+      "icon": "🪞",
+      "es": "¿Hay otra cosa en la frase? Entonces mir / dir. ¿No la hay? mich / dich.",
+      "de": "Kreise das richtige Pronomen ein.",
+      "items": [
+        { "q": "Ich lasse [mir|mich] die Haare schneiden.", "a": "mir" },
+        { "q": "Ich lasse [mir|mich] vom Arzt untersuchen.", "a": "mich" },
+        { "q": "Lässt du [dir|dich] die Nägel machen?", "a": "dir" },
+        { "q": "Lässt du [dir|dich] gegen Grippe impfen?", "a": "dich" },
+        { "q": "Ich lasse [mir|mich] ein Taxi rufen.", "a": "mir" },
+        { "q": "Ich lasse [mir|mich] nicht stören.", "a": "mich" },
+        { "q": "Ich lasse [mir|mich] den Weg erklären.", "a": "mir" },
+        { "q": "Ich lasse [mir|mich] gern überraschen.", "a": "mich" },
+        { "q": "Lässt du [dir|dich] einen Termin geben?", "a": "dir" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿Con zu o sin zu?",
+      "title_de": "Mit oder ohne zu?",
+      "icon": "🎯",
+      "es": "Escribe zu solo si hace falta. Si no hace falta, escribe una raya (–). Repaso de → B1-12.",
+      "de": "Schreib zu oder –.",
+      "bank": ["zu", "–"],
+      "items": [
+        { "q": "Ich höre die Kinder ___ lachen.", "a": "–" },
+        { "q": "Ich habe keine Lust, heute ___ kochen.", "a": "zu" },
+        { "q": "Wir lassen das Fenster ___ reparieren.", "a": "–" },
+        { "q": "Ich sehe den Bus ___ kommen.", "a": "–" },
+        { "q": "Ich vergesse immer, den Müll ___ trennen.", "a": "zu" },
+        { "q": "Wir gehen heute Abend ___ tanzen.", "a": "–" },
+        { "q": "Ich versuche, mehr Deutsch ___ sprechen.", "a": "zu" },
+        { "q": "Ich muss mir die Haare ___ schneiden lassen.", "a": "–" },
+        { "q": "Ich fühle den Boden ___ zittern.", "a": "–" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa con el verbo",
+      "title_de": "Ergänze das Verb",
+      "icon": "✏️",
+      "es": "Completa con la forma correcta de lassen, sehen u hören.",
+      "de": "Ergänze lassen, sehen oder hören.",
+      "items": [
+        { "q": "Jonas ___ sich eine Pizza liefern. <i>(lassen)</i>", "a": "lässt" },
+        { "q": "___ uns morgen ins Kino gehen! <i>(lassen, du)</i>", "a": "Lass" },
+        { "q": "Ich ___ Mehmet in der Küche singen. <i>(hören)</i>", "a": "höre" },
+        { "q": "Du ___ die Kinder im Park spielen. <i>(sehen)</i>", "a": "siehst" },
+        { "q": "Frau Schmidt ___ die Treppe putzen. <i>(lassen)</i>", "a": "lässt" },
+        { "q": "Ihr ___ euch beraten. <i>(lassen)</i>", "a": "lasst" },
+        { "q": "Er ___ seine Kollegin lachen. <i>(hören)</i>", "a": "hört" },
+        { "q": "Früher ___ meine Eltern mich nie allein ausgehen. <i>(lassen, Präteritum)</i>", "a": "ließen" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Que lo haga otro",
+      "title_de": "Machen lassen",
+      "icon": "🧑‍🔧",
+      "es": "Otra persona hace el trabajo. Reescribe la frase con lassen, desde el punto de vista del cliente.",
+      "de": "Schreib den Satz mit lassen.",
+      "items": [
+        { "q": "Der Mechaniker repariert mein Auto. → Ich…", "a": "Ich lasse mein Auto reparieren." },
+        { "q": "Der Friseur schneidet mir die Haare. → Ich…", "a": "Ich lasse mir die Haare schneiden." },
+        { "q": "Der Maler streicht Lenas Wohnung. → Lena…", "a": "Lena lässt ihre Wohnung streichen." },
+        { "q": "Die Ärztin untersucht mich. → Ich…", "a": "Ich lasse mich (von der Ärztin) untersuchen." },
+        { "q": "Ein Kollege übersetzt den Brief für Herrn Weber. → Herr Weber…", "a": "Herr Weber lässt den Brief übersetzen." },
+        { "q": "Der Pizzadienst bringt uns eine Pizza. → Wir…", "a": "Wir lassen uns eine Pizza bringen." },
+        { "q": "Die Reinigung reinigt deinen Anzug. → Du…", "a": "Du lässt deinen Anzug reinigen." },
+        { "q": "Der Hausmeister repariert die Heizung für Frau Schmidt. → Frau Schmidt…", "a": "Frau Schmidt lässt die Heizung reparieren." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Pásalo al Perfekt",
+      "title_de": "Schreib im Perfekt",
+      "icon": "⏪",
+      "es": "Escribe la frase en Perfekt. ¡Ojo: lassen con infinitivo o lassen solo?",
+      "de": "Schreib die Sätze im Perfekt.",
+      "items": [
+        { "q": "Ich lasse das Auto reparieren.", "a": "Ich habe das Auto reparieren lassen." },
+        { "q": "Lena lässt sich die Haare schneiden.", "a": "Lena hat sich die Haare schneiden lassen." },
+        { "q": "Wir lassen die Wohnung streichen.", "a": "Wir haben die Wohnung streichen lassen." },
+        { "q": "Ich lasse den Schlüssel im Büro.", "a": "Ich habe den Schlüssel im Büro gelassen." },
+        { "q": "Jonas lässt seinen Schirm im Zug liegen.", "a": "Jonas hat seinen Schirm im Zug liegen lassen. (También: … liegen gelassen.)" },
+        { "q": "Herr Weber lässt mich früher gehen.", "a": "Herr Weber hat mich früher gehen lassen." },
+        { "q": "Du lässt dich impfen.", "a": "Du hast dich impfen lassen." },
+        { "q": "Sie lassen das Handy zu Hause.", "a": "Sie haben das Handy zu Hause gelassen." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. Recuerda: infinitivo al final.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "lasse / Ich / reparieren / Fahrrad / mein", "a": "Ich lasse mein Fahrrad reparieren." },
+        { "q": "sich / Haare / lässt / die / Er / schneiden", "a": "Er lässt sich die Haare schneiden." },
+        { "q": "uns / Lass / gehen / Kino / ins / !", "a": "Lass uns ins Kino gehen!" },
+        { "q": "höre / Nachbarn / Ich / streiten / die", "a": "Ich höre die Nachbarn streiten." },
+        { "q": "lässt / Fenster / Das / öffnen / nicht / sich", "a": "Das Fenster lässt sich nicht öffnen." },
+        { "q": "habe / Ich / Auto / lassen / reparieren / das", "a": "Ich habe das Auto reparieren lassen." },
+        { "q": "du / Haare / dir / Lässt / schneiden / die / ?", "a": "Lässt du dir die Haare schneiden?" },
+        { "q": "sehe / kommen / Ich / Zug / den", "a": "Ich sehe den Zug kommen." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "«Ich schneide mir die Haare» significa que vas a la peluquería.", "a": false, "why": "significa que te lo cortas tú; peluquería = schneiden lassen" },
+        { "q": "Después de lassen, el infinitivo va sin zu.", "a": true },
+        { "q": "El Perfekt de «Ich lasse das Auto reparieren» es «Ich habe das Auto reparieren gelassen».", "a": false, "why": "doble infinitivo: reparieren lassen" },
+        { "q": "«Lass uns gehen!» es una propuesta: ¡vámonos!", "a": true },
+        { "q": "«Das lässt sich machen» significa «eso se puede hacer».", "a": true },
+        { "q": "En «Ich lasse mich untersuchen» va mich porque no hay otra cosa en acusativo.", "a": true },
+        { "q": "du lasst es la forma correcta del presente.", "a": false, "why": "du lässt, con ä" },
+        { "q": "«Ich habe das Handy zu Hause gelassen» es correcto.", "a": true, "why": "sin otro infinitivo, participio normal" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler.",
+      "items": [
+        { "q": "Ich lasse das Auto zu reparieren.", "a": "Ich lasse das Auto reparieren." },
+        { "q": "Du lasst dir die Haare schneiden.", "a": "Du lässt dir die Haare schneiden." },
+        { "q": "Ich habe die Wohnung streichen gelassen.", "a": "Ich habe die Wohnung streichen lassen." },
+        { "q": "Ich lasse mich die Nägel machen.", "a": "Ich lasse mir die Nägel machen." },
+        { "q": "Ich lasse reparieren mein Fahrrad.", "a": "Ich lasse mein Fahrrad reparieren." },
+        { "q": "Ich höre die Nachbarn zu streiten.", "a": "Ich höre die Nachbarn streiten." },
+        { "q": "Ich lasse mir vom Arzt untersuchen.", "a": "Ich lasse mich vom Arzt untersuchen." },
+        { "q": "Gestern lasste ich mein Handy im Bus liegen.", "a": "Gestern ließ ich mein Handy im Bus liegen." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿lo hace otro? ¿hay infinitivo?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Mañana me corto el pelo (en la peluquería).", "a": "Ich lasse mir morgen die Haare schneiden." },
+        { "q": "¿Dónde te arreglan la bici? <i>(du)</i>", "a": "Wo lässt du dein Fahrrad reparieren?" },
+        { "q": "¡Vamos a tomar un café!", "a": "Lass uns einen Kaffee trinken! (A varios: Lasst uns …)" },
+        { "q": "He mandado pintar el piso.", "a": "Ich habe die Wohnung streichen lassen." },
+        { "q": "Oigo a Jonas cantar.", "a": "Ich höre Jonas singen." },
+        { "q": "La ventana no se puede abrir. <i>(lassen sich)</i>", "a": "Das Fenster lässt sich nicht öffnen." },
+        { "q": "Me he dejado la llave en casa.", "a": "Ich habe den Schlüssel zu Hause gelassen. (También: … liegen lassen.)" },
+        { "q": "El jefe me deja trabajar desde casa.", "a": "Der Chef lässt mich von zu Hause (aus) arbeiten." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje de Lena. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht und beantworte die Fragen.",
+      "text_title": "Ein Samstag voller Termine",
+      "text": [
+        "Hallo Sophie! Mein Samstag war total verrückt. Um neun Uhr habe ich mein Fahrrad in die Werkstatt gebracht, denn die Bremsen funktionierten nicht mehr. Ich lasse es dort reparieren und hole es am Montag ab.",
+        "Danach war ich beim Friseur und habe mir endlich die Haare schneiden lassen. Kurz! 😄 Am Nachmittag kamen die Maler: Ich lasse gerade das Wohnzimmer streichen. Ich konnte die ganze Zeit die Musik aus ihrem Radio hören.",
+        "Am Abend hatte ich keine Lust zu kochen, also habe ich mir eine Pizza liefern lassen. Und meine Brille? Die hatte ich beim Friseur liegen lassen! Liebe Grüße, Lena"
+      ],
+      "items": [
+        { "q": "Lena repara la bici ella misma.", "tf": true, "a": false, "why": "Ich lasse es dort reparieren: la arreglan en el taller." },
+        { "q": "Lena se ha cortado el pelo corto en la peluquería.", "tf": true, "a": true },
+        { "q": "Lena pinta el salón con un amigo.", "tf": true, "a": false, "why": "Lo pintan los pintores: Ich lasse das Wohnzimmer streichen." },
+        { "q": "¿Qué cenó Lena y cómo la consiguió?", "a": "Una pizza a domicilio: Sie hat sich eine Pizza liefern lassen." },
+        { "q": "¿Dónde se dejó Lena las gafas?", "a": "En la peluquería (beim Friseur)." },
+        { "q": "Copia la frase del texto con doble infinitivo en Perfekt.", "a": "Ich habe mir endlich die Haare schneiden lassen. (También: … eine Pizza liefern lassen.)" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa del rey perezoso",
+      "title_de": "Buchstabensalat",
+      "icon": "👑",
+      "es": "Busca los 8 verbos que un rey perezoso usa con lassen.",
+      "de": "Finde die 8 Verben.",
+      "words": ["reparieren", "schneiden", "streichen", "reinigen", "liefern", "impfen", "beraten", "putzen"],
+      "clues": ["reparieren · arreglar", "schneiden · cortar", "streichen · pintar", "reinigen · limpiar (en tintorería)", "liefern · entregar", "impfen · vacunar", "beraten · asesorar", "putzen · limpiar"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre ti con lassen, sehen y hören.",
+      "de": "Schreib über dich.",
+      "items": [
+        { "q": "¿Qué cosas haces tú mismo y cuáles mandas hacer? Escribe 3 frases.", "lines": 2, "a": "Ej.: Ich putze meine Wohnung selbst, aber ich lasse mein Auto reparieren und mir die Haare schneiden." },
+        { "q": "¿Qué has mandado hacer últimamente? Usa el Perfekt.", "lines": 2, "a": "Ej.: Letzte Woche habe ich meinen Anzug reinigen lassen." },
+        { "q": "Desde tu ventana, ¿qué ves y oyes? Usa sehen/hören + infinitivo.", "lines": 2, "a": "Ej.: Ich sehe Leute zur Arbeit gehen und höre die Vögel singen." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Distingo lassen = dejar y lassen = mandar hacer.", "de": "Ich kenne die Bedeutungen von lassen." },
+    { "es": "Digo lo que me hacen otros: Ich lasse mir die Haare schneiden.", "de": "Ich kann sagen, was ich machen lasse." },
+    { "es": "Elijo bien mir o mich con lassen.", "de": "Ich wähle richtig zwischen mir und mich." },
+    { "es": "Uso sehen y hören + infinitivo sin zu.", "de": "Ich benutze sehen und hören mit Infinitiv." },
+    { "es": "Hago el Perfekt con doble infinitivo: habe … reparieren lassen.", "de": "Ich bilde das Perfekt mit zwei Infinitiven." },
+    { "es": "Entiendo y uso Das lässt sich machen y Lass uns…!", "de": "Ich verstehe „sich lassen“ und „Lass uns …!“." }
+  ]
+}

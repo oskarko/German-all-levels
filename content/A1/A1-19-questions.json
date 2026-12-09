@@ -1,0 +1,549 @@
+{
+  "id": "A1-19",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "PREGUNTAS",
+  "file_title": "Preguntas",
+  "subtitle": "Wer? Was? Wo? · cómo preguntar en alemán",
+  "icon": "❓",
+  "map": {
+    "center": "Con palabra W: el <b>verbo en posición 2</b>. Sin palabra W (sí/no): el <b>verbo en posición 1</b>.",
+    "listen": "Woher kommst du?",
+    "nodes": [
+      { "title": "W-Fragen ↘", "icon": "🔍", "color": "blue", "rows": [["Wo", "wohnst du?"], ["Was", "machst du?"]], "after": "W + verbo + sujeto · la voz baja" },
+      { "title": "Ja/Nein-Fragen ↗", "icon": "↗️", "color": "green", "rows": [["Kommst", "du?"], ["Hast", "du Zeit?"]], "after": "verbo primero · la voz sube" },
+      { "title": "Personas y cosas", "icon": "👤", "color": "purple", "items": ["<b>wer?</b> quién", "<b>was?</b> qué", "<b>welcher?</b> cuál, qué…"] },
+      { "title": "El trío del lugar", "icon": "📍", "color": "red", "items": ["<b>wo?</b> dónde", "<b>woher?</b> de dónde", "<b>wohin?</b> adónde"], "art": "🧭" },
+      { "title": "Tiempo, modo, motivo", "icon": "⏰", "color": "orange", "items": ["<b>wann?</b> cuándo · <b>wie?</b> cómo", "<b>warum?</b> por qué", "<b>wie viel?</b> cuánto"] },
+      { "title": "Respuestas", "icon": "💬", "color": "teal", "items": ["Kommst du? – <b>Ja</b> / <b>Nein</b>.", "Kommst du nicht? – <b>Doch!</b>", "¿No lo pillas? → <b>Wie bitte?</b>"] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Wo du wohnst?", "Du kommst?"],
+      "good": ["Wo <b>wohnst</b> du?", "<b>Kommst</b> du?"],
+      "note": "En alemán el verbo salta delante del sujeto. («Du kommst?» solo vale para mostrar sorpresa.)"
+    },
+    "mini": {
+      "es": "Escribe la palabra W:",
+      "de": "Schreib das W-Wort.",
+      "items": [
+        { "q": "👋 ___ heißt du? – Lena.", "a": "Wie" },
+        { "q": "🏠 ___ wohnst du? – In Berlin.", "a": "Wo" },
+        { "q": "🇪🇸 ___ kommst du? – Aus Spanien.", "a": "Woher" },
+        { "q": "👤 ___ ist das? – Das ist Jonas.", "a": "Wer" },
+        { "q": "🚆 ___ kommt der Zug? – Jetzt.", "a": "Wann" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Dos tipos de preguntas",
+      "title_de": "Zwei Arten von Fragen",
+      "icon": "🔎",
+      "es": "En español casi todo se pregunta con la entonación: «¿Vienes?» es la misma frase que «Vienes», pero con la voz hacia arriba. El alemán, además, <mark>mueve el verbo</mark>. Hay dos tipos: las <b>preguntas W</b> (con una palabra interrogativa: casi todas empiezan por W, como wer, was, wo) y las <b>preguntas de sí o no</b> (sin palabra interrogativa). En las dos, el verbo va <b>delante del sujeto</b>.",
+      "de": "Es gibt W-Fragen und Ja/Nein-Fragen. Das Verb steht immer vor dem Subjekt.",
+      "formula": ["*W-Wort* + verbo + sujeto…?", "*verbo* + sujeto…?"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · W-Fragen: el verbo en posición 2",
+      "title_de": "W-Fragen: Verb auf Position 2",
+      "icon": "🔍",
+      "color": "blue",
+      "es": "Primero la palabra W, luego <mark>el verbo (posición 2)</mark>, después el sujeto y el resto. Igual que en español: «¿Dónde vive Lena?». Lo que nunca puedes hacer es dejar el sujeto delante del verbo: «Wo du wohnst?» suena a robot roto. Más sobre la posición 2 en → A1-20.",
+      "de": "W-Wort auf Position 1, Verb auf Position 2, dann das Subjekt.",
+      "formula": ["*Wo* + *wohnst* + du?", "*Was* + *machst* + du?"],
+      "examples": [
+        { "de": "Wo <b>wohnst</b> du?", "say": "voo voonst duu?", "es": "¿Dónde vives?", "icon": "🏠" },
+        { "de": "Was <b>machst</b> du?", "say": "vas majst duu?", "es": "¿Qué haces?", "icon": "🤔" },
+        { "de": "Wie <b>heißen</b> Sie?", "say": "vii háisən <u>s</u>ii?", "es": "¿Cómo se llama usted?", "icon": "🏛️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · wer, was y welcher",
+      "title_de": "wer, was, welcher",
+      "icon": "👤",
+      "color": "purple",
+      "es": "<b>wer</b> = quién (personas) y <b>was</b> = qué (cosas). <mark>¡Ojo, trampa!</mark> «wer» se parece a «where» (dónde, en inglés), pero es <b>quién</b>. Y <b>welcher</b> = cuál, qué (de un grupo). welcher cambia como el artículo: der → <b>welcher</b>, die → <b>welche</b>, das → <b>welches</b>, plural → <b>welche</b>. <i>Truco: mira la última letra del artículo: de<b>r</b> → welche<b>r</b>, da<b>s</b> → welche<b>s</b>, di<b>e</b> → welch<b>e</b>.</i>",
+      "de": "wer fragt nach Personen, was nach Dingen. welcher, welche, welches wie der, die, das.",
+      "formula": ["*wer?* → persona", "*was?* → cosa", "de*r* → welche*r* · di*e* → welch*e* · da*s* → welche*s*"],
+      "examples": [
+        { "de": "Wer ist das? – Das ist Herr Weber.", "say": "veea ist das? das ist her véeba", "es": "¿Quién es? – Es el señor Weber.", "icon": "👔" },
+        { "de": "Was ist das? – Das ist ein Döner.", "say": "vas ist das? das ist ain dööna", "es": "¿Qué es eso? – Es un kebab.", "icon": "🌯" },
+        { "de": "<der>Welcher Zug</der> ist das?", "say": "vélça tsuuk ist das?", "es": "¿Qué tren es este?", "icon": "🚆" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · El trío del lugar: wo, woher, wohin",
+      "title_de": "wo, woher, wohin",
+      "icon": "📍",
+      "color": "red",
+      "es": "El español tiene «dónde», «de dónde» y «adónde». El alemán, igual: <b>wo</b> (dónde estás, sin movimiento), <b>woher</b> (de dónde vienes) y <b>wohin</b> (adónde vas). <mark>her = hacia mí, hin = lejos de mí</mark>. <i>Imagina una flecha: woher ➡️🧍 viene hacia ti; wohin 🧍➡️ se aleja.</i>",
+      "de": "wo: Ort. woher: Herkunft. wohin: Richtung.",
+      "formula": ["*wo?* 📍 → In Berlin.", "*woher?* ➡️🧍 → Aus Spanien.", "*wohin?* 🧍➡️ → Nach Hause."],
+      "examples": [
+        { "de": "Wo ist die Toilette?", "say": "voo ist dii toalétə?", "es": "¿Dónde está el baño?", "icon": "🚻" },
+        { "de": "Woher kommst du? – Aus Spanien.", "say": "vohéea komst duu? aus shpáaniən", "es": "¿De dónde eres? – De España.", "icon": "🇪🇸" },
+        { "de": "Wohin gehst du? – Nach Hause.", "say": "vohín gueest duu? naaj háu<u>s</u>ə", "es": "¿Adónde vas? – A casa.", "icon": "🏃" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · wann, wie, warum, wie viel",
+      "title_de": "wann, wie, warum, wie viel",
+      "icon": "⏰",
+      "color": "orange",
+      "es": "<b>wann</b> = cuándo · <b>wie</b> = cómo · <b>warum</b> = por qué · <b>wie viel</b> = cuánto. <mark>wie forma equipo</mark> con otras palabras: <b>wie alt</b> (qué edad), <b>wie viel</b> (cuánto) y <b>wie viele</b> + plural (cuántos). <i>Ojo: «wann» (cuándo) no es «wenn» (si, cuando)… pero eso ya es otra historia. Y la respuesta a warum suele empezar por «weil»: llegará en A2.</i>",
+      "de": "wann: Zeit. wie: Art. warum: Grund. wie viel: Menge. wie viele + Plural.",
+      "formula": ["*wie viel* + cosa sin contar", "*wie viele* + plural", "*wie alt* = qué edad"],
+      "examples": [
+        { "de": "Wann kommt der Zug?", "say": "van komt deea tsuuk?", "es": "¿Cuándo llega el tren?", "icon": "🚆" },
+        { "de": "Warum lernst du Deutsch?", "say": "varúm leernst duu doich?", "es": "¿Por qué aprendes alemán?", "icon": "🤓" },
+        { "de": "Wie viel kostet das?", "say": "vii fiil kóstət das?", "es": "¿Cuánto cuesta esto?", "icon": "💶" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Preguntas de sí o no: el verbo primero",
+      "title_de": "Ja/Nein-Fragen: Verb auf Position 1",
+      "icon": "↗️",
+      "color": "green",
+      "es": "Sin palabra W, <mark>el verbo salta a la posición 1</mark> y el sujeto va justo detrás. «Du kommst» (vienes) → «<b>Kommst</b> du?» (¿vienes?). Es como si el verbo levantara la mano para preguntar. <i>Con Sie también: «Sprechen Sie Englisch?». La entonación sube al final.</i>",
+      "de": "Ohne W-Wort steht das Verb auf Position 1.",
+      "formula": ["Du *hast* Zeit. → *Hast* du Zeit?", "Sie *sprechen* Englisch. → *Sprechen* Sie Englisch?"],
+      "examples": [
+        { "de": "<b>Hast</b> du Zeit?", "say": "hast duu tsait?", "es": "¿Tienes tiempo?", "icon": "⏰" },
+        { "de": "<b>Sprechen</b> Sie Englisch?", "say": "shpréçən <u>s</u>ii énglish?", "es": "¿Habla usted inglés?", "icon": "🇬🇧" },
+        { "de": "<b>Wohnst</b> du in Berlin?", "say": "voonst duu in berlíin?", "es": "¿Vives en Berlín?", "icon": "🐻" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Contestar: ja, nein, doch",
+      "title_de": "Antworten: ja, nein, doch",
+      "icon": "💬",
+      "color": "teal",
+      "es": "A una pregunta de sí o no se contesta con <b>ja</b> o <b>nein</b>. Pero si la pregunta es <b>negativa</b> (con nicht o kein) y tu respuesta es «sí», se dice <mark>doch</mark> (→ A1-18). Y a una pregunta W no se responde ja ni nein, sino con la información: Woher kommst du? – <b>Aus Spanien.</b>",
+      "de": "Ja/Nein-Frage: ja oder nein. Negative Frage, positive Antwort: doch.",
+      "formula": ["Kommst du? – *Ja.* / *Nein.*", "Kommst du nicht? – *Doch!*"],
+      "examples": [
+        { "de": "Bist du müde? – Ja, sehr!", "say": "bist duu müüdə? yaa, <u>s</u>eea!", "es": "¿Estás cansado? – ¡Sí, mucho!", "icon": "😴" },
+        { "de": "Hast du Hunger? – Nein, danke.", "say": "hast duu húnga? nain, dánkə", "es": "¿Tienes hambre? – No, gracias.", "icon": "🍔" },
+        { "de": "Hast du keine Zeit? – Doch!", "say": "hast duu káinə tsait? doj!", "es": "¿No tienes tiempo? – ¡Claro que sí!", "icon": "💪" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · La melodía y Wie bitte?",
+      "title_de": "Die Melodie und Wie bitte?",
+      "icon": "🎵",
+      "color": "yellow",
+      "es": "La voz hace cosas distintas: en las <b>preguntas W baja</b> al final ↘ (Wo wohnst du? ↘), y en las de <b>sí o no sube</b> ↗ (Wohnst du hier? ↗). Lo practicas en → A1-10. ¿No has entendido? No digas «¿Qué?» (Was? suena borde): di <mark>Wie bitte?</mark> ↗. Es tu salvavidas en el Bürgeramt.",
+      "de": "W-Frage: Melodie fällt. Ja/Nein-Frage: Melodie steigt. Nicht verstanden? Wie bitte?",
+      "formula": ["Wo wohnst du? *↘*", "Wohnst du hier? *↗*", "*Wie bitte?* ↗"],
+      "examples": [
+        { "de": "Wie bitte?", "say": "vii bítə?", "es": "¿Perdón? ¿Cómo dice?", "icon": "🙉" },
+        { "de": "Können Sie das bitte wiederholen?", "say": "könən <u>s</u>ii das bítə viidahóolən?", "es": "¿Puede repetirlo, por favor?", "icon": "🔁" },
+        { "de": "Langsam, bitte!", "say": "lángsaam, bítə!", "es": "¡Más despacio, por favor!", "icon": "🐢" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Dónde va cada pieza",
+      "title_de": "Die Wortstellung in Fragen",
+      "icon": "🧭",
+      "head": ["Tipo", "Posición 1", "Posición 2", "Resto", "Melodía"],
+      "rows": [
+        ["W-Frage", "<b>Wo</b>", "<b>wohnst</b>", "du?", "↘ baja"],
+        ["W-Frage", "<b>Woher</b>", "<b>kommen</b>", "Sie?", "↘ baja"],
+        ["W-Frage", "<b>Wie viel</b>", "<b>kostet</b>", "das?", "↘ baja"],
+        ["W-Frage", "<b>Welcher Zug</b>", "<b>kommt</b>", "jetzt?", "↘ baja"],
+        ["Ja/Nein-Frage", "<b>Kommst</b>", "du", "heute?", "↗ sube"],
+        ["Ja/Nein-Frage", "<b>Hast</b>", "du", "Zeit?", "↗ sube"],
+        ["Ja/Nein-Frage", "<b>Sind</b>", "Sie", "Herr Weber?", "↗ sube"],
+        ["frase normal", "Du", "<b>kommst</b>", "heute.", "↘ baja"]
+      ],
+      "note": "Fíjate: «Welcher Zug» o «Wie viel» ocupan juntos la posición 1. Cuenta piezas, no palabras.",
+      "note_de": "Position 1 kann mehr als ein Wort sein: Welcher Zug, Wie viel."
+    },
+    {
+      "t": "vocab",
+      "title": "Las palabras W",
+      "title_de": "Die W-Wörter",
+      "icon": "❓",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "wer?", "es": "¿quién?", "icon": "👤", "say": "veea" },
+        { "de": "was?", "es": "¿qué?", "icon": "📦", "say": "vas" },
+        { "de": "wo?", "es": "¿dónde?", "icon": "📍", "say": "voo" },
+        { "de": "woher?", "es": "¿de dónde?", "icon": "🛬", "say": "vohéea" },
+        { "de": "wohin?", "es": "¿adónde?", "icon": "🛫", "say": "vohín" },
+        { "de": "wann?", "es": "¿cuándo?", "icon": "⏰", "say": "van" },
+        { "de": "wie?", "es": "¿cómo?", "icon": "🤷", "say": "vii" },
+        { "de": "warum?", "es": "¿por qué?", "icon": "🤔", "say": "varúm" },
+        { "de": "wie viel?", "es": "¿cuánto?", "icon": "💶", "say": "vii fiil" },
+        { "de": "wie viele?", "es": "¿cuántos?", "icon": "🔢", "say": "vii fíilə" },
+        { "de": "wie alt?", "es": "¿qué edad?", "icon": "🎂", "say": "vii alt" },
+        { "de": "welcher, welche, welches?", "es": "¿cuál?, ¿qué…?", "icon": "👉", "say": "vélça, vélçə, vélçəs" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "¿W-Frage o Ja/Nein-Frage?",
+      "title_de": "W-Frage oder Ja/Nein-Frage?",
+      "icon": "🔍",
+      "es": "Mismo tema, dos preguntas distintas.",
+      "de": "Ein Thema, zwei Fragen.",
+      "cols": [
+        { "head": "🔍 W-Frage ↘", "color": "blue", "items": ["Wo wohnst du?", "verbo en posición 2", "respuesta: In Berlin."] },
+        { "head": "↗️ Ja/Nein-Frage", "color": "green", "items": ["Wohnst du in Berlin?", "verbo en posición 1", "respuesta: Ja. / Nein."] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Preguntas para leer en voz alta",
+      "title_de": "Fragen zum lauten Lesen",
+      "items": [
+        { "de": "Wie heißt du?", "say": "vii haist duu?", "es": "¿Cómo te llamas?", "icon": "👋" },
+        { "de": "Wie alt bist du?", "say": "vii alt bist duu?", "es": "¿Cuántos años tienes?", "icon": "🎂" },
+        { "de": "Was machst du beruflich?", "say": "vas majst duu bərúufliç?", "es": "¿A qué te dedicas?", "icon": "💼" },
+        { "de": "Wie viele Kinder haben Sie?", "say": "vii fíilə kínda háabən <u>s</u>ii?", "es": "¿Cuántos hijos tiene usted?", "icon": "👨‍👩‍👧" },
+        { "de": "Wo ist mein Handy? Jonas!", "say": "voo ist main héndi? yóonas!", "es": "¿Dónde está mi móvil? ¡Jonas!", "icon": "📱" },
+        { "de": "Warum hat der Zug Verspätung?", "say": "varúm hat deea tsuuk feashpéetung?", "es": "¿Por qué lleva retraso el tren?", "icon": "🚆" },
+        { "de": "Wer hat heute Mülldienst?", "say": "veea hat hóitə müldiinst?", "es": "¿A quién le toca hoy la basura?", "icon": "🗑️" },
+        { "de": "Welche Farbe hat dein Fahrrad?", "say": "vélçə fárbə hat dain fáaraat?", "es": "¿De qué color es tu bici?", "icon": "🚲" },
+        { "de": "Haben Sie einen Termin?", "say": "háabən <u>s</u>ii áinən termíin?", "es": "¿Tiene usted cita?", "icon": "🏛️" },
+        { "de": "Ist das dein Döner, Mehmet?", "say": "ist das dain dööna, méemet?", "es": "¿Ese kebab es tuyo, Mehmet?", "icon": "🌯" },
+        { "de": "Kommst du heute Abend mit?", "say": "komst duu hóitə áabənt mit?", "es": "¿Te vienes esta noche?", "icon": "🍻" },
+        { "de": "Wann beginnt das Oktoberfest?", "say": "van bəguínt das októobafest?", "es": "¿Cuándo empieza el Oktoberfest?", "icon": "🥨" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "items": [
+        { "bad": "Wo du wohnst?", "good": "Wo <b>wohnst</b> du?", "why": "En una pregunta W el verbo va en posición 2, delante del sujeto.", "why_de": "W-Frage: Verb auf Position 2." },
+        { "bad": "Du kommst heute?", "good": "<b>Kommst</b> du heute?", "why": "En alemán no basta con subir la voz: el verbo pasa al principio.", "why_de": "Ja/Nein-Frage: Verb auf Position 1." },
+        { "bad": "Wer kommst du?", "good": "<b>Woher</b> kommst du?", "why": "wer es «quién», no «dónde». Para el origen: woher.", "why_de": "wer = Person. Herkunft: woher." },
+        { "bad": "Wo gehst du?", "good": "<b>Wohin</b> gehst du?", "why": "Con movimiento hacia un sitio se usa wohin, no wo.", "why_de": "Richtung: wohin." },
+        { "bad": "Wie viel Kinder hast du?", "good": "Wie <b>viele</b> Kinder hast du?", "why": "Con un plural que se cuenta: wie viele.", "why_de": "Plural: wie viele." },
+        { "bad": "Welche Zug kommt jetzt?", "good": "<b>Welcher</b> Zug kommt jetzt?", "why": "der Zug → welcher, con -r como der.", "why_de": "der Zug → welcher Zug." },
+        { "bad": "Was? (al no entender)", "good": "<b>Wie bitte?</b>", "why": "«Was?» suena brusco. Lo educado es Wie bitte?", "why_de": "Höflich: Wie bitte?" }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo construir una pregunta",
+      "title_de": "So baust du eine Frage",
+      "color": "blue",
+      "items": [
+        { "es": "Decide: ¿quieres información (dónde, quién…) o solo un sí o un no?", "de": "Information oder ja/nein?" },
+        { "es": "Información → empieza con la <b>palabra W</b> adecuada: Wo…?", "de": "Information: zuerst das W-Wort." },
+        { "es": "Pon el <b>verbo conjugado</b> justo después: Wo <b>wohnst</b>…? (→ A1-13)", "de": "Dann das Verb." },
+        { "es": "Sí o no → el <b>verbo va primero</b>: <b>Wohnst</b> du…?", "de": "Ja/nein: Verb auf Position 1." },
+        { "es": "Añade el sujeto y el resto, y cuida la melodía: W ↘, sí/no ↗.", "de": "Subjekt und Rest. Melodie nicht vergessen." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Primer encuentro de tándem con Sophie",
+      "title_de": "Das erste Tandem-Treffen",
+      "lines": [
+        { "who": "Sophie", "de": "Hallo! Bist du neu hier?", "say": "hálo! bist duu noi hiia?", "es": "¡Hola! ¿Eres nuevo aquí?" },
+        { "who": "Tú", "de": "Ja, heute ist mein erster Tag. Wie heißt du?", "say": "yaa, hóitə ist main éeasta taak. vii haist duu?", "es": "Sí, hoy es mi primer día. ¿Cómo te llamas?" },
+        { "who": "Sophie", "de": "Ich heiße Sophie. Woher kommst du?", "say": "iç háisə <u>s</u>ofíi. vohéea komst duu?", "es": "Me llamo Sophie. ¿De dónde eres?" },
+        { "who": "Tú", "de": "Aus Spanien. Und du? Kommst du aus München?", "say": "aus shpáaniən. unt duu? komst duu aus münçən?", "es": "De España. ¿Y tú? ¿Eres de Múnich?" },
+        { "who": "Sophie", "de": "Nein, aus Hamburg. Warum lernst du Deutsch?", "say": "nain, aus hámburk. varúm leernst duu doich?", "es": "No, de Hamburgo. ¿Por qué aprendes alemán?" },
+        { "who": "Tú", "de": "Für die Arbeit. Und warum lernst du Spanisch?", "say": "füüa dii árbait. unt varúm leernst duu shpáanish?", "es": "Por el trabajo. ¿Y por qué aprendes tú español?" },
+        { "who": "Sophie", "de": "Ich liebe Mallorca! Und die Paella! 🥘", "say": "iç líibə mayórka! unt dii paélya!", "es": "¡Me encanta Mallorca! ¡Y la paella!" },
+        { "who": "Tú", "de": "Wie bitte? Paella? Die ist aus Valencia! 😅", "say": "vii bítə? paélya? dii ist aus valéntsia!", "es": "¿Perdona? ¿La paella? ¡Esa es de Valencia!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Truco: el verbo es educado",
+      "title_de": "Das höfliche Verb",
+      "es": "Imagina que el verbo es un caballero muy educado 🎩: en las preguntas, <b>siempre deja pasar al sujeto detrás de él</b> y se pone delante. Si hay palabra W, la palabra W entra primero y el verbo va justo detrás; si no la hay, el verbo abre la puerta él mismo. Y para el trío del lugar, recuerda: <b>her</b> viene hacia ti como un perro que vuelve a casa 🐕‍🦺, <b>hin</b> se va como un tren que se aleja 🚆 (con retraso, claro).",
+      "de": "In Fragen steht das Verb vor dem Subjekt. her = zu mir, hin = weg von mir."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Elige la palabra W",
+      "title_de": "Wähle das W-Wort",
+      "icon": "⭕",
+      "es": "Lee la respuesta y rodea la palabra W correcta.",
+      "de": "Lies die Antwort und kreise das W-Wort ein.",
+      "items": [
+        { "q": "[Wo|Woher] wohnst du? – In Berlin.", "a": "Wo" },
+        { "q": "[Wo|Woher] kommst du? – Aus Spanien.", "a": "Woher" },
+        { "q": "[Wo|Wohin] gehst du? – Ins Kino.", "a": "Wohin" },
+        { "q": "[Wer|Was] ist das? – Das ist Lena.", "a": "Wer" },
+        { "q": "[Wer|Was] ist das? – Das ist ein Kuli.", "a": "Was" },
+        { "q": "[Wann|Wie] heißt du? – Jonas.", "a": "Wie" },
+        { "q": "[Wann|Warum] kommt der Bus? – Jetzt.", "a": "Wann" },
+        { "q": "[Wie viel|Wie viele] kostet das? – Drei Euro.", "a": "Wie viel" },
+        { "q": "[Wie viel|Wie viele] Kinder hast du? – Zwei.", "a": "Wie viele" },
+        { "q": "[Warum|Wer] lernst du Deutsch? – Für die Arbeit.", "a": "Warum" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une pregunta y respuesta",
+      "title_de": "Frage und Antwort",
+      "icon": "🔗",
+      "es": "Une cada pregunta con su respuesta.",
+      "de": "Verbinde Frage und Antwort.",
+      "pairs": [
+        ["Wie heißt du?", "Ich heiße Sophie."],
+        ["Woher kommst du?", "Aus Spanien."],
+        ["Wo wohnst du?", "In München."],
+        ["Wie alt bist du?", "Ich bin 30."],
+        ["Was machst du beruflich?", "Ich bin Lehrerin."],
+        ["Wie viel kostet der Kaffee?", "Zwei Euro."],
+        ["Hast du Zeit?", "Nein, leider nicht."],
+        ["Kommst du nicht?", "Doch, ich komme!"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa con la palabra W",
+      "title_de": "Ergänze das W-Wort",
+      "icon": "✏️",
+      "es": "Completa con una palabra del banco. Mira la respuesta. Algunas palabras se repiten.",
+      "de": "Ergänze das W-Wort.",
+      "bank": ["Wer", "Was", "Wo", "Woher", "Wohin", "Wann", "Wie", "Warum", "Wie viel"],
+      "items": [
+        { "q": "👋 ___ heißen Sie? – Weber.", "a": "Wie" },
+        { "q": "🏠 ___ wohnt Sophie? – In München.", "a": "Wo" },
+        { "q": "🌍 ___ kommt Mehmet? – Aus der Türkei.", "a": "Woher" },
+        { "q": "🍻 ___ gehst du? – In die Bar.", "a": "Wohin" },
+        { "q": "👔 ___ ist das? – Herr Weber.", "a": "Wer" },
+        { "q": "🍳 ___ kochst du? – Spaghetti.", "a": "Was" },
+        { "q": "🥨 ___ beginnt das Oktoberfest? – Im September.", "a": "Wann" },
+        { "q": "😴 ___ bist du so müde? – Jonas ist laut!", "a": "Warum" },
+        { "q": "💶 ___ kostet das Ticket? – Neun Euro.", "a": "Wie viel <i>(o Was)</i>" },
+        { "q": "🎂 ___ alt ist Frau Schmidt? – Geheimnis!", "a": "Wie" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Haz la pregunta de sí o no",
+      "title_de": "Mach eine Ja/Nein-Frage",
+      "icon": "↗️",
+      "es": "Convierte la frase en una pregunta de sí o no. ¡El verbo primero!",
+      "de": "Mach aus dem Satz eine Ja/Nein-Frage.",
+      "items": [
+        { "q": "Du hast Zeit.", "a": "Hast du Zeit?" },
+        { "q": "Du wohnst in Berlin.", "a": "Wohnst du in Berlin?" },
+        { "q": "Sie sprechen Englisch.", "a": "Sprechen Sie Englisch?" },
+        { "q": "Jonas ist zu Hause.", "a": "Ist Jonas zu Hause?" },
+        { "q": "Du bist müde.", "a": "Bist du müde?" },
+        { "q": "Der Zug kommt.", "a": "Kommt der Zug?" },
+        { "q": "Lena trinkt Kaffee.", "a": "Trinkt Lena Kaffee?" },
+        { "q": "Sie sind Herr Weber.", "a": "Sind Sie Herr Weber?" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la pregunta",
+      "title_de": "Bring die Frage in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. No olvides el signo de interrogación.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "du / wohnst / Wo / ?", "a": "Wo wohnst du?" },
+        { "q": "kommen / Sie / Woher / ?", "a": "Woher kommen Sie?" },
+        { "q": "Zeit / du / Hast / ?", "a": "Hast du Zeit?" },
+        { "q": "das / kostet / Wie viel / ?", "a": "Wie viel kostet das?" },
+        { "q": "der / Wann / Zug / kommt / ?", "a": "Wann kommt der Zug?" },
+        { "q": "Sie / Englisch / Sprechen / ?", "a": "Sprechen Sie Englisch?" },
+        { "q": "Deutsch / du / Warum / lernst / ?", "a": "Warum lernst du Deutsch?" },
+        { "q": "Jonas / Ist / Hause / zu / ?", "a": "Ist Jonas zu Hause?" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿welcher, welche o welches?",
+      "title_de": "welcher, welche oder welches?",
+      "icon": "👉",
+      "es": "Piensa en der, die o das y rodea la forma correcta.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "[Welcher|Welche|Welches] Zug kommt jetzt? (der Zug)", "a": "Welcher" },
+        { "q": "[Welcher|Welche|Welches] Farbe hat das Auto? (die Farbe)", "a": "Welche" },
+        { "q": "[Welcher|Welche|Welches] Zimmer ist frei? (das Zimmer)", "a": "Welches" },
+        { "q": "[Welcher|Welche|Welches] Tasse ist sauber? (die Tasse)", "a": "Welche" },
+        { "q": "[Welcher|Welche|Welches] Kuli ist neu? (der Kuli)", "a": "Welcher" },
+        { "q": "[Welcher|Welche|Welches] Handy ist kaputt? (das Handy)", "a": "Welches" },
+        { "q": "[Welcher|Welche|Welches] Schuhe sind neu? (Plural)", "a": "Welche" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Baja o sube?",
+      "title_de": "Fällt oder steigt?",
+      "icon": "🎵",
+      "es": "¿Es una pregunta W (↘) o de sí o no (↗)? Clasifícala y léela con la melodía correcta.",
+      "de": "W-Frage oder Ja/Nein-Frage?",
+      "cats": [
+        { "name": "↘ W-Frage", "words": ["Wo wohnst du?", "Wie heißt du?", "Was machst du?", "Wann kommt der Bus?", "Wer ist das?"] },
+        { "name": "↗ Ja/Nein-Frage", "words": ["Hast du Zeit?", "Bist du müde?", "Kommst du heute?", "Ist das dein Handy?", "Sprechen Sie Deutsch?"] }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Ja, nein o doch?",
+      "title_de": "Ja, nein oder doch?",
+      "icon": "💬",
+      "es": "Rodea la respuesta que encaja con el resto de la frase.",
+      "de": "Kreise die passende Antwort ein.",
+      "items": [
+        { "q": "Hast du Hunger? – [Ja|Doch], sehr!", "a": "Ja" },
+        { "q": "Hast du keinen Hunger? – [Ja|Doch], sehr!", "a": "Doch" },
+        { "q": "Bist du Spanier? – [Nein|Doch], ich bin Italiener.", "a": "Nein" },
+        { "q": "Kommst du nicht mit? – [Ja|Doch], ich komme mit!", "a": "Doch" },
+        { "q": "Wohnst du in Berlin? – [Ja|Doch], in Kreuzberg.", "a": "Ja" },
+        { "q": "Ist Jonas nicht zu Hause? – [Nein|Doch], er ist im Kino.", "a": "Nein" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En las preguntas W, el verbo va en posición 2.", "a": true },
+        { "q": "«wer» significa «dónde».", "a": false, "why": "wer = quién; dónde = wo" },
+        { "q": "En las preguntas de sí o no, el verbo va primero.", "a": true },
+        { "q": "«Du kommst heute?» es la forma normal de preguntar.", "a": false, "why": "Kommst du heute?" },
+        { "q": "wohin pregunta por el destino (adónde).", "a": true },
+        { "q": "«Wie viele» va con plural: Wie viele Kinder?", "a": true },
+        { "q": "Si no entiendes, lo más educado es «Was?».", "a": false, "why": "lo educado es Wie bitte?" },
+        { "q": "En las preguntas W la voz suele bajar al final.", "a": true }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada pregunta tiene UN error. Escríbela bien.",
+      "de": "Jede Frage hat einen Fehler.",
+      "items": [
+        { "q": "Wo du wohnst?", "a": "Wo wohnst du?" },
+        { "q": "Du hast Zeit?", "a": "Hast du Zeit?" },
+        { "q": "Wer kommst du? – Aus Spanien.", "a": "Woher kommst du?" },
+        { "q": "Wo gehst du? – Ins Kino.", "a": "Wohin gehst du?" },
+        { "q": "Wie viel Kinder hast du?", "a": "Wie viele Kinder hast du?" },
+        { "q": "Welche Zug kommt jetzt?", "a": "Welcher Zug kommt jetzt?" },
+        { "q": "Was Sie machen beruflich?", "a": "Was machen Sie beruflich?" },
+        { "q": "Wie alt du bist?", "a": "Wie alt bist du?" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa la palabra W, su traducción o una respuesta posible.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Palabra W", "Español", "Pregunta", "Respuesta"],
+      "rows": [
+        ["wer?", "?¿quién?", "Wer ist das?", "Das ist Lena."],
+        ["?woher?", "¿de dónde?", "Woher kommst du?", "Aus Spanien."],
+        ["?wohin?", "¿adónde?", "Wohin gehst du?", "Nach Hause."],
+        ["wann?", "?¿cuándo?", "Wann kommt der Bus?", "Jetzt."],
+        ["?warum?", "¿por qué?", "Warum lernst du Deutsch?", "Für die Arbeit."],
+        ["wie viel?", "?¿cuánto?", "Wie viel kostet das?", "Drei Euro."]
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Usa du, salvo cuando ponga «usted».",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "¿Cómo te llamas?", "a": "Wie heißt du?" },
+        { "q": "¿De dónde es usted?", "a": "Woher kommen Sie? <i>(o Woher sind Sie?)</i>" },
+        { "q": "¿Dónde vives?", "a": "Wo wohnst du?" },
+        { "q": "¿Tienes tiempo?", "a": "Hast du Zeit?" },
+        { "q": "¿Cuánto cuesta esto?", "a": "Wie viel kostet das? <i>(o Was kostet das?)</i>" },
+        { "q": "¿Habla usted inglés?", "a": "Sprechen Sie Englisch?" },
+        { "q": "¿Por qué aprendes alemán?", "a": "Warum lernst du Deutsch?" },
+        { "q": "¿Perdón? (no lo he entendido)", "a": "Wie bitte?" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee la conversación en el Bürgeramt en voz alta. Después contesta y marca V o F.",
+      "de": "Lies das Gespräch und beantworte die Fragen.",
+      "text_title": "Im Bürgeramt",
+      "text": [
+        "Beamtin: Guten Tag. Wie heißen Sie? – Ich heiße Ana García. – Woher kommen Sie? – Aus Spanien, aus Sevilla.",
+        "Beamtin: Und wo wohnen Sie jetzt? – In Berlin, in der Hauptstraße 5. Ich wohne in einer WG. – Wie bitte? Langsam, bitte! – In einer WG, mit Jonas.",
+        "Beamtin: Was machen Sie beruflich? – Ich bin Ingenieurin. – Haben Sie Ihren Pass? – Ja, hier. – Danke. Und die Formulare? – Formulare?! 😱"
+      ],
+      "items": [
+        { "q": "¿De qué ciudad es Ana?", "a": "Aus Sevilla." },
+        { "q": "Ana vive sola.", "tf": true, "a": false, "why": "Sie wohnt in einer WG, mit Jonas." },
+        { "q": "Copia las preguntas W del texto.", "a": "Wie heißen Sie? · Woher kommen Sie? · Wo wohnen Sie jetzt? · Was machen Sie beruflich?" },
+        { "q": "Copia la pregunta de sí o no del texto.", "a": "Haben Sie Ihren Pass? <i>(«Und die Formulare?» también pregunta, pero sin verbo.)</i>" },
+        { "q": "La funcionaria entiende todo a la primera.", "tf": true, "a": false, "why": "Sie sagt: Wie bitte? Langsam, bitte!" },
+        { "q": "Ana tiene todos los formularios.", "tf": true, "a": false, "why": "Formulare?! 😱" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de palabras W",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Con cada palabra W, haz una pregunta en voz alta.",
+      "de": "Finde die 10 Wörter.",
+      "words": ["warum", "woher", "wohin", "wann", "welcher", "wer", "was", "wie", "bitte", "doch"],
+      "clues": ["warum · por qué", "woher · de dónde", "wohin · adónde", "wann · cuándo", "welcher · cuál", "wer · quién", "was · qué", "wie · cómo", "bitte · por favor", "doch · ¡que sí!"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno: entrevista a Sophie",
+      "title_de": "Du bist dran: Interview",
+      "icon": "✍️",
+      "es": "Escribe preguntas para tu primer tándem con Sophie.",
+      "de": "Schreib Fragen für Sophie.",
+      "items": [
+        { "q": "Escribe 3 preguntas W (nombre, origen, trabajo…).", "lines": 2, "a": "Ej.: Wie heißt du? Woher kommst du? Was machst du beruflich?" },
+        { "q": "Escribe 3 preguntas de sí o no.", "lines": 2, "a": "Ej.: Wohnst du in München? Hast du Kinder? Sprichst du Englisch?" },
+        { "q": "Contesta tú a: Woher kommst du? Wo wohnst du? Warum lernst du Deutsch?", "lines": 2, "a": "Ej.: Ich komme aus Spanien. Ich wohne in Madrid. Ich lerne Deutsch für die Arbeit." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Conozco las palabras W: wer, was, wo, woher, wohin, wann, wie, warum, wie viel, welcher.", "de": "Ich kenne die W-Wörter." },
+    { "es": "En las preguntas W pongo el verbo en posición 2: Wo wohnst du?", "de": "W-Frage: Verb auf Position 2." },
+    { "es": "En las de sí o no pongo el verbo primero: Hast du Zeit?", "de": "Ja/Nein-Frage: Verb auf Position 1." },
+    { "es": "Distingo wo, woher y wohin.", "de": "Ich unterscheide wo, woher und wohin." },
+    { "es": "Contesto con ja, nein o doch.", "de": "Ich antworte mit ja, nein oder doch." },
+    { "es": "Si no entiendo, digo «Wie bitte?» con la voz hacia arriba.", "de": "Ich sage: Wie bitte?" }
+  ]
+}

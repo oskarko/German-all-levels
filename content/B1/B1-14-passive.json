@@ -1,0 +1,555 @@
+{
+  "id": "B1-14",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "LA VOZ <em>PASIVA</em>",
+  "file_title": "la voz pasiva",
+  "subtitle": "Das Passiv · importa lo que se hace, no quién",
+  "icon": "🏭",
+  "map": {
+    "center": "Pasiva = <b>werden</b> + <b>participio</b> al final: Das Auto <em>wird</em> repariert. Importa <b>qué</b> se hace, no quién.",
+    "listen": "wurde gebaut",
+    "nodes": [
+      { "title": "La fórmula", "icon": "🏭", "color": "blue", "rows": [["presente", "<b>wird</b> + participio"], ["Präteritum", "<b>wurde</b> + participio"], ["Perfekt", "<b>ist</b> + participio + <b>worden</b>"]] },
+      { "title": "Activa → pasiva", "icon": "🔄", "color": "red", "items": ["Mehmet macht <b>den</b> Döner.", "→ <b>Der</b> Döner wird gemacht.", "el acusativo pasa a ser el sujeto"] },
+      { "title": "¿Quién? von + dativo", "icon": "🕵️", "color": "purple", "items": ["Der Döner wird <b>von Mehmet</b> gemacht.", "solo si importa quién lo hace"] },
+      { "title": "Sin sujeto", "icon": "🚭", "color": "green", "html": "Hier <b>wird</b> nicht <b>geraucht</b>.<br>Sonntags <b>wird</b> nicht <b>gebohrt</b>.", "after": "= aquí no se fuma; el domingo no se taladra" },
+      { "title": "Alternativa: man", "icon": "🗣️", "color": "orange", "rows": [["Man repariert das Auto.", "activa"], ["Das Auto wird repariert.", "pasiva"]], "after": "Hablando, man es lo más cómodo." },
+      { "title": "Burocracia", "icon": "🏛️", "color": "pink", "items": ["Das Formular <b>wird</b> ausgefüllt.", "Der Antrag <b>wird</b> geprüft.", "Der Pass <b>wird</b> ausgestellt."], "art": "📋" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Mein Rad ist gestohlen geworden."],
+      "good": ["Mein Rad ist gestohlen <b>worden</b>. 🚲"],
+      "note": "En el Perfekt de la pasiva, werden pierde el ge-: <b>worden</b>. «Geworden» significa «llegado a ser»."
+    },
+    "mini": {
+      "es": "Completa con wird, werden o wurde:",
+      "de": "Ergänze: wird, werden oder wurde.",
+      "items": [
+        { "q": "📦 Das Paket ___ heute gebracht.", "a": "wird" },
+        { "q": "🍺 Bier ___ aus Malz gebraut.", "a": "wird" },
+        { "q": "🧱 Die Mauer ___ 1961 gebaut.", "a": "wurde" },
+        { "q": "🗑️ Die Tonnen ___ dienstags geleert.", "a": "werden" },
+        { "q": "🎉 1810 ___ das Fest gefeiert.", "a": "wurde" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es la pasiva?",
+      "title_de": "Was ist das Passiv?",
+      "icon": "🔎",
+      "es": "En una frase <b>activa</b> manda quien hace la acción: <i>Mehmet prepara el döner</i>. En la <b>pasiva</b>, el protagonista es <mark>lo que se hace</mark>: <i>el döner es preparado</i>, o como diríamos en España, <i>se prepara el döner</i>. Quién lo hace no importa o no se sabe. El alemán usa la pasiva muchísimo más que nosotros: en noticias, en recetas, en instrucciones y, sobre todo, en la <b>burocracia</b>. Si vas a vivir en Alemania, la vas a leer cada día.",
+      "de": "Im Aktiv ist wichtig, wer etwas macht. Im Passiv ist wichtig, was passiert: Der Döner wird gemacht.",
+      "formula": ["Aktiv: Mehmet + *macht* + den Döner.", "Passiv: Der Döner + *wird* + gemacht."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · werden + participio",
+      "title_de": "werden + Partizip II",
+      "icon": "🏭",
+      "es": "La receta es como la del Perfekt (→ A2-04), pero con <b>werden</b> como ayudante: <mark>werden conjugado en posición 2 + participio al final</mark>. El participio es la forma de «gemacht, geschrieben, repariert». werden se conjuga así: ich werde, du wirst, er/sie/es <b>wird</b>, wir <b>werden</b>, ihr werdet, sie <b>werden</b> (→ B1-06). En la pasiva casi siempre usarás <b>wird</b> (una cosa) y <b>werden</b> (varias).",
+      "de": "Passiv = werden (Position 2) + Partizip II am Ende.",
+      "formula": ["Das Auto + *wird* + heute + *repariert*.", "Die Briefe + *werden* + morgen + *geschickt*."],
+      "examples": [
+        { "de": "Die Wohnung wird renoviert.", "es": "El piso se está reformando.", "icon": "🏠" },
+        { "de": "Hier wird Deutsch gesprochen.", "es": "Aquí se habla alemán.", "icon": "🇩🇪" },
+        { "de": "Die Pakete werden am Montag geliefert.", "es": "Los paquetes se entregan el lunes.", "icon": "📦" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · De activa a pasiva",
+      "title_de": "Vom Aktiv zum Passiv",
+      "icon": "🔄",
+      "color": "red",
+      "es": "Tres pasos: 1) el <b>complemento directo</b> (lo que recibe la acción, el acusativo: <b>den</b> Wagen) pasa a ser el <b>sujeto</b>, así que vuelve al nominativo: <b>der</b> Wagen. 2) El verbo se convierte en werden + participio. 3) El que lo hacía <mark>desaparece</mark> (o se queda con von, regla 5). ¡Ojo con el artículo! den → der es la pista de que lo has hecho bien.",
+      "de": "Das Akkusativobjekt wird zum Subjekt (den → der). Das Verb wird zu werden + Partizip.",
+      "formula": ["Der Mechaniker repariert *den* Wagen.", "→ *Der* Wagen + wird + repariert."],
+      "examples": [
+        { "de": "Jonas putzt <der>den Kühlschrank</der>. → <der>Der Kühlschrank</der> wird geputzt.", "es": "Jonas limpia la nevera. → Se limpia la nevera.", "icon": "🧽" },
+        { "de": "Man trennt <der>den Müll</der>. → <der>Der Müll</der> wird getrennt.", "es": "Se separa la basura.", "icon": "♻️" },
+        { "de": "Lena schreibt <der>den Bericht</der>. → <der>Der Bericht</der> wird geschrieben.", "es": "Lena escribe el informe. → Se escribe el informe.", "icon": "📝" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Pasado: wurde + participio",
+      "title_de": "Präteritum: wurde + Partizip II",
+      "icon": "📜",
+      "color": "yellow",
+      "es": "Para el pasado escrito (noticias, historia, informes) se usa el Präteritum de werden (→ B1-04): ich wurde, du wurdest, er/sie/es <b>wurde</b>, wir <b>wurden</b>, ihr wurdet, sie <b>wurden</b>. Es la forma de las <mark>fechas históricas</mark> y los periódicos: «fue construido», «fue inaugurado». Truco: wurde suena a «pasado» porque tiene la -de de los regulares (machte, sagte).",
+      "de": "Präteritum Passiv: wurde + Partizip II. Typisch für Geschichte und Nachrichten.",
+      "formula": ["Die Mauer + *wurde* + 1961 + *gebaut*.", "Die Briefe + *wurden* + gestern + *geschickt*."],
+      "examples": [
+        { "de": "Die Berliner Mauer wurde 1961 gebaut.", "es": "El Muro de Berlín fue construido en 1961.", "icon": "🧱" },
+        { "de": "Die Mauer wurde 1989 geöffnet.", "es": "El Muro se abrió en 1989.", "icon": "🎆" },
+        { "de": "Das Oktoberfest wurde 1810 zum ersten Mal gefeiert.", "es": "El Oktoberfest se celebró por primera vez en 1810.", "icon": "🍺" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Perfekt: ist … worden",
+      "title_de": "Perfekt: ist + Partizip II + worden",
+      "icon": "🚲",
+      "color": "teal",
+      "es": "Hablando, el pasado se cuenta en Perfekt. La pasiva en Perfekt tiene <mark>tres piezas</mark>: <b>sein</b> en posición 2 (¡nunca haben!) + participio + <b>worden</b> al final. Y worden va <em>sin ge-</em>: «geworden» es el werden de «llegar a ser» (Er ist Arzt geworden). Suena largo, pero es lo que dirás cuando te roben la bici en Berlín… que pasará. 😅",
+      "de": "Perfekt Passiv: sein + Partizip II + worden (ohne ge-).",
+      "formula": ["Mein Rad + *ist* + gestohlen + *worden*.", "Die Rechnung + *ist* + schon + bezahlt + *worden*."],
+      "examples": [
+        { "de": "Mein Fahrrad ist gestohlen worden!", "say": "main fáaraat ist gəshtóolən vórdən", "es": "¡Me han robado la bici!", "icon": "🚲" },
+        { "de": "Die Rechnung ist schon bezahlt worden.", "es": "La factura ya se ha pagado.", "icon": "🧾" },
+        { "de": "Sind die Gäste eingeladen worden?", "es": "¿Se ha invitado a los invitados?", "icon": "💌" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · ¿Quién lo hizo? von + dativo",
+      "title_de": "Wer? von + Dativ",
+      "icon": "🕵️",
+      "color": "purple",
+      "es": "Normalmente en la pasiva el «quién» desaparece. Pero si quieres decirlo, usa <b>von + dativo</b>: es nuestro «por» de «fue escrito <b>por</b> Lena». Recuerda el dativo: von <b>dem</b> (= <b>vom</b>) Chef, von <b>der</b> Chefin, von <b>den</b> Kollegen. <i>Si no es una persona sino un medio o una causa, a veces verás durch: durch den Sturm (por la tormenta).</i>",
+      "de": "Wer macht es? von + Dativ: vom Chef, von der Chefin.",
+      "formula": ["Der Bericht + wird + *von Lena* + geschrieben.", "Das Meeting + wurde + *vom Chef* + abgesagt."],
+      "examples": [
+        { "de": "Der Döner wird von Mehmet gemacht.", "es": "El döner lo prepara Mehmet.", "icon": "🥙" },
+        { "de": "Das Meeting wurde vom Chef abgesagt.", "es": "La reunión fue cancelada por el jefe.", "icon": "❌" },
+        { "de": "Der Buchdruck wurde von Gutenberg erfunden.", "es": "La imprenta fue inventada por Gutenberg.", "icon": "📚" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Pasiva sin sujeto",
+      "title_de": "Unpersönliches Passiv",
+      "icon": "🚭",
+      "color": "green",
+      "es": "El alemán puede hacer pasiva incluso <mark>sin sujeto</mark>, con verbos como rauchen, arbeiten o tanzen: «Hier <b>wird</b> nicht <b>geraucht</b>» = aquí no se fuma. Es la forma típica de <b>normas y carteles</b>, y de describir lo que pasa en un sitio. El verbo va siempre en singular (wird). Si no hay nada delante, se pone un <b>es</b> de relleno en la posición 1: <i>Es wird getanzt!</i> (¡Se baila!).",
+      "de": "Passiv ohne Subjekt: Hier wird nicht geraucht. Am Satzanfang steht dann oft es: Es wird getanzt.",
+      "formula": ["Hier + *wird* + nicht + *geraucht*.", "*Es* + wird + getanzt."],
+      "examples": [
+        { "de": "Hier wird nicht geraucht.", "es": "Aquí no se fuma.", "icon": "🚭" },
+        { "de": "Am Sonntag wird nicht gebohrt! — Frau Schmidt", "say": "am <u>s</u>óntaak virt niçt gəbóoat", "es": "¡El domingo no se taladra! —La señora Schmidt", "icon": "🔨" },
+        { "de": "In unserer WG wird viel gelacht.", "es": "En nuestro piso compartido nos reímos mucho.", "icon": "😂" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · La alternativa: man",
+      "title_de": "Die Alternative: man",
+      "icon": "🗣️",
+      "color": "orange",
+      "es": "¿Te lías con werden? Usa <b>man</b> (el «se» o «la gente») con una frase <b>activa</b> normal: Man repariert <b>den</b> Wagen = <b>Der</b> Wagen wird repariert. Significan lo mismo. Diferencia: con man el complemento <mark>sigue en acusativo</mark> (den). Hablando, man es lo más frecuente; por escrito y en documentos oficiales manda la pasiva.",
+      "de": "man + Aktiv = Passiv: Man repariert den Wagen. = Der Wagen wird repariert.",
+      "formula": ["Man + *baut* + hier + ein Hotel.", "= Hier + *wird* + ein Hotel + *gebaut*."],
+      "examples": [
+        { "de": "Man spricht hier Deutsch. = Hier wird Deutsch gesprochen.", "es": "Aquí se habla alemán.", "icon": "💬" },
+        { "de": "Man hat mein Rad gestohlen. = Mein Rad ist gestohlen worden.", "es": "Me han robado la bici.", "icon": "🚲" },
+        { "de": "Man öffnet das Büro um 8 Uhr. = Das Büro wird um 8 Uhr geöffnet.", "es": "La oficina se abre a las 8.", "icon": "🕗" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Separables y subordinadas",
+      "title_de": "Trennbare Verben und Nebensätze",
+      "icon": "🧩",
+      "color": "blue",
+      "es": "Los verbos separables (→ A1-23) forman el participio con el <b>ge- en medio</b>: abholen → ab<b>ge</b>holt, ausfüllen → aus<b>ge</b>füllt. Y en una subordinada (dass, weil, wenn → A2-13), werden se va <mark>al final, detrás del participio</mark>: …, dass der Müll dienstags abgeholt <b>wird</b>. En Perfekt el final es una ristra: …, weil mein Rad gestohlen <b>worden ist</b>.",
+      "de": "Trennbare Verben: abgeholt, ausgefüllt. Im Nebensatz steht werden am Ende: …, dass der Müll abgeholt wird.",
+      "formula": ["Der Müll + wird + dienstags + *abgeholt*.", "…, dass + der Müll + dienstags + abgeholt + *wird*."],
+      "examples": [
+        { "de": "Das Formular wird am Schalter ausgefüllt.", "es": "El formulario se rellena en la ventanilla.", "icon": "📝" },
+        { "de": "Frau Schmidt sagt, dass der Müll dienstags abgeholt wird.", "es": "La señora Schmidt dice que la basura se recoge los martes.", "icon": "🗑️" },
+        { "de": "Ich komme zu spät, weil mein Rad gestohlen worden ist.", "es": "Llego tarde porque me han robado la bici.", "icon": "⏰" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "La pasiva en tres tiempos",
+      "title_de": "Das Passiv in drei Zeiten",
+      "icon": "🗂️",
+      "head": ["Tiempo", "Fórmula", "Pasiva", "Con man (activa)"],
+      "rows": [
+        ["presente", "<b>wird / werden</b> + participio", "Das Auto <b>wird</b> repariert.", "Man repariert das Auto."],
+        ["presente, plural", "<b>werden</b> + participio", "Die Autos <b>werden</b> repariert.", "Man repariert die Autos."],
+        ["Präteritum", "<b>wurde / wurden</b> + participio", "Das Auto <b>wurde</b> repariert.", "Man reparierte das Auto."],
+        ["Perfekt", "<b>ist / sind</b> + participio + <b>worden</b>", "Das Auto <b>ist</b> repariert <b>worden</b>.", "Man hat das Auto repariert."],
+        ["sin sujeto", "<b>wird</b> + participio", "Hier <b>wird</b> nicht geraucht.", "Hier raucht man nicht."],
+        ["con agente", "+ <b>von</b> + dativo", "Das Auto wird <b>vom</b> Mechaniker repariert.", "Der Mechaniker repariert das Auto."],
+        ["subordinada", "… participio + <b>wird</b>", "…, dass das Auto repariert <b>wird</b>.", "…, dass man das Auto repariert."]
+      ],
+      "note": "werden: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden · Präteritum: wurde, wurdest, wurde, wurden, wurdet, wurden.",
+      "note_de": "Präsens: wird/werden · Präteritum: wurde/wurden · Perfekt: ist/sind … worden."
+    },
+    {
+      "t": "vocab",
+      "title": "El kit del Bürgeramt",
+      "title_de": "Wörter fürs Amt",
+      "icon": "🏛️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "ausfüllen → ausgefüllt", "es": "rellenar", "icon": "✍️" },
+        { "de": "unterschreiben → unterschrieben", "es": "firmar", "icon": "🖊️" },
+        { "de": "beantragen → beantragt", "say": "bə'ántraakt", "es": "solicitar", "icon": "📨" },
+        { "de": "prüfen → geprüft", "es": "revisar, comprobar", "icon": "🔍" },
+        { "de": "bearbeiten → bearbeitet", "say": "bə'árbaitət", "es": "tramitar", "icon": "🗂️" },
+        { "de": "genehmigen → genehmigt", "say": "gənéemiçt", "es": "aprobar, autorizar", "icon": "✅" },
+        { "de": "ausstellen → ausgestellt", "say": "áusgəshtelt", "es": "expedir (un documento)", "icon": "🪪" },
+        { "de": "abholen → abgeholt", "es": "recoger", "icon": "📦" },
+        { "de": "<der>der Antrag</der>, ¨-e", "say": "deea 'ántraak", "es": "la solicitud", "icon": "📄" },
+        { "de": "<das>das Formular</das>, -e", "es": "el formulario", "icon": "📋" },
+        { "de": "<der>der Termin</der>, -e", "es": "la cita", "icon": "📅" },
+        { "de": "<die>die Gebühr</die>, -en", "say": "dii gəbüüa", "es": "la tasa", "icon": "💶" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Activa, pasiva o man",
+      "title_de": "Aktiv, Passiv oder man",
+      "es": "Tres maneras de contar lo mismo. Elige según lo que quieras destacar.",
+      "de": "Drei Möglichkeiten für dieselbe Information.",
+      "cols": [
+        { "head": "👷 Activa", "color": "blue", "items": ["Importa <b>quién</b>.", "Der Hausmeister repariert die Heizung.", "Mehmet macht den Döner."] },
+        { "head": "🏭 Pasiva", "color": "green", "items": ["Importa <b>lo que se hace</b>.", "Die Heizung wird repariert.", "Der Döner wird gemacht.", "📰 noticias, oficinas, recetas"] },
+        { "head": "🗣️ man", "color": "orange", "items": ["Alguien, da igual quién.", "Man repariert die Heizung.", "Man macht den Döner.", "💬 lo más normal hablando"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Bier wird aus Wasser, Malz, Hopfen und Hefe gebraut.", "say": "biia virt aus vása, malts, hópfən unt héefə gəbráut", "es": "La cerveza se elabora con agua, malta, lúpulo y levadura.", "icon": "🍺" },
+        { "de": "Die Zwiebeln werden klein geschnitten.", "es": "Las cebollas se cortan en trocitos.", "icon": "🧅" },
+        { "de": "Die Brötchen werden jeden Morgen frisch gebacken.", "es": "Los panecillos se hacen frescos cada mañana.", "icon": "🥐" },
+        { "de": "Ihr Antrag wird gerade bearbeitet.", "es": "Su solicitud se está tramitando.", "icon": "🏛️" },
+        { "de": "Der neue Pass wird in vier Wochen ausgestellt.", "es": "El pasaporte nuevo se expide en cuatro semanas.", "icon": "🛂" },
+        { "de": "Der Zug nach München wurde gestrichen.", "es": "Se ha cancelado el tren a Múnich.", "icon": "🚆" },
+        { "de": "Das Brandenburger Tor wurde von 1788 bis 1791 gebaut.", "es": "La Puerta de Brandeburgo se construyó entre 1788 y 1791.", "icon": "🏛️" },
+        { "de": "Herr Weber ist zum Chef gewählt worden.", "es": "El señor Weber ha sido elegido jefe.", "icon": "👔" },
+        { "de": "Bei Mehmet wird bis Mitternacht gefeiert.", "es": "En lo de Mehmet hay fiesta hasta medianoche.", "icon": "🥳" },
+        { "de": "Wann wird die Heizung endlich repariert?", "es": "¿Cuándo van a arreglar por fin la calefacción?", "icon": "🥶" },
+        { "de": "Die Serie Dark wurde in Berlin gedreht.", "es": "La serie Dark se rodó en Berlín.", "icon": "🎬" },
+        { "de": "Bitte nicht stören. Hier wird gearbeitet!", "es": "Por favor, no molestar. ¡Aquí se trabaja!", "icon": "🤫" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        { "bad": "Mein Rad ist gestohlen geworden.", "good": "Mein Rad ist gestohlen <b>worden</b>.", "why": "En la pasiva, el Perfekt de werden es worden, sin ge-.", "why_de": "Im Passiv: worden, nicht geworden." },
+        { "bad": "Die Rechnung hat bezahlt worden.", "good": "Die Rechnung <b>ist</b> bezahlt worden.", "why": "El Perfekt de la pasiva va siempre con sein.", "why_de": "Perfekt Passiv immer mit sein." },
+        { "bad": "Den Wagen wird repariert.", "good": "<b>Der</b> Wagen wird repariert.", "why": "En la pasiva lo que recibe la acción es el sujeto: nominativo, der.", "why_de": "Im Passiv ist das Objekt Subjekt: Nominativ." },
+        { "bad": "Die Pakete wird morgen geliefert.", "good": "Die Pakete <b>werden</b> morgen geliefert.", "why": "Sujeto en plural, werden en plural.", "why_de": "Plural: werden." },
+        { "bad": "Das Haus wird gebaut von meinem Onkel.", "good": "Das Haus wird <b>von meinem Onkel</b> gebaut.", "why": "El participio va siempre al final. von … se coloca antes.", "why_de": "Das Partizip steht am Ende." },
+        { "bad": "Der Bericht wurde mit Lena geschrieben.", "good": "Der Bericht wurde <b>von</b> Lena geschrieben.", "why": "El «por» de la pasiva es von, no mit (mit = con).", "why_de": "Wer? → von + Dativ." },
+        { "bad": "Hier werden nicht geraucht.", "good": "Hier <b>wird</b> nicht geraucht.", "why": "Sin sujeto, el verbo va siempre en singular: wird.", "why_de": "Ohne Subjekt immer wird." },
+        { "bad": "…, dass der Müll wird abgeholt.", "good": "…, dass der Müll abgeholt <b>wird</b>.", "why": "En la subordinada werden va al final de todo.", "why_de": "Im Nebensatz steht werden am Ende." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "De activa a pasiva en 5 pasos",
+      "title_de": "In 5 Schritten zum Passiv",
+      "color": "orange",
+      "items": [
+        { "es": "Busca el <b>acusativo</b>: Der Mechaniker repariert <b>den Wagen</b>.", "de": "Finde das Akkusativobjekt." },
+        { "es": "Ponlo delante como <b>sujeto</b>, en nominativo: <b>Der Wagen</b> …", "de": "Mach es zum Subjekt im Nominativ." },
+        { "es": "Elige el <b>tiempo</b> de werden: wird (ahora), wurde (pasado escrito) o ist … worden (pasado hablado).", "de": "Wähle die Zeit: wird, wurde oder ist … worden." },
+        { "es": "Pon el <b>participio al final</b>: Der Wagen wird <b>repariert</b>.", "de": "Das Partizip kommt ans Ende." },
+        { "es": "¿Importa quién? Añade <b>von + dativo</b>: … wird <b>vom Mechaniker</b> repariert. Si no, bórralo.", "de": "Wenn wichtig: von + Dativ." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Problemas en el Bürgeramt",
+      "title_de": "Ärger auf dem Bürgeramt",
+      "lines": [
+        { "who": "Tú", "de": "Guten Tag. Ist mein Antrag schon bearbeitet worden?", "es": "Buenos días. ¿Ya han tramitado mi solicitud?" },
+        { "who": "Beamtin", "de": "Moment… Nein, er wird gerade noch geprüft.", "es": "Un momento… No, todavía se está revisando." },
+        { "who": "Tú", "de": "Ich habe das Formular schon vor sechs Wochen geschickt!", "es": "¡Envié el formulario hace seis semanas!" },
+        { "who": "Beamtin", "de": "Ja, aber es wurde nicht unterschrieben. Hier, bitte.", "es": "Sí, pero no estaba firmado. Tome, por favor." },
+        { "who": "Tú", "de": "Oh nein! Und wann wird der Ausweis dann ausgestellt?", "es": "¡Oh, no! ¿Y cuándo expiden entonces el carné?" },
+        { "who": "Beamtin", "de": "In drei bis vier Wochen. Sie werden per Post informiert.", "es": "En tres o cuatro semanas. Se le informará por correo." },
+        { "who": "Tú", "de": "Und die Gebühr? Wird sie hier bezahlt?", "es": "¿Y la tasa? ¿Se paga aquí?" },
+        { "who": "Beamtin", "de": "Ja, aber hier wird nur mit Karte bezahlt. 😐", "es": "Sí, pero aquí solo se paga con tarjeta." }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡Ojo! «Ich bin geboren»",
+      "es": "«Nacer» en alemán es una pasiva: <b>geboren werden</b> (ser parido). Para hablar de ti se dice <mark>Ich bin 1990 in Sevilla geboren</mark> (sin worden). La forma <b>wurde geboren</b> es para biografías y personajes históricos: <i>Goethe wurde 1749 in Frankfurt geboren.</i> Y nunca <s>Ich habe geboren</s>: eso significaría que has dado a luz. 👶",
+      "de": "Ich bin 1990 geboren. In Biografien: Goethe wurde 1749 geboren."
+    },
+    {
+      "t": "tip",
+      "title": "La fábrica de werden",
+      "title_de": "Die werden-Fabrik",
+      "es": "Imagina una <b>fábrica</b> 🏭: werden es la cinta transportadora en la posición 2 y el participio es el <b>producto terminado</b> que sale al final. Nadie ve al obrero (si quieres verlo, le pones la placa «von»). Si la fábrica ya cerró, la cinta es <b>wurde</b>. Si te lo cuentan en el bar, es <b>ist … worden</b>. Y si te da pereza todo el montaje… <mark>man</mark> y listo.",
+      "de": "werden = das Fließband (Position 2), das Partizip = das fertige Produkt am Ende."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Uno o varios?",
+      "title_de": "Singular oder Plural?",
+      "icon": "⭕",
+      "es": "Rodea la forma correcta de werden. Mira bien el sujeto.",
+      "de": "Kreise die richtige Form von werden ein.",
+      "items": [
+        { "q": "Das Fenster [wird|werden] geöffnet.", "a": "wird" },
+        { "q": "Die Brötchen [wird|werden] frisch gebacken.", "a": "werden" },
+        { "q": "Der Müll [wird|werden] dienstags abgeholt.", "a": "wird" },
+        { "q": "Die Gäste [wurde|wurden] eingeladen.", "a": "wurden" },
+        { "q": "Hier [wird|werden] nicht geraucht.", "a": "wird" },
+        { "q": "Die Rechnung [wurde|wurden] gestern bezahlt.", "a": "wurde" },
+        { "q": "Mein Rad ist gestohlen [worden|geworden].", "a": "worden" },
+        { "q": "Die Briefe [ist|sind] geschickt worden.", "a": "sind" },
+        { "q": "Der Bericht wird [von|mit] Lena geschrieben.", "a": "von" },
+        { "q": "Die Rechnung [hat|ist] bezahlt worden.", "a": "ist" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Los tres werden",
+      "title_de": "Die drei werden",
+      "icon": "🔀",
+      "es": "werden tiene tres trabajos (→ B1-06). Clasifica cada frase: ¿pasiva, futuro o «llegar a ser»?",
+      "de": "Passiv, Futur oder Vollverb?",
+      "cats": [
+        { "name": "🏭 pasiva (+ participio)", "words": ["Das Haus wird gebaut.", "Die Post wird gebracht.", "Hier wird getanzt."] },
+        { "name": "🔮 futuro (+ infinitivo)", "words": ["Ich werde dich anrufen.", "Es wird regnen.", "Wir werden umziehen."] },
+        { "name": "🌱 llegar a ser", "words": ["Lena wird Chefin.", "Es wird kalt.", "Jonas wird 30."] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Infinitivo y participio",
+      "title_de": "Infinitiv und Partizip II",
+      "icon": "🔗",
+      "es": "Une cada verbo con su participio.",
+      "de": "Verbinde Infinitiv und Partizip II.",
+      "pairs": [
+        ["schreiben", "geschrieben"],
+        ["ausfüllen", "ausgefüllt"],
+        ["unterschreiben", "unterschrieben"],
+        ["stehlen", "gestohlen"],
+        ["abholen", "abgeholt"],
+        ["reparieren", "repariert"],
+        ["erfinden", "erfunden"],
+        ["einladen", "eingeladen"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa la pasiva",
+      "title_de": "Ergänze das Passiv",
+      "icon": "✏️",
+      "es": "Completa con la forma de werden indicada entre paréntesis.",
+      "de": "Ergänze werden in der richtigen Form.",
+      "items": [
+        { "q": "Die Wohnung ___ gerade renoviert. <i>(presente)</i>", "a": "wird" },
+        { "q": "Die Kartoffeln ___ zuerst gewaschen. <i>(presente)</i>", "a": "werden" },
+        { "q": "Das Meeting ___ gestern abgesagt. <i>(Präteritum)</i>", "a": "wurde" },
+        { "q": "Die Fotos ___ in Berlin gemacht. <i>(Präteritum)</i>", "a": "wurden" },
+        { "q": "Das Paket ist schon geliefert ___. <i>(Perfekt)</i>", "a": "worden" },
+        { "q": "Die Fenster ___ schon geputzt worden. <i>(Perfekt)</i>", "a": "sind" },
+        { "q": "In Bayern ___ viel Bier getrunken. <i>(presente)</i>", "a": "wird" },
+        { "q": "Du ___ vom Chef gesucht! <i>(presente)</i>", "a": "wirst" },
+        { "q": "Wir ___ zur Hochzeit eingeladen. <i>(Präteritum)</i>", "a": "wurden" },
+        { "q": "Ich hoffe, dass der Zug nicht gestrichen ___. <i>(presente)</i>", "a": "wird" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Tres tiempos",
+      "title_de": "Drei Zeiten",
+      "icon": "🗂️",
+      "wide": true,
+      "es": "Completa la tabla con la misma frase en presente, Präteritum y Perfekt.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Presente", "Präteritum", "Perfekt"],
+      "rows": [
+        ["Das Auto wird repariert.", "?Das Auto wurde repariert.", "?Das Auto ist repariert worden."],
+        ["?Der Brief wird geschrieben.", "Der Brief wurde geschrieben.", "?Der Brief ist geschrieben worden."],
+        ["Die Gäste werden eingeladen.", "?Die Gäste wurden eingeladen.", "Die Gäste sind eingeladen worden."],
+        ["?Das Formular wird ausgefüllt.", "?Das Formular wurde ausgefüllt.", "Das Formular ist ausgefüllt worden."],
+        ["Die Pakete werden abgeholt.", "?Die Pakete wurden abgeholt.", "?Die Pakete sind abgeholt worden."],
+        ["?Hier wird gearbeitet.", "Hier wurde gearbeitet.", "?Hier ist gearbeitet worden."]
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Pásalo a pasiva",
+      "title_de": "Bilde das Passiv",
+      "icon": "🔄",
+      "es": "Escribe la frase en pasiva, en el mismo tiempo y sin decir quién lo hace.",
+      "de": "Schreib den Satz im Passiv, ohne den Täter.",
+      "items": [
+        { "q": "Mehmet macht den Döner.", "a": "Der Döner wird gemacht." },
+        { "q": "Jonas putzt das Bad.", "a": "Das Bad wird geputzt." },
+        { "q": "Die Firma sucht einen Ingenieur.", "a": "Ein Ingenieur wird gesucht." },
+        { "q": "Der Postbote bringt die Pakete.", "a": "Die Pakete werden gebracht." },
+        { "q": "Die Polizei fand das Fahrrad.", "a": "Das Fahrrad wurde gefunden." },
+        { "q": "Lena schrieb den Bericht.", "a": "Der Bericht wurde geschrieben." },
+        { "q": "Der Chef hat das Meeting abgesagt.", "a": "Das Meeting ist abgesagt worden." },
+        { "q": "Die Nachbarn haben uns eingeladen.", "a": "Wir sind eingeladen worden." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Dilo con man",
+      "title_de": "Sag es mit man",
+      "icon": "🗣️",
+      "es": "Cambia la pasiva por man + activa, en el mismo tiempo. ¡Ojo con el acusativo!",
+      "de": "Schreib den Satz mit man.",
+      "items": [
+        { "q": "Der Wagen wird repariert.", "a": "Man repariert den Wagen." },
+        { "q": "Hier wird Deutsch gesprochen.", "a": "Man spricht hier Deutsch. (o: Hier spricht man Deutsch.)" },
+        { "q": "Der Müll wird getrennt.", "a": "Man trennt den Müll." },
+        { "q": "Die Fenster werden geputzt.", "a": "Man putzt die Fenster." },
+        { "q": "Der Antrag wurde geprüft.", "a": "Man prüfte den Antrag." },
+        { "q": "Hier wird nicht geraucht.", "a": "Hier raucht man nicht. (o: Man raucht hier nicht.)" },
+        { "q": "Mein Rad ist gestohlen worden.", "a": "Man hat mein Rad gestohlen." },
+        { "q": "Der Kuchen wird in den Ofen geschoben.", "a": "Man schiebt den Kuchen in den Ofen." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. werden en posición 2 (o al final en la subordinada) y participio al final.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "wird / Der / repariert / Wagen", "a": "Der Wagen wird repariert." },
+        { "q": "gebaut / Die / 1961 / wurde / Mauer", "a": "Die Mauer wurde 1961 gebaut." },
+        { "q": "ist / worden / Mein / gestohlen / Rad", "a": "Mein Rad ist gestohlen worden." },
+        { "q": "Hier / nicht / geraucht / wird", "a": "Hier wird nicht geraucht." },
+        { "q": "von / Der / gemacht / Mehmet / wird / Döner", "a": "Der Döner wird von Mehmet gemacht." },
+        { "q": "Der / dienstags / Müll / abgeholt / wird", "a": "Der Müll wird dienstags abgeholt." },
+        { "q": "Wann / Heizung / repariert / die / wird / ?", "a": "Wann wird die Heizung repariert?" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "La pasiva se forma con werden + participio.", "a": true },
+        { "q": "En el Perfekt de la pasiva se dice «geworden».", "a": false, "why": "es worden: ist gestohlen worden" },
+        { "q": "El Perfekt de la pasiva se forma con haben.", "a": false, "why": "siempre con sein: ist … worden" },
+        { "q": "El que hace la acción se introduce con von + dativo.", "a": true },
+        { "q": "«Hier wird nicht geraucht» no tiene sujeto.", "a": true },
+        { "q": "«Man repariert den Wagen» y «Der Wagen wird repariert» significan lo mismo.", "a": true },
+        { "q": "En «Es wird regnen» hay una pasiva.", "a": false, "why": "es futuro: werden + infinitivo" },
+        { "q": "En una subordinada, werden va justo después de dass.", "a": false, "why": "va al final: …, dass der Müll abgeholt wird" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Das Auto ist gestern repariert geworden.", "a": "Das Auto ist gestern repariert worden." },
+        { "q": "Den Brief wird morgen geschickt.", "a": "Der Brief wird morgen geschickt." },
+        { "q": "Die Kinder wird abgeholt.", "a": "Die Kinder werden abgeholt." },
+        { "q": "Der Kuchen wurde mit Oma gebacken. <i>(Lo hizo ella)</i>", "a": "Der Kuchen wurde von Oma gebacken." },
+        { "q": "Das Paket hat gebracht worden.", "a": "Das Paket ist gebracht worden." },
+        { "q": "Hier werden nicht gearbeitet.", "a": "Hier wird nicht gearbeitet." },
+        { "q": "Die Mauer wurde gebaut 1961.", "a": "Die Mauer wurde 1961 gebaut." },
+        { "q": "Ich weiß, dass das Büro wird um 8 Uhr geöffnet.", "a": "Ich weiß, dass das Büro um 8 Uhr geöffnet wird." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce con pasiva. Los «se» españoles suelen ser una pasiva alemana.",
+      "de": "Übersetze mit Passiv.",
+      "items": [
+        { "q": "La cena se prepara ahora.", "a": "Das Abendessen wird jetzt gemacht. (también: zubereitet)" },
+        { "q": "Aquí se habla español.", "a": "Hier wird Spanisch gesprochen." },
+        { "q": "Los platos se lavan después. <i>(das Geschirr)</i>", "a": "Das Geschirr wird danach gespült. (también: abgewaschen)" },
+        { "q": "La carta fue escrita por Herr Weber.", "a": "Der Brief wurde von Herrn Weber geschrieben." },
+        { "q": "Me han robado la bici. <i>(Perfekt, pasiva)</i>", "a": "Mein Fahrrad ist gestohlen worden." },
+        { "q": "En la oficina no se fuma.", "a": "Im Büro wird nicht geraucht." },
+        { "q": "La solicitud ya ha sido aprobada.", "a": "Der Antrag ist schon genehmigt worden." },
+        { "q": "Nací en 1995.", "a": "Ich bin 1995 geboren." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee la hoja informativa del Bürgeramt. Después marca V o F y contesta.",
+      "de": "Lies das Infoblatt und beantworte die Fragen.",
+      "text_title": "So funktioniert die Anmeldung",
+      "text": [
+        "In Deutschland wird nach dem Umzug jede Person beim Bürgeramt angemeldet. Zuerst wird online ein Termin gebucht. Das Formular wird zu Hause ausgefüllt und unterschrieben.",
+        "Beim Termin werden der Pass und die Wohnungsgeberbestätigung vom Vermieter vorgelegt. Die Daten werden von einer Mitarbeiterin geprüft. Die Anmeldung ist kostenlos: Es wird keine Gebühr bezahlt.",
+        "Danach wird die Meldebescheinigung sofort ausgestellt. Wichtig: Sie wird für das Bankkonto und den Arbeitsvertrag gebraucht. Gut aufbewahren!"
+      ],
+      "items": [
+        { "q": "El formulario se rellena en el Bürgeramt.", "tf": true, "a": false, "why": "Se rellena en casa: Das Formular wird zu Hause ausgefüllt." },
+        { "q": "La cita se reserva por internet.", "tf": true, "a": true },
+        { "q": "Hay que pagar una tasa.", "tf": true, "a": false, "why": "Es wird keine Gebühr bezahlt." },
+        { "q": "¿Quién revisa los datos?", "a": "Una empleada: Die Daten werden von einer Mitarbeiterin geprüft." },
+        { "q": "¿Para qué se necesita la Meldebescheinigung?", "a": "Para la cuenta bancaria y el contrato de trabajo." },
+        { "q": "Copia del texto una pasiva en presente con sujeto plural.", "a": "Die Daten werden … geprüft. (También: Der Pass und die Wohnungsgeberbestätigung werden … vorgelegt.)" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de participios",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 8 participios. Con cada uno, di una frase en pasiva.",
+      "de": "Finde die 8 Partizipien und bilde Passivsätze.",
+      "words": ["gebaut", "gemacht", "geprüft", "abgeholt", "gestohlen", "geöffnet", "gebacken", "worden"],
+      "clues": ["gebaut · construido", "gemacht · hecho", "geprüft · revisado", "abgeholt · recogido", "gestohlen · robado", "geöffnet · abierto", "gebacken · horneado", "worden · (Perfekt de la pasiva)"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe en pasiva sobre tu vida y tu ciudad.",
+      "de": "Schreib Sätze im Passiv.",
+      "items": [
+        { "q": "Explica tu receta favorita en 3 pasos con pasiva en presente.", "lines": 3, "a": "Ej.: Die Kartoffeln werden geschält. Dann werden sie in Scheiben geschnitten. Zum Schluss wird alles gebraten." },
+        { "q": "Escribe 2 frases sobre la historia de tu ciudad con wurde.", "lines": 2, "a": "Ej.: Die Alhambra wurde im 13. und 14. Jahrhundert gebaut. Sie wurde von den Nasriden erbaut." },
+        { "q": "Escribe 2 normas de tu casa o de tu oficina con pasiva sin sujeto.", "lines": 2, "a": "Ej.: Hier wird nicht geraucht. Nach 22 Uhr wird keine laute Musik gespielt." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Formo la pasiva con werden en posición 2 + participio al final.", "de": "Ich bilde das Passiv mit werden und Partizip II." },
+    { "es": "Paso de activa a pasiva: el acusativo se convierte en sujeto (den → der).", "de": "Ich mache aus dem Aktiv ein Passiv." },
+    { "es": "Uso wurde para el pasado escrito e ist … worden para el pasado hablado.", "de": "Ich kenne wurde und ist … worden." },
+    { "es": "Digo quién lo hace con von + dativo cuando importa.", "de": "Ich nenne den Täter mit von + Dativ." },
+    { "es": "Entiendo y uso la pasiva sin sujeto: Hier wird nicht geraucht.", "de": "Ich verstehe das unpersönliche Passiv." },
+    { "es": "Si me lío, digo lo mismo con man.", "de": "Ich kann das Passiv auch mit man sagen." },
+    { "es": "Entiendo cartas, carteles y formularios de la burocracia alemana.", "de": "Ich verstehe Texte vom Amt." }
+  ]
+}

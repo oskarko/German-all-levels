@@ -1,0 +1,581 @@
+{
+  "id": "A2-13",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "WEIL, DASS, WENN",
+  "file_title": "weil dass wenn",
+  "subtitle": "Nebensätze · el verbo se va al final",
+  "icon": "👢",
+  "map": {
+    "center": "Tras <b>weil, dass, wenn</b> y <b>ob</b>, el verbo conjugado sale disparado <mark>al final</mark>: …, weil ich müde <b>bin</b>.",
+    "listen": "weil ich",
+    "nodes": [
+      { "title": "Verbo al final", "icon": "👢", "color": "blue", "rows": [["Ich <b>bin</b> müde.", "principal"], ["…, weil ich müde <b>bin</b>.", "subordinada"]], "after": "el verbo conjugado, a la cola" },
+      { "title": "Los cuatro", "icon": "🔑", "color": "green", "rows": [["weil", "porque"], ["dass", "que"], ["wenn", "si · cuando"], ["ob", "si (¿sí o no?)"]] },
+      { "title": "Coma siempre", "icon": "✏️", "color": "red", "html": "Entre la principal y la subordinada va <b>siempre coma</b>: Ich glaube<em>,</em> dass du recht hast.", "art": "🚧" },
+      { "title": "Subordinada delante", "icon": "🔄", "color": "purple", "html": "Cuenta como posición 1: <b>verbo, coma, verbo</b>.<br>Wenn es <b>regnet</b>, <b>bleibe</b> ich zu Hause." },
+      { "title": "Separables: juntos", "icon": "💞", "color": "orange", "items": ["Ich <b>stehe</b> früh <b>auf</b>.", "…, weil ich früh <b>aufstehe</b>."], "after": "el prefijo se reencuentra con su verbo" },
+      { "title": "Dos verbos", "icon": "🎒", "color": "pink", "items": ["…, weil ich arbeiten <b>muss</b>.", "…, dass ich es vergessen <b>habe</b>."], "after": "el conjugado, el último de todos" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["…, weil ich bin müde."],
+      "good": ["…, weil ich müde <b>bin</b>."],
+      "note": "weil da una patada al verbo y lo manda al final. En la calle a veces oirás «weil ich bin…», pero por escrito y en el examen, al final."
+    },
+    "mini": {
+      "es": "Escribe el verbo en su sitio:",
+      "de": "Schreib das Verb an die richtige Stelle.",
+      "items": [
+        { "q": "😴 …, weil ich müde ___. (sein)", "a": "bin" },
+        { "q": "☔ Wenn es ___, bleibe ich hier. (regnen)", "a": "regnet" },
+        { "q": "🤔 Ich weiß nicht, ob er ___. (kommen)", "a": "kommt" },
+        { "q": "⏰ …, weil ich früh ___. (aufstehen)", "a": "aufstehe" },
+        { "q": "💬 Ich glaube, dass sie Zeit ___. (haben)", "a": "hat" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es una subordinada?",
+      "title_de": "Was ist ein Nebensatz?",
+      "icon": "🔎",
+      "es": "En «No voy a la fiesta porque estoy cansado» hay dos frases. «No voy a la fiesta» se sostiene sola: es la <b>principal</b>. «Porque estoy cansado» no: va colgada de la otra, es la <b>subordinada</b>. En alemán la subordinada empieza con un conector como <b>weil</b> (porque), <b>dass</b> (que), <b>wenn</b> (si, cuando) u <b>ob</b> (si), y tiene una manía: <mark>manda el verbo conjugado al final</mark>. Es como si el conector le diera una patada 👢.",
+      "de": "Ein Nebensatz beginnt mit weil, dass, wenn oder ob. Das konjugierte Verb steht am Ende.",
+      "formula": ["Ich bleibe zu Hause. + Ich *bin* müde.", "Ich bleibe zu Hause, + weil ich müde *bin*."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · El verbo, al final",
+      "title_de": "Das Verb steht am Ende",
+      "icon": "👢",
+      "es": "El <b>verbo conjugado</b> es el que cambia con la persona: ich <b>bin</b>, du <b>bist</b>; ich <b>arbeite</b>, er <b>arbeitet</b>. Receta: 1) pon el conector; 2) justo detrás, casi siempre el sujeto (ich, Lena, der Chef); 3) el resto, en el mismo orden de siempre; 4) <mark>el verbo conjugado cierra la frase</mark>. Nada más se mueve: solo él se va a la cola.",
+      "de": "Konnektor + Subjekt + Rest + konjugiertes Verb.",
+      "formula": ["Ich bin müde. → weil ich müde + *bin*", "Er hat Zeit. → wenn er Zeit + *hat*"],
+      "examples": [
+        { "de": "Ich bleibe zu Hause, weil ich müde <b>bin</b>.", "say": "iç bláibə tsu háu<u>s</u>ə, vail iç müüdə bin", "es": "Me quedo en casa porque estoy cansado.", "icon": "😴" },
+        { "de": "Lena sagt, dass <der>der Kaffee</der> kalt <b>ist</b>.", "say": "léena <u>s</u>aakt, das deea káfe kalt ist", "es": "Lena dice que el café está frío.", "icon": "☕" },
+        { "de": "Ich weiß nicht, ob Jonas zu Hause <b>ist</b>.", "say": "iç vais niçt, op yóonas tsu háu<u>s</u>ə ist", "es": "No sé si Jonas está en casa.", "icon": "🏠" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · weil = porque",
+      "title_de": "weil: der Grund",
+      "icon": "❓",
+      "color": "blue",
+      "es": "<b>weil</b> da la razón: responde a <b>Warum?</b> (¿por qué?). Hablando, la respuesta puede ser solo la subordinada: «Warum lernst du Deutsch? — Weil ich in Berlin arbeite.» <i>Hay otro «porque», <b>denn</b>, que NO mueve el verbo: …, denn ich bin müde (→ A2-12).</i>",
+      "de": "weil nennt den Grund und antwortet auf „Warum?“. Das Verb steht am Ende.",
+      "formula": ["Warum? → *weil* … + *Verb*"],
+      "examples": [
+        { "de": "Ich lerne Deutsch, weil ich in Berlin <b>arbeite</b>.", "say": "iç lérnə doich, vail iç in berlíin árbaitə", "es": "Aprendo alemán porque trabajo en Berlín.", "icon": "🇩🇪" },
+        { "de": "Warum kommst du nicht? — Weil ich krank <b>bin</b>.", "say": "varúm komst du niçt? vail iç krank bin", "es": "¿Por qué no vienes? — Porque estoy enfermo.", "icon": "🤒" },
+        { "de": "Ich bin sauer, weil <der>der Kühlschrank</der> leer <b>ist</b>.", "say": "iç bin <u>s</u>áua, vail deea küülshrank léea ist", "es": "Estoy mosqueado porque la nevera está vacía.", "icon": "🧊" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · dass = que",
+      "title_de": "dass nach sagen, glauben, finden…",
+      "icon": "💬",
+      "color": "green",
+      "es": "<b>dass</b> es el «que» de decir, pensar y sentir: Ich glaube, dass… (creo que…), Ich weiß, dass…, Er sagt, dass…, Es ist wichtig, dass… Un regalo: tras dass <mark>no hay subjuntivo</mark>. «Es importante que <i>seas</i> puntual» = dass du pünktlich <b>bist</b>. <i>Ortografía: <b>dass</b> (conector) con ss; <b>das</b> (artículo o «esto») con una s. Y si quitas dass, el verbo vuelve a la posición 2: Ich glaube, er <b>kommt</b>.</i>",
+      "de": "dass steht nach sagen, glauben, wissen, finden, hoffen… Ohne dass: Verb an Position 2.",
+      "formula": ["Ich glaube, + *dass* er heute + *kommt*.", "Ich glaube, + er *kommt* heute. (sin dass)"],
+      "examples": [
+        { "de": "Ich glaube, dass Herr Weber heute nicht <b>kommt</b>.", "say": "iç gláubə, das her véeba hóitə niçt komt", "es": "Creo que el señor Weber no viene hoy.", "icon": "👔" },
+        { "de": "Es ist wichtig, dass du pünktlich <b>bist</b>.", "say": "es ist víçtiç, das du pünktliç bist", "es": "Es importante que seas puntual.", "icon": "⏰" },
+        { "de": "Frau Schmidt sagt, dass <der>der Müll</der> ein Problem <b>ist</b>.", "say": "frau shmit <u>s</u>aakt, das deea mül ain probléem ist", "es": "La señora Schmidt dice que la basura es un problema.", "icon": "🗑️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · wenn = si / cuando",
+      "title_de": "wenn: Bedingung und Zeit",
+      "icon": "☔",
+      "color": "purple",
+      "es": "<b>wenn</b> tiene dos trabajos. 1) <b>Condición</b>, «si»: …, wenn du Zeit hast (si tienes tiempo). 2) <b>«Cuando»</b> para lo que se repite (cada vez que, <b>immer wenn</b>) o para el futuro: …, wenn ich in Berlin bin (cuando esté en Berlín). Otra vez sin subjuntivo. <i>Para preguntar «¿cuándo?» se usa <b>wann</b>; y para un «cuando» de una sola vez en el pasado, <b>als</b> (→ B1-10).</i>",
+      "de": "wenn = Bedingung (si) oder Zeit: immer wieder oder in der Zukunft (cuando).",
+      "formula": ["*wenn* = si (condición)", "*wenn* = cuando (siempre que / en el futuro)"],
+      "examples": [
+        { "de": "Wir gehen ins Kino, wenn du Zeit <b>hast</b>.", "say": "viia guéeən ins kíino, ven du tsait hast", "es": "Vamos al cine si tienes tiempo.", "icon": "🎬" },
+        { "de": "Ich nehme <der>den Bus</der>, wenn es <b>regnet</b>.", "say": "iç néemə deen bus, ven es réegnət", "es": "Cojo el autobús si llueve.", "icon": "🚌" },
+        { "de": "Ruf mich an, wenn du Hilfe <b>brauchst</b>.", "say": "ruuf miç an, ven du hílfə braujst", "es": "Llámame si necesitas ayuda.", "icon": "📞" },
+        { "de": "Ich trinke Kaffee, wenn ich müde <b>bin</b>.", "say": "iç trínkə káfe, ven iç müüdə bin", "es": "Tomo café cuando (cada vez que) estoy cansado.", "icon": "☕" },
+        { "de": "Mehmet lacht immer, wenn ich auf Deutsch <b>bestelle</b>.", "say": "méhmet lajt íma, ven iç auf doich bəshtélə", "es": "Mehmet siempre se ríe cuando pido en alemán.", "icon": "🥙" },
+        { "de": "Ich rufe dich an, wenn ich in Berlin <b>bin</b>.", "say": "iç rúufə diç an, ven iç in berlíin bin", "es": "Te llamo cuando esté en Berlín.", "icon": "📱" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · ob = si (¿sí o no?)",
+      "title_de": "ob: die versteckte Ja-Nein-Frage",
+      "icon": "🤔",
+      "color": "teal",
+      "es": "El «si» español tiene <b>dos</b> traducciones. Si puedes cambiarlo por «en caso de que», es <b>wenn</b>. Si esconde una <b>pregunta de sí o no</b> («¿Viene Jonas?» → No sé <i>si</i> viene), es <mark>ob</mark>. Suele ir tras: Ich weiß nicht, ob… · Weißt du, ob…? · Er fragt, ob… · Ich bin nicht sicher, ob… <i>Las preguntas indirectas con wo, wann, wie… las verás en → B1-18.</i>",
+      "de": "ob leitet eine indirekte Ja-Nein-Frage ein: Ich weiß nicht, ob …",
+      "formula": ["Kommt Jonas? → Ich weiß nicht, + *ob* Jonas + *kommt*."],
+      "examples": [
+        { "de": "Ich weiß nicht, ob <der>der Zug</der> pünktlich <b>ist</b>.", "say": "iç vais niçt, op deea tsuuk pünktliç ist", "es": "No sé si el tren va puntual.", "icon": "🚆" },
+        { "de": "Weißt du, ob Lena heute im Büro <b>ist</b>?", "say": "vaist du, op léena hóitə im büróo ist?", "es": "¿Sabes si Lena está hoy en la oficina?", "icon": "🏢" },
+        { "de": "Sophie fragt, ob ich am Samstag Zeit <b>habe</b>.", "say": "<u>s</u>ofíi fraakt, op iç am <u>s</u>ámstaak tsait háabə", "es": "Sophie pregunta si tengo tiempo el sábado.", "icon": "📅" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · La coma, siempre",
+      "title_de": "Immer ein Komma",
+      "icon": "✏️",
+      "color": "red",
+      "es": "En español no ponemos coma antes de «que» ni de «porque». En alemán, <mark>siempre</mark>: la subordinada va separada por coma, aunque sea cortita. Si va delante, la coma va detrás de ella. Truco: la coma es la valla 🚧 entre dos frases, y <b>cada frase tiene su propio verbo</b>. Dos verbos conjugados = una coma en medio.",
+      "de": "Zwischen Hauptsatz und Nebensatz steht immer ein Komma.",
+      "formula": ["Ich hoffe *,* dass du kommst.", "Wenn du kommst *,* koche ich."],
+      "examples": [
+        { "de": "Ich hoffe, dass es dir gut <b>geht</b>.", "say": "iç hófə, das es diia guut gueet", "es": "Espero que estés bien.", "icon": "🙏" },
+        { "de": "Schade, dass du nicht <b>kommst</b>.", "say": "sháadə, das du niçt komst", "es": "Qué pena que no vengas.", "icon": "😢" },
+        { "de": "Kein Wunder, dass du müde <b>bist</b>!", "say": "kain vúnda, das du müüdə bist!", "es": "¡No me extraña que estés cansado!", "icon": "🥱" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Delante: verbo, coma, verbo",
+      "title_de": "Nebensatz zuerst: Verb, Komma, Verb",
+      "icon": "🔄",
+      "color": "orange",
+      "es": "La subordinada también puede ir <b>delante</b>. Entonces <mark>cuenta como la posición 1</mark> de la frase principal, y el verbo principal tiene que ir justo detrás, en la posición 2 (la regla V2, → A1-20). Resultado: dos verbos pegados, con solo la coma en medio. Truco: <em>verbo, coma, verbo</em>. El sujeto de la principal (ich, wir…) se queda detrás.",
+      "de": "Steht der Nebensatz vorne, ist er Position 1. Dann kommt sofort das Verb: Verb, Komma, Verb.",
+      "formula": ["Ich bleibe zu Hause, + wenn es *regnet*.", "Wenn es *regnet* + , + *bleibe* ich zu Hause."],
+      "examples": [
+        { "de": "Wenn ich Zeit <b>habe</b>, <b>lerne</b> ich Deutsch.", "say": "ven iç tsait háabə, lérnə iç doich", "es": "Cuando tengo tiempo, estudio alemán.", "icon": "📚" },
+        { "de": "Weil <der>der Zug</der> Verspätung <b>hat</b>, <b>komme</b> ich zu spät.", "say": "vail deea tsuuk feashpéetung hat, kómə iç tsu shpeet", "es": "Como el tren lleva retraso, llego tarde.", "icon": "🚆" },
+        { "de": "Ob er <b>kommt</b>, <b>weiß</b> ich nicht.", "say": "op eea komt, vais iç niçt", "es": "Si viene, no lo sé.", "icon": "🤷" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Separables: se juntan",
+      "title_de": "Trennbare Verben: wieder zusammen",
+      "icon": "💞",
+      "color": "pink",
+      "es": "Los verbos separables (→ A1-23) se parten en la frase principal: Ich <b>stehe</b> früh <b>auf</b>. Pero en la subordinada el verbo viaja al final… justo donde le esperaba su prefijo. <mark>Se reencuentran y se escriben juntos</mark>, en una sola palabra: …, weil ich früh <b>aufstehe</b>. ¡Final feliz! 💞",
+      "de": "Im Nebensatz steht das trennbare Verb zusammen am Ende: weil ich früh aufstehe.",
+      "formula": ["Ich *stehe* früh *auf*.", "…, weil ich früh *aufstehe*."],
+      "examples": [
+        { "de": "Ich bin müde, weil ich um fünf <b>aufstehe</b>.", "say": "iç bin müüdə, vail iç um fünf áufshteeə", "es": "Estoy cansado porque me levanto a las cinco.", "icon": "⏰" },
+        { "de": "Lena fragt, ob ich heute <b>mitkomme</b>.", "say": "léena fraakt, op iç hóitə mítkomə", "es": "Lena pregunta si hoy me apunto (si voy con ellos).", "icon": "🙋" },
+        { "de": "Ruf mich an, wenn du in Berlin <b>ankommst</b>.", "say": "ruuf miç an, ven du in berlíin ánkomst", "es": "Llámame cuando llegues a Berlín.", "icon": "📞" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 9,
+      "title": "9 · Dos verbos: el conjugado, el último",
+      "title_de": "Modalverb und Perfekt im Nebensatz",
+      "icon": "🎒",
+      "color": "yellow",
+      "es": "¿Y si hay un modal (→ A1-24) o un Perfekt (→ A2-04)? El infinitivo o el participio ya estaban al final. El conjugado (muss, kann, habe, bin) se pone <mark>detrás de ellos, el último de todos</mark>. Principal: Ich <b>muss</b> heute arbeiten. Subordinada: …, weil ich heute arbeiten <b>muss</b>.",
+      "de": "Mit Modalverb oder Perfekt steht das konjugierte Verb ganz am Ende.",
+      "formula": ["Ich *muss* arbeiten. → …, weil ich arbeiten + *muss*", "Ich *habe* es vergessen. → …, dass ich es vergessen + *habe*"],
+      "examples": [
+        { "de": "Ich kann nicht kommen, weil ich arbeiten <b>muss</b>.", "say": "iç kan niçt kómən, vail iç árbaitən mus", "es": "No puedo ir porque tengo que trabajar.", "icon": "💼" },
+        { "de": "Tut mir leid, dass ich es vergessen <b>habe</b>.", "say": "tuut miia lait, das iç es feaguésən háabə", "es": "Siento haberlo olvidado.", "icon": "🙈" },
+        { "de": "Weißt du, ob Jonas schon nach Hause gegangen <b>ist</b>?", "say": "vaist du, op yóonas shoon naaj háu<u>s</u>ə gəgáng-ən ist?", "es": "¿Sabes si Jonas ya se ha ido a casa?", "icon": "🚶" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "La subordinada en casillas",
+      "title_de": "Der Nebensatz im Überblick",
+      "icon": "🧱",
+      "head": ["Frase principal", "Conector", "Sujeto", "Resto (en medio)", "Verbo conjugado (al final)"],
+      "rows": [
+        ["Ich bleibe zu Hause,", "<b>weil</b>", "ich", "müde", "<em>bin</em>."],
+        ["Lena sagt,", "<b>dass</b>", "<der>der Chef</der>", "heute nicht", "<em>kommt</em>."],
+        ["Ich weiß nicht,", "<b>ob</b>", "Jonas", "<der>den Müll</der>", "<em>rausbringt</em>."],
+        ["Ich komme mit,", "<b>wenn</b>", "du", "mich", "<em>einlädst</em>."],
+        ["Ich bin froh,", "<b>dass</b>", "ich", "heute nicht arbeiten", "<em>muss</em>."],
+        ["Lena fragt,", "<b>ob</b>", "ich", "<der>den Bericht</der> schon geschrieben", "<em>habe</em>."]
+      ],
+      "note": "Detrás del conector va casi siempre el sujeto, y el verbo conjugado cierra la frase como un portazo 🚪. Los separables (rausbringt, einlädst) van juntos.",
+      "note_de": "Konnektor, Subjekt, Rest – und das konjugierte Verb ganz am Ende."
+    },
+    {
+      "t": "vocab",
+      "title": "Arranques para hablar",
+      "title_de": "Satzanfänge",
+      "icon": "🗣️",
+      "wide": true,
+      "cols": 3,
+      "items": [
+        { "de": "Ich glaube, dass …", "es": "creo que…", "icon": "💭", "say": "iç gláubə, das" },
+        { "de": "Ich finde, dass …", "es": "opino que…", "icon": "☝️", "say": "iç fíndə, das" },
+        { "de": "Ich hoffe, dass …", "es": "espero que…", "icon": "🤞", "say": "iç hófə, das" },
+        { "de": "Ich weiß, dass …", "es": "sé que…", "icon": "🧠", "say": "iç vais, das" },
+        { "de": "Es ist wichtig, dass …", "es": "es importante que…", "icon": "❗", "say": "es ist víçtiç, das" },
+        { "de": "Ich bin froh, dass …", "es": "me alegro de que…", "icon": "😊", "say": "iç bin froo, das" },
+        { "de": "Schade, dass …", "es": "qué pena que…", "icon": "😢", "say": "sháadə, das" },
+        { "de": "Kein Wunder, dass …", "es": "no me extraña que…", "icon": "😏", "say": "kain vúnda, das" },
+        { "de": "Ich weiß nicht, ob …", "es": "no sé si…", "icon": "🤷", "say": "iç vais niçt, op" },
+        { "de": "Weißt du, ob …?", "es": "¿sabes si…?", "icon": "❓", "say": "vaist du, op" },
+        { "de": "Ich bin nicht sicher, ob …", "es": "no estoy seguro de si…", "icon": "🤔", "say": "iç bin niçt <u>s</u>íça, op" },
+        { "de": "Warum? — Weil …", "es": "¿Por qué? — Porque…", "icon": "💡", "say": "varúm? vail" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Si, si y cuándo: wenn, ob, wann",
+      "title_de": "wenn, ob oder wann?",
+      "icon": "⚖️",
+      "es": "El español usa «si» para dos cosas distintas. El alemán las separa, y además tiene una palabra propia para «¿cuándo?».",
+      "de": "Spanisch „si“ = wenn oder ob. „¿Cuándo?“ = wann.",
+      "cols": [
+        { "head": "☔ wenn", "color": "purple", "items": ["si = «en caso de que»", "cuando = cada vez que / en el futuro", "Wenn du Zeit hast, …", "Immer wenn ich müde bin, …"] },
+        { "head": "🤔 ob", "color": "teal", "items": ["si = pregunta de sí o no", "tras wissen, fragen, sicher sein", "Ich weiß nicht, ob er kommt.", "Er fragt, ob ich Zeit habe."] },
+        { "head": "⏰ wann", "color": "orange", "items": ["¿cuándo? = pregunta por el momento", "Wann kommst du?", "Ich weiß nicht, wann er kommt.", "nunca para «si»"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich lerne Deutsch, weil ich in Deutschland leben <b>will</b>.", "say": "iç lérnə doich, vail iç in dóichlant léebən vil", "es": "Aprendo alemán porque quiero vivir en Alemania.", "icon": "🇩🇪" },
+        { "de": "Ich glaube, dass Lena recht <b>hat</b>.", "say": "iç gláubə, das léena reçt hat", "es": "Creo que Lena tiene razón.", "icon": "👍" },
+        { "de": "Wenn das Wetter schön <b>ist</b>, <b>gehen</b> wir in <der>den Biergarten</der>.", "say": "ven das véta shöön ist, guéeən viia in deen bíiagartən", "es": "Si hace bueno, vamos a la terraza cervecera.", "icon": "🍺" },
+        { "de": "Weißt du, ob <der>der Supermarkt</der> am Sonntag offen <b>ist</b>?", "say": "vaist du, op deea <u>s</u>úupamarkt am <u>s</u>óntaak ófən ist?", "es": "¿Sabes si el súper abre el domingo? (Spoiler: no.)", "icon": "🛒" },
+        { "de": "Frau Schmidt ist sauer, weil Jonas <der>den Müll</der> nicht <b>trennt</b>.", "say": "frau shmit ist <u>s</u>áua, vail yóonas deen mül niçt trent", "es": "La señora Schmidt está enfadada porque Jonas no separa la basura.", "icon": "🗑️" },
+        { "de": "Herr Weber sagt, dass <das>das Meeting</das> um neun <b>anfängt</b>.", "say": "her véeba <u>s</u>aakt, das das míiting um noin ánfengt", "es": "El señor Weber dice que la reunión empieza a las nueve.", "icon": "👔" },
+        { "de": "Wenn ich nach Hause <b>komme</b>, <b>koche</b> ich.", "say": "ven iç naaj háu<u>s</u>ə kómə, kójə iç", "es": "Cuando llego a casa, cocino.", "icon": "🍳" },
+        { "de": "Ich bin nicht sicher, ob ich <die>die Tür</die> abgeschlossen <b>habe</b>.", "say": "iç bin niçt <u>s</u>íça, op iç dii tüüa ápgəshlosən háabə", "es": "No estoy seguro de si he cerrado la puerta con llave.", "icon": "🔑" },
+        { "de": "Weil ich krank <b>bin</b>, <b>bleibe</b> ich heute im Bett.", "say": "vail iç krank bin, bláibə iç hóitə im bet", "es": "Como estoy enfermo, hoy me quedo en la cama.", "icon": "🤒" },
+        { "de": "Sophie hofft, dass ich bald nach München <b>komme</b>.", "say": "<u>s</u>ofíi hoft, das iç balt naaj münçən kómə", "es": "Sophie espera que vaya pronto a Múnich.", "icon": "🥨" },
+        { "de": "Ruf mich an, wenn <der>der Zug</der> <b>ankommt</b>.", "say": "ruuf miç an, ven deea tsuuk ánkomt", "es": "Llámame cuando llegue el tren.", "icon": "🚉" },
+        { "de": "Mehmet fragt, ob ich <der>den Döner</der> scharf <b>möchte</b>.", "say": "méhmet fraakt, op iç deen dööna sharf möçtə", "es": "Mehmet pregunta si quiero el döner picante.", "icon": "🌶️" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "title": "¡Caza al Verbo Viajero!",
+      "title_de": "Fang das reisende Verb!",
+      "items": [
+        { "bad": "…, weil ich bin müde.", "good": "…, weil ich müde <b>bin</b>.", "why": "weil manda el verbo conjugado al final. (En la calle oirás «weil ich bin…», pero por escrito, al final.)", "why_de": "Nach weil steht das Verb am Ende." },
+        { "bad": "Ich glaube dass er kommt.", "good": "Ich glaube<b>,</b> dass er kommt.", "why": "Antes de dass (y de weil, wenn, ob), coma siempre.", "why_de": "Vor dass steht immer ein Komma." },
+        { "bad": "Wenn es regnet, ich bleibe zu Hause.", "good": "Wenn es regnet, <b>bleibe</b> ich zu Hause.", "why": "La subordinada es la posición 1: verbo, coma, verbo.", "why_de": "Nebensatz = Position 1, dann kommt das Verb." },
+        { "bad": "…, weil ich früh stehe auf.", "good": "…, weil ich früh <b>aufstehe</b>.", "why": "En la subordinada el separable se junta, al final.", "why_de": "Im Nebensatz steht das trennbare Verb zusammen am Ende." },
+        { "bad": "…, weil ich muss arbeiten.", "good": "…, weil ich arbeiten <b>muss</b>.", "why": "Con dos verbos, el conjugado va el último.", "why_de": "Das Modalverb steht ganz am Ende." },
+        { "bad": "Ich weiß nicht, wenn er kommt.", "good": "Ich weiß nicht, <b>ob</b> er kommt.", "why": "El «si» de una pregunta de sí o no es ob, no wenn.", "why_de": "Indirekte Ja-Nein-Frage: ob." },
+        { "bad": "Ich glaube, das er recht hat.", "good": "Ich glaube, <b>dass</b> er recht hat.", "why": "El conector es dass, con ss. das (una s) es el artículo o «esto».", "why_de": "Die Konjunktion schreibt man mit ss: dass." },
+        { "bad": "Ich bleibe hier, denn ich müde bin.", "good": "…, denn ich <b>bin</b> müde. / …, weil ich müde <b>bin</b>.", "why": "denn no da patadas: el verbo se queda en su sitio (→ A2-12). Solo weil lo manda al final.", "why_de": "Nach denn: Verb an Position 2. Nach weil: Verb am Ende." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo construir una subordinada",
+      "title_de": "So baust du einen Nebensatz",
+      "color": "orange",
+      "items": [
+        { "es": "Escribe la frase normal: Ich <b>bin</b> müde.", "de": "Schreib den normalen Satz." },
+        { "es": "Pon delante el conector que toca (weil, dass, wenn, ob) y una <b>coma</b> antes: …, weil ich…", "de": "Komma + Konnektor davor." },
+        { "es": "Coge el verbo conjugado y <mark>llévalo al final</mark>: …, weil ich müde <b>bin</b>.", "de": "Das konjugierte Verb ans Ende." },
+        { "es": "¿Separable? Pégale su prefijo (aufstehe). ¿Modal o Perfekt? El conjugado, el último (arbeiten muss).", "de": "Trennbar? Zusammen. Zwei Verben? Das konjugierte zuletzt." },
+        { "es": "¿La subordinada va delante? Pon el verbo principal justo después de la coma: <b>verbo, coma, verbo</b>.", "de": "Nebensatz vorne? Dann Verb, Komma, Verb." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Tarde a la oficina",
+      "title_de": "Zu spät im Büro",
+      "lines": [
+        { "who": "Lena", "de": "Hey, warum bist du so spät?", "say": "hei, varúm bist du <u>s</u>oo shpeet?", "es": "Oye, ¿por qué llegas tan tarde?" },
+        { "who": "Tú", "de": "Weil die S-Bahn heute nicht <b>fährt</b>!", "say": "vail dii és-baan hóitə niçt feert!", "es": "¡Porque hoy no funciona el S-Bahn!" },
+        { "who": "Lena", "de": "Echt? Weiß Herr Weber, dass du zu spät <b>bist</b>?", "say": "eçt? vais her véeba, das du tsu shpeet bist?", "es": "¿En serio? ¿Sabe el señor Weber que llegas tarde?" },
+        { "who": "Tú", "de": "Ich weiß nicht, ob er meine E-Mail gelesen <b>hat</b>.", "say": "iç vais niçt, op eea máinə íimeil gəlée<u>s</u>ən hat", "es": "No sé si ha leído mi correo." },
+        { "who": "Lena", "de": "Keine Sorge. Wenn er <b>fragt</b>, <b>sage</b> ich, dass du schon da <b>bist</b>. 😉", "say": "káinə <u>s</u>órgə. ven eea fraakt, <u>s</u>áagə iç, das du shoon daa bist", "es": "Tranquilo. Si pregunta, le digo que ya estás aquí." },
+        { "who": "Tú", "de": "Danke! Wenn du <b>willst</b>, <b>lade</b> ich dich auf einen Kaffee ein.", "say": "dánkə! ven du vilst, láadə iç diç auf áinən káfe ain", "es": "¡Gracias! Si quieres, te invito a un café." },
+        { "who": "Lena", "de": "Gern! Aber nur, wenn es auch Kuchen <b>gibt</b>.", "say": "guern! áaba nuua, ven es auj kúujən guipt", "es": "¡Vale! Pero solo si también hay pastel." },
+        { "who": "Herr Weber", "de": "Ah, Sie sind schon da! Gut, dass Sie immer so pünktlich <b>sind</b>.", "say": "aa, <u>s</u>ii <u>s</u>int shoon daa! guut, das <u>s</u>ii íma <u>s</u>oo pünktliç <u>s</u>int", "es": "¡Ah, ya está usted aquí! Qué bien que sea siempre tan puntual. 😅" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Habla como Yoda",
+      "title_de": "Sprich wie Yoda",
+      "es": "En la subordinada, habla como el maestro Yoda 🟢: «Porque cansado <b>estoy</b>.» «Si tiempo <b>tienes</b>, al cine vamos.» Con weil, dass, wenn y ob, <mark>el verbo al final pon</mark>. Y si la subordinada delante va, verbo con verbo se encuentra: Wenn du Zeit <b>hast</b>, <b>gehen</b> wir ins Kino. Que la fuerza te acompañe.",
+      "de": "Im Nebensatz sprichst du wie Yoda: Das Verb kommt ans Ende."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Weil, dass, wenn u ob?",
+      "title_de": "Weil, dass, wenn oder ob?",
+      "icon": "⭕",
+      "es": "Rodea el conector que tiene sentido.",
+      "de": "Kreise die passende Konjunktion ein.",
+      "items": [
+        { "q": "Warum lernst du Deutsch? — [Weil|Dass|Wenn|Ob] ich in Berlin arbeite.", "a": "Weil" },
+        { "q": "Ich hoffe, [weil|dass|wenn|ob] du bald kommst.", "a": "dass" },
+        { "q": "Jonas fragt, [weil|dass|wenn|ob] wir noch Milch haben.", "a": "ob" },
+        { "q": "[Weil|Dass|Wenn|Ob] du Hilfe brauchst, ruf mich an!", "a": "Wenn" },
+        { "q": "Herr Weber sagt, [weil|dass|wenn|ob] das Meeting ausfällt.", "a": "dass" },
+        { "q": "Ich bin müde, [weil|dass|wenn|ob] ich um fünf aufgestanden bin.", "a": "weil" },
+        { "q": "Ich weiß nicht, [weil|dass|wenn|ob] ich das schaffe.", "a": "ob" },
+        { "q": "Immer [weil|dass|wenn|ob] ich Döner esse, bin ich glücklich.", "a": "wenn" },
+        { "q": "Schade, [weil|dass|wenn|ob] du keine Zeit hast.", "a": "dass" },
+        { "q": "[Weil|Dass|Wenn|Ob] ich nach Hause komme, koche ich immer zuerst Tee.", "a": "Wenn" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Patada o no?",
+      "title_de": "Verb am Ende oder auf Position 2?",
+      "icon": "👢",
+      "es": "¿Este conector manda el verbo al final o lo deja en su sitio? Escríbelo en su columna.",
+      "de": "Wohin geht das Verb nach diesem Wort?",
+      "cats": [
+        { "name": "👢 verbo al final", "words": ["weil", "dass", "wenn", "ob"] },
+        { "name": "🧍 verbo en su sitio (posición 2)", "words": ["und", "aber", "denn", "oder", "sondern"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Si, que, porque, cuándo",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada frase con su traducción. Fíjate bien en el conector: ¡las frases se parecen mucho!",
+      "de": "Verbinde die Sätze. Achte auf die Konjunktion!",
+      "pairs": [
+        ["Ich weiß nicht, ob er kommt.", "No sé si viene."],
+        ["Wenn er kommt, koche ich.", "Si viene, cocino."],
+        ["Ich weiß nicht, wann er kommt.", "No sé cuándo viene."],
+        ["Ich weiß, dass er kommt.", "Sé que viene."],
+        ["Ich koche, weil er kommt.", "Cocino porque viene."],
+        ["Ich hoffe, dass er kommt.", "Espero que venga."],
+        ["Immer wenn er kommt, koche ich.", "Siempre que viene, cocino."],
+        ["Schade, dass er nicht kommt.", "Qué pena que no venga."]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El verbo, a la cola",
+      "title_de": "Das Verb ans Ende",
+      "icon": "✍️",
+      "es": "Escribe el verbo conjugado al final de la subordinada.",
+      "de": "Konjugiere das Verb und schreib es ans Ende.",
+      "items": [
+        { "q": "Ich bin müde, weil ich so viel ___. (arbeiten)", "a": "arbeite" },
+        { "q": "Lena sagt, dass sie heute keine Zeit ___. (haben)", "a": "hat" },
+        { "q": "Weißt du, ob Jonas zu Hause ___? (sein)", "a": "ist" },
+        { "q": "Wir grillen, wenn das Wetter schön ___. (sein)", "a": "ist" },
+        { "q": "Ich glaube, dass du recht ___. (haben)", "a": "hast" },
+        { "q": "Herr Weber fragt, ob wir morgen ___. (kommen)", "a": "kommen" },
+        { "q": "Ich trinke Kaffee, wenn ich müde ___. (sein)", "a": "bin" },
+        { "q": "Sophie findet, dass ich gut Deutsch ___. (sprechen)", "a": "spreche" },
+        { "q": "Es ist gut, dass ihr pünktlich ___. (sein)", "a": "seid" },
+        { "q": "Mehmet ist froh, weil sein Döner allen ___. (schmecken)", "a": "schmeckt" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "De la principal a la subordinada",
+      "title_de": "Vom Hauptsatz zum Nebensatz",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa la columna que falta. Ojo con los separables, los modales y el Perfekt.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Verbo", "Frase principal", "Subordinada con weil"],
+      "rows": [
+        ["aufstehen", "Ich stehe um sechs auf.", "?…, weil ich um sechs aufstehe."],
+        ["einkaufen", "?Ich kaufe heute ein.", "…, weil ich heute einkaufe."],
+        ["anrufen", "Ich rufe Lena an.", "?…, weil ich Lena anrufe."],
+        ["mitkommen", "?Ich komme mit.", "…, weil ich mitkomme."],
+        ["fernsehen", "Ich sehe abends fern.", "?…, weil ich abends fernsehe."],
+        ["müssen + arbeiten", "Ich muss arbeiten.", "?…, weil ich arbeiten muss."],
+        ["können + schlafen", "?Ich kann nicht schlafen.", "…, weil ich nicht schlafen kann."],
+        ["wollen + schlafen", "Ich will nur schlafen.", "?…, weil ich nur schlafen will."],
+        ["Perfekt: vergessen", "Ich habe es vergessen.", "?…, weil ich es vergessen habe."],
+        ["Perfekt: gehen", "?Ich bin nach Hause gegangen.", "…, weil ich nach Hause gegangen bin."]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Con weil, el verbo conjugado va al final.", "a": true },
+        { "q": "Con denn, el verbo también va al final.", "a": false, "why": "denn lo deja en posición 2: …, denn ich bin müde" },
+        { "q": "En medio de la frase, antes de dass siempre hay coma.", "a": true },
+        { "q": "ob y wenn significan «si» y se usan igual.", "a": false, "why": "ob = si de pregunta (¿sí o no?); wenn = si de condición" },
+        { "q": "En «Wenn es regnet, bleibe ich zu Hause», bleibe va justo tras la coma.", "a": true },
+        { "q": "En la subordinada el separable va partido: weil ich früh stehe auf.", "a": false, "why": "se junta: weil ich früh aufstehe" },
+        { "q": "Tras dass, el alemán usa un subjuntivo como el español («que vengas»).", "a": false, "why": "indicativo normal: dass du kommst" },
+        { "q": "En «…, weil ich arbeiten muss», el último verbo es el conjugado.", "a": true }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Wenn, ob o wann?",
+      "title_de": "Wenn, ob oder wann?",
+      "icon": "🤔",
+      "es": "Lee la frase española y rodea la palabra alemana que corresponde.",
+      "de": "Kreise wenn, ob oder wann ein.",
+      "items": [
+        { "q": "<i>Si llueve, me quedo en casa.</i><br>[Wenn|Ob|Wann] es regnet, bleibe ich zu Hause.", "a": "Wenn" },
+        { "q": "<i>No sé si llueve.</i><br>Ich weiß nicht, [wenn|ob|wann] es regnet.", "a": "ob" },
+        { "q": "<i>¿Cuándo empieza la peli?</i><br>[Wenn|Ob|Wann] fängt der Film an?", "a": "Wann" },
+        { "q": "<i>Lena pregunta si voy.</i><br>Lena fragt, [wenn|ob|wann] ich komme.", "a": "ob" },
+        { "q": "<i>Llámame cuando llegues.</i><br>Ruf mich an, [wenn|ob|wann] du ankommst.", "a": "wenn" },
+        { "q": "<i>No sé cuándo llega el tren.</i><br>Ich weiß nicht, [wenn|ob|wann] der Zug ankommt.", "a": "wann" },
+        { "q": "<i>Siempre que estoy triste, como chocolate.</i><br>Immer [wenn|ob|wann] ich traurig bin, esse ich Schokolade.", "a": "wenn" },
+        { "q": "<i>¿Sabes si Mehmet abre hoy?</i><br>Weißt du, [wenn|ob|wann] Mehmet heute aufmacht?", "a": "ob" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Une las dos frases",
+      "title_de": "Verbinde die Sätze",
+      "icon": "🔗",
+      "es": "Une las dos frases con el conector del paréntesis. ¡Coma y verbo al final!",
+      "de": "Verbinde die Sätze mit der Konjunktion.",
+      "items": [
+        { "q": "Ich lerne Deutsch. Ich arbeite in Berlin. (weil)", "a": "Ich lerne Deutsch, weil ich in Berlin arbeite." },
+        { "q": "Ich glaube: Lena hat recht. (dass)", "a": "Ich glaube, dass Lena recht hat." },
+        { "q": "Ich weiß nicht: Kommt Jonas heute? (ob)", "a": "Ich weiß nicht, ob Jonas heute kommt." },
+        { "q": "Ich bin müde. Ich stehe jeden Tag um fünf auf. (weil)", "a": "Ich bin müde, weil ich jeden Tag um fünf aufstehe." },
+        { "q": "Frau Schmidt sagt: Der Müll ist ein Problem. (dass)", "a": "Frau Schmidt sagt, dass der Müll ein Problem ist." },
+        { "q": "Wir gehen in den Park. Das Wetter ist schön. (wenn)", "a": "Wir gehen in den Park, wenn das Wetter schön ist." },
+        { "q": "Ich komme nicht. Ich muss arbeiten. (weil)", "a": "Ich komme nicht, weil ich arbeiten muss." },
+        { "q": "Lena fragt mich: Hast du den Bericht geschrieben? (ob)", "a": "Lena fragt mich, ob ich den Bericht geschrieben habe." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "La subordinada, delante",
+      "title_de": "Nebensatz nach vorne",
+      "icon": "🔄",
+      "es": "Empieza por la subordinada. Recuerda: verbo, coma, verbo.",
+      "de": "Beginne mit dem Nebensatz.",
+      "items": [
+        { "q": "Ich bleibe zu Hause, wenn es regnet.", "a": "Wenn es regnet, bleibe ich zu Hause." },
+        { "q": "Ich komme zu spät, weil der Bus Verspätung hat.", "a": "Weil der Bus Verspätung hat, komme ich zu spät." },
+        { "q": "Wir grillen, wenn die Sonne scheint.", "a": "Wenn die Sonne scheint, grillen wir." },
+        { "q": "Ich trinke Kaffee, wenn ich müde bin.", "a": "Wenn ich müde bin, trinke ich Kaffee." },
+        { "q": "Ich kaufe nicht ein, weil ich kein Geld habe.", "a": "Weil ich kein Geld habe, kaufe ich nicht ein." },
+        { "q": "Ich rufe dich an, wenn ich in Berlin ankomme.", "a": "Wenn ich in Berlin ankomme, rufe ich dich an." },
+        { "q": "Ich weiß nicht, ob er kommt.", "a": "Ob er kommt, weiß ich nicht." },
+        { "q": "Ich gehe früh ins Bett, weil ich morgen arbeiten muss.", "a": "Weil ich morgen arbeiten muss, gehe ich früh ins Bett." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas y escribe la frase con su coma.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "weil / Ich / zu Hause / bleibe / krank / ich / bin", "a": "Ich bleibe zu Hause, weil ich krank bin." },
+        { "q": "dass / glaube / Ich / Lena / hat / recht", "a": "Ich glaube, dass Lena recht hat." },
+        { "q": "nicht / ob / Ich / weiß / kommt / er", "a": "Ich weiß nicht, ob er kommt." },
+        { "q": "Wenn / regnet / es / bleiben / wir / zu Hause", "a": "Wenn es regnet, bleiben wir zu Hause." },
+        { "q": "weil / früh / Ich / aufstehe / ich / bin / müde", "a": "Ich bin müde, weil ich früh aufstehe." },
+        { "q": "muss / weil / arbeiten / ich / Ich / kann / nicht / kommen", "a": "Ich kann nicht kommen, weil ich arbeiten muss." },
+        { "q": "Weißt / du / ob / der Supermarkt / offen / ist / ?", "a": "Weißt du, ob der Supermarkt offen ist?" },
+        { "q": "Weil / der Zug / hat / Verspätung / komme / ich / zu spät", "a": "Weil der Zug Verspätung hat, komme ich zu spät." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich bleibe zu Hause, weil ich bin krank.", "a": "Ich bleibe zu Hause, weil ich krank bin." },
+        { "q": "Ich glaube dass Jonas schläft.", "a": "Ich glaube, dass Jonas schläft." },
+        { "q": "Wenn ich Zeit habe, ich lerne Deutsch.", "a": "Wenn ich Zeit habe, lerne ich Deutsch." },
+        { "q": "Lena fragt, wenn ich mitkomme.", "a": "Lena fragt, ob ich mitkomme." },
+        { "q": "Ich bin müde, weil ich um fünf stehe auf.", "a": "Ich bin müde, weil ich um fünf aufstehe." },
+        { "q": "Er sagt, das er keine Zeit hat.", "a": "Er sagt, dass er keine Zeit hat." },
+        { "q": "Ich komme nicht, weil ich muss arbeiten.", "a": "Ich komme nicht, weil ich arbeiten muss." },
+        { "q": "Weil der Bus kommt nicht, gehe ich zu Fuß.", "a": "Weil der Bus nicht kommt, gehe ich zu Fuß." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes de escribir, piensa: ¿qué conector? ¿Dónde va el verbo?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Aprendo alemán porque quiero trabajar en Alemania.", "a": "Ich lerne Deutsch, weil ich in Deutschland arbeiten will. (o: … arbeiten möchte.)" },
+        { "q": "Creo que el jefe está enfermo.", "a": "Ich glaube, dass der Chef krank ist." },
+        { "q": "No sé si Jonas está en casa.", "a": "Ich weiß nicht, ob Jonas zu Hause ist." },
+        { "q": "Si llueve, nos quedamos en casa.", "a": "Wenn es regnet, bleiben wir zu Hause." },
+        { "q": "Llámame cuando llegues. <i>(du; ankommen)</i>", "a": "Ruf mich an, wenn du ankommst." },
+        { "q": "Qué pena que no tengas tiempo. <i>(du)</i>", "a": "Schade, dass du keine Zeit hast." },
+        { "q": "Como el tren lleva retraso, llego tarde.", "a": "Weil der Zug Verspätung hat, komme ich zu spät." },
+        { "q": "Es importante que seas puntual. <i>(du)</i>", "a": "Es ist wichtig, dass du pünktlich bist." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht laut und beantworte die Fragen.",
+      "text_title": "Nachricht an Sophie",
+      "text": [
+        "Hallo Sophie! Ich schreibe dir, weil ich am Wochenende nach München komme. Weißt du schon, ob du am Samstag Zeit hast?",
+        "Ich glaube, dass der Zug um zehn ankommt. Wenn er keine Verspätung hat, bin ich um elf bei dir. 😉",
+        "Wenn das Wetter schön ist, möchte ich in den Englischen Garten gehen. Und wenn es regnet, gehen wir ins Museum. Ich hoffe, dass du Lust hast! Liebe Grüße"
+      ],
+      "items": [
+        { "q": "El autor va a Múnich el fin de semana.", "tf": true, "a": true },
+        { "q": "Sabe seguro que Sophie tiene tiempo el sábado.", "tf": true, "a": false, "why": "Lo pregunta: Weißt du schon, ob du am Samstag Zeit hast?" },
+        { "q": "Si llueve, quiere ir al Englischer Garten.", "tf": true, "a": false, "why": "Wenn es regnet, gehen wir ins Museum." },
+        { "q": "¿A qué hora llega el tren, según él?", "a": "A las diez (lo cree: Ich glaube, dass der Zug um zehn ankommt)." },
+        { "q": "Copia la frase con weil y subraya su verbo final.", "a": "…, weil ich am Wochenende nach München komme. (komme)" },
+        { "q": "¿Por qué detrás de «Wenn er keine Verspätung hat» viene «bin ich»?", "a": "Porque la subordinada va delante y ocupa la posición 1: verbo, coma, verbo." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases tuyas. Comprueba la coma y el verbo final.",
+      "de": "Schreib eigene Sätze.",
+      "items": [
+        { "q": "¿Por qué aprendes alemán? Contesta con weil.", "lines": 2, "a": "Ej.: Ich lerne Deutsch, weil ich in Berlin arbeiten möchte." },
+        { "q": "¿Qué haces si hace buen tiempo? Empieza con Wenn…", "lines": 2, "a": "Ej.: Wenn das Wetter schön ist, gehe ich in den Park." },
+        { "q": "Escribe algo que no sabes con Ich weiß nicht, ob…", "lines": 2, "a": "Ej.: Ich weiß nicht, ob Jonas heute einkauft." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Tras weil, dass, wenn y ob pongo el verbo conjugado al final.", "de": "Nach weil, dass, wenn und ob steht das Verb am Ende." },
+    { "es": "Pongo siempre coma entre la principal y la subordinada.", "de": "Ich setze immer ein Komma." },
+    { "es": "Distingo wenn (si, cuando), ob (si de pregunta) y wann (¿cuándo?).", "de": "Ich unterscheide wenn, ob und wann." },
+    { "es": "Si empiezo con la subordinada, digo «verbo, coma, verbo».", "de": "Nebensatz vorne: Verb, Komma, Verb." },
+    { "es": "Junto los separables en la subordinada: weil ich früh aufstehe.", "de": "Trennbare Verben stehen im Nebensatz zusammen." },
+    { "es": "Con modal o Perfekt, el conjugado va el último: weil ich arbeiten muss.", "de": "Das konjugierte Verb steht ganz am Ende." }
+  ]
+}

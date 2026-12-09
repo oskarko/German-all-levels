@@ -1,0 +1,572 @@
+{
+  "id": "A1-15",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "DER, DIE, DAS",
+  "file_title": "der die das",
+  "subtitle": "Der, die, das · el género de los sustantivos",
+  "icon": "🎨",
+  "map": {
+    "center": "Cada sustantivo alemán es <der>der</der> (masculino), <die>die</die> (femenino) o <das>das</das> (neutro). ¡Apréndelo siempre con su artículo!",
+    "listen": "das Mädchen",
+    "nodes": [
+      { "title": "Tres géneros", "icon": "🎨", "color": "blue", "rows": [["<der>der</der>", "masculino · azul"], ["<die>die</die>", "femenino · rojo"], ["<das>das</das>", "neutro · verde"]], "after": "Y el plural: siempre <pl>die</pl>" },
+      { "title": "No copia al español", "icon": "🙃", "color": "red", "rows": [["<der>der Tisch</der>", "la mesa"], ["<die>die Gabel</die>", "el tenedor"], ["<das>das Mädchen</das>", "la chica"]] },
+      { "title": "Siempre die", "icon": "🔴", "color": "pink", "chips": ["-ung", "-heit", "-keit", "-schaft", "-tion", "-tät", "-ei", "-in"], "after": "<die>die Zeitung</die>, <die>die Lehrerin</die>" },
+      { "title": "Siempre das", "icon": "🟢", "color": "green", "chips": ["-chen", "-lein", "verbo → nombre"], "after": "<das>das Brötchen</das>, <das>das Essen</das>" },
+      { "title": "Casi siempre der", "icon": "🔵", "color": "purple", "items": ["personas en <b>-er</b>: <der>der Lehrer</der>", "<b>-ling</b>: <der>der Frühling</der>", "días, meses, estaciones: <der>der Montag</der>"] },
+      { "title": "Palabras compuestas", "icon": "🧩", "color": "orange", "html": "Manda la <b>última</b> palabra: das Haus + <die>die Tür</die> = <die>die Haustür</die>.", "art": "🏠" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["die Tisch (porque es «la mesa»)"],
+      "good": ["<der>der Tisch</der> 🔵"],
+      "note": "El género alemán no copia al español. Aprende cada sustantivo con su artículo y su color."
+    },
+    "mini": {
+      "es": "Escribe der, die o das:",
+      "de": "Schreib der, die oder das.",
+      "items": [
+        { "q": "👧 ___ Mädchen", "a": "das" },
+        { "q": "📰 ___ Zeitung", "a": "die" },
+        { "q": "🌞 ___ Sommer", "a": "der" },
+        { "q": "🥐 ___ Brötchen", "a": "das" },
+        { "q": "📅 ___ Montag", "a": "der" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el género?",
+      "title_de": "Was ist das Genus?",
+      "icon": "🔎",
+      "es": "Un <b>sustantivo</b> es el nombre de una cosa, una persona o una idea: mesa, chica, libertad. En español cada uno es «el» o «la». El alemán tiene <mark>tres géneros</mark>: <der>der</der> (masculino), <die>die</die> (femenino) y <das>das</das> (neutro: ni chico ni chica). Son su «el / la», el <b>artículo</b>. Y no copian al español: la mesa es <der>der Tisch</der>. La solución es aprender cada palabra <b>con su artículo</b>, sus colores y unos cuantos trucos.",
+      "de": "Jedes deutsche Nomen hat ein Genus: maskulin (der), feminin (die) oder neutral (das). Lerne jedes Nomen mit seinem Artikel.",
+      "formula": ["*der* Tisch → la mesa 🔵", "*die* Gabel → el tenedor 🔴", "*das* Mädchen → la chica 🟢"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Tres géneros, tres colores",
+      "title_de": "Drei Genera, drei Farben",
+      "icon": "🎨",
+      "es": "Cada sustantivo es <der>der</der> (masculino, <b>azul</b>), <die>die</die> (femenino, <em>rojo</em>) o <das>das</das> (neutro, verde). Verás estos colores en toda la colección. Pista extra: en alemán los sustantivos se escriben <mark>siempre con mayúscula</mark> (der Tisch, die Lampe), así que los cazas al vuelo. <i>Hoy vemos la forma básica, la del sujeto (el nominativo). En → A1-21 verás que der a veces cambia a den.</i>",
+      "de": "Maskulin = der, feminin = die, neutral = das. Nomen schreibt man immer groß.",
+      "formula": ["*der* + Tisch", "*die* + Lampe", "*das* + Bett"],
+      "examples": [
+        { "de": "<der>der Tisch</der>", "say": "deea tish", "es": "la mesa", "icon": "🍽️" },
+        { "de": "<die>die Lampe</die>", "say": "dii lámpə", "es": "la lámpara", "icon": "💡" },
+        { "de": "<das>das Bett</das>", "say": "das bet", "es": "la cama", "icon": "🛏️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · El género no es el español",
+      "title_de": "Das Genus ist nicht spanisch",
+      "icon": "🙃",
+      "es": "No traduzcas el género: <mark>casi nunca coincide</mark>. El sol es femenino (<die>die Sonne</die>) y la luna, masculina (<der>der Mond</der>). Mädchen significa «chica», pero es <das>das</das>, porque la terminación -chen manda más que la biología. Mira los cubiertos: <der>der Löffel</der>, <die>die Gabel</die>, <das>das Messer</das>. ¡Uno de cada género!",
+      "de": "Das deutsche Genus ist oft anders als im Spanischen: die Sonne, aber el sol.",
+      "examples": [
+        { "de": "<die>die Sonne</die>", "say": "dii <u>s</u>ónə", "es": "el sol", "icon": "☀️" },
+        { "de": "<der>der Mond</der>", "say": "deea moont", "es": "la luna", "icon": "🌙" },
+        { "de": "<das>das Mädchen</das>", "say": "das méetçən", "es": "la chica", "icon": "👧" },
+        { "de": "<der>der Löffel</der>", "say": "deea löfəl", "es": "la cuchara", "icon": "🥄" },
+        { "de": "<die>die Gabel</die>", "say": "dii gáabəl", "es": "el tenedor", "icon": "🍴" },
+        { "de": "<das>das Messer</das>", "say": "das mésa", "es": "el cuchillo", "icon": "🔪" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Terminaciones de die",
+      "title_de": "Endungen: immer die",
+      "icon": "🔴",
+      "color": "red",
+      "es": "Estas terminaciones son <mark>siempre</mark> <die>die</die>: <b>-ung, -heit, -keit, -schaft, -tion, -tät, -ei</b>, y <b>-in</b> en las mujeres (<die>die Lehrerin</die>). <i>Tiene que ser una terminación de verdad: das Ei (el huevo) no cuenta.</i> Pista extra: unas 9 de cada 10 palabras en <b>-e</b> son die (<die>die Lampe</die>, <die>die Tasse</die>). Excepciones típicas: <der>der Name</der>, <der>der Käse</der>, <das>das Auge</das>, <das>das Ende</das> y los hombres, como <der>der Junge</der>.",
+      "de": "Nomen auf -ung, -heit, -keit, -schaft, -tion, -tät, -ei und -in sind immer feminin. Die meisten Nomen auf -e auch.",
+      "formula": ["Zeit + *ung* → die Zeitung", "frei + *heit* → die Freiheit", "Freund + *in* → die Freundin"],
+      "examples": [
+        { "de": "<die>die Zeitung</die>", "say": "dii tsáitung", "es": "el periódico", "icon": "📰" },
+        { "de": "<die>die Wohnung</die>", "say": "dii vóonung", "es": "el piso", "icon": "🏠" },
+        { "de": "<die>die Freundin</die>", "say": "dii fróindin", "es": "la amiga, la novia", "icon": "👩" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Terminaciones de das",
+      "title_de": "Endungen: immer das",
+      "icon": "🟢",
+      "color": "green",
+      "es": "Son <mark>siempre</mark> <das>das</das> los diminutivos en <b>-chen</b> y <b>-lein</b> (nuestro «-ito»), aunque sean personas: <das>das Mädchen</das>. También los <b>verbos convertidos en sustantivo</b>: essen (comer) → <das>das Essen</das> (la comida), leben (vivir) → <das>das Leben</das> (la vida). Y casi siempre las palabras en <b>-um</b> y <b>-ment</b>: <das>das Zentrum</das>, <das>das Dokument</das> <i>(ojo: der Moment)</i>.",
+      "de": "Nomen auf -chen und -lein sind immer neutral, genauso Verben als Nomen (das Essen). Nomen auf -um und -ment meistens auch.",
+      "formula": ["Brot + *chen* → das Brötchen", "essen → *das* Essen"],
+      "examples": [
+        { "de": "<das>das Brötchen</das>", "say": "das bröötçən", "es": "el panecillo", "icon": "🥐" },
+        { "de": "<das>das Essen</das>", "say": "das ésən", "es": "la comida", "icon": "🍲" },
+        { "de": "<das>das Zentrum</das>", "say": "das tséntrum", "es": "el centro", "icon": "🏙️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Pistas de der",
+      "title_de": "Meistens der",
+      "icon": "🔵",
+      "color": "blue",
+      "es": "Son <der>der</der> casi siempre las <b>personas en -er</b> que hacen un trabajo o una acción (<der>der Lehrer</der>, <der>der Bäcker</der>; <i>pero die Mutter, die Tochter, die Schwester</i>) y las palabras en <b>-ling</b> e <b>-ismus</b>. Y siempre: <mark>los días, los meses y las estaciones</mark> (<der>der Montag</der>, <der>der Mai</der>, <der>der Winter</der>). Bonus: las bebidas alcohólicas son der (<der>der Wein</der>, <der>der Wodka</der>)… menos <das>das Bier</das> 🍺.",
+      "de": "Personen auf -er, Nomen auf -ling und -ismus, Tage, Monate und Jahreszeiten sind maskulin.",
+      "formula": ["lehren (enseñar) → *der* Lehrer", "Montag · Mai · Winter → *der*"],
+      "examples": [
+        { "de": "<der>der Lehrer</der>", "say": "deea léera", "es": "el profesor", "icon": "🧑‍🏫" },
+        { "de": "<der>der Montag</der>", "say": "deea móontaak", "es": "el lunes", "icon": "📅" },
+        { "de": "<der>der Frühling</der>", "say": "deea früüling", "es": "la primavera", "icon": "🌷" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Compuestos: manda la última",
+      "title_de": "Komposita: das letzte Wort zählt",
+      "icon": "🧩",
+      "color": "orange",
+      "es": "El alemán pega palabras como piezas de Lego: Haus (casa) + Tür (puerta) = Haustür (la puerta de casa). El género lo decide <mark>la última pieza</mark>, que es la importante. La primera solo dice «de qué tipo». Da igual lo larga que sea la palabra: mira solo el final.",
+      "de": "Bei zusammengesetzten Nomen bestimmt das letzte Wort den Artikel.",
+      "formula": ["das Haus + *die Tür* → *die* Haustür", "der Schlaf + *das Zimmer* → *das* Schlafzimmer"],
+      "examples": [
+        { "de": "<die>die Haustür</die>", "say": "dii háustüüa", "es": "la puerta de casa", "icon": "🚪" },
+        { "de": "<der>der Bahnhof</der>", "say": "deea báanhoof", "es": "la estación de tren", "icon": "🚉" },
+        { "de": "<das>das Schlafzimmer</das>", "say": "das shláaftsima", "es": "el dormitorio", "icon": "😴" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Plural: siempre die",
+      "title_de": "Plural: immer die",
+      "icon": "🟠",
+      "color": "yellow",
+      "es": "Da igual si la palabra es der, die o das: en plural el artículo es <mark>siempre</mark> <pl>die</pl>. ¡Un regalo! Lo difícil es la terminación del plural (-e, -en, -er…), que verás en → A1-16. Por eso apunta el plural junto a la palabra: <der>der Tisch</der>, -e. <i>Ojo: die puede ser femenino singular (die Lampe) o plural (die Lampen). La terminación te lo dice.</i>",
+      "de": "Im Plural ist der Artikel immer die.",
+      "formula": ["der Tisch → *die* Tische", "die Lampe → *die* Lampen", "das Bett → *die* Betten"],
+      "examples": [
+        { "de": "<pl>die Tische</pl>", "say": "dii tíshə", "es": "las mesas", "icon": "🍽️" },
+        { "de": "<pl>die Lampen</pl>", "say": "dii lámpən", "es": "las lámparas", "icon": "💡" },
+        { "de": "<pl>die Betten</pl>", "say": "dii bétən", "es": "las camas", "icon": "🛏️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Las cosas son él o ella",
+      "title_de": "er, sie, es auch für Dinge",
+      "icon": "👉",
+      "color": "purple",
+      "es": "En español la mesa es «ella». En alemán el pronombre copia el <b>género alemán</b>: <der>der</der> → <b>er</b>, <die>die</die> → <b>sie</b>, <das>das</das> → <b>es</b>, y el plural <pl>die</pl> → <b>sie</b>. «¿Dónde está la llave? Está aquí» se dice con er, porque es <der>der Schlüssel</der>. Si no sabes el artículo, tampoco sabes el pronombre: otra razón para aprenderlos juntos.",
+      "de": "Das Pronomen folgt dem Genus: der → er, die → sie, das → es, Plural → sie.",
+      "formula": ["der Schlüssel → *er*", "die Pizza → *sie*", "das Handy → *es*"],
+      "examples": [
+        { "de": "Wo ist <der>der Schlüssel</der>? — Er ist hier.", "say": "voo ist deea shlüsəl? eea ist hiia", "es": "¿Dónde está la llave? Está aquí.", "icon": "🔑" },
+        { "de": "<die>Die Pizza</die> ist heiß. Sie ist super!", "say": "dii pítsa ist hais. <u>s</u>ii ist <u>s</u>úupa", "es": "La pizza está caliente. ¡Está buenísima!", "icon": "🍕" },
+        { "de": "<das>Das Handy</das> ist neu. Es ist teuer.", "say": "das héndi ist noi. es ist tóia", "es": "El móvil es nuevo. Es caro.", "icon": "📱" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡Ojo! «Das ist…»",
+      "es": "En «<b>Das</b> ist der Chef» el das <em>no</em> es el artículo neutro: significa «esto / este / esta» y vale para todo. <i>Das ist der Tisch, das ist die Lampe, das ist das Bett.</i> Igual que en español decimos «esto es…» sin pensar en el género.",
+      "de": "„Das ist …“ passt für alle Nomen: Das ist der Tisch, die Lampe, das Bett."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las pistas del género",
+      "title_de": "Genus-Tipps auf einen Blick",
+      "icon": "🧭",
+      "head": ["Pista", "Género", "¿Fiable?", "Ejemplos"],
+      "rows": [
+        ["-ung, -heit, -keit, -schaft", "<die>die</die>", "siempre", "die Zeitung, die Freiheit, die Möglichkeit, die Freundschaft"],
+        ["-tion, -tät, -ei", "<die>die</die>", "siempre", "die Information, die Universität, die Bäckerei"],
+        ["-in (mujeres)", "<die>die</die>", "siempre", "die Lehrerin, die Freundin"],
+        ["-e", "<die>die</die>", "9 de cada 10", "die Lampe, die Tasse <i>(pero der Käse, das Auge)</i>"],
+        ["-chen, -lein", "<das>das</das>", "siempre", "das Mädchen, das Brötchen"],
+        ["verbo → sustantivo", "<das>das</das>", "siempre", "das Essen, das Leben"],
+        ["-um, -ment", "<das>das</das>", "casi siempre", "das Zentrum, das Dokument <i>(pero der Moment)</i>"],
+        ["personas en -er", "<der>der</der>", "casi siempre", "der Lehrer, der Bäcker <i>(pero die Mutter)</i>"],
+        ["-ling, -ismus", "<der>der</der>", "casi siempre", "der Frühling, der Tourismus"],
+        ["días, meses, estaciones", "<der>der</der>", "siempre", "der Montag, der Mai, der Winter"],
+        ["palabra compuesta", "la de la última", "siempre", "die Haustür, das Schlafzimmer"],
+        ["plural", "<pl>die</pl>", "siempre", "die Tische, die Kinder"]
+      ],
+      "note": "¿Sin pista? Entonces toca memorizar con color e imagen (mira el truco final).",
+      "note_de": "Keine Endung? Dann mit Farbe und Bild lernen."
+    },
+    {
+      "t": "vocab",
+      "title": "Tu primera casa en alemán",
+      "title_de": "Deine erste Wohnung",
+      "icon": "🏡",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Stuhl</der>, ¨-e", "es": "la silla", "icon": "🪑", "say": "deea shtuul" },
+        { "de": "<der>der Schlüssel</der>, -", "es": "la llave", "icon": "🔑", "say": "deea shlüsəl" },
+        { "de": "<der>der Kühlschrank</der>, ¨-e", "es": "la nevera", "icon": "🧊", "say": "deea küülshrank" },
+        { "de": "<der>der Löffel</der>, -", "es": "la cuchara", "icon": "🥄", "say": "deea löfəl" },
+        { "de": "<die>die Tür</die>, -en", "es": "la puerta", "icon": "🚪", "say": "dii tüüa" },
+        { "de": "<die>die Lampe</die>, -n", "es": "la lámpara", "icon": "💡", "say": "dii lámpə" },
+        { "de": "<die>die Tasse</die>, -n", "es": "la taza", "icon": "☕", "say": "dii tásə" },
+        { "de": "<die>die Gabel</die>, -n", "es": "el tenedor", "icon": "🍴", "say": "dii gáabəl" },
+        { "de": "<das>das Bett</das>, -en", "es": "la cama", "icon": "🛏️", "say": "das bet" },
+        { "de": "<das>das Fenster</das>, -", "es": "la ventana", "icon": "🪟", "say": "das fénsta" },
+        { "de": "<das>das Messer</das>, -", "es": "el cuchillo", "icon": "🔪", "say": "das mésa" },
+        { "de": "<das>das Sofa</das>, -s", "es": "el sofá", "icon": "🛋️", "say": "das <u>s</u>óofa" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Das ist <der>der Chef</der>, Herr Weber.", "say": "das ist deea shef, her véeba", "es": "Este es el jefe, el señor Weber.", "icon": "👔" },
+        { "de": "<der>Der Kaffee</der> ist kalt.", "say": "deea káfe ist kalt", "es": "El café está frío.", "icon": "☕" },
+        { "de": "<die>Die Wohnung</die> ist klein, aber schön.", "say": "dii vóonung ist klain, áaba shöön", "es": "El piso es pequeño, pero bonito.", "icon": "🏠" },
+        { "de": "<das>Das Zimmer</das> ist hell.", "say": "das tsíma ist hel", "es": "La habitación es luminosa.", "icon": "☀️" },
+        { "de": "Wo ist <die>die Toilette</die>?", "say": "voo ist dii toalétə?", "es": "¿Dónde está el baño?", "icon": "🚻" },
+        { "de": "<pl>Die Kinder</pl> sind laut.", "say": "dii kínda <u>s</u>int laut", "es": "Los niños hacen mucho ruido.", "icon": "🧒" },
+        { "de": "<der>Der Zug</der> hat Verspätung. Wie immer!", "say": "deea tsuuk hat feashpéetung. vii íma!", "es": "El tren lleva retraso. ¡Como siempre!", "icon": "🚆" },
+        { "de": "Jonas, <der>der Kühlschrank</der> ist leer!", "say": "yóonas, deea küülshrank ist léea!", "es": "¡Jonas, la nevera está vacía!", "icon": "🧊" },
+        { "de": "<das>Das Brötchen</das> ist frisch.", "say": "das bröötçən ist frish", "es": "El panecillo está recién hecho.", "icon": "🥐" },
+        { "de": "<die>Die Bäckerei</die> ist um die Ecke.", "say": "dii bekərái ist um dii ékə", "es": "La panadería está a la vuelta de la esquina.", "icon": "🥨" },
+        { "de": "<die>Die Lampe</die> ist neu. Sie ist schön.", "say": "dii lámpə ist noi. <u>s</u>ii ist shöön", "es": "La lámpara es nueva. Es bonita.", "icon": "💡" },
+        { "de": "<der>Der Montag</der> ist schrecklich.", "say": "deea móontaak ist shrékliç", "es": "El lunes es horrible.", "icon": "😩" },
+        { "de": "<das>Das Problem</das> ist klein.", "say": "das probléem ist klain", "es": "El problema es pequeño.", "icon": "🤏" },
+        { "de": "<das>Das Bier</das> ist kalt. Prost!", "say": "das biia ist kalt. proost!", "es": "La cerveza está fría. ¡Salud!", "icon": "🍺" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "articulo",
+      "items": [
+        { "bad": "die Tisch", "good": "<der>der Tisch</der>", "why": "En español es «la mesa», pero en alemán es masculino. No traduzcas el género.", "why_de": "Das Genus ist nicht wie im Spanischen." },
+        { "bad": "der Mädchen", "good": "<das>das Mädchen</das>", "why": "Manda -chen: siempre das, aunque sea una chica.", "why_de": "Nomen auf -chen sind immer neutral." },
+        { "bad": "der Zeitung", "good": "<die>die Zeitung</die>", "why": "-ung es siempre die.", "why_de": "Nomen auf -ung sind immer feminin." },
+        { "bad": "der Problem", "good": "<das>das Problem</das>", "why": "Es «el problema», pero en alemán es neutro, como das Thema (el tema) y das System (el sistema).", "why_de": "Problem, Thema und System sind neutral." },
+        { "bad": "das Haustür", "good": "<die>die Haustür</die>", "why": "En un compuesto manda la última palabra: die Tür.", "why_de": "Das letzte Wort bestimmt den Artikel." },
+        { "bad": "der Kinder", "good": "<pl>die Kinder</pl>", "why": "Todo plural lleva die, sea cual sea el género.", "why_de": "Im Plural immer die." },
+        { "bad": "Der Schlüssel ist hier. Es ist klein.", "good": "Der Schlüssel ist hier. <b>Er</b> ist klein.", "why": "der → er. Las cosas también son «él» o «ella».", "why_de": "der → er, die → sie, das → es." },
+        { "bad": "Tisch (en tu libreta, sin artículo)", "good": "<der>der Tisch</der>, -e", "why": "Una palabra sin artículo está aprendida a medias. Apunta artículo, color y plural.", "why_de": "Lerne immer Artikel und Plural mit." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo aprender un sustantivo nuevo",
+      "title_de": "So lernst du ein neues Nomen",
+      "color": "orange",
+      "items": [
+        { "es": "Nunca apuntes la palabra sola. Escribe <b>artículo + palabra + plural</b>: <der>der Tisch</der>, -e.", "de": "Schreib immer Artikel, Nomen und Plural." },
+        { "es": "Píntala de su <b>color</b>: azul, rojo o verde. Truco: pon post-its de colores en los muebles de casa 🏠.", "de": "Mal das Wort in seiner Farbe an." },
+        { "es": "Mira la <b>terminación</b>: ¿-ung, -chen, -er, -ling…? Si hay pista, úsala.", "de": "Achte auf die Endung." },
+        { "es": "Si no hay pista, crea una <b>imagen loca</b> con su personaje: vikingo (der), reina (die) o bebé (das).", "de": "Keine Endung? Mach ein verrücktes Bild im Kopf." },
+        { "es": "Dila en voz alta <mark>siempre con artículo</mark>: «der Tisch, der Tisch, der Tisch». Pronto «die Tisch» te sonará raro.", "de": "Sag das Nomen immer laut mit Artikel." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Primer día en la WG",
+      "title_de": "Der erste Tag in der WG",
+      "lines": [
+        { "who": "Jonas", "de": "Hallo! Komm rein. Das ist <die>die Küche</die>.", "say": "hálo! kom rain. das ist dii küçə", "es": "¡Hola! Pasa. Esta es la cocina." },
+        { "who": "Tú", "de": "Schön! Ist <der>der Kühlschrank</der> neu?", "say": "shöön! ist deea küülshrank noi?", "es": "¡Qué bonita! ¿La nevera es nueva?" },
+        { "who": "Jonas", "de": "Ja, aber er ist leer. Sorry!", "say": "yaa, áaba eea ist léea. sóri!", "es": "Sí, pero está vacía. ¡Perdón!" },
+        { "who": "Tú", "de": "Kein Problem. Und wo ist <das>das Bad</das>?", "say": "kain probléem. unt voo ist das baat?", "es": "No pasa nada. ¿Y dónde está el baño?" },
+        { "who": "Jonas", "de": "<das>Das Bad</das> ist hier links. Und das ist dein Zimmer.", "say": "das baat ist hiia links. unt das ist dain tsíma", "es": "El baño está aquí, a la izquierda. Y esta es tu habitación." },
+        { "who": "Tú", "de": "Super! <das>Das Bett</das> ist groß und <das>das Fenster</das> auch.", "say": "<u>s</u>úupa! das bet ist groos unt das fénsta auj", "es": "¡Genial! La cama es grande, y la ventana también." },
+        { "who": "Jonas", "de": "Und das ist <der>der Schlüssel</der>. Achtung: <der>Der Müll</der> ist hier sehr wichtig!", "say": "unt das ist deea shlüsəl. ájtung: deea mül ist hiia <u>s</u>eea víçtiç!", "es": "Y esta es la llave. Ojo: ¡aquí la basura es muy importante!" },
+        { "who": "Tú", "de": "<der>Der Müll</der>? Ah… Frau Schmidt, oder? 😅", "say": "deea mül? aa… frau shmit, óoda?", "es": "¿La basura? Ah… La señora Schmidt, ¿no?" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El vikingo, la reina y el bebé",
+      "title_de": "Wikinger, Königin und Baby",
+      "es": "Dale a cada género un personaje: <der>der</der> = un <b>vikingo</b> azul 🧔, <die>die</die> = una <em>reina</em> roja 👸, <das>das</das> = un bebé verde 👶. Para cada palabra sin pista, imagina a su personaje con ella: el vikingo da un puñetazo en <der>der Tisch</der>, la reina come con <die>die Gabel</die> de oro y el bebé juega con <das>das Messer</das> (¡peligro!). Cuanto más absurda, mejor se queda.",
+      "de": "der = Wikinger, die = Königin, das = Baby. Mach für jedes Nomen ein lustiges Bild."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Rodea el artículo",
+      "title_de": "Kreise den Artikel ein",
+      "icon": "⭕",
+      "es": "Mira la terminación y rodea el artículo correcto.",
+      "de": "Achte auf die Endung und kreise den richtigen Artikel ein.",
+      "items": [
+        { "q": "[der|die|das] Zeitung", "a": "die" },
+        { "q": "[der|die|das] Mädchen", "a": "das" },
+        { "q": "[der|die|das] Lehrer", "a": "der" },
+        { "q": "[der|die|das] Freiheit", "a": "die" },
+        { "q": "[der|die|das] Brötchen", "a": "das" },
+        { "q": "[der|die|das] Montag", "a": "der" },
+        { "q": "[der|die|das] Freundin", "a": "die" },
+        { "q": "[der|die|das] Essen <i>(la comida)</i>", "a": "das" },
+        { "q": "[der|die|das] Frühling", "a": "der" },
+        { "q": "[der|die|das] Universität", "a": "die" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Por colores",
+      "title_de": "Nach Farben sortieren",
+      "icon": "🎨",
+      "es": "Escribe cada palabra en su columna. Después, píntalas de su color.",
+      "de": "Schreib jedes Nomen in die richtige Spalte.",
+      "cats": [
+        { "name": "🔵 der", "words": ["Löffel", "Stuhl", "Sommer", "Bäcker", "Mai", "Schlüssel"] },
+        { "name": "🔴 die", "words": ["Gabel", "Lampe", "Wohnung", "Tasse", "Lehrerin", "Bäckerei"] },
+        { "name": "🟢 das", "words": ["Messer", "Bett", "Fenster", "Brötchen", "Leben", "Zentrum"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada palabra con su traducción. Fíjate: ¡ningún género coincide!",
+      "de": "Verbinde die Wörter. Kein Genus ist gleich!",
+      "pairs": [
+        ["<der>der Tisch</der>", "la mesa"],
+        ["<die>die Gabel</die>", "el tenedor"],
+        ["<das>das Mädchen</das>", "la chica"],
+        ["<die>die Sonne</die>", "el sol"],
+        ["<der>der Mond</der>", "la luna"],
+        ["<das>das Messer</das>", "el cuchillo"],
+        ["<der>der Löffel</der>", "la cuchara"],
+        ["<das>das Bett</das>", "la cama"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Detective de terminaciones",
+      "title_de": "Endungsdetektiv",
+      "icon": "🕵️",
+      "es": "Son palabras nuevas, pero la terminación te chiva el artículo. Completa con der, die o das.",
+      "de": "Neue Wörter! Die Endung verrät den Artikel.",
+      "bank": ["der", "die", "das"],
+      "items": [
+        { "q": "___ Möglichkeit <i>(la posibilidad)</i>", "a": "die" },
+        { "q": "___ Schmetterling <i>(la mariposa)</i>", "a": "der" },
+        { "q": "___ Rechnung <i>(la cuenta)</i>", "a": "die" },
+        { "q": "___ Kätzchen <i>(el gatito)</i>", "a": "das" },
+        { "q": "___ Gesundheit <i>(la salud)</i>", "a": "die" },
+        { "q": "___ Tourismus <i>(el turismo)</i>", "a": "der" },
+        { "q": "___ Mannschaft <i>(el equipo)</i>", "a": "die" },
+        { "q": "___ Schwimmen <i>(la natación)</i>", "a": "das" },
+        { "q": "___ Dezember <i>(diciembre)</i>", "a": "der" },
+        { "q": "___ Polizei <i>(la policía)</i>", "a": "die" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Manda la última",
+      "title_de": "Das letzte Wort zählt",
+      "icon": "🧩",
+      "es": "Mira la última pieza del compuesto y escribe su artículo.",
+      "de": "Schau auf das letzte Wort und schreib den Artikel.",
+      "bank": ["der", "die", "das"],
+      "items": [
+        { "q": "der Kaffee + die Tasse → ___ Kaffeetasse", "a": "die" },
+        { "q": "der Apfel + der Saft → ___ Apfelsaft", "a": "der" },
+        { "q": "die Küche + der Tisch → ___ Küchentisch", "a": "der" },
+        { "q": "die Stadt + das Zentrum → ___ Stadtzentrum", "a": "das" },
+        { "q": "das Bier + der Garten → ___ Biergarten", "a": "der" },
+        { "q": "das Handy + die Nummer → ___ Handynummer", "a": "die" },
+        { "q": "das Haus + der Schlüssel → ___ Hausschlüssel", "a": "der" },
+        { "q": "die Kinder + das Zimmer → ___ Kinderzimmer", "a": "das" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Er, sie o es?",
+      "title_de": "Er, sie oder es?",
+      "icon": "👉",
+      "es": "Rodea el pronombre correcto. Piensa en el artículo, no en el español.",
+      "de": "Kreise das richtige Pronomen ein.",
+      "items": [
+        { "q": "Wo ist die Tasse? — [Er|Sie|Es] ist hier.", "a": "Sie" },
+        { "q": "Der Kaffee ist kalt. [Er|Sie|Es] ist nicht gut.", "a": "Er" },
+        { "q": "Das Bett ist groß. [Er|Sie|Es] ist neu.", "a": "Es" },
+        { "q": "Wo ist der Schlüssel? — [Er|Sie|Es] ist dort.", "a": "Er" },
+        { "q": "Die Wohnung ist schön. [Er|Sie|Es] ist hell.", "a": "Sie" },
+        { "q": "Das Handy ist teuer. [Er|Sie|Es] ist neu.", "a": "Es" },
+        { "q": "Der Zug ist spät. [Er|Sie|Es] kommt um acht.", "a": "Er" },
+        { "q": "Die Kinder sind laut. [Er|Sie|Es] spielen.", "a": "Sie" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa los huecos con ayuda del vocabulario de la casa.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Español", "Artículo + sustantivo", "Pronombre", "Plural"],
+      "rows": [
+        ["la mesa", "?der Tisch", "?er", "die Tische"],
+        ["la lámpara", "die Lampe", "?sie", "?die Lampen"],
+        ["la cama", "?das Bett", "?es", "die Betten"],
+        ["?la cuchara", "der Löffel", "er", "?die Löffel"],
+        ["la taza", "?die Tasse", "?sie", "die Tassen"],
+        ["la ventana", "das Fenster", "?es", "?die Fenster"],
+        ["?la silla", "der Stuhl", "?er", "die Stühle"],
+        ["el tenedor", "?die Gabel", "sie", "?die Gabeln"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Todas las palabras terminadas en -ung son femeninas.", "a": true },
+        { "q": "Mädchen es femenino porque significa «chica».", "a": false, "why": "es das: -chen siempre es neutro" },
+        { "q": "En plural el artículo es siempre die.", "a": true },
+        { "q": "Si en español es femenino, en alemán también.", "a": false, "why": "die Sonne = el sol, der Tisch = la mesa" },
+        { "q": "En «das Schlafzimmer» el género lo decide Zimmer.", "a": true },
+        { "q": "Los días de la semana son das.", "a": false, "why": "son der: der Montag, der Freitag" },
+        { "q": "Para hablar de der Schlüssel uso el pronombre er.", "a": true },
+        { "q": "«Das ist die Lampe» está mal porque Lampe es femenino.", "a": false, "why": "das ist = esto es, y vale para todo" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cambia por er, sie o es",
+      "title_de": "Ersetze durch ein Pronomen",
+      "icon": "🔁",
+      "es": "Escribe la frase con el pronombre en lugar del sustantivo.",
+      "de": "Schreib den Satz mit er, sie oder es.",
+      "items": [
+        { "q": "Der Kaffee ist heiß.", "a": "Er ist heiß." },
+        { "q": "Die Wohnung ist teuer.", "a": "Sie ist teuer." },
+        { "q": "Das Zimmer ist klein.", "a": "Es ist klein." },
+        { "q": "Der Bahnhof ist dort.", "a": "Er ist dort." },
+        { "q": "Die Lampe ist kaputt.", "a": "Sie ist kaputt." },
+        { "q": "Das Fenster ist offen.", "a": "Es ist offen." },
+        { "q": "Die Kinder sind müde.", "a": "Sie sind müde." },
+        { "q": "Das Mädchen ist nett.", "a": "Es ist nett. (Hablando, también se oye «Sie ist nett».)" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras y escribe la frase. Píntale el artículo de su color.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "Küche / die / Das / ist", "a": "Das ist die Küche." },
+        { "q": "ist / der / Wo / Bahnhof / ?", "a": "Wo ist der Bahnhof?" },
+        { "q": "ist / Das / kalt / Wasser", "a": "Das Wasser ist kalt." },
+        { "q": "neu / Der / ist / Kühlschrank", "a": "Der Kühlschrank ist neu." },
+        { "q": "sind / Die / laut / Nachbarn", "a": "Die Nachbarn sind laut." },
+        { "q": "Schlüssel / ist / Wo / der / ?", "a": "Wo ist der Schlüssel?" },
+        { "q": "das / Zimmer / ist / Das", "a": "Das ist das Zimmer." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Die Tisch ist groß.", "a": "Der Tisch ist groß." },
+        { "q": "Der Mädchen ist nett.", "a": "Das Mädchen ist nett." },
+        { "q": "Das Zeitung ist neu.", "a": "Die Zeitung ist neu." },
+        { "q": "Der Schlüssel ist hier. Es ist klein.", "a": "Der Schlüssel ist hier. Er ist klein." },
+        { "q": "Der Kinder sind müde.", "a": "Die Kinder sind müde." },
+        { "q": "Der Problem ist groß.", "a": "Das Problem ist groß." },
+        { "q": "Das Haustür ist offen.", "a": "Die Haustür ist offen." },
+        { "q": "Die Montag ist schlimm.", "a": "Der Montag ist schlimm." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿der, die o das? ¿Hay alguna pista?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "La leche está fría.", "a": "Die Milch ist kalt." },
+        { "q": "El niño se llama Leo. <i>(Kind)</i>", "a": "Das Kind heißt Leo." },
+        { "q": "¿Dónde está la estación de tren?", "a": "Wo ist der Bahnhof?" },
+        { "q": "El piso es grande.", "a": "Die Wohnung ist groß." },
+        { "q": "Esta es la habitación.", "a": "Das ist das Zimmer." },
+        { "q": "El café está caliente. Está muy bueno.", "a": "Der Kaffee ist heiß. Er ist sehr gut." },
+        { "q": "La puerta de casa está abierta.", "a": "Die Haustür ist offen." },
+        { "q": "Los panecillos están recién hechos.", "a": "Die Brötchen sind frisch." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht laut und beantworte die Fragen.",
+      "text_title": "Meine neue WG",
+      "text": [
+        "Hallo Sophie! Ich wohne jetzt in Berlin. Mein Mitbewohner heißt Jonas. Die Wohnung ist alt, aber schön.",
+        "Die Küche ist groß und der Kühlschrank ist neu. Er ist aber immer leer! Mein Zimmer ist klein, aber das Bett ist bequem und das Fenster ist groß.",
+        "Das Problem? Der Müll! Frau Schmidt, die Vermieterin, ist sehr streng. Liebe Grüße!"
+      ],
+      "items": [
+        { "q": "La cocina es pequeña.", "tf": true, "a": false, "why": "Die Küche ist groß." },
+        { "q": "La nevera es nueva.", "tf": true, "a": true },
+        { "q": "La habitación es grande.", "tf": true, "a": false, "why": "Mein Zimmer ist klein." },
+        { "q": "En «Er ist aber immer leer», ¿quién es er?", "a": "der Kühlschrank (la nevera)" },
+        { "q": "Copia del texto dos palabras con der, dos con die y dos con das.", "a": "der Kühlschrank, der Müll · die Wohnung, die Küche · das Bett, das Fenster (también das Problem)" },
+        { "q": "¿Por qué Vermieterin lleva die?", "a": "Porque acaba en -in: es una mujer (la casera)." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de sustantivos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, dila en voz alta con su artículo.",
+      "de": "Finde die 10 Nomen und sag sie mit Artikel.",
+      "words": ["Zeitung", "Mädchen", "Lehrer", "Montag", "Freiheit", "Brötchen", "Wohnung", "Sommer", "Lampe", "Fenster"],
+      "clues": ["die Zeitung · el periódico", "das Mädchen · la chica", "der Lehrer · el profesor", "der Montag · el lunes", "die Freiheit · la libertad", "das Brötchen · el panecillo", "die Wohnung · el piso", "der Sommer · el verano", "die Lampe · la lámpara", "das Fenster · la ventana"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre tu casa. Usa colores para der, die y das.",
+      "de": "Schreib über deine Wohnung.",
+      "items": [
+        { "q": "Presenta 3 cosas de tu casa con «Das ist…».", "lines": 2, "a": "Ej.: Das ist der Tisch. Das ist die Lampe. Das ist das Sofa." },
+        { "q": "Escribe 2 frases con er, sie o es para una cosa.", "lines": 2, "a": "Ej.: Der Kaffee ist kalt. Er ist nicht gut." },
+        { "q": "Elige 3 sustantivos sin pista y crea una imagen loca (vikingo, reina, bebé).", "lines": 2, "a": "Ej.: der Löffel: un vikingo come sopa con una cuchara gigante." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé que hay tres géneros y sus colores: <der>der</der>, <die>die</die>, <das>das</das>.", "de": "Ich kenne der, die und das." },
+    { "es": "Sé que el género no copia al español: <der>der Tisch</der>, <die>die Gabel</die>.", "de": "Das Genus ist anders als im Spanischen." },
+    { "es": "Reconozco las terminaciones: -ung → die, -chen → das, -ling → der.", "de": "Ich erkenne die typischen Endungen." },
+    { "es": "En un compuesto miro la última palabra: <die>die Haustür</die>.", "de": "Bei Komposita zählt das letzte Wort." },
+    { "es": "Uso er, sie y es también para cosas: Der Schlüssel? Er ist hier.", "de": "Ich sage er, sie, es auch für Dinge." },
+    { "es": "Apunto cada sustantivo con artículo, color y plural.", "de": "Ich lerne jedes Nomen mit Artikel und Plural." }
+  ]
+}

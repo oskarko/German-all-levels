@@ -1,0 +1,588 @@
+{
+  "id": "B1-13",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "WARTEN <em>AUF</em>, DENKEN <em>AN</em>",
+  "file_title": "warten auf denken an",
+  "subtitle": "Verben mit Präposition · verbos con preposición fija",
+  "icon": "🧲",
+  "map": {
+    "center": "Muchos verbos llevan una <b>preposición fija</b>: warten <b>auf</b>, denken <b>an</b>. ¡Apréndelos en pack, con su caso!",
+    "listen": "Ich freue mich darauf",
+    "nodes": [
+      { "title": "Verbo + preposición", "icon": "🧲", "color": "blue", "rows": [["warten <b>auf</b>", "esperar (a)"], ["denken <b>an</b>", "pensar en"], ["träumen <b>von</b>", "soñar con"]], "after": "Van en pack: apréndelos juntos." },
+      { "title": "No traduzcas", "icon": "🙅", "color": "red", "items": ["<s>denken in</s> → denken <b>an</b>", "<s>warten für</s> → warten <b>auf</b>", "<s>träumen mit</s> → träumen <b>von</b>"] },
+      { "title": "¿Qué caso?", "icon": "🦎", "color": "purple", "items": ["<b>über</b> y casi todo <b>auf</b> → acusativo", "<b>von, mit, nach, zu, vor</b> → dativo", "<b>an</b>: depende del verbo, ¡míralo!"] },
+      { "title": "Cosas: da- y wo-", "icon": "📦", "color": "green", "rows": [["Ich warte <b>darauf</b>.", "eso"], ["<b>Worauf</b> wartest du?", "¿a qué?"]], "after": "Con vocal, una r: da<b>r</b>an, wo<b>r</b>an" },
+      { "title": "Personas: pronombre", "icon": "🧑", "color": "orange", "rows": [["Ich warte <b>auf ihn</b>.", "a él"], ["<b>Auf wen</b> wartest du?", "¿a quién?"]], "after": "Con dativo: <b>mit wem?</b> <b>von wem?</b>" },
+      { "title": "freuen: auf o über", "icon": "🎁", "color": "pink", "rows": [["sich freuen <b>auf</b>", "lo que vendrá ⏩"], ["sich freuen <b>über</b>", "lo que ya tienes"]], "art": "🎉" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich warte für den Bus."],
+      "good": ["Ich warte <b>auf</b> den Bus. ⏳"],
+      "note": "«Esperar» es warten auf + acusativo. No traduzcas palabra por palabra: aprende cada verbo con su preposición."
+    },
+    "mini": {
+      "es": "Escribe la preposición:",
+      "de": "Schreib die Präposition.",
+      "items": [
+        { "q": "⏳ Ich warte ___ den Bus.", "a": "auf" },
+        { "q": "💭 Ich denke oft ___ dich.", "a": "an" },
+        { "q": "🎨 Er interessiert sich ___ Kunst.", "a": "für" },
+        { "q": "🐕 Sie hat Angst ___ Hunden.", "a": "vor" },
+        { "q": "🏡 Ich träume ___ einem Haus.", "a": "von" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es un verbo con preposición?",
+      "title_de": "Was sind Verben mit Präposition?",
+      "icon": "🔎",
+      "es": "Una <b>preposición</b> es una palabrita como «en, con, de, a». En español hay verbos que la llevan pegada: pensar <b>en</b> ti, soñar <b>con</b> la playa, depender <b>de</b> algo. El alemán hace lo mismo, pero <mark>casi nunca con la misma preposición</mark>: pensar en = denken <b>an</b>, soñar con = träumen <b>von</b>. Además, cada pack exige un <b>caso</b> fijo. No hay lógica que valga: se aprenden como el artículo de un sustantivo, de memoria y en pareja.",
+      "de": "Viele Verben haben eine feste Präposition mit einem festen Kasus: warten auf + Akkusativ, träumen von + Dativ. Lerne Verb, Präposition und Kasus zusammen.",
+      "formula": ["warten + *auf* + den Bus → esperar el bus", "denken + *an* + dich → pensar en ti", "träumen + *von* + dem Urlaub → soñar con las vacaciones"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Verbo y preposición, un pack",
+      "title_de": "Verb und Präposition: ein Paket",
+      "icon": "🧲",
+      "es": "Aquí la preposición no dice «dónde» ni «cuándo»: es parte del verbo, como un imán que siempre arrastra la misma pieza. Por eso en tu libreta no apuntes «warten = esperar», sino <mark>warten auf + A = esperar (a)</mark>. La A es de acusativo y la D, de dativo. Ojo: el español «esperar el bus» no lleva preposición, pero el alemán sí: warten <b>auf</b> den Bus.",
+      "de": "Die Präposition gehört zum Verb. Lerne immer: warten auf + Akkusativ.",
+      "formula": ["warten *auf* + A", "denken *an* + A", "Angst haben *vor* + D"],
+      "examples": [
+        { "de": "Ich warte auf <der>den Bus</der>.", "es": "Espero el autobús.", "icon": "🚌" },
+        { "de": "Lena denkt an <das>das Meeting</das>.", "es": "Lena piensa en la reunión.", "icon": "💼" },
+        { "de": "Jonas hat Angst vor <die>der Spinne</die>.", "es": "Jonas tiene miedo de la araña.", "icon": "🕷️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · La preposición no se traduce",
+      "title_de": "Die Präposition nicht übersetzen",
+      "icon": "🙅",
+      "color": "red",
+      "es": "Si traduces la preposición española, fallarás casi siempre: «enamorarse <b>de</b>» es sich verlieben <b>in</b> (¡enamorarse «en» alguien!), «interesarse <b>por</b>» es sich interessieren <b>für</b> y «participar <b>en</b>» es teilnehmen <b>an</b>. Alguna vez coincide, como depender <b>de</b> = abhängen <b>von</b>, pero es pura suerte. <i>Truco: piensa en la preposición alemana como un apellido del verbo.</i>",
+      "de": "Die deutsche Präposition ist oft anders als die spanische: sich verlieben in, nicht von.",
+      "examples": [
+        { "de": "Sophie hat sich in <der>einen Münchner</der> verliebt.", "say": "<u>s</u>ofíi hat <u>s</u>iç in áinən münçna fealíipt", "es": "Sophie se ha enamorado de un muniqués.", "icon": "😍" },
+        { "de": "Ich interessiere mich für <die>Politik</die>.", "es": "Me intereso por la política.", "icon": "🗳️" },
+        { "de": "Wir nehmen an <der>dem Kurs</der> teil.", "es": "Participamos en el curso.", "icon": "🎓" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · ¿Acusativo o dativo?",
+      "title_de": "Akkusativ oder Dativ?",
+      "icon": "🦎",
+      "color": "purple",
+      "es": "Recuerda: el <b>acusativo</b> es el caso de «den / einen» (Ich sehe <b>den</b> Bus) y el <b>dativo</b>, el de «dem / der / den …n» (mit <b>dem</b> Bus). Cada pack trae su caso. Truco: <mark>über → siempre acusativo</mark>; <b>auf</b> → casi siempre acusativo; las preposiciones que ya son de dativo (<b>von, mit, nach, zu, bei, aus</b>, → A2-06) siguen con dativo; <b>vor</b> → dativo. El único traicionero es <b>an</b>: denken an + A, pero teilnehmen an + D. <i>Aquí no importa si hay movimiento (→ A2-08).</i>",
+      "de": "über und meistens auf: Akkusativ. von, mit, nach, zu, vor: Dativ. Bei an musst du den Kasus lernen.",
+      "formula": ["sprechen *über* + den Chef (A)", "träumen *von* + dem Urlaub (D)", "denken *an* + A · teilnehmen *an* + D"],
+      "examples": [
+        { "de": "Wir sprechen über <der>den Chef</der>.", "es": "Hablamos del jefe.", "icon": "🗣️" },
+        { "de": "Ich träume vom <der>Urlaub</der>.", "es": "Sueño con las vacaciones.", "icon": "🏖️" },
+        { "de": "Er nimmt an <die>der Party</die> teil.", "es": "Él participa en la fiesta.", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Con sich: reflexivos con preposición",
+      "title_de": "Reflexive Verben mit Präposition",
+      "icon": "🪞",
+      "color": "teal",
+      "es": "Muchos packs llevan además <b>sich</b> (→ A2-14): sich interessieren <b>für</b>, sich erinnern <b>an</b> (acordarse de), sich kümmern <b>um</b> (ocuparse de), sich ärgern <b>über</b> (enfadarse por), sich beschweren <b>über</b> (quejarse de). El orden es siempre el mismo: verbo, pronombre reflexivo y, más tarde, la preposición con su complemento. <mark>Tres piezas que aprender: sich + verbo + preposición.</mark>",
+      "de": "Viele reflexive Verben haben auch eine Präposition: sich erinnern an, sich kümmern um, sich ärgern über.",
+      "formula": ["Ich + *erinnere mich* + an + den Tag", "Frau Schmidt + *beschwert sich* + über + den Müll"],
+      "examples": [
+        { "de": "Ich erinnere mich an <der>den Tag</der>.", "es": "Me acuerdo de ese día.", "icon": "📅" },
+        { "de": "Frau Schmidt beschwert sich über <der>den Müll</der>.", "say": "frau shmit bəshvéeat <u>s</u>iç üüba deen mül", "es": "La señora Schmidt se queja de la basura.", "icon": "🗑️" },
+        { "de": "Mehmet kümmert sich um <der>den Laden</der>.", "say": "méemet kümat <u>s</u>iç um deen láadən", "es": "Mehmet se ocupa de la tienda.", "icon": "🏪" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · sich freuen auf o über",
+      "title_de": "sich freuen auf oder über",
+      "icon": "🎁",
+      "color": "pink",
+      "es": "Un verbo, dos preposiciones y dos sentidos. <b>sich freuen auf</b> = tener ganas de algo que <mark>todavía no ha llegado</mark> (el finde, las vacaciones). <b>sich freuen über</b> = alegrarse de algo que <mark>ya tienes o ya ha pasado</mark> (un regalo, una buena noticia). Truco: auf mira hacia delante, como una flecha ⏩; über es la sonrisa de después 🎉. Las dos van con acusativo.",
+      "de": "sich freuen auf = etwas kommt noch. sich freuen über = etwas ist schon da.",
+      "formula": ["Ich freue mich *auf* das Wochenende. ⏩", "Ich freue mich *über* das Geschenk. 🎉"],
+      "examples": [
+        { "de": "Ich freue mich auf <das>das Wochenende</das>.", "es": "Tengo ganas de que llegue el fin de semana.", "icon": "⏩" },
+        { "de": "Ich freue mich über <das>das Geschenk</das>.", "es": "Me alegro del regalo.", "icon": "🎁" },
+        { "de": "Lena freut sich über <die>die Gehaltserhöhung</die>.", "say": "léena froit <u>s</u>iç üüba dii gəhálts'eahööung", "es": "Lena se alegra de la subida de sueldo.", "icon": "💶" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Cosas: da- + preposición",
+      "title_de": "Sachen: da + Präposition",
+      "icon": "📦",
+      "color": "green",
+      "es": "Para no repetir una <b>cosa</b> o una idea, el alemán no dice <s>auf es</s>: pega <b>da-</b> a la preposición y crea un <b>da-compuesto</b>: <b>darauf</b>, <b>daran</b>, <b>davon</b>. Es como nuestro «en eso, de eso». Si la preposición empieza por vocal, mete una <b>r</b> de pegamento: da<b>r</b>auf, da<b>r</b>an, da<b>r</b>über. Se acentúa en la preposición: <code>daráuf</code>, <code>darán</code>.",
+      "de": "Bei Sachen: da + Präposition (darauf, daran, davon). Beginnt die Präposition mit Vokal, kommt ein r dazu.",
+      "formula": ["auf den Bus → *darauf*", "an das Meeting → *daran*", "von dem Urlaub → *davon*"],
+      "examples": [
+        { "de": "Wartest du auf den Bus? — Ja, ich warte darauf.", "say": "… yaa, iç vártə daráuf", "es": "¿Esperas el bus? —Sí, lo espero.", "icon": "🚌" },
+        { "de": "Denkst du an das Meeting? — Ja, ich denke daran.", "say": "… yaa, iç dénkə darán", "es": "¿Te acuerdas de la reunión? —Sí, pienso en ello.", "icon": "💼" },
+        { "de": "Jonas träumt vom Urlaub. Er spricht oft davon.", "say": "… eea shpriçt oft dafón", "es": "Jonas sueña con las vacaciones. Habla de ellas a menudo.", "icon": "🏝️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Preguntas sobre cosas: wo-",
+      "title_de": "Fragen nach Sachen: wo + Präposition",
+      "icon": "❓",
+      "color": "yellow",
+      "es": "Para preguntar por una cosa, lo mismo con <b>wo-</b>: <b>Worauf</b> wartest du? (¿A qué esperas?), <b>Woran</b> denkst du? (¿En qué piensas?), <b>Wovon</b> träumst du? (¿Con qué sueñas?). La r de pegamento también aparece: wo<b>r</b>auf, wo<b>r</b>über. <i>Hablando oirás «Auf was wartest du?». Se entiende, pero en un email queda mejor worauf.</i>",
+      "de": "Fragen nach Sachen: wo + Präposition (worauf, woran, wovon). Gesprochen auch: Auf was …?",
+      "formula": ["auf → *worauf?*", "an → *woran?*", "über → *worüber?*"],
+      "examples": [
+        { "de": "Worauf wartest du?", "say": "voráuf vártəst duu?", "es": "¿A qué estás esperando?", "icon": "⏳" },
+        { "de": "Woran denkst du gerade?", "say": "vorán dénkst duu gəráadə?", "es": "¿En qué piensas ahora?", "icon": "💭" },
+        { "de": "Worüber sprecht ihr?", "say": "vorüüba shpreçt iia?", "es": "¿De qué habláis?", "icon": "🗣️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Personas: preposición + pronombre",
+      "title_de": "Personen: Präposition + Pronomen",
+      "icon": "🧑",
+      "color": "orange",
+      "es": "Con <b>personas</b> (y animales queridos 🐶) <mark>nada de da- ni wo-</mark>. Se usa la preposición + pronombre: auf <b>ihn</b>, an <b>sie</b>, mit <b>ihm</b>. Para preguntar, preposición + <b>wen</b> (acusativo) o <b>wem</b> (dativo): <b>Auf wen</b> wartest du? <b>Mit wem</b> sprichst du? Así que la pregunta ya te chiva si hablamos de alguien o de algo.",
+      "de": "Bei Personen: Präposition + Pronomen (auf ihn, mit ihr). Frage: auf wen? mit wem?",
+      "formula": ["Ich warte auf Lena → auf *sie*", "Auf *wen* wartest du? (A)", "Mit *wem* sprichst du? (D)"],
+      "examples": [
+        { "de": "Ich warte auf Lena. Ich warte auf sie.", "es": "Espero a Lena. La espero.", "icon": "👩" },
+        { "de": "An wen denkst du? — An meine Oma.", "es": "¿En quién piensas? —En mi abuela.", "icon": "👵" },
+        { "de": "Mit wem sprichst du? — Mit Herrn Weber.", "es": "¿Con quién hablas? —Con el señor Weber.", "icon": "👔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 9,
+      "title": "9 · El da- que anuncia una frase",
+      "title_de": "da + Präposition vor einem Nebensatz",
+      "icon": "📢",
+      "color": "blue",
+      "es": "A veces lo que esperas o lo que te alegra no es una cosa, sino una <b>frase entera</b>. Entonces el da-compuesto hace de «anuncio»: <i>«Me hace ilusión que vengas»</i> = Ich freue mich <b>darauf</b>, dass du kommst. Detrás vienen dass, ob o zu + infinitivo (→ B1-12). Una joya de oficina: <mark>Das hängt davon ab, ob…</mark> (Eso depende de si…).",
+      "de": "Ein da-Wort kann einen Nebensatz ankündigen: Ich freue mich darauf, dass du kommst.",
+      "formula": ["Ich freue mich *darauf*, + dass du kommst", "Das hängt *davon* ab, + ob es regnet"],
+      "examples": [
+        { "de": "Ich freue mich darauf, dass du kommst.", "es": "Me hace ilusión que vengas.", "icon": "🤗" },
+        { "de": "Das hängt davon ab, ob es regnet.", "say": "das hengt dafón ap, op es réegnət", "es": "Eso depende de si llueve.", "icon": "🌧️" },
+        { "de": "Denk bitte daran, den Müll rauszubringen!", "say": "denk bítə darán, deen mül ráustsubring-ən", "es": "¡Acuérdate de sacar la basura, por favor!", "icon": "🗑️" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los verbos estrella",
+      "title_de": "Die wichtigsten Verben mit Präposition",
+      "icon": "⭐",
+      "head": ["Verbo + preposición", "Caso", "Español", "Ejemplo"],
+      "rows": [
+        ["warten <b>auf</b>", "A", "esperar (a)", "Ich warte auf den Zug."],
+        ["sich freuen <b>auf</b>", "A", "tener ganas de", "Ich freue mich auf den Urlaub."],
+        ["sich freuen <b>über</b>", "A", "alegrarse de", "Sie freut sich über die Blumen."],
+        ["denken <b>an</b>", "A", "pensar en", "Ich denke an dich."],
+        ["sich erinnern <b>an</b>", "A", "acordarse de", "Erinnerst du dich an mich?"],
+        ["sich interessieren <b>für</b>", "A", "interesarse por", "Er interessiert sich für Fußball."],
+        ["sprechen <b>über</b>", "A", "hablar de / sobre", "Wir sprechen über das Projekt."],
+        ["sich kümmern <b>um</b>", "A", "ocuparse de, cuidar de", "Wer kümmert sich um den Hund?"],
+        ["sich ärgern <b>über</b>", "A", "enfadarse por", "Ich ärgere mich über die Bahn."],
+        ["sich verlieben <b>in</b>", "A", "enamorarse de", "Er hat sich in Sophie verliebt."],
+        ["bitten <b>um</b>", "A", "pedir", "Ich bitte Sie um Hilfe."],
+        ["teilnehmen <b>an</b>", "D", "participar en", "Sie nimmt am Kurs teil."],
+        ["Angst haben <b>vor</b>", "D", "tener miedo de", "Ich habe Angst vor der Prüfung."],
+        ["träumen <b>von</b>", "D", "soñar con", "Sie träumt von einem Haus."],
+        ["abhängen <b>von</b>", "D", "depender de", "Das hängt vom Wetter ab."],
+        ["fragen <b>nach</b>", "D", "preguntar por", "Er fragt nach dem Weg."],
+        ["sprechen <b>mit</b>", "D", "hablar con", "Ich spreche mit dem Chef."]
+      ],
+      "note": "A = acusativo (den, einen, ihn) · D = dativo (dem, einem, ihm). Apunta siempre la letra con el verbo.",
+      "note_de": "A = Akkusativ, D = Dativ. Lerne den Kasus immer mit."
+    },
+    {
+      "t": "table",
+      "title": "Fábrica de da- y wo-",
+      "title_de": "da-Wörter und wo-Wörter",
+      "icon": "🏭",
+      "head": ["Preposición", "Cosa (da-)", "Pregunta (wo-)"],
+      "rows": [
+        ["auf", "darauf", "worauf?"],
+        ["an", "daran", "woran?"],
+        ["über", "darüber", "worüber?"],
+        ["um", "darum", "worum?"],
+        ["für", "dafür", "wofür?"],
+        ["von", "davon", "wovon?"],
+        ["mit", "damit", "womit?"],
+        ["nach", "danach", "wonach?"],
+        ["vor", "davor", "wovor?"]
+      ],
+      "note": "Empieza por vocal → r de pegamento: dar-, wor-.",
+      "note_de": "Vokal am Anfang → dar-, wor-."
+    },
+    {
+      "t": "compare",
+      "title": "¿Persona o cosa?",
+      "title_de": "Person oder Sache?",
+      "es": "La misma pregunta, dos respuestas distintas. Primero mira si es alguien o algo.",
+      "de": "Person: Präposition + Pronomen. Sache: da- / wo-.",
+      "cols": [
+        { "head": "🧑 Persona", "color": "orange", "items": ["Ich warte auf <b>Lena</b>.", "→ Ich warte <b>auf sie</b>.", "❓ <b>Auf wen</b> wartest du?", "Ich spreche mit <b>Jonas</b>.", "→ Ich spreche <b>mit ihm</b>.", "❓ <b>Mit wem</b> sprichst du?"] },
+        { "head": "📦 Cosa", "color": "green", "items": ["Ich warte auf <b>den Bus</b>.", "→ Ich warte <b>darauf</b>.", "❓ <b>Worauf</b> wartest du?", "Ich schreibe mit <b>dem Kuli</b>.", "→ Ich schreibe <b>damit</b>.", "❓ <b>Womit</b> schreibst du?"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Wir warten seit einer Stunde auf den Zug. Typisch Bahn!", "es": "Llevamos una hora esperando el tren. ¡Típico de la Deutsche Bahn!", "icon": "🚆" },
+        { "de": "Ich freue mich schon auf das Oktoberfest.", "es": "Ya tengo ganas de que llegue el Oktoberfest.", "icon": "🍺" },
+        { "de": "Herr Weber bittet uns um einen kurzen Bericht.", "es": "El señor Weber nos pide un informe breve.", "icon": "📝" },
+        { "de": "Ärgerst du dich immer noch über Jonas?", "es": "¿Sigues enfadado con Jonas?", "icon": "😤" },
+        { "de": "Kannst du dich bitte um die Pflanzen kümmern?", "es": "¿Puedes ocuparte de las plantas, por favor?", "icon": "🪴" },
+        { "de": "Erinnerst du dich an unseren ersten Tag in Berlin?", "es": "¿Te acuerdas de nuestro primer día en Berlín?", "icon": "🐻" },
+        { "de": "Mehmet fragt nach meiner Telefonnummer.", "es": "Mehmet me pregunta mi número de teléfono.", "icon": "📱" },
+        { "de": "Sophie interessiert sich sehr für spanische Filme.", "es": "A Sophie le interesan mucho las películas españolas.", "icon": "🎬" },
+        { "de": "Wovor hast du Angst? — Vor der Prüfung.", "say": "vofóoa hast duu angst? fooa dea prüfung", "es": "¿De qué tienes miedo? —Del examen.", "icon": "😰" },
+        { "de": "Ob wir grillen? Das hängt vom Wetter ab.", "es": "¿Que si hacemos barbacoa? Depende del tiempo.", "icon": "🌦️" },
+        { "de": "Darüber reden wir morgen im Meeting.", "say": "darüüba réedən viia mórguən im míiting", "es": "De eso hablamos mañana en la reunión.", "icon": "💼" },
+        { "de": "Ich habe nicht daran gedacht. Sorry!", "es": "No me he acordado. ¡Perdón!", "icon": "🙈" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "Ich warte für den Bus.", "good": "Ich warte <b>auf</b> den Bus.", "why": "Calco del inglés «wait for». Esperar es warten auf + A.", "why_de": "warten auf, nicht für." },
+        { "bad": "Ich denke in dich.", "good": "Ich denke <b>an</b> dich.", "why": "«Pensar en» no se traduce con in: es denken an + A.", "why_de": "denken an + Akkusativ." },
+        { "bad": "Ich träume mit dir.", "good": "Ich träume <b>von</b> dir.", "why": "«Soñar con» = träumen von + D. «Mit dir» suena a que dormís juntos 😅.", "why_de": "träumen von + Dativ." },
+        { "bad": "Ich habe Angst vor den Hund.", "good": "Ich habe Angst vor <b>dem</b> Hund.", "why": "Angst haben vor va con dativo: dem Hund.", "why_de": "Angst vor + Dativ." },
+        { "bad": "Der Bus? Ich warte schon lange auf ihn. <i>(en un email)</i>", "good": "Der Bus? Ich warte schon lange <b>darauf</b>.", "why": "Para cosas, lo correcto es el da-compuesto. «Auf ihn» se oye en la calle, pero queda flojo por escrito.", "why_de": "Bei Sachen: darauf." },
+        { "bad": "Worauf wartest du? — Auf Lena.", "good": "<b>Auf wen</b> wartest du? — Auf Lena.", "why": "Lena es una persona: auf wen?, no worauf?", "why_de": "Bei Personen: auf wen?" },
+        { "bad": "Ich freue mich auf das Geschenk. <i>(ya lo tienes en la mano)</i>", "good": "Ich freue mich <b>über</b> das Geschenk.", "why": "Si ya ha llegado, über. Auf es para lo que todavía no ha llegado.", "why_de": "Schon da: über. Kommt noch: auf." },
+        { "bad": "Ich interessiere mich in Musik.", "good": "Ich interessiere mich <b>für</b> Musik.", "why": "Interesarse por = sich interessieren für + A.", "why_de": "sich interessieren für." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo aprender un verbo con preposición",
+      "title_de": "So lernst du ein Verb mit Präposition",
+      "color": "orange",
+      "items": [
+        { "es": "Apunta el pack completo: <b>verbo + preposición + caso</b>. Por ejemplo: warten auf + A.", "de": "Schreib Verb, Präposition und Kasus." },
+        { "es": "Inventa una <b>frase loca</b> con un personaje: «Jonas wartet auf den Bus… seit 2019».", "de": "Mach einen lustigen Beispielsatz." },
+        { "es": "Añade la <b>pregunta</b> para cosa y persona: Worauf? · Auf wen?", "de": "Lerne die Fragen: worauf? auf wen?" },
+        { "es": "Añade la <b>respuesta corta</b>: Ich warte darauf. · Ich warte auf ihn.", "de": "Lerne die kurze Antwort: darauf, auf ihn." },
+        { "es": "Repasa en voz alta <mark>en bloque</mark>, como un trabalenguas: «warten auf, denken an, träumen von».", "de": "Wiederhole laut: warten auf, denken an, träumen von." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Esperando al jefe",
+      "title_de": "Warten auf den Chef",
+      "lines": [
+        { "who": "Lena", "de": "Worauf wartest du? Das Meeting fängt gleich an.", "es": "¿A qué esperas? La reunión empieza ya." },
+        { "who": "Tú", "de": "Ich warte auf Herrn Weber. Er wollte mit mir über das Projekt sprechen.", "es": "Espero al señor Weber. Quería hablar conmigo del proyecto." },
+        { "who": "Lena", "de": "Ach so. Hast du an die Zahlen gedacht?", "es": "Ah, vale. ¿Te has acordado de las cifras?" },
+        { "who": "Tú", "de": "Ja, natürlich habe ich daran gedacht! Hier ist der Bericht.", "es": "¡Sí, claro que me he acordado! Aquí está el informe." },
+        { "who": "Lena", "de": "Super. Er ärgert sich nämlich oft über Fehler.", "es": "Genial. Es que él se enfada a menudo por los errores." },
+        { "who": "Tú", "de": "Ich weiß. Aber ich habe keine Angst vor ihm.", "es": "Ya lo sé. Pero no le tengo miedo." },
+        { "who": "Lena", "de": "Sehr gut! Und danach? Freust du dich auf das Wochenende?", "es": "¡Muy bien! ¿Y después? ¿Tienes ganas de que llegue el finde?" },
+        { "who": "Tú", "de": "Und wie! Ich denke an nichts anderes. 😄", "es": "¡Y tanto! No pienso en otra cosa." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El cuento de los imanes",
+      "title_de": "Die Magnet-Geschichte",
+      "es": "Aprende los packs con una sola historia absurda y repítela en voz alta: <i>«Jonas <b>wartet auf</b> den Bus. <b>Er denkt an</b> Pizza, <b>träumt von</b> Urlaub und <b>hat Angst vor</b> Frau Schmidt. Sie <b>ärgert sich über</b> den Müll. Mehmet <b>kümmert sich um</b> alles.»</i> Seis verbos, seis imanes. Cuando dudes de una preposición, recita el cuento y la encontrarás.",
+      "de": "Lerne die Verben in einer lustigen Geschichte: Jonas wartet auf den Bus, denkt an Pizza und träumt von Urlaub."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Rodea la preposición",
+      "title_de": "Kreise die Präposition ein",
+      "icon": "⭕",
+      "es": "Rodea la preposición que va con el verbo.",
+      "de": "Kreise die richtige Präposition ein.",
+      "items": [
+        { "q": "Ich warte [für|auf|an] meine Freundin.", "a": "auf" },
+        { "q": "Denkst du [an|in|auf] den Termin?", "a": "an" },
+        { "q": "Sophie interessiert sich [für|an|über] Kunst.", "a": "für" },
+        { "q": "Wir sprechen [von|über|an] das Wetter.", "a": "über" },
+        { "q": "Jonas hat Angst [vor|von|für] Spinnen.", "a": "vor" },
+        { "q": "Ich träume [mit|von|über] einer Weltreise.", "a": "von" },
+        { "q": "Wer kümmert sich [um|für|an] die Katze?", "a": "um" },
+        { "q": "Er hat sich [in|von|an] eine Kollegin verliebt.", "a": "in" },
+        { "q": "Der Tourist fragt [nach|für|um] dem Weg.", "a": "nach" },
+        { "q": "Erinnerst du dich [an|von|auf] mich?", "a": "an" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une el pack con su traducción",
+      "title_de": "Verbinde",
+      "icon": "🔗",
+      "es": "Une cada verbo alemán con su traducción española. Fíjate en lo poco que coinciden las preposiciones.",
+      "de": "Verbinde die Verben mit der Übersetzung.",
+      "pairs": [
+        ["denken an", "pensar en"],
+        ["träumen von", "soñar con"],
+        ["sich verlieben in", "enamorarse de"],
+        ["teilnehmen an", "participar en"],
+        ["sich kümmern um", "ocuparse de"],
+        ["sich erinnern an", "acordarse de"],
+        ["bitten um", "pedir"],
+        ["sich ärgern über", "enfadarse por"]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Acusativo o dativo?",
+      "title_de": "Akkusativ oder Dativ?",
+      "icon": "🦎",
+      "es": "Escribe cada verbo en su columna según el caso que pide.",
+      "de": "Sortiere die Verben nach dem Kasus.",
+      "cats": [
+        { "name": "+ acusativo (A)", "words": ["warten auf", "denken an", "sich freuen über", "sich interessieren für", "sich kümmern um", "sich erinnern an"] },
+        { "name": "+ dativo (D)", "words": ["Angst haben vor", "teilnehmen an", "träumen von", "sprechen mit", "fragen nach", "abhängen von"] }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Preposición y artículo",
+      "title_de": "Präposition und Artikel",
+      "icon": "✏️",
+      "es": "Completa con la preposición y el artículo en el caso correcto. Usa la forma contraída si existe (vom, am).",
+      "de": "Ergänze Präposition und Artikel.",
+      "items": [
+        { "q": "Ich warte ______ Zug. <i>(der Zug)</i>", "a": "auf den" },
+        { "q": "Lena denkt ______ Präsentation. <i>(die Präsentation)</i>", "a": "an die" },
+        { "q": "Wir sprechen ______ Problem. <i>(das Problem)</i>", "a": "über das" },
+        { "q": "Jonas hat Angst ______ Hund. <i>(der Hund)</i>", "a": "vor dem" },
+        { "q": "Sie träumt ______ Haus am Meer. <i>(ein Haus)</i>", "a": "von einem" },
+        { "q": "Er nimmt ______ Deutschkurs teil. <i>(der Deutschkurs)</i>", "a": "am (an dem)" },
+        { "q": "Ich kümmere mich ______ Kinder. <i>(die Kinder, pl.)</i>", "a": "um die" },
+        { "q": "Das hängt ______ Preis ab. <i>(der Preis)</i>", "a": "vom (von dem)" },
+        { "q": "Frau Schmidt ärgert sich ______ Nachbarn. <i>(die Nachbarn, pl.)</i>", "a": "über die" },
+        { "q": "Ich frage ______ Rechnung. <i>(die Rechnung)</i>", "a": "nach der" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Fábrica de palabras",
+      "title_de": "Die Wörterfabrik",
+      "icon": "🏭",
+      "es": "Completa la tabla con el da-compuesto y el wo-compuesto. ¡Ojo con la r!",
+      "de": "Ergänze die da-Wörter und wo-Wörter.",
+      "head": ["Verbo", "Preposición", "Cosa (da-)", "Pregunta (wo-)"],
+      "rows": [
+        ["warten", "auf", "?darauf", "?worauf"],
+        ["denken", "an", "?daran", "woran"],
+        ["sprechen", "über", "darüber", "?worüber"],
+        ["sich interessieren", "für", "?dafür", "?wofür"],
+        ["träumen", "von", "?davon", "?wovon"],
+        ["sich kümmern", "um", "?darum", "worum"],
+        ["fragen", "nach", "danach", "?wonach"],
+        ["Angst haben", "vor", "?davor", "?wovor"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Persona o cosa?",
+      "title_de": "Person oder Sache?",
+      "icon": "🧑",
+      "es": "Rodea la respuesta correcta. Primero piensa: ¿es alguien o algo?",
+      "de": "Person oder Sache? Kreise ein.",
+      "items": [
+        { "q": "Wartest du auf den Bus? — Ja, ich warte [darauf|auf ihn].", "a": "darauf" },
+        { "q": "Wartest du auf Jonas? — Ja, ich warte [darauf|auf ihn].", "a": "auf ihn" },
+        { "q": "[Woran|An wen] denkst du? — An meine Mutter.", "a": "An wen" },
+        { "q": "[Woran|An wen] denkst du? — An den Urlaub.", "a": "Woran" },
+        { "q": "Sprichst du mit Lena? — Ja, ich spreche [damit|mit ihr].", "a": "mit ihr" },
+        { "q": "[Wovor|Vor wem] hast du Angst? — Vor dem Chef.", "a": "Vor wem" },
+        { "q": "[Worüber|Über wen] ärgerst du dich? — Über das Wetter.", "a": "Worüber" },
+        { "q": "Freust du dich auf die Party? — Ja, ich freue mich [darauf|auf sie].", "a": "darauf" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Sin repetir",
+      "title_de": "Ohne Wiederholung",
+      "icon": "🔁",
+      "es": "Cambia lo subrayado por un da-compuesto (cosas) o por preposición + pronombre (personas).",
+      "de": "Ersetze das Unterstrichene: da-Wort oder Präposition + Pronomen.",
+      "items": [
+        { "q": "Ich warte auf <u>den Zug</u>.", "a": "Ich warte darauf." },
+        { "q": "Wir sprechen über <u>das Projekt</u>.", "a": "Wir sprechen darüber." },
+        { "q": "Ich denke oft an <u>meine Oma</u>.", "a": "Ich denke oft an sie." },
+        { "q": "Er träumt von <u>einem Porsche</u>.", "a": "Er träumt davon." },
+        { "q": "Sie spricht mit <u>Herrn Weber</u>.", "a": "Sie spricht mit ihm." },
+        { "q": "Jonas interessiert sich für <u>Fußball</u>.", "a": "Jonas interessiert sich dafür." },
+        { "q": "Ich habe Angst vor <u>der Prüfung</u>.", "a": "Ich habe Angst davor." },
+        { "q": "Lena ärgert sich über <u>ihren Bruder</u>.", "a": "Lena ärgert sich über ihn." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Pregunta por lo subrayado",
+      "title_de": "Frag nach dem Unterstrichenen",
+      "icon": "❓",
+      "es": "Haz la pregunta con du. ¿Cosa → wo-? ¿Persona → preposición + wen / wem?",
+      "de": "Stell die Frage mit du.",
+      "items": [
+        { "q": "Ich warte auf <u>das Paket</u>.", "a": "Worauf wartest du?" },
+        { "q": "Ich warte auf <u>Sophie</u>.", "a": "Auf wen wartest du?" },
+        { "q": "Ich denke an <u>die Arbeit</u>.", "a": "Woran denkst du?" },
+        { "q": "Ich spreche mit <u>Mehmet</u>.", "a": "Mit wem sprichst du?" },
+        { "q": "Ich träume von <u>einem Hund</u>.", "a": "Wovon träumst du?" },
+        { "q": "Ich interessiere mich für <u>Geschichte</u>.", "a": "Wofür interessierst du dich?" },
+        { "q": "Ich ärgere mich über <u>Jonas</u>.", "a": "Über wen ärgerst du dich?" },
+        { "q": "Ich frage nach <u>dem Preis</u>.", "a": "Wonach fragst du?" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "«Pensar en» se dice denken in.", "a": false, "why": "es denken an + A" },
+        { "q": "Angst haben vor va con dativo.", "a": true },
+        { "q": "Para cosas uso da- + preposición: darauf, davon.", "a": true },
+        { "q": "«Worauf wartest du?» sirve para preguntar por una persona.", "a": false, "why": "para personas: Auf wen wartest du?" },
+        { "q": "Delante de vocal se añade una r: darüber, woran.", "a": true },
+        { "q": "sich freuen auf es para algo que ya ha pasado.", "a": false, "why": "eso es sich freuen über; auf es para lo que vendrá" },
+        { "q": "teilnehmen an va con dativo: am Kurs.", "a": true },
+        { "q": "La preposición alemana suele coincidir con la española.", "a": false, "why": "casi nunca: soñar con = träumen von" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. Recuerda: el verbo conjugado va en segunda posición.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "auf / warte / Ich / den / Bus", "a": "Ich warte auf den Bus." },
+        { "q": "denkst / Woran / du / ?", "a": "Woran denkst du?" },
+        { "q": "mich / freue / Ich / das / auf / Wochenende", "a": "Ich freue mich auf das Wochenende." },
+        { "q": "wem / sprichst / Mit / du / ?", "a": "Mit wem sprichst du?" },
+        { "q": "vom / ab / hängt / Das / Wetter", "a": "Das hängt vom Wetter ab." },
+        { "q": "nimmt / teil / Lena / am / Meeting", "a": "Lena nimmt am Meeting teil." },
+        { "q": "dich / du / Wofür / interessierst / ?", "a": "Wofür interessierst du dich?" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich warte für dich.", "a": "Ich warte auf dich." },
+        { "q": "Wir sprechen über dem Problem.", "a": "Wir sprechen über das Problem." },
+        { "q": "Er hat Angst vor den Zahnarzt.", "a": "Er hat Angst vor dem Zahnarzt." },
+        { "q": "Sie träumt mit einem neuen Job.", "a": "Sie träumt von einem neuen Job." },
+        { "q": "Worauf wartest du? — Auf meinen Bruder.", "a": "Auf wen wartest du? — Auf meinen Bruder." },
+        { "q": "Der Urlaub? Ich denke oft daran. Ich freue mich auf es.", "a": "Der Urlaub? Ich denke oft daran. Ich freue mich darauf." },
+        { "q": "Ich interessiere mich an Musik.", "a": "Ich interessiere mich für Musik." },
+        { "q": "Wir nehmen an den Kurs teil.", "a": "Wir nehmen am Kurs teil. (o: an dem Kurs)" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa en el pack: verbo + preposición + caso.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Espero el tren.", "a": "Ich warte auf den Zug." },
+        { "q": "Pienso mucho en ti.", "a": "Ich denke viel an dich." },
+        { "q": "¿Con qué sueñas?", "a": "Wovon träumst du?" },
+        { "q": "Tengo miedo del examen.", "a": "Ich habe Angst vor der Prüfung." },
+        { "q": "Me alegro del regalo.", "a": "Ich freue mich über das Geschenk." },
+        { "q": "¿De quién habláis? <i>(ihr)</i>", "a": "Über wen sprecht ihr? (también: Von wem sprecht ihr?)" },
+        { "q": "Eso depende del precio.", "a": "Das hängt vom Preis ab." },
+        { "q": "¿Te acuerdas de la fiesta? —Sí, me acuerdo.", "a": "Erinnerst du dich an die Party? — Ja, ich erinnere mich daran." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje de Jonas en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht und beantworte die Fragen.",
+      "text_title": "Jonas schreibt Sophie",
+      "text": [
+        "Hallo Sophie! Ich sitze im Zug und warte. Worauf? Natürlich auf die Abfahrt! Wir warten schon seit 40 Minuten darauf. Ich ärgere mich wirklich über die Bahn.",
+        "Aber ich freue mich sehr auf das Wochenende in München. Ich denke die ganze Zeit an die Biergärten. Interessierst du dich eigentlich für Fußball? Ich habe Karten für Samstag!",
+        "Ach ja: Frau Schmidt hat sich wieder über den Müll beschwert. Kannst du dich um die Tickets für das Museum kümmern? Dann gehen wir am Sonntag zusammen hin. Bis bald!"
+      ],
+      "items": [
+        { "q": "Jonas espera a Sophie en la estación.", "tf": true, "a": false, "why": "Espera en el tren a que salga: Er wartet auf die Abfahrt." },
+        { "q": "Jonas está enfadado con la Deutsche Bahn.", "tf": true, "a": true },
+        { "q": "Jonas tiene ganas de ir a Múnich.", "tf": true, "a": true },
+        { "q": "¿En qué piensa Jonas todo el rato?", "a": "En los Biergärten: Er denkt an die Biergärten." },
+        { "q": "En «Wir warten schon seit 40 Minuten darauf», ¿qué sustituye darauf?", "a": "auf die Abfahrt (la salida del tren)" },
+        { "q": "¿De qué se ha quejado Frau Schmidt?", "a": "De la basura: Sie hat sich über den Müll beschwert." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de da- y wo-",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 8 palabras. Cuando encuentres una, di una frase con ella.",
+      "de": "Finde die 8 Wörter und sag einen Satz damit.",
+      "words": ["darauf", "worauf", "daran", "woran", "davon", "darüber", "wofür", "damit"],
+      "clues": ["darauf · en eso (auf)", "worauf · ¿a qué? (auf)", "daran · en eso (an)", "woran · ¿en qué? (an)", "davon · de eso (von)", "darüber · sobre eso (über)", "wofür · ¿por qué cosa? (für)", "damit · con eso (mit)"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre ti con verbos con preposición.",
+      "de": "Schreib über dich.",
+      "items": [
+        { "q": "¿Qué te hace ilusión este mes? Usa sich freuen auf.", "lines": 2, "a": "Ej.: Ich freue mich auf das Konzert am Samstag. Ich freue mich auch darauf, meine Familie zu sehen." },
+        { "q": "¿De qué tienes miedo y por qué te enfadas? Usa Angst haben vor y sich ärgern über.", "lines": 2, "a": "Ej.: Ich habe Angst vor Spinnen. Ich ärgere mich über Verspätungen." },
+        { "q": "Escribe una mini entrevista: dos preguntas (una con wo-, otra con wen/wem) y sus respuestas.", "lines": 3, "a": "Ej.: Wofür interessierst du dich? — Für Musik. Mit wem sprichst du oft Deutsch? — Mit Sophie." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Aprendo cada verbo en pack: verbo + preposición + caso (warten auf + A).", "de": "Ich lerne Verb, Präposition und Kasus zusammen." },
+    { "es": "No traduzco la preposición del español: denken <b>an</b>, träumen <b>von</b>.", "de": "Ich übersetze die Präposition nicht." },
+    { "es": "Sé qué caso piden los verbos estrella (über + A, vor + D…).", "de": "Ich kenne den Kasus der wichtigsten Verben." },
+    { "es": "Distingo sich freuen auf (lo que vendrá) y sich freuen über (lo que ya tengo).", "de": "Ich unterscheide sich freuen auf und über." },
+    { "es": "Para cosas uso darauf, daran… y pregunto con worauf, woran…", "de": "Bei Sachen sage ich darauf und frage worauf." },
+    { "es": "Para personas uso auf ihn, mit ihr… y pregunto auf wen?, mit wem?", "de": "Bei Personen sage ich auf ihn und frage auf wen." }
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "id": "A2-08",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "¿WO? O <em>¿WOHIN?</em>",
+  "file_title": "wo o wohin",
+  "subtitle": "Wechselpräpositionen · dativo o acusativo",
+  "icon": "📦",
+  "map": {
+    "center": "Nueve preposiciones cambian de caso: ¿<b>Wo?</b> (quieto en un sitio) → <mark>dativo</mark>. ¿<b>Wohin?</b> (hacia un sitio) → <mark>acusativo</mark>.",
+    "listen": "ins Kino",
+    "nodes": [
+      { "title": "Las nueve", "icon": "🧭", "color": "blue", "chips": ["an", "auf", "hinter", "in", "neben", "über", "unter", "vor", "zwischen"], "after": "dativo o acusativo, según la pregunta" },
+      { "title": "¿Wo? → dativo", "icon": "📍", "color": "purple", "rows": [["Wo ist die Katze?", "quieta"], ["in <die>der Kiste</die>", "dentro, en su sitio"]], "after": "dem · der · dem · den (→ A2-05)" },
+      { "title": "¿Wohin? → acusativo", "icon": "➡️", "color": "red", "rows": [["Wohin springt sie?", "de A a B"], ["in <die>die Kiste</die>", "entra"]], "after": "den · die · das · die (→ A1-21)" },
+      { "title": "La caja", "icon": "📦", "color": "green", "rows": [["auf", "encima ⬆️"], ["in", "dentro 📦"], ["unter", "debajo ⬇️"], ["neben", "al lado ↔️"], ["hinter · vor", "detrás · delante"]] },
+      { "title": "Contracciones", "icon": "🧩", "color": "orange", "chips": ["im", "ins", "am", "ans"], "after": "in dem = <b>im</b> · in das = <b>ins</b>" },
+      { "title": "El truco", "icon": "💡", "color": "teal", "html": "¿Cambia de <b>lugar</b>, de A a B? Acusativo. ¿Se mueve o está, pero <b>en el mismo sitio</b>? Dativo.", "art": "🐈" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich gehe in <s>der</s> Küche."],
+      "good": ["Ich gehe in <die>die Küche</die>. ➡️"],
+      "note": "Vas hacia la cocina (¿Wohin?): acusativo. «Ich bin in der Küche» (¿Wo?) sí lleva dativo."
+    },
+    "mini": {
+      "es": "Escribe dem, der, den, die o das:",
+      "de": "Schreib den richtigen Artikel.",
+      "items": [
+        { "q": "📍 Ich bin in ___ Küche.", "a": "der" },
+        { "q": "➡️ Ich gehe in ___ Küche.", "a": "die" },
+        { "q": "🛋️ Die Katze schläft auf ___ Sofa.", "a": "dem" },
+        { "q": "➡️ Die Katze springt auf ___ Tisch.", "a": "den" },
+        { "q": "🖼️ Das Bild hängt an ___ Wand.", "a": "der" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué son las preposiciones de dos caras?",
+      "title_de": "Was sind Wechselpräpositionen?",
+      "icon": "🔎",
+      "es": "En → A2-06 viste preposiciones que piden siempre dativo, y en → A2-07, siempre acusativo. Hoy llegan nueve <b>Wechselpräpositionen</b> («preposiciones que cambian»): <b>an, auf, hinter, in, neben, über, unter, vor, zwischen</b>. Todas hablan de <b>lugar</b> y eligen caso con una pregunta: <mark>¿Wo?</mark> (¿dónde está?) → <b>dativo</b>. <mark>¿Wohin?</mark> (¿adónde va?) → <b>acusativo</b>. Es como «estar en» frente a «ir a».",
+      "de": "An, auf, hinter, in, neben, über, unter, vor, zwischen: Wo? → Dativ. Wohin? → Akkusativ.",
+      "formula": ["Wo? + Ich bin *in der* Küche → dativo", "Wohin? + Ich gehe *in die* Küche → acusativo"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Las nueve y la caja",
+      "title_de": "Neun Präpositionen und die Kiste",
+      "icon": "📦",
+      "color": "blue",
+      "es": "Dibuja una caja (<die>die Kiste</die>) y un gato 🐈. El gato puede estar <b>auf</b> (encima), <b>in</b> (dentro), <b>unter</b> (debajo), <b>neben</b> (al lado), <b>hinter</b> (detrás) o <b>vor</b> (delante). Faltan tres: <b>an</b> (pegado a, junto a), <b>über</b> (encima, sin tocar) y <b>zwischen</b> (entre dos cosas). Aquí el gato está quieto: ¿Wo? → dativo, por eso <die>die Kiste</die> → <die>der Kiste</die>.",
+      "de": "Die Katze ist auf, in, unter, neben, hinter oder vor der Kiste.",
+      "formula": ["Die Katze ist + *auf / in / unter* + der Kiste"],
+      "examples": [
+        { "de": "auf <die>der Kiste</die>", "say": "auf deea kístə", "es": "encima de la caja", "icon": "⬆️" },
+        { "de": "in <die>der Kiste</die>", "say": "in deea kístə", "es": "dentro de la caja", "icon": "📦" },
+        { "de": "unter <die>der Kiste</die>", "say": "únta deea kístə", "es": "debajo de la caja", "icon": "⬇️" },
+        { "de": "neben <die>der Kiste</die>", "say": "néebən deea kístə", "es": "al lado de la caja", "icon": "↔️" },
+        { "de": "hinter <die>der Kiste</die>", "say": "hínta deea kístə", "es": "detrás de la caja", "icon": "🙈" },
+        { "de": "vor <die>der Kiste</die>", "say": "fooa deea kístə", "es": "delante de la caja", "icon": "👀" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · ¿Wo? → dativo",
+      "title_de": "Wo? → Dativ",
+      "icon": "📍",
+      "color": "purple",
+      "es": "Si algo <mark>está en un sitio</mark> y no cambia de lugar, pregunta <b>¿Wo?</b> y usa <b>dativo</b>: <der>dem</der> (der), <die>der</die> (die), <das>dem</das> (das), <pl>den</pl> + -n (plural). Verbos típicos: sein, wohnen, arbeiten, schlafen, sitzen, liegen, hängen. <i>Las formas del dativo las tienes en → A2-05.</i>",
+      "de": "Wo? = Position, kein Ortswechsel → Dativ: dem, der, dem, den.",
+      "formula": ["Wo? → *dem* Tisch · *der* Wand · *dem* Bett · *den* Stühlen"],
+      "examples": [
+        { "de": "Ich bin in <die>der Küche</die>.", "say": "iç bin in deea küçə", "es": "Estoy en la cocina.", "icon": "🍳" },
+        { "de": "Der Laptop liegt auf <der>dem Tisch</der>.", "say": "deea léptop liikt auf deem tish", "es": "El portátil está sobre la mesa.", "icon": "💻" },
+        { "de": "Das Bild hängt an <die>der Wand</die>.", "say": "das bilt hengt an deea vant", "es": "El cuadro está colgado en la pared.", "icon": "🖼️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · ¿Wohin? → acusativo",
+      "title_de": "Wohin? → Akkusativ",
+      "icon": "➡️",
+      "color": "red",
+      "es": "Si algo <mark>va de un sitio a otro</mark>, pregunta <b>¿Wohin?</b> (¿adónde?) y usa <b>acusativo</b>: <der>den</der> (der), <die>die</die> (die), <das>das</das> (das), <pl>die</pl> (plural). Solo cambia el masculino, como en → A2-07. Verbos típicos: gehen, fahren, kommen, springen, werfen, packen. Piensa en una <b>flecha</b> ➡️ que termina en el sitio.",
+      "de": "Wohin? = Richtung, Ortswechsel → Akkusativ: den, die, das, die.",
+      "formula": ["Wohin? → *den* Tisch · *die* Wand · *das* Bett · *die* Stühle"],
+      "examples": [
+        { "de": "Ich gehe in <die>die Küche</die>.", "say": "iç guéeə in dii küçə", "es": "Voy a la cocina.", "icon": "🚶" },
+        { "de": "Die Katze springt auf <der>den Tisch</der>.", "say": "dii kátsə shpringt auf deen tish", "es": "El gato salta a la mesa.", "icon": "🐈" },
+        { "de": "Jonas wirft die Socken unter <das>das Bett</das>.", "say": "yóonas virft dii <u>s</u>ókən únta das bet", "es": "Jonas tira los calcetines debajo de la cama.", "icon": "🧦" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Moverse no basta",
+      "title_de": "Bewegung ist nicht genug",
+      "icon": "🏃",
+      "color": "orange",
+      "es": "Trampa: no basta con que haya movimiento. Si corres <b>dentro</b> del parque, das vueltas pero no cambias de sitio: <mark>¿Wo? → dativo</mark> (im Park). Si entras corriendo en el parque desde la calle, sí cambias: <mark>¿Wohin? → acusativo</mark> (in den Park). La pregunta es: ¿hay un <b>destino</b> nuevo?",
+      "de": "Bewegung an einem Ort → Dativ. Bewegung zu einem Ziel → Akkusativ.",
+      "formula": ["laufen + *im* Park → dentro, dando vueltas", "laufen + *in den* Park → de fuera a dentro"],
+      "examples": [
+        { "de": "Ich laufe im Park.", "say": "iç láufə im park", "es": "Corro por el parque.", "icon": "🔄" },
+        { "de": "Ich laufe in <der>den Park</der>.", "say": "iç láufə in deen park", "es": "Entro corriendo en el parque.", "icon": "➡️" },
+        { "de": "Wir tanzen in <die>der Küche</die>.", "say": "viia tántsən in deea küçə", "es": "Bailamos en la cocina.", "icon": "💃" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · an, auf, in: tres «en»",
+      "title_de": "an, auf, in",
+      "icon": "🎯",
+      "color": "green",
+      "es": "El español lo dice todo con «en», el alemán no. <b>in</b> = <mark>dentro</mark> (in der Küche, im Kühlschrank, in Berlin). <b>auf</b> = <mark>encima, sobre una superficie horizontal</mark> (auf dem Tisch). <b>an</b> = <mark>pegado a algo vertical o en el borde</mark>: la pared, la puerta, la ventana, el mar o un río (an der Wand, am Meer). <i>Ciudades y países sin artículo: in Berlin, in Spanien.</i>",
+      "de": "in = drinnen, auf = oben auf einer Fläche, an = an einer Seite oder am Rand.",
+      "formula": ["*in* = dentro 📦", "*auf* = encima ⬆️", "*an* = pegado al lado 🧲"],
+      "examples": [
+        { "de": "Der Käse ist im Kühlschrank.", "say": "deea kée<u>s</u>ə ist im küülshrank", "es": "El queso está en la nevera.", "icon": "🧀" },
+        { "de": "Ich wohne in Berlin.", "say": "iç vóonə in berlíin", "es": "Vivo en Berlín.", "icon": "🏙️" },
+        { "de": "Das Handy ist auf <der>dem Tisch</der>.", "say": "das héndi ist auf deem tish", "es": "El móvil está en la mesa.", "icon": "📱" },
+        { "de": "Lena wartet an <die>der Tür</die>.", "say": "léena vártət an deea tüüa", "es": "Lena espera en la puerta.", "icon": "🚪" },
+        { "de": "Ich sitze am Fenster.", "say": "iç <u>s</u>ítsə am fénsta", "es": "Estoy sentado junto a la ventana.", "icon": "🪟" },
+        { "de": "Wir sind am Meer.", "say": "viia <u>s</u>int am meea", "es": "Estamos en la playa (junto al mar).", "icon": "🏖️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · über y zwischen",
+      "title_de": "über und zwischen",
+      "icon": "💡",
+      "color": "pink",
+      "es": "<b>über</b> = <mark>encima, pero sin tocar</mark>: la lámpara sobre la mesa está über, el plato está auf. <b>zwischen</b> = <mark>entre</mark> dos cosas o más: zwischen dem Sofa und der Tür. Y recuerda que todas pueden ir con acusativo si hay destino: el perro corre <b>hinter</b> <das>das Haus</das> (va detrás de la casa).",
+      "de": "über = oben, ohne Kontakt. zwischen = in der Mitte von zwei Dingen.",
+      "formula": ["*über* dem Tisch → la lámpara 💡", "*auf* dem Tisch → el plato 🍽️"],
+      "examples": [
+        { "de": "Die Lampe hängt über <der>dem Tisch</der>.", "say": "dii lámpə hengt üüba deem tish", "es": "La lámpara cuelga sobre la mesa.", "icon": "💡" },
+        { "de": "Das Sofa ist zwischen <das>dem Fenster</das> und <die>der Tür</die>.", "say": "das <u>s</u>óofa ist tsvíshən deem fénsta unt deea tüüa", "es": "El sofá está entre la ventana y la puerta.", "icon": "🛋️" },
+        { "de": "Der Hund läuft hinter <das>das Haus</das>.", "say": "deea hunt loift hínta das haus", "es": "El perro se va corriendo detrás de la casa (llega allí).", "icon": "🐕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Contracciones: im, ins, am, ans",
+      "title_de": "Kurzformen: im, ins, am, ans",
+      "icon": "🧩",
+      "color": "yellow",
+      "es": "Casi siempre se juntan, también por escrito: in dem → <b>im</b>, in das → <b>ins</b>, an dem → <b>am</b>, an das → <b>ans</b>, auf das → <b>aufs</b>. Truco: la <b>-m</b> viene de de<b>m</b> (dativo, ¿Wo?) y la <b>-s</b> de da<b>s</b> (acusativo, ¿Wohin?). Así, «im Kino» es estar en el cine e «ins Kino», ir al cine.",
+      "de": "in dem = im, in das = ins, an dem = am, an das = ans, auf das = aufs.",
+      "formula": ["in + dem → *im* (Wo?)", "in + das → *ins* (Wohin?)"],
+      "examples": [
+        { "de": "Ich bin im Kino.", "say": "iç bin im kíino", "es": "Estoy en el cine.", "icon": "🍿" },
+        { "de": "Ich gehe ins Kino.", "say": "iç guéeə ins kíino", "es": "Voy al cine.", "icon": "🎬" },
+        { "de": "Im Sommer fahren wir ans Meer.", "say": "im <u>s</u>óma fáarən viia ans meea", "es": "En verano vamos a la playa.", "icon": "🌊" },
+        { "de": "Das Fahrrad ist im Keller.", "say": "das fáaraat ist im kéla", "es": "La bici está en el sótano.", "icon": "🚲" },
+        { "de": "Jonas springt aufs Sofa.", "say": "yóonas shpringt aufs <u>s</u>óofa", "es": "Jonas se tira al sofá.", "icon": "🛋️" },
+        { "de": "Geh ins Bett, Jonas!", "say": "guee ins bet, yóonas!", "es": "¡Vete a la cama, Jonas!", "icon": "🛏️" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡Ojo! No siempre es un lugar",
+      "es": "Con <b>tiempo</b>, estas preposiciones dejan de cambiar: <b>vor</b> zwei Tagen (hace dos días), <b>am</b> Montag, <b>im</b> Mai van siempre con dativo (→ A1-27). Con verbos fijos como warten <b>auf</b> o denken <b>an</b> el caso no depende de Wo/Wohin (→ B1-13). Y los verbos estar puesto / poner (stehen, stellen, liegen, legen…) los tienes en → A2-09.",
+      "de": "Mit Zeit immer Dativ: vor zwei Tagen, am Montag. Verben mit fester Präposition: B1-13."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las nueve de un vistazo",
+      "title_de": "Wechselpräpositionen auf einen Blick",
+      "icon": "🧭",
+      "head": ["Preposición", "Significa", "¿Wo? → dativo", "¿Wohin? → acusativo"],
+      "rows": [
+        ["<b>an</b>", "en, junto a (pegado)", "an der Wand · am Fenster", "an die Wand · ans Fenster"],
+        ["<b>auf</b>", "sobre, encima (tocando)", "auf dem Tisch", "auf den Tisch"],
+        ["<b>hinter</b>", "detrás de", "hinter dem Haus", "hinter das Haus"],
+        ["<b>in</b>", "en, dentro de", "in der Küche · im Kino", "in die Küche · ins Kino"],
+        ["<b>neben</b>", "al lado de", "neben dem Sofa", "neben das Sofa"],
+        ["<b>über</b>", "encima (sin tocar)", "über dem Tisch", "über den Tisch"],
+        ["<b>unter</b>", "debajo de", "unter dem Bett", "unter das Bett"],
+        ["<b>vor</b>", "delante de", "vor der Tür", "vor die Tür"],
+        ["<b>zwischen</b>", "entre", "zwischen den Stühlen", "zwischen die Stühle"]
+      ],
+      "note": "Dativo: dem, der, dem, den + -n. Acusativo: den, die, das, die. Cambia el artículo en los cuatro casos: dem/den, der/die, dem/das, den/die.",
+      "note_de": "Wo? → Dativ. Wohin? → Akkusativ."
+    },
+    {
+      "t": "vocab",
+      "title": "En casa: ¿dónde está todo?",
+      "title_de": "Wo ist was in der Wohnung?",
+      "icon": "🏡",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Schrank</der>, ¨-e", "es": "el armario", "icon": "🚪", "say": "deea shrank" },
+        { "de": "<der>der Boden</der>, ¨", "es": "el suelo", "icon": "🟫", "say": "deea bóodən" },
+        { "de": "<der>der Teppich</der>, -e", "es": "la alfombra", "icon": "🧶", "say": "deea tépiç" },
+        { "de": "<der>der Keller</der>, -", "es": "el sótano", "icon": "🪜", "say": "deea kéla" },
+        { "de": "<der>der Garten</der>, ¨", "es": "el jardín", "icon": "🌻", "say": "deea gártən" },
+        { "de": "<die>die Wand</die>, ¨-e", "es": "la pared", "icon": "🧱", "say": "dii vant" },
+        { "de": "<die>die Decke</die>, -n", "es": "el techo (y la manta)", "icon": "⬆️", "say": "dii dékə" },
+        { "de": "<die>die Kiste</die>, -n", "es": "la caja", "icon": "📦", "say": "dii kístə" },
+        { "de": "<das>das Regal</das>, -e", "es": "la estantería", "icon": "📚", "say": "das regáal" },
+        { "de": "<das>das Bild</das>, -er", "es": "el cuadro", "icon": "🖼️", "say": "das bilt" },
+        { "de": "<das>das Kino</das>, -s", "es": "el cine", "icon": "🎬", "say": "das kíino" },
+        { "de": "<das>das Meer</das>, -e", "es": "el mar", "icon": "🌊", "say": "das meea" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "¿Wo? frente a ¿Wohin?",
+      "title_de": "Wo? oder Wohin?",
+      "es": "Las mismas preposiciones, distinto caso.",
+      "de": "Gleiche Präposition, anderer Kasus.",
+      "cols": [
+        { "head": "📍 ¿Wo? → dativo (estar)", "color": "purple", "items": ["Ich bin <b>im</b> Kino.", "Die Katze ist <b>auf dem</b> Tisch.", "Das Bild hängt <b>an der</b> Wand.", "Ich laufe <b>im</b> Park."] },
+        { "head": "➡️ ¿Wohin? → acusativo (ir hacia)", "color": "red", "items": ["Ich gehe <b>ins</b> Kino.", "Die Katze springt <b>auf den</b> Tisch.", "Ich hänge das Bild <b>an die</b> Wand.", "Ich laufe <b>in den</b> Park."] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Wo ist mein Handy? — Im Bad, auf der Waschmaschine.", "say": "voo ist main héndi? im baat, auf deea váshmashiinə", "es": "¿Dónde está mi móvil? — En el baño, encima de la lavadora.", "icon": "📱" },
+        { "de": "Jonas, deine Schuhe stehen vor <die>der Tür</die>!", "say": "yóonas, dáinə shúuə shtéeən fooa deea tüüa!", "es": "¡Jonas, tus zapatos están delante de la puerta!", "icon": "👟" },
+        { "de": "Wir gehen heute Abend ins Kino.", "say": "viia guéeən hóitə áabənt ins kíino", "es": "Esta noche vamos al cine.", "icon": "🍿" },
+        { "de": "Lena sitzt im Büro am Fenster.", "say": "léena <u>s</u>itst im büróo am fénsta", "es": "Lena se sienta en la oficina junto a la ventana.", "icon": "💼" },
+        { "de": "Herr Weber geht in <die>die Besprechung</die>.", "say": "her véeba gueet in dii bəshpréçung", "es": "El señor Weber entra en la reunión.", "icon": "👔" },
+        { "de": "Der Müll kommt in <die>die Tonne</die>, nicht neben <die>die Tonne</die>!", "say": "deea mül komt in dii tónə, niçt néebən dii tónə!", "es": "¡La basura va dentro del contenedor, no al lado!", "icon": "🗑️" },
+        { "de": "Mehmets Späti ist zwischen <die>der Bäckerei</die> und <die>der Apotheke</die>.", "say": "méhmets shpéeti ist tsvíshən deea bekərái unt deea apotéekə", "es": "El Späti de Mehmet está entre la panadería y la farmacia.", "icon": "🏪" },
+        { "de": "Die Katze schläft unter <das>dem Sofa</das>.", "say": "dii kátsə shleeft únta deem <u>s</u>óofa", "es": "El gato duerme debajo del sofá.", "icon": "😴" },
+        { "de": "Sophie geht in <der>den Biergarten</der>.", "say": "<u>s</u>ofíi gueet in deen bíiagartən", "es": "Sophie va a la cervecería al aire libre.", "icon": "🍺" },
+        { "de": "Über <das>dem Bett</das> hängt ein Poster von <i>Dark</i>.", "say": "üüba deem bet hengt ain póosta fon dark", "es": "Encima de la cama hay un póster de Dark.", "icon": "🖼️" },
+        { "de": "Die Milch ist im Kühlschrank, Jonas. Nicht auf <der>dem Tisch</der>!", "say": "dii milç ist im küülshrank, yóonas. niçt auf deem tish!", "es": "La leche va en la nevera, Jonas. ¡No encima de la mesa!", "icon": "🥛" },
+        { "de": "Ich wohne in Berlin, aber meine Familie wohnt in Spanien.", "say": "iç vóonə in berlíin, áaba máinə famíiliə voont in shpáaniən", "es": "Vivo en Berlín, pero mi familia vive en España.", "icon": "🇪🇸" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        { "bad": "Ich gehe in der Küche.", "good": "Ich gehe in <die>die Küche</die>.", "why": "Vas hacia la cocina: ¿Wohin? → acusativo.", "why_de": "Wohin? → Akkusativ." },
+        { "bad": "Wir sind in die Stadt.", "good": "Wir sind in <die>der Stadt</die>.", "why": "Estás allí: ¿Wo? → dativo.", "why_de": "Wo? → Dativ." },
+        { "bad": "Das Bild hängt auf der Wand.", "good": "Das Bild hängt <b>an</b> <die>der Wand</die>.", "why": "La pared es vertical: an. auf es para superficies horizontales.", "why_de": "Wand = senkrecht → an." },
+        { "bad": "Die Lampe hängt auf dem Tisch.", "good": "Die Lampe hängt <b>über</b> <der>dem Tisch</der>.", "why": "No toca la mesa: über.", "why_de": "Ohne Kontakt → über." },
+        { "bad": "Wir fahren ins Meer.", "good": "Wir fahren <b>ans</b> Meer.", "why": "in es dentro: ¡acabarías con el coche en el agua! 🌊 A la playa es ans Meer.", "why_de": "ans Meer = an den Strand." },
+        { "bad": "Die Katze springt auf dem Tisch.", "good": "Die Katze springt auf <der>den Tisch</der>.", "why": "Salta de abajo a la mesa: ¿Wohin? → acusativo. Con dem saltaría encima de la mesa, sin bajarse.", "why_de": "Ortswechsel → Akkusativ." },
+        { "bad": "Die Kinder spielen in den Garten.", "good": "Die Kinder spielen im Garten.", "why": "Se mueven, pero sin cambiar de sitio: ¿Wo? → dativo.", "why_de": "Bewegung am Ort → Dativ." },
+        { "bad": "Ich wohne im Berlin.", "good": "Ich wohne in Berlin.", "why": "Ciudades y casi todos los países van sin artículo.", "why_de": "Städte ohne Artikel." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo elegir el caso",
+      "title_de": "So findest du den Kasus",
+      "color": "orange",
+      "items": [
+        { "es": "¿Es una de las nueve (an, auf, hinter, in, neben, über, unter, vor, zwischen)? Si no, mira → A2-06 o → A2-07.", "de": "Ist es eine Wechselpräposition?" },
+        { "es": "Hazte la pregunta: ¿<b>Wo?</b> (está, quieto o moviéndose en el mismo sitio) o ¿<b>Wohin?</b> (va de A a B)?", "de": "Frag: Wo? oder Wohin?" },
+        { "es": "¿Wo? → dativo: <b>dem, der, dem, den</b> + -n.", "de": "Wo? → dem, der, dem, den." },
+        { "es": "¿Wohin? → acusativo: <b>den, die, das, die</b>.", "de": "Wohin? → den, die, das, die." },
+        { "es": "Elige bien la preposición (dentro: in, encima: auf, pegado: an) y contrae si puedes: im, ins, am, ans.", "de": "in, auf oder an? Dann: im, ins, am, ans." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "¿Dónde están las llaves?",
+      "title_de": "Wo ist der Schlüssel?",
+      "lines": [
+        { "who": "Jonas", "de": "Hilfe! Wo ist mein Schlüssel?", "say": "hílfə! voo ist main shlüsəl?", "es": "¡Socorro! ¿Dónde está mi llave?" },
+        { "who": "Tú", "de": "Ist er auf <der>dem Tisch</der>?", "say": "ist eea auf deem tish?", "es": "¿Está en la mesa?" },
+        { "who": "Jonas", "de": "Nein. Auch nicht in <die>der Küche</die> und nicht unter <das>dem Sofa</das>.", "say": "nain. auj niçt in deea küçə unt niçt únta deem <u>s</u>óofa", "es": "No. Tampoco en la cocina ni debajo del sofá." },
+        { "who": "Tú", "de": "Und in <die>der Jacke</die>? Sie hängt an <die>der Tür</die>.", "say": "unt in deea yákə? <u>s</u>ii hengt an deea tüüa", "es": "¿Y en la chaqueta? Está colgada en la puerta." },
+        { "who": "Jonas", "de": "Ja! Hier ist er, in <die>der Tasche</die>. Danke!", "say": "yaa! hiia ist eea, in deea táshə. dánkə!", "es": "¡Sí! Aquí está, en el bolsillo. ¡Gracias!" },
+        { "who": "Tú", "de": "Bitte. Und ab jetzt kommt der Schlüssel immer aufs Regal!", "say": "bítə. unt ap yetst komt deea shlüsəl íma aufs regáal!", "es": "De nada. ¡Y a partir de ahora la llave va siempre a la estantería!" },
+        { "who": "Jonas", "de": "Okay, okay. Ich gehe jetzt ins Büro. Tschüss!", "say": "okée, okée. iç guéeə yetst ins büróo. chüs!", "es": "Vale, vale. Me voy a la oficina. ¡Adiós!" },
+        { "who": "Tú", "de": "Jonas… dein Handy ist noch auf <das>dem Sofa</das>! 😅", "say": "yóonas… dain héndi ist noj auf deem <u>s</u>óofa!", "es": "Jonas… ¡tu móvil sigue en el sofá!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "WohiN = deN",
+      "title_de": "WohiN = deN",
+      "es": "Mira las letras finales: wohi<b>n</b> acaba en <b>n</b>, como de<b>n</b>, el acusativo masculino. Y en las contracciones, la <b>s</b> de in<b>s</b> y an<b>s</b> viene de da<b>s</b>: ¡también acusativo! Wo, en cambio, se queda quieto con su <b>m</b>: de<b>m</b>, i<b>m</b>, a<b>m</b>. Y si dudas, dibuja la flecha: si llega a un sitio nuevo ➡️📦, acusativo.",
+      "de": "WohiN → deN, inS, anS. Wo → deM, iM, aM."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Wo o wohin?",
+      "title_de": "Wo oder wohin?",
+      "icon": "❓",
+      "es": "Rodea la pregunta correcta.",
+      "de": "Kreise das richtige Fragewort ein.",
+      "items": [
+        { "q": "[Wo|Wohin] gehst du heute Abend?", "a": "Wohin" },
+        { "q": "[Wo|Wohin] wohnst du?", "a": "Wo" },
+        { "q": "[Wo|Wohin] ist die Toilette?", "a": "Wo" },
+        { "q": "[Wo|Wohin] fährst du im Sommer?", "a": "Wohin" },
+        { "q": "[Wo|Wohin] arbeitet Lena?", "a": "Wo" },
+        { "q": "[Wo|Wohin] springt die Katze?", "a": "Wohin" },
+        { "q": "[Wo|Wohin] liegt mein Handy?", "a": "Wo" },
+        { "q": "[Wo|Wohin] kommt der Müll, Frau Schmidt?", "a": "Wohin" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Estar o ir?",
+      "title_de": "Wo oder wohin?",
+      "icon": "🗂️",
+      "es": "Clasifica cada expresión según su caso.",
+      "de": "Sortiere die Ausdrücke.",
+      "cats": [
+        { "name": "📍 Wo? (dativo)", "words": ["im Kino", "am Fenster", "auf dem Tisch", "in der Küche", "unter dem Bett", "neben dem Schrank"] },
+        { "name": "➡️ Wohin? (acusativo)", "words": ["ins Kino", "ans Fenster", "auf den Tisch", "in die Küche", "unter das Bett", "neben den Schrank"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada preposición con su significado.",
+      "de": "Verbinde die Präpositionen.",
+      "pairs": [
+        ["an", "junto a, pegado a"],
+        ["auf", "encima, tocando"],
+        ["hinter", "detrás de"],
+        ["in", "dentro de"],
+        ["neben", "al lado de"],
+        ["über", "encima, sin tocar"],
+        ["unter", "debajo de"],
+        ["vor", "delante de"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿Wo? Todo quieto",
+      "title_de": "Wo? Dativ",
+      "icon": "📍",
+      "es": "Las cosas están en su sitio: completa con el artículo en dativo. Entre paréntesis, el del diccionario.",
+      "de": "Ergänze den Artikel im Dativ.",
+      "bank": ["dem", "der", "den"],
+      "items": [
+        { "q": "Die Katze schläft auf ___ Sofa. <i>(das)</i>", "a": "dem" },
+        { "q": "Ich bin in ___ Küche. <i>(die)</i>", "a": "der" },
+        { "q": "Das Fahrrad steht in ___ Keller. <i>(der)</i>", "a": "dem" },
+        { "q": "Das Bild hängt an ___ Wand. <i>(die)</i>", "a": "der" },
+        { "q": "Die Schuhe sind unter ___ Bett. <i>(das)</i>", "a": "dem" },
+        { "q": "Lena sitzt neben ___ Chef. <i>(der)</i>", "a": "dem" },
+        { "q": "Der Bus hält vor ___ Bahnhof. <i>(der)</i>", "a": "dem" },
+        { "q": "Die Kinder spielen hinter ___ Haus. <i>(das)</i>", "a": "dem" },
+        { "q": "Die Lampe hängt über ___ Tisch. <i>(der)</i>", "a": "dem" },
+        { "q": "Mein Handy ist zwischen ___ Kissen. <i>(die, plural)</i>", "a": "den" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿Wohin? Todo se mueve",
+      "title_de": "Wohin? Akkusativ",
+      "icon": "➡️",
+      "es": "Ahora hay destino: completa con el artículo en acusativo.",
+      "de": "Ergänze den Artikel im Akkusativ.",
+      "bank": ["den", "die", "das"],
+      "items": [
+        { "q": "Ich gehe in ___ Küche. <i>(die)</i>", "a": "die" },
+        { "q": "Die Katze springt auf ___ Tisch. <i>(der)</i>", "a": "den" },
+        { "q": "Jonas wirft die Socken unter ___ Bett. <i>(das)</i>", "a": "das" },
+        { "q": "Wir fahren in ___ Stadt. <i>(die)</i>", "a": "die" },
+        { "q": "Der Ball fliegt über ___ Zaun. <i>(der)</i>", "a": "den" },
+        { "q": "Der Hund läuft hinter ___ Haus. <i>(das)</i>", "a": "das" },
+        { "q": "Ich packe die Bücher in ___ Kiste. <i>(die)</i>", "a": "die" },
+        { "q": "Sophie geht in ___ Biergarten. <i>(der)</i>", "a": "den" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Dativo o acusativo?",
+      "title_de": "Dativ oder Akkusativ?",
+      "icon": "⭕",
+      "es": "Pregúntate Wo o Wohin y rodea el artículo correcto.",
+      "de": "Kreise den richtigen Artikel ein.",
+      "items": [
+        { "q": "Ich gehe in [den|dem] Supermarkt.", "a": "den" },
+        { "q": "Ich kaufe Brot in [den|dem] Supermarkt.", "a": "dem" },
+        { "q": "Die Katze liegt auf [das|dem] Sofa.", "a": "dem" },
+        { "q": "Die Katze springt vom Boden auf [das|dem] Sofa.", "a": "das" },
+        { "q": "Wir essen in [die|der] Küche.", "a": "der" },
+        { "q": "Kommst du in [die|der] Küche?", "a": "die" },
+        { "q": "Das Poster hängt an [die|der] Wand.", "a": "der" },
+        { "q": "Ich fahre mit dem Rad in [die|der] Stadt.", "a": "die" },
+        { "q": "Die Kinder spielen in [den|dem] Garten.", "a": "dem" },
+        { "q": "Mein Fahrrad ist vor [die|der] Tür.", "a": "der" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "im, ins, am, ans",
+      "title_de": "Kurzformen",
+      "icon": "🧩",
+      "es": "Completa con la contracción correcta.",
+      "de": "Ergänze im, ins, am oder ans.",
+      "bank": ["im", "ins", "am", "ans"],
+      "items": [
+        { "q": "Heute Abend gehen wir ___ Kino.", "a": "ins" },
+        { "q": "Ich bin noch ___ Büro.", "a": "im" },
+        { "q": "Im Sommer fahren wir ___ Meer.", "a": "ans" },
+        { "q": "Lena sitzt ___ Fenster.", "a": "am" },
+        { "q": "Geh ___ Bett, Jonas!", "a": "ins" },
+        { "q": "Die Milch ist ___ Kühlschrank.", "a": "im" },
+        { "q": "Sophie wohnt ___ Meer, in Kiel.", "a": "am" },
+        { "q": "Das Kind läuft ___ Fenster und schaut raus.", "a": "ans" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe la forma de ¿Wo? y la de ¿Wohin?",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Preposición + sustantivo", "¿Wo? (dativo)", "¿Wohin? (acusativo)"],
+      "rows": [
+        ["in + die Küche", "?in der Küche", "?in die Küche"],
+        ["auf + der Tisch", "?auf dem Tisch", "?auf den Tisch"],
+        ["an + die Wand", "?an der Wand", "an die Wand"],
+        ["unter + das Bett", "unter dem Bett", "?unter das Bett"],
+        ["in + das Kino", "?im Kino", "?ins Kino"],
+        ["an + das Fenster", "?am Fenster", "?ans Fenster"],
+        ["neben + der Schrank", "?neben dem Schrank", "neben den Schrank"],
+        ["zwischen + die Stühle (pl.)", "?zwischen den Stühlen", "?zwischen die Stühle"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "¿Wo? pide dativo y ¿Wohin?, acusativo.", "a": true },
+        { "q": "Si hay movimiento, siempre es acusativo.", "a": false, "why": "Ich laufe im Park: se mueve, pero sin cambiar de sitio → dativo" },
+        { "q": "im es la contracción de in + dem.", "a": true },
+        { "q": "«Das Bild hängt auf der Wand» es correcto.", "a": false, "why": "an der Wand: la pared es vertical" },
+        { "q": "auf significa encima y tocando.", "a": true },
+        { "q": "«Wir fahren ins Meer» significa «vamos a la playa».", "a": false, "why": "ins Meer = dentro del agua; a la playa: ans Meer" },
+        { "q": "zwischen puede llevar dativo o acusativo.", "a": true },
+        { "q": "Con ciudades se dice «im Berlin».", "a": false, "why": "in Berlin, sin artículo" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De estar a ir",
+      "title_de": "Von Wo zu Wohin",
+      "icon": "🔁",
+      "es": "Transforma la frase de ¿Wo? en una de ¿Wohin? con el verbo entre paréntesis.",
+      "de": "Schreib den Satz mit dem Verb in Klammern.",
+      "items": [
+        { "q": "Ich bin im Kino. <i>(gehen)</i>", "a": "Ich gehe ins Kino." },
+        { "q": "Wir sind in der Stadt. <i>(fahren)</i>", "a": "Wir fahren in die Stadt." },
+        { "q": "Die Katze ist auf dem Sofa. <i>(springen)</i>", "a": "Die Katze springt auf das Sofa. (aufs Sofa)" },
+        { "q": "Lena ist im Büro. <i>(gehen)</i>", "a": "Lena geht ins Büro." },
+        { "q": "Wir sind am Meer. <i>(fahren)</i>", "a": "Wir fahren ans Meer." },
+        { "q": "Der Hund ist hinter dem Haus. <i>(laufen)</i>", "a": "Der Hund läuft hinter das Haus." },
+        { "q": "Jonas ist im Bett. <i>(gehen)</i>", "a": "Jonas geht ins Bett." },
+        { "q": "Sophie ist im Biergarten. <i>(gehen)</i>", "a": "Sophie geht in den Biergarten." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. El verbo va en segunda posición.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "Kino / gehen / ins / Wir", "a": "Wir gehen ins Kino." },
+        { "q": "Sofa / Die / schläft / dem / unter / Katze", "a": "Die Katze schläft unter dem Sofa." },
+        { "q": "ist / Wo / Schlüssel / mein / ?", "a": "Wo ist mein Schlüssel?" },
+        { "q": "der / hängt / an / Wand / Das / Bild", "a": "Das Bild hängt an der Wand." },
+        { "q": "fährst / Wohin / du / ?", "a": "Wohin fährst du?" },
+        { "q": "Meer / ans / fahren / Sommer / Im / wir", "a": "Im Sommer fahren wir ans Meer." },
+        { "q": "Küche / sitzt / der / Lena / in", "a": "Lena sitzt in der Küche." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich gehe in der Küche.", "a": "Ich gehe in die Küche." },
+        { "q": "Wir sind in die Stadt.", "a": "Wir sind in der Stadt." },
+        { "q": "Das Bild hängt auf der Wand.", "a": "Das Bild hängt an der Wand." },
+        { "q": "Ich wohne im Berlin.", "a": "Ich wohne in Berlin." },
+        { "q": "Die Katze springt vom Boden auf dem Tisch.", "a": "Die Katze springt vom Boden auf den Tisch." },
+        { "q": "Die Lampe hängt auf dem Tisch.", "a": "Die Lampe hängt über dem Tisch." },
+        { "q": "Heute gehen wir im Kino.", "a": "Heute gehen wir ins Kino." },
+        { "q": "Die Kinder spielen in den Garten.", "a": "Die Kinder spielen im Garten." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, pregúntate: ¿Wo o Wohin?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "La leche está en la nevera.", "a": "Die Milch ist im Kühlschrank." },
+        { "q": "Esta noche vamos al cine.", "a": "Heute Abend gehen wir ins Kino." },
+        { "q": "El cuadro está en la pared.", "a": "Das Bild hängt (ist) an der Wand." },
+        { "q": "El gato duerme debajo de la cama.", "a": "Die Katze schläft unter dem Bett." },
+        { "q": "En verano vamos (en coche) a la playa.", "a": "Im Sommer fahren wir ans Meer." },
+        { "q": "Jonas va a la cocina.", "a": "Jonas geht in die Küche." },
+        { "q": "La farmacia está entre el banco y el Späti. <i>(die Bank, der Späti)</i>", "a": "Die Apotheke ist zwischen der Bank und dem Späti." },
+        { "q": "Lena trabaja en la oficina.", "a": "Lena arbeitet im Büro." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Frau Schmidt ha colgado una nota en el portal. Léela en voz alta y contesta.",
+      "de": "Lies den Zettel und beantworte die Fragen.",
+      "text_title": "Ein Zettel von Frau Schmidt",
+      "text": [
+        "Liebe Mieter! Der Müll kommt in die Tonnen hinter dem Haus, nicht vor die Haustür und nicht neben die Tonnen!",
+        "Die Fahrräder stehen im Keller, nicht im Flur. Das Papier kommt in die blaue Tonne und das Glas in den Container an der Ecke.",
+        "Und bitte: keine Schuhe vor der Wohnungstür! Vielen Dank. Ihre H. Schmidt"
+      ],
+      "items": [
+        { "q": "Los contenedores están detrás de la casa.", "tf": true, "a": true },
+        { "q": "Las bicis pueden quedarse en el pasillo.", "tf": true, "a": false, "why": "Die Fahrräder stehen im Keller, nicht im Flur." },
+        { "q": "El papel va al contenedor azul.", "tf": true, "a": true },
+        { "q": "¿Por qué es «in die Tonnen» con acusativo?", "a": "Porque es ¿Wohin?: la basura va hacia dentro del contenedor." },
+        { "q": "Copia del texto dos expresiones de ¿Wo? (dativo).", "a": "Dos de estas: hinter dem Haus, im Keller, im Flur, an der Ecke, vor der Wohnungstür." },
+        { "q": "¿Dónde no quiere zapatos Frau Schmidt?", "a": "Vor der Wohnungstür: delante de la puerta del piso." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de la casa",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Con cada cosa de la casa, di dónde está la tuya.",
+      "de": "Finde die 10 Wörter.",
+      "words": ["Hinter", "Neben", "Unter", "Zwischen", "Kiste", "Wand", "Regal", "Schrank", "Teppich", "Keller"],
+      "clues": ["hinter · detrás de", "neben · al lado de", "unter · debajo de", "zwischen · entre", "die Kiste · la caja", "die Wand · la pared", "das Regal · la estantería", "der Schrank · el armario", "der Teppich · la alfombra", "der Keller · el sótano"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre tu casa y tus planes.",
+      "de": "Schreib über deine Wohnung und deine Pläne.",
+      "items": [
+        { "q": "Describe tu habitación: ¿dónde están 3 cosas? (¿Wo?)", "lines": 2, "a": "Ej.: Das Bett ist neben dem Fenster. Die Lampe hängt über dem Tisch. Der Teppich liegt vor dem Sofa." },
+        { "q": "¿Adónde vas esta semana? 3 planes con ins, in die, ans… (¿Wohin?)", "lines": 2, "a": "Ej.: Am Montag gehe ich ins Kino. Am Mittwoch fahre ich in die Stadt. Am Samstag fahren wir ans Meer." },
+        { "q": "Escribe una nota a Jonas: dónde está algo y dónde tiene que ir.", "lines": 2, "a": "Ej.: Jonas, deine Socken liegen unter dem Sofa. Bitte wirf sie in die Waschmaschine!" }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Me sé las nueve: an, auf, hinter, in, neben, über, unter, vor, zwischen.", "de": "Ich kenne die neun Wechselpräpositionen." },
+    { "es": "Pregunto ¿Wo? → dativo y ¿Wohin? → acusativo.", "de": "Wo? → Dativ, Wohin? → Akkusativ." },
+    { "es": "Sé que moverse en el mismo sitio es dativo: Ich laufe im Park.", "de": "Bewegung am Ort → Dativ." },
+    { "es": "Distingo an (pegado), auf (encima) e in (dentro).", "de": "Ich unterscheide an, auf und in." },
+    { "es": "Uso im, am (¿Wo?) e ins, ans (¿Wohin?).", "de": "Ich benutze im, am, ins, ans." },
+    { "es": "Digo «in Berlin», sin artículo, y «ans Meer» para ir a la playa.", "de": "in Berlin · ans Meer." }
+  ]
+}

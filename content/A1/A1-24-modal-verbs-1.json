@@ -1,0 +1,555 @@
+{
+  "id": "A1-24",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "KÖNNEN, MÜSSEN, WOLLEN",
+  "file_title": "können müssen wollen möchten",
+  "subtitle": "Modalverben · poder, tener que, querer",
+  "icon": "🎛️",
+  "map": {
+    "center": "El modal va en <b>posición 2</b> y manda al otro verbo, en <b>infinitivo</b>, al <b>final</b> de la frase.",
+    "listen": "ich möchte",
+    "nodes": [
+      { "title": "Los cuatro", "icon": "🎛️", "color": "blue", "rows": [["können", "poder · saber"], ["müssen", "tener que"], ["wollen", "querer"], ["möchten", "querría 😊"]] },
+      { "title": "El bocadillo", "icon": "🥪", "color": "orange", "html": "Ich <b>muss</b> heute <b>arbeiten</b>.", "after": "modal en 2.º lugar, infinitivo al final", "art": "🥪" },
+      { "title": "ich = er (sin -t)", "icon": "👯", "color": "purple", "rows": [["ich kann", "er kann"], ["ich muss", "er muss"], ["ich will", "er will"]], "after": "y en singular cambia la vocal" },
+      { "title": "möchten o wollen", "icon": "🤵", "color": "red", "items": ["<b>möchte</b>: amable, para pedir 😊", "<b>will</b>: directo, casi exigente 😤", "en el bar: siempre <b>möchte</b>"] },
+      { "title": "Pedir en el bar", "icon": "🍺", "color": "green", "rows": [["Ich möchte einen Kaffee.", "un café"], ["Ich möchte zahlen.", "la cuenta"]] },
+      { "title": "Preguntas", "icon": "❓", "color": "teal", "html": "<b>Kannst</b> du <b>kochen</b>?", "after": "modal delante, infinitivo detrás" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich muss arbeiten heute."],
+      "good": ["Ich <b>muss</b> heute <b>arbeiten</b>."],
+      "note": "El infinitivo cierra la frase, como el pan de abajo del bocadillo. Todo lo demás va en medio."
+    },
+    "mini": {
+      "es": "Escribe la forma correcta:",
+      "de": "Schreib die richtige Form.",
+      "items": [
+        { "q": "🍳 Ich ___ kochen. (können)", "a": "kann" },
+        { "q": "👔 Er ___ arbeiten. (müssen)", "a": "muss" },
+        { "q": "😴 Du ___ schlafen. (wollen)", "a": "willst" },
+        { "q": "☕ Ich ___ einen Tee. (möchten)", "a": "möchte" },
+        { "q": "🚪 Wir ___ gehen. (müssen)", "a": "müssen" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es un verbo modal?",
+      "title_de": "Was ist ein Modalverb?",
+      "icon": "🔎",
+      "es": "En «Sé <b>nadar</b>», «Tengo que <b>trabajar</b>» o «Quiero <b>dormir</b>», el segundo verbo no se conjuga: está en <b>infinitivo</b> (la forma del diccionario, en -ar, -er, -ir). El primero cambia el «tono» de la frase: poder, deber, querer. Esos son los <mark>verbos modales</mark>. En alemán funcionan igual… con un giro: el infinitivo se va <em>al final</em> de la frase. Hoy: können, müssen, wollen y möchten.",
+      "de": "Modalverben (können, müssen, wollen, möchten) stehen auf Position 2. Das zweite Verb steht im Infinitiv am Satzende.",
+      "formula": ["Ich + *kann* + gut + *kochen*", "Ich + *muss* + heute + *arbeiten*"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · El bocadillo: modal + … + infinitivo",
+      "title_de": "Die Satzklammer",
+      "icon": "🥪",
+      "es": "El modal es un verbo conjugado, así que va en <b>posición 2</b> (→ A1-20). El otro verbo va en <b>infinitivo</b> y se va <mark>al final de todo</mark>. Entre los dos queda el relleno: cuándo, dónde, qué. Piensa en un bocadillo 🥪: el modal es el pan de arriba, el infinitivo el de abajo y lo demás, el jamón. <i>Si el infinitivo es separable, va entero al final: Ich muss früh aufstehen (→ A1-23).</i>",
+      "de": "Das Modalverb steht auf Position 2, der Infinitiv ganz am Ende. Dazwischen steht der Rest.",
+      "formula": ["Ich + *muss* + heute + *arbeiten*", "Heute + *muss* + ich + *arbeiten*"],
+      "examples": [
+        { "de": "Ich <b>muss</b> heute <b>arbeiten</b>.", "say": "iç mus hóitə árbaitən", "es": "Hoy tengo que trabajar.", "icon": "💼" },
+        { "de": "Heute <b>muss</b> ich <b>arbeiten</b>.", "say": "hóitə mus iç árbaitən", "es": "Hoy tengo que trabajar.", "icon": "📅" },
+        { "de": "Du <b>musst</b> früh <b>aufstehen</b>.", "say": "du must früü áufshteeən", "es": "Tienes que levantarte pronto.", "icon": "⏰" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · ich = er, y sin -t",
+      "title_de": "ich und er: gleiche Form, ohne -t",
+      "icon": "👯",
+      "color": "purple",
+      "es": "Los modales son un poco rebeldes en singular: <mark>ich y er/sie/es son gemelos</mark> y no llevan terminación: ich <b>kann</b>, er <b>kann</b> (<s>er kannt</s>). Además, en ich, du y er <b>cambia la vocal</b>: können → kann, müssen → muss, wollen → will. En plural todo vuelve a la normalidad: wir/sie/Sie = el infinitivo (können), ihr = -t (könnt). <i>möchten es la excepción: ich möchte, er möchte, con -e.</i>",
+      "de": "Bei Modalverben sind ich und er/sie/es gleich, ohne Endung: ich kann, er kann. Im Singular ändert sich der Vokal.",
+      "formula": ["ich *kann* · du *kannst* · er *kann*", "wir *können* · ihr *könnt* · sie *können*"],
+      "examples": [
+        { "de": "Ich <b>kann</b> das.", "say": "iç kan das", "es": "Yo puedo con eso.", "icon": "💪" },
+        { "de": "Jonas <b>kann</b> das auch.", "say": "yóonas kan das auj", "es": "Jonas también puede.", "icon": "🙋" },
+        { "de": "Wir <b>können</b> das alle!", "say": "viia könən das álə!", "es": "¡Todos podemos!", "icon": "👥" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · können: poder y saber",
+      "title_de": "können: Fähigkeit und Möglichkeit",
+      "icon": "🏊",
+      "color": "blue",
+      "es": "<b>können</b> es «poder» (es posible, tengo tiempo, me dejan) y también <mark>«saber hacer algo»</mark>: «Sé nadar» = Ich <b>kann</b> schwimmen. ⚠️ No uses wissen (saber un dato, → A1-22) para habilidades. Y en preguntas educadas: «¿Puede usted…?» = <b>Können</b> Sie…?",
+      "de": "können = Fähigkeit (Ich kann schwimmen) oder Möglichkeit (Ich kann morgen kommen).",
+      "formula": ["sé nadar → Ich *kann* *schwimmen*", "puedo venir → Ich *kann* *kommen*"],
+      "examples": [
+        { "de": "Ich <b>kann</b> gut <b>kochen</b>.", "say": "iç kan guut kójən", "es": "Sé cocinar bien.", "icon": "🍳" },
+        { "de": "<b>Kannst</b> du morgen <b>kommen</b>?", "say": "kanst du mórgən kómən?", "es": "¿Puedes venir mañana?", "icon": "📆" },
+        { "de": "Mehmet <b>kann</b> super Döner <b>machen</b>.", "say": "méemet kan <u>s</u>úupa dööna májən", "es": "Mehmet sabe hacer unos döner buenísimos.", "icon": "🥙" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · müssen: tener que",
+      "title_de": "müssen: Pflicht",
+      "icon": "📋",
+      "color": "red",
+      "es": "<b>müssen</b> es <mark>«tener que»</mark>: una obligación o una necesidad. Y aquí está la trampa más española: «tengo que trabajar» no se dice con haben: <s>Ich habe arbeiten</s> no existe. Lo normal es <b>Ich muss arbeiten</b>. <i>(Ich habe zu arbeiten existe, pero suena formal y poco habitual.)</i> Fíjate en los puntitos: müssen, wir müssen, ihr müsst… pero ich <b>muss</b>, du <b>musst</b>, er <b>muss</b>, sin ü.",
+      "de": "müssen = Pflicht oder Notwendigkeit. Im Singular ohne Umlaut: ich muss, du musst, er muss.",
+      "formula": ["tengo que trabajar → Ich *muss* *arbeiten*"],
+      "examples": [
+        { "de": "Wir <b>müssen</b> jetzt <b>gehen</b>.", "say": "viia müsən yetst guéeən", "es": "Tenemos que irnos ya.", "icon": "🚪" },
+        { "de": "Herr Weber <b>muss</b> nach München <b>fahren</b>.", "say": "her véeba mus naaj münçən fáarən", "es": "El señor Weber tiene que ir a Múnich.", "icon": "🚆" },
+        { "de": "Ihr <b>müsst</b> den Müll <b>trennen</b>!", "say": "iia müst deen mül trénən!", "es": "¡Tenéis que separar la basura!", "icon": "🗑️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · wollen: querer",
+      "title_de": "wollen: Wille und Plan",
+      "icon": "🎯",
+      "color": "orange",
+      "es": "<b>wollen</b> es <mark>«querer»</mark>: un deseo fuerte o un plan firme. En singular cambia a <b>i</b>: ich will, du willst, er will. ⚠️ Si sabes inglés, cuidado: <b>will</b> no es futuro. «Ich will kommen» es «<em>quiero</em> venir», no «vendré». Y ojo con el tono: entre amigos y para planes, perfecto; para pedir algo, suena exigente (mira la regla 6).",
+      "de": "wollen = ein starker Wunsch oder ein Plan. Achtung: „will“ ist kein Futur!",
+      "formula": ["quiero aprender → Ich *will* *lernen*", "<s>will = futuro</s> → will = quiero"],
+      "examples": [
+        { "de": "Ich <b>will</b> Deutsch <b>lernen</b>.", "say": "iç vil doich lérnən", "es": "Quiero aprender alemán.", "icon": "📚" },
+        { "de": "Sophie <b>will</b> Spanisch <b>lernen</b>.", "say": "<u>s</u>ofíi vil shpáanish lérnən", "es": "Sophie quiere aprender español.", "icon": "🇪🇸" },
+        { "de": "<b>Wollt</b> ihr heute <b>tanzen</b>?", "say": "volt iia hóitə tántsən?", "es": "¿Queréis bailar hoy?", "icon": "💃" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · möchten: querría, me gustaría",
+      "title_de": "möchten: höflich",
+      "icon": "😊",
+      "color": "green",
+      "es": "<b>möchten</b> es el querer <mark>educado</mark>: «querría», «me gustaría». Es el verbo para pedir en el bar, la panadería o la oficina. Puede llevar infinitivo (Ich möchte <b>zahlen</b>) o directamente lo que pides: Ich möchte <b>einen Kaffee</b> (der → einen, → A1-21). Sus formas llevan -e: ich möcht<b>e</b>, du möcht<b>est</b>, er möcht<b>e</b>. <i>En realidad es una forma de mögen (→ A2-18), pero de momento trátalo como un verbo más.</i>",
+      "de": "möchten ist höflich: Ich möchte einen Kaffee. Ich möchte zahlen.",
+      "formula": ["Ich + *möchte* + einen Kaffee", "Ich + *möchte* + *zahlen*"],
+      "examples": [
+        { "de": "Ich <b>möchte</b> <der>einen Kaffee</der>, bitte.", "say": "iç möçtə áinən káfe, bítə", "es": "Un café, por favor.", "icon": "☕" },
+        { "de": "Was <b>möchtest</b> du <b>trinken</b>?", "say": "vas möçtəst du trínkən?", "es": "¿Qué quieres tomar?", "icon": "🥤" },
+        { "de": "Ich <b>möchte</b> <b>zahlen</b>, bitte.", "say": "iç möçtə tsáalən, bítə", "es": "La cuenta, por favor.", "icon": "💶" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Preguntas con modal",
+      "title_de": "Fragen mit Modalverb",
+      "icon": "❓",
+      "color": "teal",
+      "es": "En una pregunta de sí o no, el modal salta <mark>al principio</mark> y el infinitivo sigue al final (→ A1-19). Con pregunta W (was, wann, wo…), la palabra W va primero y el modal en posición 2. Para preguntar con educación a un desconocido o al jefe: <b>Können Sie</b>…? Y para ofrecer algo: <b>Möchtest du</b>…? / <b>Möchten Sie</b>…?",
+      "de": "Ja/Nein-Frage: Modalverb auf Position 1. W-Frage: W-Wort, dann Modalverb. Infinitiv immer am Ende.",
+      "formula": ["*Kannst* + du + *kochen* + ?", "Was + *möchten* + Sie + *trinken* + ?"],
+      "examples": [
+        { "de": "<b>Kannst</b> du <b>schwimmen</b>?", "say": "kanst du shvímən?", "es": "¿Sabes nadar?", "icon": "🏊" },
+        { "de": "<b>Können</b> Sie das bitte <b>wiederholen</b>?", "say": "könən <u>s</u>ii das bítə viidahóolən?", "es": "¿Puede repetirlo, por favor?", "icon": "🔁" },
+        { "de": "Wann <b>müsst</b> ihr <b>arbeiten</b>?", "say": "van müst iia árbaitən?", "es": "¿Cuándo tenéis que trabajar?", "icon": "🕗" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los cuatro modales, conjugados",
+      "title_de": "Die vier Modalverben",
+      "icon": "🧭",
+      "head": ["Persona", "können · poder", "müssen · tener que", "wollen · querer", "möchten · querría"],
+      "rows": [
+        ["ich", "<em>kann</em>", "<em>muss</em>", "<em>will</em>", "möchte"],
+        ["du", "kannst", "musst", "willst", "möchtest"],
+        ["er / sie / es", "<em>kann</em>", "<em>muss</em>", "<em>will</em>", "möchte"],
+        ["wir", "können", "müssen", "wollen", "möchten"],
+        ["ihr", "könnt", "müsst", "wollt", "möchtet"],
+        ["sie / Sie", "können", "müssen", "wollen", "möchten"]
+      ],
+      "note": "En rojo, los gemelos sin -t: ich y er/sie/es son iguales. En el plural, wir y sie/Sie copian el infinitivo.",
+      "note_de": "ich = er/sie/es, ohne Endung. wir und sie/Sie = Infinitiv."
+    },
+    {
+      "t": "compare",
+      "title": "¿Möchte o will?",
+      "title_de": "Möchte oder will?",
+      "icon": "🤵",
+      "es": "Las dos son «querer», pero no suenan igual. Imagina que se lo dices al camarero.",
+      "de": "Beide heißen „querer“, aber möchte ist viel höflicher.",
+      "cols": [
+        { "head": "😊 möchte (querría)", "color": "green", "items": ["amable y educado", "para pedir: bar, tienda, oficina", "Ich möchte ein Bier, bitte.", "Möchten Sie einen Tee?"] },
+        { "head": "😤 will (quiero)", "color": "red", "items": ["directo, con fuerza", "para planes y deseos firmes", "Ich will nach Japan reisen!", "al camarero suena a niño caprichoso"] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Infinitivos para tus modales",
+      "title_de": "Verben für den Satzschluss",
+      "icon": "🧰",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "arbeiten", "es": "trabajar", "icon": "💼", "say": "árbaitən" },
+        { "de": "kochen", "es": "cocinar", "icon": "🍳", "say": "kójən" },
+        { "de": "schwimmen", "es": "nadar", "icon": "🏊", "say": "shvímən" },
+        { "de": "tanzen", "es": "bailar", "icon": "💃", "say": "tántsən" },
+        { "de": "lernen", "es": "aprender, estudiar", "icon": "📚", "say": "lérnən" },
+        { "de": "schlafen", "es": "dormir", "icon": "😴", "say": "shláafən" },
+        { "de": "fahren", "es": "ir (en vehículo), conducir", "icon": "🚗", "say": "fáarən" },
+        { "de": "gehen", "es": "ir (a pie), irse", "icon": "🚶", "say": "guéeən" },
+        { "de": "bleiben", "es": "quedarse", "icon": "🛋️", "say": "bláibən" },
+        { "de": "zahlen", "es": "pagar", "icon": "💶", "say": "tsáalən" },
+        { "de": "aufstehen", "es": "levantarse", "icon": "⏰", "say": "áufshteeən" },
+        { "de": "wiederholen", "es": "repetir", "icon": "🔁", "say": "viidahóolən" }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "En el bar",
+      "title_de": "In der Kneipe",
+      "icon": "🍻",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Kaffee</der>, -s", "es": "el café", "icon": "☕", "say": "deea káfe" },
+        { "de": "<der>der Tee</der>, -s", "es": "el té", "icon": "🍵", "say": "deea tee" },
+        { "de": "<der>der Wein</der>, -e", "es": "el vino", "icon": "🍷", "say": "deea vain" },
+        { "de": "<der>der Saft</der>, ¨-e", "es": "el zumo", "icon": "🧃", "say": "deea <u>s</u>aft" },
+        { "de": "<das>das Bier</das>, -e", "es": "la cerveza", "icon": "🍺", "say": "das biia" },
+        { "de": "<das>das Wasser</das>, -", "es": "el agua", "icon": "💧", "say": "das vása" },
+        { "de": "<das>das Glas</das>, ¨-er", "es": "el vaso, la copa", "icon": "🥛", "say": "das glaas" },
+        { "de": "<die>die Cola</die>, -s", "es": "la cola", "icon": "🥤", "say": "dii kóola" },
+        { "de": "<die>die Apfelschorle</die>, -n", "es": "zumo de manzana con gas", "icon": "🍏", "say": "dii ápfəlshorlə" },
+        { "de": "<die>die Speisekarte</die>, -n", "es": "la carta", "icon": "📜", "say": "dii shpái<u>s</u>əkartə" },
+        { "de": "<die>die Rechnung</die>, -en", "es": "la cuenta", "icon": "🧾", "say": "dii réçnung" },
+        { "de": "Zusammen oder getrennt?", "es": "¿Juntos o por separado?", "icon": "🤝", "say": "tsu<u>s</u>ámən óoda gətrént?" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich <b>kann</b> heute nicht <b>kommen</b>.", "say": "iç kan hóitə niçt kómən", "es": "Hoy no puedo ir.", "icon": "🙅" },
+        { "de": "Jonas <b>muss</b> heute die Küche <b>putzen</b>.", "say": "yóonas mus hóitə dii küçə pútsən", "es": "Jonas tiene que limpiar hoy la cocina.", "icon": "🧽" },
+        { "de": "Lena <b>will</b> in Berlin <b>bleiben</b>.", "say": "léena vil in berlíin bláibən", "es": "Lena quiere quedarse en Berlín.", "icon": "🏙️" },
+        { "de": "<b>Möchten</b> Sie <der>einen Tee</der>, Herr Weber?", "say": "möçtən <u>s</u>ii áinən tee, her véeba?", "es": "¿Quiere un té, señor Weber?", "icon": "🍵" },
+        { "de": "Wir <b>müssen</b> um acht im Büro <b>sein</b>.", "say": "viia müsən um ajt im büróo <u>s</u>ain", "es": "Tenemos que estar en la oficina a las ocho.", "icon": "🏢" },
+        { "de": "<b>Kannst</b> du Gitarre <b>spielen</b>?", "say": "kanst du guitárə shpíilən?", "es": "¿Sabes tocar la guitarra?", "icon": "🎸" },
+        { "de": "Ich <b>möchte</b> <das>ein Wasser</das>, bitte.", "say": "iç möçtə ain vása, bítə", "es": "Un agua, por favor.", "icon": "💧" },
+        { "de": "Frau Schmidt <b>will</b> keinen Lärm.", "say": "frau shmit vil káinən lerm", "es": "La señora Schmidt no quiere ruido.", "icon": "🤫" },
+        { "de": "Du <b>musst</b> das <b>probieren</b>!", "say": "du must das probíirən!", "es": "¡Tienes que probarlo!", "icon": "😋" },
+        { "de": "Sophie <b>kann</b> sehr gut Spanisch <b>sprechen</b>.", "say": "<u>s</u>ofíi kan <u>s</u>eea guut shpáanish shpréçən", "es": "Sophie habla muy bien español.", "icon": "🗣️" },
+        { "de": "Der Zug hat Verspätung. Wir <b>müssen</b> <b>warten</b>.", "say": "deea tsuuk hat feashpéetung. viia müsən vártən", "es": "El tren lleva retraso. Tenemos que esperar.", "icon": "🚆" },
+        { "de": "Was <b>wollt</b> ihr am Wochenende <b>machen</b>?", "say": "vas volt iia am vójənendə májən?", "es": "¿Qué queréis hacer el fin de semana?", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "items": [
+        { "bad": "Ich muss arbeiten heute.", "good": "Ich <b>muss</b> heute <b>arbeiten</b>.", "why": "El infinitivo va al final de todo. Lo demás, en medio.", "why_de": "Der Infinitiv steht am Satzende." },
+        { "bad": "Er kannt gut tanzen.", "good": "Er <b>kann</b> gut tanzen.", "why": "Con er/sie/es el modal no lleva -t: es igual que ich.", "why_de": "Modalverben: er kann, ohne -t." },
+        { "bad": "Ich kann gut koche.", "good": "Ich kann gut <b>kochen</b>.", "why": "El segundo verbo no se conjuga: va en infinitivo (-en).", "why_de": "Das zweite Verb steht im Infinitiv." },
+        { "bad": "Ich habe heute arbeiten.", "good": "Ich <b>muss</b> heute arbeiten.", "why": "Calco de «tengo que». «Tener que» es müssen, no haben.", "why_de": "„tener que“ = müssen." },
+        { "bad": "Lena muss zu arbeiten.", "good": "Lena muss arbeiten.", "why": "Tras un modal, el infinitivo va solo, sin zu.", "why_de": "Nach Modalverben kein zu." },
+        { "bad": "Wir wollt nach Berlin fahren.", "good": "Wir <b>wollen</b> nach Berlin fahren.", "why": "wir = la forma del infinitivo: wollen. wollt es para ihr.", "why_de": "wir wollen, ihr wollt." },
+        { "bad": "Ich will ein Bier! (al camarero)", "good": "Ich <b>möchte</b> ein Bier, bitte.", "why": "Para pedir, möchte. will suena exigente, como un niño con rabieta.", "why_de": "Beim Bestellen sagt man möchte." },
+        { "bad": "Ich möchte ein Kaffee.", "good": "Ich möchte <der>einen Kaffee</der>.", "why": "Lo que pides es complemento directo: der Kaffee → einen Kaffee (→ A1-21).", "why_de": "Akkusativ: einen Kaffee." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Tu frase con modal en 4 pasos",
+      "title_de": "Dein Satz mit Modalverb",
+      "color": "orange",
+      "items": [
+        { "es": "Elige el modal: ¿<b>puedo/sé</b> (können), <b>tengo que</b> (müssen), <b>quiero</b> (wollen) o <b>querría</b> (möchten)?", "de": "Wähl das Modalverb." },
+        { "es": "Conjúgalo y ponlo en <b>posición 2</b>: Ich <b>muss</b>… / Heute <b>muss</b> ich…", "de": "Konjugiere es und stell es auf Position 2." },
+        { "es": "Añade el <b>relleno</b>: cuándo, con quién, dónde, qué (heute, mit Lena, im Büro, Deutsch…).", "de": "Dann der Rest: wann, wo, was." },
+        { "es": "Cierra con el <mark>infinitivo, al final y sin tocar</mark>: …heute Deutsch <b>lernen</b>. ¿Pregunta de sí o no? El modal salta delante: <b>Kannst</b> du…?", "de": "Zum Schluss der Infinitiv. Bei Ja/Nein-Fragen steht das Modalverb vorne." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Viernes en la Kneipe",
+      "title_de": "Freitag in der Kneipe",
+      "lines": [
+        { "who": "Kellner", "de": "Hallo! Was <b>möchtet</b> ihr <b>trinken</b>?", "say": "hálo! vas möçtət iia trínkən?", "es": "¡Hola! ¿Qué queréis tomar?" },
+        { "who": "Lena", "de": "Ich <b>möchte</b> ein Bier, bitte.", "say": "iç möçtə ain biia, bítə", "es": "Yo, una cerveza, por favor." },
+        { "who": "Tú", "de": "Und ich <b>möchte</b> einen Wein. <b>Kann</b> ich auch etwas <b>essen</b>?", "say": "unt iç möçtə áinən vain. kan iç auj étvas ésən?", "es": "Y yo, un vino. ¿Puedo comer algo también?" },
+        { "who": "Kellner", "de": "Ja, natürlich. Hier ist die Speisekarte.", "say": "yaa, natüüaliç. hiia ist dii shpái<u>s</u>əkartə", "es": "Sí, claro. Aquí tenéis la carta." },
+        { "who": "Lena", "de": "Du <b>musst</b> die Currywurst <b>probieren</b>! Sie ist super.", "say": "du must dii körivurst probíirən! <u>s</u>ii ist <u>s</u>úupa", "es": "¡Tienes que probar la currywurst! Está buenísima." },
+        { "who": "Tú", "de": "Okay! Eine Currywurst, bitte.", "say": "okéi! áinə körivurst, bítə", "es": "¡Vale! Una currywurst, por favor." },
+        { "who": "Tú", "de": "… Wir <b>möchten</b> <b>zahlen</b>, bitte.", "say": "viia möçtən tsáalən, bítə", "es": "… Queremos pagar, por favor." },
+        { "who": "Kellner", "de": "Zusammen oder getrennt?", "say": "tsu<u>s</u>ámən óoda gətrént?", "es": "¿Juntos o por separado?" },
+        { "who": "Lena", "de": "Zusammen. Heute zahle ich!", "say": "tsu<u>s</u>ámən. hóitə tsáalə iç!", "es": "Juntos. ¡Hoy pago yo!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Los gemelos y el bocadillo",
+      "title_de": "Die Zwillinge und das Sandwich",
+      "es": "Dos imágenes y no fallas. <b>Los gemelos</b> 👯: con los modales, ich y er siempre van vestidos igual y sin la «t» (ich kann = er kann). <b>El bocadillo</b> 🥪: el modal es el pan de arriba, el infinitivo el de abajo, y todo lo demás es el relleno. Si el infinitivo no está al final, el bocadillo se desmonta. Y en el bar, recuerda: el camarero solo entiende <b>möchte</b> 😉.",
+      "de": "ich = er beim Modalverb (kann, muss, will). Modalverb oben, Infinitiv unten, der Rest dazwischen."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Rodea la forma correcta",
+      "title_de": "Kreise die richtige Form ein",
+      "icon": "⭕",
+      "es": "Mira el sujeto y rodea la forma del modal. Recuerda: ich = er.",
+      "de": "Schau auf das Subjekt und kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich [kann|kannst|können] gut kochen.", "a": "kann" },
+        { "q": "Du [muss|musst|müssen] heute arbeiten.", "a": "musst" },
+        { "q": "Sophie [will|willst|wollt] Spanisch lernen.", "a": "will" },
+        { "q": "Wir [kann|könnt|können] morgen kommen.", "a": "können" },
+        { "q": "Ihr [müssen|müsst|musst] den Müll trennen.", "a": "müsst" },
+        { "q": "[Möchtest|Möchte|Möchten] du einen Tee?", "a": "Möchtest" },
+        { "q": "Jonas [kann|kannt|kannst] nicht schwimmen.", "a": "kann" },
+        { "q": "Herr Weber, [können|kann|könnt] Sie das wiederholen?", "a": "können" },
+        { "q": "Ich [möchte|möchtest|möchten] zahlen, bitte.", "a": "möchte" },
+        { "q": "Er [muss|musst|müssen] früh aufstehen.", "a": "muss" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿De qué familia es?",
+      "title_de": "Welches Modalverb?",
+      "icon": "🗂️",
+      "es": "Escribe cada forma en la columna de su infinitivo.",
+      "de": "Schreib jede Form zu ihrem Infinitiv.",
+      "cats": [
+        { "name": "🏊 können", "words": ["kannst", "könnt", "kann"] },
+        { "name": "📋 müssen", "words": ["musst", "müsst", "muss"] },
+        { "name": "🎯 wollen", "words": ["willst", "wollt", "will"] },
+        { "name": "😊 möchten", "words": ["möchtest", "möchtet", "möchte"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada frase con su traducción.",
+      "de": "Verbinde die Sätze.",
+      "pairs": [
+        ["Ich kann schwimmen.", "Sé nadar."],
+        ["Ich muss arbeiten.", "Tengo que trabajar."],
+        ["Ich will tanzen.", "Quiero bailar."],
+        ["Ich möchte einen Tee.", "Querría un té."],
+        ["Kannst du kochen?", "¿Sabes cocinar?"],
+        ["Wir müssen gehen.", "Tenemos que irnos."],
+        ["Was möchtest du trinken?", "¿Qué quieres tomar?"],
+        ["Können Sie das wiederholen?", "¿Puede repetirlo?"]
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa las formas que faltan. Pinta de rojo los gemelos ich = er.",
+      "de": "Ergänze die Formen.",
+      "head": ["Persona", "können", "müssen", "wollen", "möchten"],
+      "rows": [
+        ["ich", "?kann", "muss", "?will", "möchte"],
+        ["du", "kannst", "?musst", "willst", "?möchtest"],
+        ["er / sie / es", "?kann", "?muss", "will", "?möchte"],
+        ["wir", "können", "müssen", "?wollen", "möchten"],
+        ["ihr", "?könnt", "müsst", "?wollt", "?möchtet"],
+        ["sie / Sie", "können", "?müssen", "wollen", "möchten"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Pon el modal",
+      "title_de": "Ergänze das Modalverb",
+      "icon": "✏️",
+      "es": "Escribe la forma correcta del modal que va entre paréntesis.",
+      "de": "Schreib die richtige Form.",
+      "items": [
+        { "q": "Ich ___ heute lange arbeiten. (müssen)", "a": "muss" },
+        { "q": "___ du Gitarre spielen? (können)", "a": "Kannst" },
+        { "q": "Jonas ___ heute Pizza essen. (wollen)", "a": "will" },
+        { "q": "Wir ___ einen Tisch für vier, bitte. (möchten)", "a": "möchten" },
+        { "q": "Ihr ___ sehr gut tanzen! (können)", "a": "könnt" },
+        { "q": "Frau Schmidt: „Sie ___ den Müll trennen!“ (müssen)", "a": "müssen" },
+        { "q": "___ ihr mit uns kommen? (wollen)", "a": "Wollt" },
+        { "q": "Lena ___ ein Glas Wasser. (möchten)", "a": "möchte" },
+        { "q": "Du ___ morgen früh aufstehen. (müssen)", "a": "musst" },
+        { "q": "Ich ___ nicht kochen. (können)", "a": "kann" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Dónde va el infinitivo?",
+      "title_de": "Wo steht der Infinitiv?",
+      "icon": "🥪",
+      "es": "Rodea el final correcto de la frase. Piensa en el bocadillo.",
+      "de": "Kreise das richtige Satzende ein.",
+      "items": [
+        { "q": "Ich kann [gut kochen|kochen gut].", "a": "gut kochen" },
+        { "q": "Wir müssen [jetzt gehen|gehen jetzt].", "a": "jetzt gehen" },
+        { "q": "Sophie will [Spanisch lernen|lernen Spanisch].", "a": "Spanisch lernen" },
+        { "q": "Möchtest du [einen Tee trinken|trinken einen Tee]?", "a": "einen Tee trinken" },
+        { "q": "Er muss [fahren morgen nach München|morgen nach München fahren].", "a": "morgen nach München fahren" },
+        { "q": "Kannst du [kommen heute|heute kommen]?", "a": "heute kommen" },
+        { "q": "Ihr müsst [den Müll trennen|trennen den Müll].", "a": "den Müll trennen" },
+        { "q": "Ich will [heute schlafen lange|heute lange schlafen].", "a": "heute lange schlafen" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La mayúscula te dice qué palabra va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "muss / heute / Ich / arbeiten", "a": "Ich muss heute arbeiten." },
+        { "q": "kochen / gut / Jonas / kann", "a": "Jonas kann gut kochen." },
+        { "q": "du / Was / trinken / möchtest / ?", "a": "Was möchtest du trinken?" },
+        { "q": "schwimmen / du / Kannst / ?", "a": "Kannst du schwimmen?" },
+        { "q": "tanzen / Wir / heute / wollen", "a": "Wir wollen heute tanzen." },
+        { "q": "Kaffee / einen / Ich / möchte", "a": "Ich möchte einen Kaffee." },
+        { "q": "trennen / Ihr / Müll / den / müsst", "a": "Ihr müsst den Müll trennen." },
+        { "q": "Sie / das / Können / wiederholen / ?", "a": "Können Sie das wiederholen?" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Añade el modal",
+      "title_de": "Mit Modalverb",
+      "icon": "🔁",
+      "es": "Reescribe la frase con el modal del paréntesis. El verbo de antes se va al final, en infinitivo.",
+      "de": "Schreib den Satz mit dem Modalverb.",
+      "items": [
+        { "q": "Ich arbeite heute. (müssen)", "a": "Ich muss heute arbeiten." },
+        { "q": "Du kochst gut. (können)", "a": "Du kannst gut kochen." },
+        { "q": "Wir lernen Deutsch. (wollen)", "a": "Wir wollen Deutsch lernen." },
+        { "q": "Er schläft lange. (wollen)", "a": "Er will lange schlafen." },
+        { "q": "Ich trinke einen Tee. (möchten)", "a": "Ich möchte einen Tee trinken." },
+        { "q": "Lena fährt nach Hamburg. (müssen)", "a": "Lena muss nach Hamburg fahren." },
+        { "q": "Spielst du Gitarre? (können)", "a": "Kannst du Gitarre spielen?" },
+        { "q": "Ihr kauft Brot. (müssen)", "a": "Ihr müsst Brot kaufen." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Con ich y con er, können es «kann», sin -t.", "a": true },
+        { "q": "En un bar, «Ich will ein Bier» es lo más educado.", "a": false, "why": "mejor: Ich möchte ein Bier, bitte" },
+        { "q": "Con un modal, el otro verbo va en infinitivo al final.", "a": true },
+        { "q": "«Ich will kommen» significa «vendré».", "a": false, "why": "will = quiero: «quiero venir»" },
+        { "q": "«Ich kann schwimmen» significa «Sé nadar».", "a": true },
+        { "q": "Tras un modal se pone zu: Ich muss zu arbeiten.", "a": false, "why": "sin zu: Ich muss arbeiten" },
+        { "q": "En una pregunta de sí o no, el modal va al principio.", "a": true },
+        { "q": "«Tengo que trabajar» se dice «Ich habe arbeiten».", "a": false, "why": "tener que = müssen: Ich muss arbeiten" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Er kannt gut tanzen.", "a": "Er kann gut tanzen." },
+        { "q": "Ich muss arbeiten heute.", "a": "Ich muss heute arbeiten." },
+        { "q": "Wir wollt nach Berlin fahren.", "a": "Wir wollen nach Berlin fahren." },
+        { "q": "Du kannst gut kochst.", "a": "Du kannst gut kochen." },
+        { "q": "Ich möchte ein Kaffee.", "a": "Ich möchte einen Kaffee." },
+        { "q": "Lena muss zu arbeiten.", "a": "Lena muss arbeiten." },
+        { "q": "Möchtet du einen Tee?", "a": "Möchtest du einen Tee?" },
+        { "q": "Ich habe heute arbeiten.", "a": "Ich muss heute arbeiten." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Primero elige el modal; después, ¡infinitivo al final!",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Mañana tengo que trabajar.", "a": "Ich muss morgen arbeiten. (o: Morgen muss ich arbeiten.)" },
+        { "q": "¿Sabes nadar?", "a": "Kannst du schwimmen?" },
+        { "q": "Quiero aprender alemán.", "a": "Ich will Deutsch lernen. (más suave: Ich möchte Deutsch lernen.)" },
+        { "q": "Un agua, por favor.", "a": "Ich möchte ein Wasser, bitte. (o: Ein Wasser, bitte.)" },
+        { "q": "Tenemos que irnos ya.", "a": "Wir müssen jetzt gehen." },
+        { "q": "¿Qué queréis comer? <i>(amable)</i>", "a": "Was möchtet ihr essen?" },
+        { "q": "¿Puede repetirlo, por favor? <i>(usted)</i>", "a": "Können Sie das bitte wiederholen?" },
+        { "q": "Jonas no sabe cocinar.", "a": "Jonas kann nicht kochen." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Freitagabend",
+      "text": [
+        "Heute ist Freitag. Lena muss bis fünf Uhr arbeiten. Dann will sie mit Sophie in eine Bar gehen.",
+        "Jonas kann nicht kommen: Er muss für eine Prüfung lernen. Aber er möchte am Samstag ein Bier trinken.",
+        "In der Bar sagt Lena: „Ich möchte eine Apfelschorle, bitte.“ Sophie möchte einen Wein. Sie können nicht lange bleiben: Am Samstag müssen sie früh aufstehen."
+      ],
+      "items": [
+        { "q": "Lena tiene que trabajar hasta las cinco.", "tf": true, "a": true },
+        { "q": "Jonas puede ir al bar.", "tf": true, "a": false, "why": "Er kann nicht kommen: Er muss lernen." },
+        { "q": "Sophie pide una cerveza.", "tf": true, "a": false, "why": "Sophie möchte einen Wein." },
+        { "q": "¿Qué quiere hacer Jonas el sábado?", "a": "Tomarse una cerveza (Er möchte ein Bier trinken)." },
+        { "q": "¿Por qué no pueden quedarse mucho rato?", "a": "Porque el sábado tienen que madrugar (früh aufstehen)." },
+        { "q": "Copia del texto dos modales con su infinitivo.", "a": "Dos de estos: muss … arbeiten, will … gehen, muss … lernen, möchte … trinken, können … bleiben, müssen … aufstehen." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de modales",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Con cada una, di una frase corta en voz alta.",
+      "de": "Finde die 10 Wörter.",
+      "words": ["kann", "muss", "will", "möchte", "können", "müssen", "wollen", "kochen", "trinken", "zahlen"],
+      "clues": ["kann · puedo, puede", "muss · tengo que, tiene que", "will · quiero, quiere", "möchte · querría", "können · poder, saber", "müssen · tener que", "wollen · querer", "kochen · cocinar", "trinken · beber, tomar", "zahlen · pagar"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre ti. Subraya el modal y el infinitivo.",
+      "de": "Schreib über dich.",
+      "items": [
+        { "q": "Dos cosas que sabes hacer y una que no (können).", "lines": 2, "a": "Ej.: Ich kann gut kochen und schwimmen. Ich kann nicht tanzen." },
+        { "q": "Tres cosas que tienes que hacer esta semana (müssen).", "lines": 2, "a": "Ej.: Ich muss arbeiten, Deutsch lernen und die Küche putzen." },
+        { "q": "Pide en un bar algo de beber y algo de comer (möchten).", "lines": 2, "a": "Ej.: Ich möchte ein Bier und eine Currywurst, bitte." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé qué significan können, müssen, wollen y möchten.", "de": "Ich kenne die vier Modalverben." },
+    { "es": "Conjugo los modales: ich y er son iguales y sin -t (ich kann, er kann).", "de": "Ich kann die Modalverben konjugieren." },
+    { "es": "Pongo el modal en posición 2 y el infinitivo al final: Ich muss heute arbeiten.", "de": "Der Infinitiv steht am Ende." },
+    { "es": "Pregunto con modal: Kannst du…? Können Sie…?", "de": "Ich kann Fragen mit Modalverb stellen." },
+    { "es": "Uso möchte para pedir con educación y no confundo will con el futuro.", "de": "Ich bestelle höflich mit möchte." },
+    { "es": "Sé pedir en un bar: Ich möchte einen Kaffee. Ich möchte zahlen.", "de": "Ich kann in der Kneipe bestellen." }
+  ]
+}

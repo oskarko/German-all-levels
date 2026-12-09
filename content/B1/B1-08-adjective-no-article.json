@@ -1,0 +1,595 @@
+{
+  "id": "B1-08",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "ADJETIVOS SIN ARTÍCULO",
+  "file_title": "Adjetivos sin artículo",
+  "subtitle": "Starke Deklination · kaltes Wasser, liebe Grüße",
+  "icon": "🍺",
+  "map": {
+    "center": "Sin artículo, el <b>adjetivo hace de artículo</b>: frisch<b>er</b> Kaffee, kalt<b>es</b> Wasser, lieb<b>e</b> Grüße.",
+    "listen": "Liebe Grüße",
+    "nodes": [
+      { "title": "Nominativo", "icon": "📋", "color": "blue", "rows": [["masculino", "<der>kalter Kaffee</der>"], ["femenino", "<die>kalte Milch</die>"], ["neutro", "<das>kaltes Wasser</das>"], ["plural", "<pl>kalte Getränke</pl>"]] },
+      { "title": "El que tenga la señal", "icon": "🚦", "color": "green", "items": ["der neu<b>e</b> Wein: la señal está en <b>der</b>", "ein neu<b>er</b> Wein: ein no marca, marca el adjetivo", "neu<b>er</b> Wein: sin artículo, el adjetivo"] },
+      { "title": "Dativo: -em / -er", "icon": "🎁", "color": "orange", "items": ["mit heiß<b>em</b> Wasser", "mit groß<b>er</b> Freude", "bei schön<b>em</b> Wetter", "mit gut<b>en</b> Freunden"] },
+      { "title": "Fórmulas fijas", "icon": "💌", "color": "pink", "chips": ["Guten Morgen", "Liebe Grüße", "Schönes Wochenende", "Herzlichen Glückwunsch"], "after": "¡Todas son declinación fuerte!" },
+      { "title": "viele / alle", "icon": "🔢", "color": "purple", "rows": [["viele gut<b>e</b> Ideen", "fuerte (como sin artículo)"], ["alle gut<b>en</b> Ideen", "débil (como die)"]] },
+      { "title": "Adjetivos sustantivados", "icon": "🧑", "color": "teal", "rows": [["der Deutsche", "ein Deutscher"], ["etwas Gutes", "nichts Neues"]], "art": "🇩🇪" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich trinke kalt Wasser."],
+      "good": ["Ich trinke <das>kaltes Wasser</das>. 💧"],
+      "note": "Sin artículo, el adjetivo <b>nunca</b> va sin terminación delante del sustantivo: tiene que hacer el trabajo del artículo."
+    },
+    "mini": {
+      "es": "Escribe la terminación del adjetivo:",
+      "de": "Ergänze die Adjektivendung.",
+      "items": [
+        { "q": "🍺 Ich trinke kalt___ Bier.", "a": "kaltes" },
+        { "q": "🍵 Ich trinke heiß___ Tee.", "a": "heißen" },
+        { "q": "💌 Lieb___ Grüße aus Berlin!", "a": "Liebe" },
+        { "q": "🎉 mit groß___ Freude", "a": "großer" },
+        { "q": "🇩🇪 Mein Chef ist Deutsch___.", "a": "Deutscher" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Cuando no hay artículo",
+      "title_de": "Adjektive ohne Artikel",
+      "icon": "🔎",
+      "es": "Ya sabes declinar el adjetivo tras <b>der/die/das</b> (→ A2-16) y tras <b>ein/kein/mein</b> (→ A2-17). Pero muchas veces no hay artículo: al hablar <mark>en general</mark> (Kaltes Wasser ist gesund), con cosas que no se cuentan (Milch, Kaffee, Geld), con plurales sin artículo (gute Ideen) y en fórmulas como <b>Liebe Grüße</b>. Entonces el adjetivo se pone el «uniforme» del artículo que falta. Es la <b>declinación fuerte</b> (starke Deklination).",
+      "de": "Ohne Artikel zeigt das Adjektiv Genus und Kasus: kalter Kaffee, kaltes Wasser.",
+      "formula": ["*der* Kaffee → kalt*er* Kaffee", "*das* Wasser → kalt*es* Wasser", "*die* Grüße → lieb*e* Grüße"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Nominativo: -er, -e, -es, -e",
+      "title_de": "Nominativ ohne Artikel",
+      "icon": "📋",
+      "color": "blue",
+      "es": "Piensa en el artículo que <mark>no está</mark> y copia su última letra: de<b>r</b> → -er, di<b>e</b> → -e, da<b>s</b> → -es, plural di<b>e</b> → -e. Con das hay que «traducir»: la -s de das se convierte en <b>-es</b>.",
+      "de": "Nominativ: der → -er, die → -e, das → -es, Plural die → -e.",
+      "formula": ["(der) Kaffee → kalt*er* Kaffee", "(das) Bier → deutsch*es* Bier"],
+      "examples": [
+        { "de": "<der>Kalter Kaffee</der> schmeckt nicht.", "es": "El café frío no sabe bien.", "icon": "☕" },
+        { "de": "<das>Deutsches Bier</das> ist berühmt.", "es": "La cerveza alemana es famosa.", "icon": "🍺" },
+        { "de": "<pl>Kalte Getränke</pl> gibt es bei Mehmet.", "es": "Bebidas frías hay en lo de Mehmet.", "icon": "🧊" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Acusativo y dativo",
+      "title_de": "Akkusativ und Dativ ohne Artikel",
+      "icon": "🎯",
+      "color": "orange",
+      "es": "El truco es el mismo: copia el final del artículo que tocaría. Acusativo: de<b>n</b> → -en (Ich trinke schwarz<b>en</b> Kaffee). Dativo: de<b>m</b> → <b>-em</b>, de<b>r</b> → -er, plural de<b>n</b> → -en (mit heiß<b>em</b> Wasser, mit groß<b>er</b> Freude). La terminación <b>-em</b> solo aparece aquí: el adjetivo nunca lleva -em tras dem o einem.",
+      "de": "Akkusativ: den → -en. Dativ: dem → -em, der → -er, den → -en.",
+      "formula": ["(den) Kaffee → schwarz*en* Kaffee", "(dem) Gemüse → mit frisch*em* Gemüse", "(der) Freude → mit groß*er* Freude"],
+      "examples": [
+        { "de": "Ich trinke <der>schwarzen Kaffee</der>.", "es": "Bebo café solo.", "icon": "☕" },
+        { "de": "Ich koche mit <das>frischem Gemüse</das>.", "es": "Cocino con verdura fresca.", "icon": "🥦" },
+        { "de": "Lena antwortet mit <die>großer Freude</die>.", "es": "Lena contesta con mucha alegría.", "icon": "😄" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Fórmulas de todos los días",
+      "title_de": "Feste Wendungen",
+      "icon": "💌",
+      "color": "pink",
+      "es": "Muchos saludos y deseos son declinación fuerte, casi siempre en <b>acusativo</b>, porque se sobreentiende «(Ich wünsche dir) …». Por eso es Gut<b>en</b> Morgen (den Morgen) y Schön<b>es</b> Wochenende (das Wochenende). <i>Ojo: con viel no hay terminación (Viel Spaß!, Viel Glück!), pero Vielen Dank sí la lleva: es fórmula fija.</i>",
+      "de": "Grüße und Wünsche: Guten Morgen, Liebe Grüße, Schönes Wochenende …",
+      "formula": ["(Ich wünsche dir) + *einen guten* Morgen → *Guten* Morgen!"],
+      "examples": [
+        { "de": "Guten Morgen!", "es": "¡Buenos días!", "icon": "🌅" },
+        { "de": "Liebe Grüße", "say": "líibə grüüsə", "es": "Un abrazo / Saludos (correo informal)", "icon": "💌" },
+        { "de": "Schönes Wochenende!", "es": "¡Buen fin de semana!", "icon": "🏖️" },
+        { "de": "Herzlichen Glückwunsch!", "say": "héatsliçən glúkvunsh", "es": "¡Muchas felicidades!", "icon": "🎂" },
+        { "de": "Mit freundlichen Grüßen", "es": "Atentamente (correo formal)", "icon": "📧" },
+        { "de": "Frohe Weihnachten!", "say": "fróoə váinajtən", "es": "¡Feliz Navidad!", "icon": "🎄" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · El que tenga la señal, la lleva",
+      "title_de": "Wer das Signal hat, trägt es",
+      "icon": "🚦",
+      "color": "green",
+      "es": "Este truco resume los tres tipos. El sustantivo necesita <b>una señal</b> de género y caso (-r, -s, -m…). Si el artículo ya la lleva (de<b>r</b>, da<b>s</b>, de<b>m</b>), el adjetivo descansa: -e o -en. Si el artículo no la lleva (ein, sin terminación) o no hay artículo, la lleva <mark>el adjetivo</mark>. La señal sale <b>una sola vez</b>, nunca dos: <s>der neuer Wein</s>.",
+      "de": "Das Signal kommt nur einmal: im Artikel oder im Adjektiv.",
+      "formula": ["de*r* + neu*e* + Wein", "ein + neu*er* + Wein", "neu*er* + Wein"],
+      "examples": [
+        { "de": "<der>Der neue Wein</der> ist gut.", "es": "El vino nuevo es bueno.", "icon": "🍷" },
+        { "de": "Das ist <der>ein neuer Wein</der>.", "es": "Es un vino nuevo.", "icon": "🍾" },
+        { "de": "<der>Neuer Wein</der> ist oft süß.", "es": "El vino nuevo suele ser dulce.", "icon": "🍇" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · viele, einige, zwei… y alle",
+      "title_de": "Zahlen, viele, einige und alle",
+      "icon": "🔢",
+      "color": "purple",
+      "es": "Tras los números, <b>viele, einige, wenige, mehrere</b> y <b>ein paar</b>, el adjetivo va como si no hubiera artículo: fuerte (viele gut<b>e</b> Ideen, mit zwei klein<b>en</b> Kindern, que es -en porque el dativo plural es den). En cambio, <b>alle, beide</b> y los plurales de kein y mein funcionan como die: <mark>-en</mark> (alle gut<b>en</b> Ideen, keine frisch<b>en</b> Brötchen). En singular, <b>viel</b> y <b>wenig</b> no se declinan: viel frisches Obst, mit wenig Geld.",
+      "de": "Nach viele, einige, zwei: starke Endung. Nach alle, beide, keine, meine: -en.",
+      "formula": ["*viele* + gut*e* + Ideen", "*alle* + gut*en* + Ideen"],
+      "examples": [
+        { "de": "Lena hat <pl>viele gute Ideen</pl>.", "es": "Lena tiene muchas buenas ideas.", "icon": "💡" },
+        { "de": "<pl>Alle guten Ideen</pl> kommen nachts.", "es": "Todas las buenas ideas llegan de noche.", "icon": "🌙" },
+        { "de": "Ich habe <pl>zwei kleine Brüder</pl>.", "es": "Tengo dos hermanos pequeños.", "icon": "👦" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · der Deutsche, ein Deutscher",
+      "title_de": "Nominalisierte Adjektive",
+      "icon": "🧑",
+      "color": "teal",
+      "es": "Algunos adjetivos funcionan como sustantivos: se escriben con <b>mayúscula</b>, pero <mark>se declinan como adjetivos</mark>, como si el sustantivo «Mensch» estuviera escondido. Así que cambian según el artículo: der Deutsch<b>e</b>, ein Deutsch<b>er</b>, die Deutsch<b>en</b>. Y para decir la nacionalidad, sin artículo: Er ist Deutsch<b>er</b>. Sie ist Deutsch<b>e</b>. Igual: der/die <b>Bekannte</b> (conocido), <b>Verwandte</b> (pariente), <b>Erwachsene</b> (adulto), <b>Angestellte</b> (empleado), <b>Jugendliche</b> (joven).",
+      "de": "der Deutsche, ein Deutscher, die Deutschen. Er ist Deutscher, sie ist Deutsche.",
+      "formula": ["der + Deutsch*e*", "ein + Deutsch*er*", "Er ist + Deutsch*er*"],
+      "examples": [
+        { "de": "Mein Chef ist Deutscher.", "es": "Mi jefe es alemán.", "icon": "👔" },
+        { "de": "Sophie ist Deutsche.", "es": "Sophie es alemana.", "icon": "👩" },
+        { "de": "Die Deutschen lieben Brot.", "es": "Los alemanes adoran el pan.", "icon": "🍞" },
+        { "de": "Ein Bekannter von mir wohnt in Wien.", "say": "ain bəkánta …", "es": "Un conocido mío vive en Viena.", "icon": "🇦🇹" },
+        { "de": "Erwachsene zahlen zehn Euro.", "say": "eaváksənə …", "es": "Los adultos pagan diez euros.", "icon": "🎟️" },
+        { "de": "Er ist Angestellter bei einer Bank.", "say": "… ánguəshtelta …", "es": "Es empleado de un banco.", "icon": "🏦" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · etwas Gutes, nichts Neues",
+      "title_de": "etwas, nichts, viel + Adjektiv",
+      "icon": "✨",
+      "color": "yellow",
+      "es": "Tras <b>etwas</b> (algo), <b>nichts</b> (nada), <b>viel</b> y <b>wenig</b>, el adjetivo se convierte en sustantivo neutro: mayúscula y <b>-es</b>. «Algo bueno» = etwas Gut<b>es</b>. En la charla, etwas se acorta a <b>was</b>: Gibt's was Neues? <i>Ojo: tras <b>alles</b> la terminación es -e, porque alles ya lleva la señal: Alles Gut<b>e</b>!</i>",
+      "de": "etwas Gutes, nichts Neues, viel Interessantes, aber: alles Gute.",
+      "formula": ["*etwas* + Gut*es*", "*alles* + Gut*e*"],
+      "examples": [
+        { "de": "Gibt's was Neues?", "es": "¿Hay algo nuevo? / ¿Qué hay de nuevo?", "icon": "📰" },
+        { "de": "Ich möchte etwas Süßes.", "es": "Me apetece algo dulce.", "icon": "🍰" },
+        { "de": "Alles Gute zum Geburtstag!", "es": "¡Feliz cumpleaños!", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · La única excepción: el genitivo",
+      "title_de": "Die Ausnahme: Genitiv",
+      "icon": "⚠️",
+      "color": "red",
+      "es": "El genitivo (→ B1-07) es la única casilla donde el adjetivo <b>no copia</b> el artículo: en masculino y neutro, en lugar de -es pone <mark>-en</mark>, porque el sustantivo ya lleva la -s. Femenino y plural, normal: -er. Es un uso escrito, de noticias: wegen stark<b>en</b> Regens. Hablando dirías «wegen dem starken Regen».",
+      "de": "Genitiv maskulin und neutral: -en (wegen starken Regens).",
+      "formula": ["wegen + stark*en* + Regen*s*", "trotz + schlecht*en* + Wetter*s*"],
+      "examples": [
+        { "de": "Wegen starken Regens fällt das Spiel aus.", "es": "Por la fuerte lluvia se suspende el partido.", "icon": "🌧️" },
+        { "de": "Trotz schlechten Wetters grillen wir.", "es": "A pesar del mal tiempo, hacemos barbacoa.", "icon": "🔥" },
+        { "de": "die Qualität deutscher Autos", "es": "la calidad de los coches alemanes", "icon": "🚗" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "La declinación fuerte (sin artículo)",
+      "title_de": "Die starke Deklination",
+      "icon": "📋",
+      "head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"],
+      "rows": [
+        ["Nominativo", "<der>gut<mark>er</mark> Wein</der>", "<die>gut<mark>e</mark> Milch</die>", "<das>gut<mark>es</mark> Bier</das>", "<pl>gut<mark>e</mark> Freunde</pl>"],
+        ["Acusativo", "<der>gut<mark>en</mark> Wein</der>", "<die>gut<mark>e</mark> Milch</die>", "<das>gut<mark>es</mark> Bier</das>", "<pl>gut<mark>e</mark> Freunde</pl>"],
+        ["Dativo", "<der>gut<mark>em</mark> Wein</der>", "<die>gut<mark>er</mark> Milch</die>", "<das>gut<mark>em</mark> Bier</das>", "<pl>gut<mark>en</mark> Freunden</pl>"],
+        ["Genitivo", "<der>gut<b>en</b> Weines</der> ⚠️", "<die>gut<mark>er</mark> Milch</die>", "<das>gut<b>en</b> Bieres</das> ⚠️", "<pl>gut<mark>er</mark> Freunde</pl>"],
+        ["Copia de…", "der · den · dem", "die · die · der", "das · das · dem", "die · die · den · der"]
+      ],
+      "note": "Las terminaciones son las del artículo der/die/das. Única excepción (⚠️): genitivo masculino y neutro, <b>-en</b>.",
+      "note_de": "Endungen wie beim Artikel der/die/das. Ausnahme: Genitiv maskulin und neutral -en."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los 3 tipos de un vistazo (nominativo)",
+      "title_de": "Drei Deklinationen im Vergleich",
+      "icon": "⚖️",
+      "head": ["Delante hay…", "Masculino", "Femenino", "Neutro", "Plural"],
+      "rows": [
+        ["der/die/das → débil (A2-16)", "<der>der kalt<b>e</b> Saft</der>", "<die>die kalt<b>e</b> Suppe</die>", "<das>das kalt<b>e</b> Bier</das>", "<pl>die kalt<b>en</b> Getränke</pl>"],
+        ["ein/kein → mixta (A2-17)", "<der>ein kalt<mark>er</mark> Saft</der>", "<die>eine kalt<b>e</b> Suppe</die>", "<das>ein kalt<mark>es</mark> Bier</das>", "<pl>keine kalt<b>en</b> Getränke</pl>"],
+        ["nada → <b>fuerte</b>", "<der>kalt<mark>er</mark> Saft</der>", "<die>kalt<mark>e</mark> Suppe</die>", "<das>kalt<mark>es</mark> Bier</das>", "<pl>kalt<mark>e</mark> Getränke</pl>"]
+      ],
+      "note": "Resaltado: el adjetivo lleva la señal. Donde no hay resaltado, la lleva el artículo (der, die, das, eine, keine). Nunca los dos.",
+      "note_de": "Das Signal steht im Artikel oder im Adjektiv, nie in beiden."
+    },
+    {
+      "t": "vocab",
+      "title": "Comida y bebida (sin artículo)",
+      "title_de": "Essen und Trinken",
+      "icon": "🛒",
+      "wide": true,
+      "cols": 3,
+      "items": [
+        { "de": "<der>der Kaffee</der> → kalter Kaffee", "es": "el café", "icon": "☕" },
+        { "de": "<der>der Tee</der> → grüner Tee", "es": "el té", "icon": "🍵" },
+        { "de": "<der>der Saft</der> → frischer Saft", "es": "el zumo", "icon": "🧃" },
+        { "de": "<der>der Käse</der> → alter Käse", "es": "el queso", "icon": "🧀" },
+        { "de": "<die>die Milch</die> → frische Milch", "es": "la leche", "icon": "🥛" },
+        { "de": "<die>die Suppe</die> → heiße Suppe", "es": "la sopa", "icon": "🍲" },
+        { "de": "<die>die Sahne</die> → süße Sahne", "es": "la nata", "icon": "🍦", "say": "dii sáanə" },
+        { "de": "<das>das Wasser</das> → kaltes Wasser", "es": "el agua", "icon": "💧" },
+        { "de": "<das>das Brot</das> → frisches Brot", "es": "el pan", "icon": "🍞" },
+        { "de": "<das>das Obst</das> → reifes Obst", "es": "la fruta", "icon": "🍎", "say": "das oopst" },
+        { "de": "<das>das Gemüse</das> → frisches Gemüse", "es": "la verdura", "icon": "🥦", "say": "das guəmüüsə" },
+        { "de": "<pl>die Nudeln</pl> → italienische Nudeln", "es": "la pasta", "icon": "🍝" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Hablar de algo concreto o en general",
+      "title_de": "Konkret oder allgemein",
+      "icon": "🔍",
+      "es": "Con artículo hablas de algo concreto. Sin artículo, de la cosa en general.",
+      "de": "Mit Artikel: konkret. Ohne Artikel: allgemein.",
+      "cols": [
+        { "head": "👉 Algo concreto", "color": "blue", "items": ["Der kalte Kaffee hier ist super.", "Ich trinke das kalte Wasser.", "mit dem warmen Wasser", "la señal: en el artículo"] },
+        { "head": "🌍 En general", "color": "green", "items": ["Kalter Kaffee ist super.", "Ich trinke kaltes Wasser.", "mit warmem Wasser", "la señal: en el adjetivo"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Bei Mehmet gibt es <das>frisches Brot</das>.", "es": "En lo de Mehmet hay pan recién hecho.", "icon": "🍞" },
+        { "de": "Herr Weber trinkt nur <der>grünen Tee</der>.", "es": "El señor Weber solo bebe té verde.", "icon": "🍵" },
+        { "de": "Ich wasche die Gläser mit <das>heißem Wasser</das>.", "es": "Lavo los vasos con agua caliente.", "icon": "🫧" },
+        { "de": "Jonas isst <die>kalte Pizza</die> zum Frühstück.", "es": "Jonas desayuna pizza fría.", "icon": "🍕" },
+        { "de": "Frau Schmidt mag <die>laute Musik</die> nicht.", "es": "A la señora Schmidt no le gusta la música alta.", "icon": "🔇" },
+        { "de": "Bei <das>schönem Wetter</das> fahre ich mit dem Rad.", "es": "Con buen tiempo voy en bici.", "icon": "☀️" },
+        { "de": "Sophie hat <pl>viele nette Freunde</pl> in München.", "es": "Sophie tiene muchos amigos simpáticos en Múnich.", "icon": "👯" },
+        { "de": "<der>Französischer Käse</der> ist teuer.", "es": "El queso francés es caro.", "icon": "🧀" },
+        { "de": "Wir suchen <der>neuen Mitbewohner</der>!", "es": "¡Buscamos compañero de piso!", "icon": "🏠" },
+        { "de": "Lena ist Deutsche, ihr Freund ist Spanier.", "es": "Lena es alemana; su novio, español.", "icon": "💑" },
+        { "de": "Gibt's was Neues im Büro?", "es": "¿Hay algo nuevo en la oficina?", "icon": "💼" },
+        { "de": "Liebe Grüße und bis bald!", "es": "¡Un abrazo y hasta pronto!", "icon": "👋" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        { "bad": "Ich trinke kalt Wasser.", "good": "Ich trinke <das>kaltes Wasser</das>.", "why": "Delante del sustantivo el adjetivo siempre lleva terminación. Das Wasser: -es.", "why_de": "Das Adjektiv braucht eine Endung." },
+        { "bad": "Er trinkt heißes Kaffee.", "good": "Er trinkt <der>heißen Kaffee</der>.", "why": "Kaffee es masculino (der Kaffee) y va en acusativo: -en.", "why_de": "der Kaffee, Akkusativ: -en." },
+        { "bad": "mit kaltem Milch", "good": "mit <die>kalter Milch</die>", "why": "Milch es femenino: el dativo de die es der, así que -er.", "why_de": "Dativ feminin: -er." },
+        { "bad": "Liebe Grüßen", "good": "Liebe Grüße", "why": "El sustantivo va en plural nominativo/acusativo: Grüße, sin -n.", "why_de": "Plural: die Grüße." },
+        { "bad": "Mit freundliche Grüßen", "good": "Mit freundlichen Grüßen", "why": "Mit pide dativo, y el dativo plural es -en.", "why_de": "mit + Dativ Plural: -en." },
+        { "bad": "Sie ist Deutscher.", "good": "Sie ist Deutsche.", "why": "Mujer = femenino: Deutsche. Deutscher es para un hombre.", "why_de": "Feminin: Deutsche." },
+        { "bad": "Ich habe etwas gutes gekocht.", "good": "Ich habe etwas Gutes gekocht.", "why": "Tras etwas el adjetivo es sustantivo: mayúscula.", "why_de": "etwas + Adjektiv groß." },
+        { "bad": "alle neue Mitarbeiter", "good": "<pl>alle neuen Mitarbeiter</pl>", "why": "Alle lleva la señal, como die: el adjetivo va en -en.", "why_de": "Nach alle: -en." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "La terminación en 4 pasos",
+      "title_de": "Die Endung in vier Schritten",
+      "color": "green",
+      "items": [
+        { "es": "¿Hay artículo? Con der/die/das → débil (A2-16). Con ein/kein/mein → mixta (A2-17). <b>Nada</b> (o viele, zwei…) → fuerte.", "de": "Gibt es einen Artikel?" },
+        { "es": "Busca el <b>género</b> del sustantivo y el <b>caso</b> (sujeto, acusativo, dativo…).", "de": "Genus und Kasus bestimmen." },
+        { "es": "Imagina el artículo que falta y copia su final: de<b>r</b> → -er, de<b>m</b> → -em, da<b>s</b> → -es.", "de": "Endung vom Artikel kopieren." },
+        { "es": "¿Genitivo masculino o neutro? Entonces -en (wegen starken Regens). Si no, ¡ya está!", "de": "Ausnahme: Genitiv -en." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "En el Späti de Mehmet",
+      "title_de": "Im Späti",
+      "lines": [
+        { "who": "Tú", "de": "Hallo Mehmet! Hast du kaltes Bier?", "es": "¡Hola, Mehmet! ¿Tienes cerveza fría?" },
+        { "who": "Mehmet", "de": "Klar! Deutsches oder türkisches?", "es": "¡Claro! ¿Alemana o turca?" },
+        { "who": "Tú", "de": "Deutsches, bitte. Und hast du noch frisches Brot?", "es": "Alemana, por favor. ¿Y te queda pan del día?" },
+        { "who": "Mehmet", "de": "Nur noch Brötchen von heute Morgen. Frische Brötchen gibt's erst morgen wieder.", "es": "Solo panecillos de esta mañana. Frescos no habrá hasta mañana." },
+        { "who": "Tú", "de": "Kein Problem. Gibt's was Neues bei dir?", "es": "No pasa nada. ¿Qué hay de nuevo?" },
+        { "who": "Mehmet", "de": "Ein Bekannter von mir eröffnet einen Dönerladen. Mit frischem Fladenbrot!", "say": "… mit fríshəm fláadənbroot", "es": "Un conocido mío abre una tienda de döner. ¡Con pan de pita recién hecho!" },
+        { "who": "Tú", "de": "Oh, Konkurrenz!", "es": "¡Uy, competencia!" },
+        { "who": "Mehmet", "de": "Ach was. Mein Döner ist der beste. Schönes Wochenende!", "es": "¡Bah! Mi döner es el mejor. ¡Buen fin de semana!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El artículo fantasma",
+      "title_de": "Der Geisterartikel",
+      "es": "Cuando no hay artículo, imagina un <b>artículo fantasma</b> 👻 delante del adjetivo y pásale su terminación: <i>(de<b>r</b>)</i> frisch<b>er</b> Kaffee, <i>(de<b>m</b>)</i> mit heiß<b>em</b> Wasser, <i>(da<b>s</b>)</i> kalt<b>es</b> Bier. El fantasma desaparece, pero deja su marca en el adjetivo. Solo en el genitivo masculino y neutro el fantasma se despista: -en.",
+      "de": "Stell dir den Artikel vor und gib seine Endung dem Adjektiv: (der) frischer Kaffee."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Elige la terminación",
+      "title_de": "Wähle die Endung",
+      "icon": "⭕",
+      "es": "Rodea la forma correcta. Piensa en el artículo fantasma.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich trinke [kalter|kaltes] Wasser.", "a": "kaltes" },
+        { "q": "Herr Weber trinkt [heißen|heißer] Tee.", "a": "heißen" },
+        { "q": "Wir feiern mit [großer|großem] Freude.", "a": "großer" },
+        { "q": "[Liebe|Lieber] Grüße aus München!", "a": "Liebe" },
+        { "q": "[Frischer|Frisches] Brot gibt es beim Bäcker.", "a": "Frisches" },
+        { "q": "Bei [schönem|schönes] Wetter gehen wir in den Park.", "a": "schönem" },
+        { "q": "Ich koche mit [heißem|heißer] Wasser.", "a": "heißem" },
+        { "q": "[Kalte|Kalter] Getränke gibt es bei Mehmet.", "a": "Kalte" },
+        { "q": "Lena braucht [neue|neuen] Schuhe.", "a": "neue" },
+        { "q": "Ich esse gern [italienisches|italienischen] Essen.", "a": "italienisches" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿-er, -e o -es?",
+      "title_de": "-er, -e oder -es?",
+      "icon": "🗂️",
+      "es": "¿Cómo dirías «frío/fresco» + sustantivo, sin artículo y como sujeto (kalter Kaffee…)? Clasifica por la terminación.",
+      "de": "Welche Endung hat das Adjektiv im Nominativ ohne Artikel?",
+      "cats": [
+        { "name": "-er (kalter …)", "words": ["Kaffee", "Tee", "Saft", "Wein"] },
+        { "name": "-e (kalte …)", "words": ["Milch", "Suppe", "Limo", "Butter"] },
+        { "name": "-es (kaltes …)", "words": ["Wasser", "Bier", "Brot", "Eis"] },
+        { "name": "plural -e (kalte …)", "words": ["Getränke", "Äpfel", "Nudeln", "Eier"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Fórmulas y situaciones",
+      "title_de": "Wendungen und Situationen",
+      "icon": "🔗",
+      "es": "Une cada fórmula con su situación.",
+      "de": "Verbinde die Wendungen.",
+      "pairs": [
+        ["Guten Morgen!", "al llegar a la oficina a las 8"],
+        ["Herzlichen Glückwunsch!", "en un cumpleaños"],
+        ["Schönes Wochenende!", "el viernes por la tarde"],
+        ["Liebe Grüße", "al final de un mensaje a Sophie"],
+        ["Mit freundlichen Grüßen", "al final de un correo formal"],
+        ["Frohe Weihnachten!", "el 24 de diciembre"],
+        ["Gute Besserung!", "a Jonas, que está resfriado"],
+        ["Guten Appetit!", "antes de comer"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa el adjetivo",
+      "title_de": "Ergänze das Adjektiv",
+      "icon": "✏️",
+      "es": "Escribe el adjetivo con su terminación.",
+      "de": "Schreib das Adjektiv mit Endung.",
+      "items": [
+        { "q": "Mehmet verkauft ___ Brot. <i>(frisch)</i>", "a": "frisches" },
+        { "q": "Ich trinke morgens ___ Kaffee. <i>(schwarz)</i>", "a": "schwarzen" },
+        { "q": "Wir backen den Kuchen mit ___ Milch. <i>(frisch)</i>", "a": "frischer" },
+        { "q": "Lena hat ___ Haare. <i>(lang)</i>", "a": "lange" },
+        { "q": "Ich wasche den Pullover mit ___ Wasser. <i>(kalt)</i>", "a": "kaltem" },
+        { "q": "___ Wein ist oft teuer. <i>(französisch)</i>", "a": "Französischer" },
+        { "q": "Frau Schmidt hasst ___ Musik. <i>(laut)</i>", "a": "laute" },
+        { "q": "Sophie fährt mit ___ Freunden nach Italien. <i>(gut)</i>", "a": "guten" },
+        { "q": "Im Sommer esse ich gern ___ Obst. <i>(frisch)</i>", "a": "frisches" },
+        { "q": "Bei Mehmet gibt es ___ Tee. <i>(türkisch)</i>", "a": "türkischen" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe gut con la terminación fuerte.",
+      "de": "Schreib gut mit der starken Endung.",
+      "head": ["Caso", "Masculino (Wein)", "Femenino (Milch)", "Neutro (Bier)", "Plural (Freunde)"],
+      "rows": [
+        ["Nominativo", "?guter Wein", "gute Milch", "?gutes Bier", "?gute Freunde"],
+        ["Acusativo", "?guten Wein", "?gute Milch", "gutes Bier", "?gute Freunde"],
+        ["Dativo", "?gutem Wein", "?guter Milch", "?gutem Bier", "guten Freunden"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Los tres tipos",
+      "title_de": "Drei Deklinationen",
+      "icon": "🚦",
+      "es": "Escribe las tres formas: con der, con ein y sin artículo. ¿Dónde está la señal?",
+      "de": "Schreib die drei Formen.",
+      "items": [
+        { "q": "der ___ Wein · ein ___ Wein · ___ Wein <i>(rot)</i>", "a": "rote · roter · roter" },
+        { "q": "das ___ Bier · ein ___ Bier · ___ Bier <i>(kalt)</i>", "a": "kalte · kaltes · kaltes" },
+        { "q": "die ___ Suppe · eine ___ Suppe · ___ Suppe <i>(heiß)</i>", "a": "heiße · heiße · heiße" },
+        { "q": "Ich trinke den ___ / einen ___ / ___ Kaffee. <i>(schwarz)</i>", "a": "schwarzen · schwarzen · schwarzen" },
+        { "q": "mit dem ___ / einem ___ / ___ Wasser <i>(warm)</i>", "a": "warmen · warmen · warmem" },
+        { "q": "mit der ___ / einer ___ / ___ Milch <i>(frisch)</i>", "a": "frischen · frischen · frischer" },
+        { "q": "die ___ / keine ___ / ___ Äpfel <i>(grün)</i>", "a": "grünen · grünen · grüne" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "viele, alle, zwei…",
+      "title_de": "viele, alle, zwei …",
+      "icon": "🔢",
+      "es": "Rodea la forma correcta. ¿Fuerte (como sin artículo) o -en (como die)?",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "viele [gute|guten] Freunde", "a": "gute" },
+        { "q": "alle [neue|neuen] Mitarbeiter", "a": "neuen" },
+        { "q": "einige [interessante|interessanten] Bücher", "a": "interessante" },
+        { "q": "beide [kleine|kleinen] Kinder", "a": "kleinen" },
+        { "q": "zwei [große|großen] Pizzas", "a": "große" },
+        { "q": "mehrere [alte|alten] Fahrräder", "a": "alte" },
+        { "q": "keine [frische|frischen] Brötchen", "a": "frischen" },
+        { "q": "ein paar [kalte|kalten] Getränke", "a": "kalte" },
+        { "q": "meine [beste|besten] Freundinnen", "a": "besten" },
+        { "q": "wenige [gute|guten] Ideen", "a": "gute" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Adjetivos sustantivados",
+      "title_de": "Nominalisierte Adjektive",
+      "icon": "🧑",
+      "es": "Escribe la palabra con mayúscula y la terminación correcta.",
+      "de": "Schreib das Wort groß und mit Endung.",
+      "items": [
+        { "q": "Sophie kommt aus München. Sie ist ___. <i>(deutsch)</i>", "a": "Deutsche" },
+        { "q": "Mein Chef kommt aus Hamburg. Er ist ___. <i>(deutsch)</i>", "a": "Deutscher" },
+        { "q": "Kinder zahlen 5 Euro, ___ zahlen 12 Euro. <i>(erwachsen)</i>", "a": "Erwachsene" },
+        { "q": "Gestern habe ich einen ___ getroffen. <i>(bekannt)</i>", "a": "Bekannten" },
+        { "q": "Jonas' Vater ist ___ bei der Post. <i>(angestellt)</i>", "a": "Angestellter" },
+        { "q": "Hallo Lena! Gibt's was ___? <i>(neu)</i>", "a": "Neues" },
+        { "q": "Alles ___ zum Geburtstag! <i>(gut)</i>", "a": "Gute" },
+        { "q": "Nach dem Essen möchte ich etwas ___. <i>(süß)</i>", "a": "Süßes" },
+        { "q": "Der Club ist nur für ___ unter 18. <i>(jugendlich)</i>", "a": "Jugendliche" },
+        { "q": "Viele ___ machen Urlaub in Spanien. <i>(deutsch)</i>", "a": "Deutsche" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Habla en general",
+      "title_de": "Allgemein sprechen",
+      "icon": "🌍",
+      "es": "Quita el artículo para hablar en general. ¡Cuidado con la terminación!",
+      "de": "Schreib den Satz ohne Artikel.",
+      "items": [
+        { "q": "Das kalte Wasser ist gesund.", "a": "Kaltes Wasser ist gesund." },
+        { "q": "Ich mag den schwarzen Kaffee.", "a": "Ich mag schwarzen Kaffee." },
+        { "q": "Wir essen das frische Obst.", "a": "Wir essen frisches Obst." },
+        { "q": "Mehmet verkauft die frische Milch.", "a": "Mehmet verkauft frische Milch." },
+        { "q": "Ich koche mit dem frischen Gemüse.", "a": "Ich koche mit frischem Gemüse." },
+        { "q": "Der deutsche Wein ist gut.", "a": "Deutscher Wein ist gut." },
+        { "q": "Ich wasche mit dem heißen Wasser.", "a": "Ich wasche mit heißem Wasser." },
+        { "q": "Die neuen Mitbewohner sind immer nett.", "a": "Neue Mitbewohner sind immer nett." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "du / Bier / Hast / kaltes / ?", "a": "Hast du kaltes Bier?" },
+        { "q": "trinke / Tee / Ich / grünen / gern", "a": "Ich trinke gern grünen Tee." },
+        { "q": "es / frisches / Bei Mehmet / gibt / Brot", "a": "Bei Mehmet gibt es frisches Brot." },
+        { "q": "es / Neues / Gibt / etwas / ?", "a": "Gibt es etwas Neues?" },
+        { "q": "dir / Gute / Ich / alles / wünsche", "a": "Ich wünsche dir alles Gute." },
+        { "q": "Deutsche / ist / Sophie", "a": "Sophie ist Deutsche." },
+        { "q": "koche / heißem / Ich / Wasser / mit", "a": "Ich koche mit heißem Wasser." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich trinke kalt Wasser.", "a": "Ich trinke kaltes Wasser." },
+        { "q": "Er trinkt heißes Kaffee.", "a": "Er trinkt heißen Kaffee." },
+        { "q": "Wir backen mit frischem Milch.", "a": "Wir backen mit frischer Milch." },
+        { "q": "Mit freundliche Grüßen, Lena", "a": "Mit freundlichen Grüßen, Lena" },
+        { "q": "Sophie ist Deutscher.", "a": "Sophie ist Deutsche." },
+        { "q": "Ich habe etwas gutes gekocht.", "a": "Ich habe etwas Gutes gekocht." },
+        { "q": "Alle neue Mitarbeiter sind nett.", "a": "Alle neuen Mitarbeiter sind nett." },
+        { "q": "Bei schönes Wetter fahre ich Rad.", "a": "Bei schönem Wetter fahre ich Rad." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Sin artículo, el adjetivo copia el final del artículo: kalter Kaffee.", "a": true },
+        { "q": "«kaltes Wasser» acaba en -es porque es das Wasser.", "a": true },
+        { "q": "Tras alle, el adjetivo es fuerte: alle gute Freunde.", "a": false, "why": "alle guten Freunde" },
+        { "q": "Tras viele, el adjetivo es fuerte: viele gute Freunde.", "a": true },
+        { "q": "«Sie ist Deutscher» es correcto.", "a": false, "why": "Sie ist Deutsche" },
+        { "q": "«etwas Gutes» se escribe con mayúscula.", "a": true },
+        { "q": "«mit kaltes Wasser» es correcto.", "a": false, "why": "mit kaltem Wasser (dativo)" },
+        { "q": "En genitivo masculino se dice «wegen starken Regens».", "a": true }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Ninguna frase lleva artículo delante del adjetivo.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Bebo café solo. <i>(schwarz)</i>", "a": "Ich trinke schwarzen Kaffee." },
+        { "q": "¿Qué hay de nuevo?", "a": "Gibt's was Neues? / Gibt es etwas Neues?" },
+        { "q": "Mi jefe es alemán.", "a": "Mein Chef ist Deutscher." },
+        { "q": "Cocino con verdura fresca.", "a": "Ich koche mit frischem Gemüse." },
+        { "q": "Muchos buenos amigos viven en Berlín.", "a": "Viele gute Freunde wohnen in Berlin." },
+        { "q": "¡Buen fin de semana!", "a": "Schönes Wochenende!" },
+        { "q": "Un conocido mío trabaja en Múnich.", "a": "Ein Bekannter von mir arbeitet in München." },
+        { "q": "El agua fría es sana.", "a": "Kaltes Wasser ist gesund." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Jonas ha colgado este anuncio en internet. Léelo y contesta.",
+      "de": "Lies die Anzeige und beantworte die Fragen.",
+      "text_title": "Nette WG sucht neuen Mitbewohner!",
+      "text": [
+        "Wir sind drei junge Berufstätige (Jonas, Tim und Anna) und suchen ab März eine nette Person für unsere WG in Kreuzberg.",
+        "Wir bieten: helles Zimmer (16 m²) mit großem Fenster, schnelles Internet und eine Küche mit großem Kühlschrank. Die Nachbarn sind nett, nur Frau Schmidt ist ein bisschen streng.",
+        "Wir suchen: ordentliche Menschen mit guter Laune. Du kochst gern? Perfekt! Leckeres Essen teilen wir gern. Raucher bitte nicht.",
+        "Miete: 450 Euro warm. Schreib uns eine kurze Nachricht mit ein paar netten Worten über dich! Liebe Grüße, Jonas, Tim und Anna"
+      ],
+      "items": [
+        { "q": "El piso tiene internet lento.", "tf": true, "a": false, "why": "schnelles Internet" },
+        { "q": "En la WG les gusta compartir comida rica.", "tf": true, "a": true, "why": "Leckeres Essen teilen wir gern." },
+        { "q": "Los fumadores son bienvenidos.", "tf": true, "a": false, "why": "Raucher bitte nicht." },
+        { "q": "Copia 3 adjetivos sin artículo con su sustantivo.", "a": "helles Zimmer, schnelles Internet, guter Laune, leckeres Essen, großem Fenster…" },
+        { "q": "¿Por qué «mit großem Fenster» acaba en -em?", "a": "Mit pide dativo y Fenster es neutro (dem): -em." },
+        { "q": "«Berufstätige»: ¿qué tipo de palabra es?", "a": "Un adjetivo sustantivado (berufstätig), en plural y sin artículo." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sin artículo delante del adjetivo.",
+      "de": "Schreib Sätze ohne Artikel.",
+      "items": [
+        { "q": "Describe tu desayuno ideal (Ich trinke…, Ich esse…).", "lines": 2, "a": "Ej.: Ich trinke schwarzen Kaffee und frischen Orangensaft. Ich esse frisches Brot mit französischem Käse." },
+        { "q": "Escribe una postal corta a Sophie con dos fórmulas.", "lines": 2, "a": "Ej.: Liebe Sophie, hier ist schönes Wetter! Schönes Wochenende und liebe Grüße!" },
+        { "q": "Escribe 2 frases con adjetivos sustantivados (Deutscher, etwas Neues…).", "lines": 2, "a": "Ej.: Mein Nachbar ist Deutscher. Heute habe ich etwas Neues gelernt." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé que sin artículo el adjetivo copia el final del artículo: kalter Kaffee, kaltes Wasser.", "de": "Ich kenne die starke Deklination." },
+    { "es": "Uso -em en dativo: mit heißem Wasser.", "de": "Ich sage: mit heißem Wasser." },
+    { "es": "Escribo bien las fórmulas: Liebe Grüße, Mit freundlichen Grüßen.", "de": "Ich schreibe Liebe Grüße richtig." },
+    { "es": "Distingo viele gute Ideen de alle guten Ideen.", "de": "Ich kenne viele gute und alle guten." },
+    { "es": "Digo bien Er ist Deutscher / Sie ist Deutsche.", "de": "Ich sage: Er ist Deutscher, sie ist Deutsche." },
+    { "es": "Uso etwas Gutes, nichts Neues, alles Gute.", "de": "Ich sage: etwas Gutes, alles Gute." }
+  ]
+}

@@ -1,0 +1,792 @@
+{
+  "id": "B1-03",
+  "level": "B1",
+  "kind": "sound",
+  "title": "PALABRAS PRESTADAS",
+  "file_title": "Palabras prestadas",
+  "subtitle": "Fremdwörter · inglés, francés y latín a la alemana",
+  "icon": "🧳",
+  "map": {
+    "center": "El alemán toma palabras del <b>inglés</b>, del <b>francés</b> y del <b>latín</b>… y las dice a su manera.",
+    "listen": "Restaurant",
+    "nodes": [
+      {
+        "title": "Inglés con acento",
+        "icon": "💻",
+        "color": "blue",
+        "rows": [
+          ["Computer", "<code>kompyúuta</code>"],
+          ["Meeting", "<code>míiting</code>"],
+          ["Handy", "<code>héndi</code>"]
+        ],
+        "after": "-er final = <code>a</code>, como en Lehrer"
+      },
+      {
+        "title": "Verbos con traje alemán",
+        "icon": "🔧",
+        "color": "teal",
+        "rows": [
+          ["chillen", "<code>chílən</code>"],
+          ["gechillt", "<code>gəchílt</code>"],
+          ["downloaden", "<code>dáunloudən</code>"]
+        ],
+        "after": "raíz inglesa + ge-, -t, -en alemanes"
+      },
+      {
+        "title": "Francés: acento al final",
+        "icon": "🥐",
+        "color": "pink",
+        "rows": [
+          ["Büro", "<code>büróo</code>"],
+          ["Garage", "<code>garáazhə</code>"],
+          ["Restaurant", "<code>restoráng</code>"]
+        ],
+        "after": "ch = <code>sh</code>, g/j = <code>zh</code>"
+      },
+      {
+        "title": "Latín y griego",
+        "icon": "🏛️",
+        "color": "purple",
+        "rows": [
+          ["-tion", "<code>tsióon</code>"],
+          ["-ismus", "<code>ísmus</code>"],
+          ["Physik", "<code>fü<u>s</u>íik</code>"]
+        ],
+        "after": "y = <code>ü</code>, ph = <code>f</code>"
+      },
+      {
+        "title": "Plural en -s",
+        "icon": "📦",
+        "color": "orange",
+        "rows": [
+          ["<das>das Handy</das>", "<pl>die Handys</pl>"],
+          ["<das>das Büro</das>", "<pl>die Büros</pl>"]
+        ],
+        "after": "pero <pl>die Computer</pl> (-er, sin cambio)"
+      },
+      {
+        "title": "¿Qué género?",
+        "icon": "🎨",
+        "color": "green",
+        "rows": [
+          ["<der>der Laptop</der>", "el portátil"],
+          ["<die>die E-Mail</die>", "el correo"],
+          ["<das>das Meeting</das>", "la reunión"]
+        ],
+        "art": "🤔"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Computer → <code>komputér</code> (a la española)"],
+      "good": ["<code>kompyúuta</code> 💻"],
+      "note": "Ni a la española ni en inglés de Oxford: a la alemana, con -er = a y r de garganta."
+    },
+    "mini": {
+      "es": "Escribe cómo suena:",
+      "de": "Schreib, wie es klingt.",
+      "items": [
+        { "q": "🏢 Büro → ____", "a": "büróo" },
+        { "q": "👔 Chef → ____", "a": "shef" },
+        { "q": "🚗 Garage → ____", "a": "garáazhə" },
+        { "q": "💼 Job → ____", "a": "dyop" },
+        { "q": "👥 Team → ____", "a": "tiim" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué son las palabras prestadas?",
+      "title_de": "Was sind Fremdwörter?",
+      "icon": "🔎",
+      "es": "En la oficina de Lena se dice «Das Meeting ist um zehn» y nadie pestañea. El alemán pide palabras prestadas (<b>Fremdwörter</b>) al <b>inglés</b> (Computer), al <b>francés</b> (Büro) y al <b>latín y griego</b> (Information, Physik). <mark>Se escriben casi igual, pero se pronuncian a la alemana</mark>: con su r, su ü y su acento. Aquí aprendes las reglas de cada origen, su plural y su género.",
+      "de": "Fremdwörter kommen aus dem Englischen, Französischen, Lateinischen und Griechischen. Man spricht sie oft anders aus als im Original.",
+      "formula": [
+        "inglés → *casi inglés*, con -er = a",
+        "francés y latín → *acento al final*"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {
+          "part": "lips",
+          "es": "La <b>ü</b> de Büro, Menü y Physik: di «i» y redondea los labios como para «u». La <b>y</b> griega también suena <code>ü</code>: Typ, System.",
+          "de": "ü und y: Zunge wie bei i, Lippen rund wie bei u."
+        },
+        {
+          "part": "tongue",
+          "es": "El sonido <code>zh</code> (Garage, Journalist, Etage) es la «ll» de un argentino diciendo «yo»: la lengua cerca del paladar, sin tocarlo, y el aire rozando.",
+          "de": "/ʒ/ wie in Garage: wie /ʃ/, aber mit Stimme."
+        },
+        {
+          "part": "voice",
+          "es": "<code>sh</code> y <code>zh</code> se hacen igual, pero <code>zh</code> lleva <b>voz</b>: pon la mano en el cuello y nota la vibración en «garáazhə».",
+          "de": "/ʃ/ ist stimmlos, /ʒ/ ist stimmhaft."
+        },
+        {
+          "part": "nose",
+          "es": "Las nasales francesas (Restaurant, Balkon, Chance) casi nadie las hace en Alemania: se dicen con una <code>ng</code> sin g, como la n de «ta<b>ng</b>o».",
+          "de": "Französische Nasale spricht man oft als -ng: Balkon /balˈkɔŋ/."
+        },
+        {
+          "part": "ear",
+          "es": "Escucha <b>dónde golpea</b> la palabra: en las francesas y latinas, el golpe va <mark>al final</mark> (Büro, Musik, Information), al revés que en las alemanas.",
+          "de": "Bei französischen und lateinischen Wörtern liegt der Akzent oft am Ende."
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Inglés: casi igual",
+      "title_de": "Englisch: fast wie im Original",
+      "icon": "💻",
+      "color": "blue",
+      "es": "Las palabras inglesas se dicen <b>casi como en inglés</b>, pero con dos marcas alemanas: la <b>-er</b> final suena <code>a</code> (Computer = <code>kompyúuta</code>) y la <b>-ing</b> acaba en <code>ng</code> sin g. La j y la g inglesas suenan <code>dy</code>: Job = <code>dyop</code>. ¡Y la a de Handy o App suena <code>e</code>!",
+      "de": "Englische Wörter spricht man fast englisch aus. -er am Ende klingt wie [ɐ], -ing wie [ɪŋ].",
+      "formula": [
+        "Comput*er* → kompyúut*a*",
+        "Meet*ing* → míit*ing*"
+      ],
+      "examples": [
+        { "de": "<der>der Computer</der>", "say": "deea kompyúuta", "es": "el ordenador", "icon": "💻" },
+        { "de": "<das>das Meeting</das>", "say": "das míiting", "es": "la reunión", "icon": "👥" },
+        { "de": "<der>der Job</der>", "say": "deea dyop", "es": "el trabajo, el curro", "icon": "💼" },
+        { "de": "<der>der Laptop</der>", "say": "deea léptop", "es": "el portátil", "icon": "💻" },
+        { "de": "<das>das Team</das>", "say": "das tiim", "es": "el equipo", "icon": "🤝" },
+        { "de": "<der>der Manager</der>", "say": "deea ménidya", "es": "el gerente", "icon": "👔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Verbos ingleses a la alemana",
+      "title_de": "Englische Verben auf Deutsch",
+      "icon": "🔧",
+      "color": "teal",
+      "es": "Un verbo inglés se vuelve alemán en tres pasos: raíz inglesa + <b>-en</b> (chillen, googeln, liken), se conjuga normal (ich chille, er chillt) y el participio lleva <b>ge- … -t</b>: <b>gechillt</b>, <b>gegoogelt</b>, <b>gelikt</b>. Con downloaden dudan hasta los alemanes (<i>downgeloadet</i> o <i>gedownloadet</i>); en un correo formal, mejor <b>heruntergeladen</b>.",
+      "de": "Englische Verben bekommen deutsche Endungen: chillen, ich chille, ich habe gechillt.",
+      "formula": [
+        "chill + *en* → chillen",
+        "*ge* + chill + *t* → gechillt"
+      ],
+      "examples": [
+        { "de": "Am Sonntag chille ich nur.", "say": "am <u>s</u>óntaak chílə iç nuua", "es": "El domingo no hago más que relajarme.", "icon": "🛋️" },
+        { "de": "Hast du das schon gegoogelt?", "say": "hast du das shoon gəgúugəlt?", "es": "¿Ya lo has buscado en Google?", "icon": "🔍" },
+        { "de": "Lena hat mein Foto gelikt.", "say": "léena hat main fóoto gəláikt", "es": "Lena le ha dado a «me gusta» a mi foto.", "icon": "👍" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Francés: fino y al final",
+      "title_de": "Französisch: elegant und endbetont",
+      "icon": "🥐",
+      "color": "pink",
+      "es": "Las palabras francesas llevan el golpe <mark>en la última sílaba que suena</mark> y conservan sus sonidos: <b>ch</b> = <code>sh</code> (Chef), <b>g/j</b> suaves = <code>zh</code> (Garage, Journalist), <b>-eur</b> = <code>ööa</code> (Friseur), <b>ou</b> = <code>u</code>. La <b>-age</b> se dice <code>áazhə</code>: la e final sí suena, como en toda palabra alemana.",
+      "de": "Französische Wörter betont man am Ende: Büro, Restaurant. ch = /ʃ/, g und j = /ʒ/, -eur = /øːɐ̯/.",
+      "formula": [
+        "Gar*age* → gar*áazhə*",
+        "Fris*eur* → fri<u>s</u>*ööa*"
+      ],
+      "examples": [
+        { "de": "<das>das Büro</das>", "say": "das büróo", "es": "la oficina", "icon": "🏢" },
+        { "de": "<die>die Garage</die>", "say": "dii garáazhə", "es": "el garaje", "icon": "🚗" },
+        { "de": "<das>das Restaurant</das>", "say": "das restoráng", "es": "el restaurante", "icon": "🍽️" },
+        { "de": "<der>der Ingenieur</der>", "say": "deea inzhenyööa", "es": "el ingeniero", "icon": "👷" },
+        { "de": "<der>der Journalist</der>", "say": "deea zhurnalíst", "es": "el periodista", "icon": "📰" },
+        { "de": "<der>der Friseur</der>", "say": "deea fri<u>s</u>ööa", "es": "el peluquero", "icon": "💇" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Latín y griego",
+      "title_de": "Latein und Griechisch",
+      "icon": "🏛️",
+      "color": "purple",
+      "es": "Las «palabras de diccionario» también cargan el golpe al final: <b>-tion</b> = <code>tsióon</code>, <b>-ie</b> = <code>íi</code> (Biologie), <b>-tät</b> = <code>téet</code>, <b>-ismus</b> = <code>ísmus</code>. La <b>-ik</b> suele ser fuerte y larga (Musik, Physik, Politik), pero ojo: Technik y Grammatik golpean antes. Y del griego: <b>y</b> = <code>ü</code>, <b>ph</b> = <code>f</code>, <b>th</b> = <code>t</code>.",
+      "de": "Lateinische und griechische Wörter betont man meistens hinten: Information, Biologie, Musik. y = /y/, ph = /f/, th = /t/.",
+      "formula": [
+        "Informa + *tion* → informa*tsióon*",
+        "*Ph*ysik → *f*ü<u>s</u>íik"
+      ],
+      "examples": [
+        { "de": "<die>die Information</die>", "say": "dii informatsióon", "es": "la información", "icon": "ℹ️" },
+        { "de": "<der>der Tourismus</der>", "say": "deea turísmus", "es": "el turismo", "icon": "🧳" },
+        { "de": "<die>die Musik</die>", "say": "dii mu<u>s</u>íik", "es": "la música", "icon": "🎵" },
+        { "de": "<die>die Physik</die>", "say": "dii fü<u>s</u>íik", "es": "la física", "icon": "🔭" },
+        { "de": "<die>die Technik</die>", "say": "dii téçnik", "es": "la técnica, la tecnología", "icon": "⚙️" },
+        { "de": "<das>das System</das>", "say": "das <u>s</u>üstéem", "es": "el sistema", "icon": "🖥️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · El plural en -s",
+      "title_de": "Der Plural auf -s",
+      "icon": "📦",
+      "color": "orange",
+      "es": "Muchos préstamos hacen el plural con <b>-s</b>, sobre todo los que acaban en vocal (<pl>die Handys</pl>, <pl>die Büros</pl>) y los ingleses (<pl>die Laptops</pl>, <pl>die Meetings</pl>). <i>Ojo: Party → <b>Partys</b>, nunca «Parties».</i> Pero las de <b>-er</b> siguen la regla alemana y no cambian: <pl>die Computer</pl>, <pl>die Manager</pl>. Y las latinas en -um cambian la cola: <das>das Museum</das> → <pl>die Museen</pl>. <i>Los 5 plurales alemanes, en → A1-16.</i>",
+      "de": "Viele Fremdwörter bilden den Plural mit -s: die Handys, die Büros. Wörter auf -er bleiben gleich: die Computer.",
+      "formula": [
+        "Handy + *s* → die Handys",
+        "Computer + *–* → die Computer"
+      ],
+      "examples": [
+        { "de": "<pl>die Handys</pl>", "say": "dii héndis", "es": "los móviles", "icon": "📱" },
+        { "de": "<pl>die Partys</pl>", "say": "dii páatis", "es": "las fiestas", "icon": "🎉" },
+        { "de": "<pl>die Computer</pl>", "say": "dii kompyúuta", "es": "los ordenadores", "icon": "💻" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · ¿Der, die o das?",
+      "title_de": "Welcher Artikel?",
+      "icon": "🎨",
+      "color": "green",
+      "es": "Truco 1: el préstamo suele copiar el género de su <b>palabra alemana escondida</b>: <die>die E-Mail</die> (como <die>die Post</die>), <die>die App</die> (<die>die Anwendung</die>). Truco 2: las de <b>-ing</b> son casi siempre <das>das</das> (<das>das Meeting</das>, <das>das Training</das>). Truco 3: las de <b>-er</b> suelen ser <der>der</der> (<der>der Computer</der>). Lo demás, a pulso: <der>der Laptop</der>, <das>das Team</das>. <i>En Austria 🇦🇹 y Suiza 🇨🇭 dicen das E-Mail.</i>",
+      "de": "Oft hat das Fremdwort das Genus des deutschen Wortes: die E-Mail wie die Post. Wörter auf -ing sind meistens neutral.",
+      "formula": [
+        "die Post → *die* E-Mail",
+        "-ing → *das* Meeting"
+      ],
+      "examples": [
+        { "de": "<die>die E-Mail</die>", "say": "dii íimeil", "es": "el correo electrónico", "icon": "📧" },
+        { "de": "<die>die App</die>", "say": "dii ep", "es": "la aplicación", "icon": "📲" },
+        { "de": "<das>das Training</das>", "say": "das tréening", "es": "el entrenamiento", "icon": "🏋️" }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {
+          "de": "Meeting",
+          "ipa": "ˈmiːtɪŋ",
+          "say": "míiting",
+          "es": "reunión",
+          "icon": "👥",
+          "anchor": "<b>mitin</b> 📢",
+          "tip": "¡El «mitin» español es la misma palabra! Alarga la i y acaba en ng sin g."
+        },
+        {
+          "de": "Computer",
+          "ipa": "kɔmˈpjuːtɐ",
+          "say": "kompyúuta",
+          "es": "ordenador",
+          "icon": "💻",
+          "anchor": "com + <b>pyú</b> + <b>ta</b> 💻",
+          "tip": "Ancla de aviso: nada de «computér». Golpe en «pyú» y al final una a relajada, sin r."
+        },
+        {
+          "de": "Handy",
+          "ipa": "ˈhɛndi",
+          "say": "héndi",
+          "es": "móvil",
+          "icon": "📱",
+          "anchor": "<b>endi</b>bia 🥬",
+          "tip": "«Endibia» sin «-bia», con el vaho de la h delante. Ojo: en inglés no existe «Handy» con este sentido."
+        },
+        {
+          "de": "Team",
+          "ipa": "tiːm",
+          "say": "tiim",
+          "es": "equipo",
+          "icon": "🤝",
+          "anchor": "<b>tim</b>bre 🔔",
+          "tip": "«Timbre» sin «-bre», con la i bien larga: tiim."
+        },
+        {
+          "de": "Ticket",
+          "ipa": "ˈtɪkət",
+          "say": "tíkət",
+          "es": "billete, entrada",
+          "icon": "🎫",
+          "anchor": "<b>tique</b>t 🎫",
+          "tip": "El «tíquet» español, con la e final relajada: TÍ-kət."
+        },
+        {
+          "de": "Party",
+          "ipa": "ˈpaːɐ̯ti",
+          "say": "páati",
+          "es": "fiesta",
+          "icon": "🎉",
+          "anchor": "<b>pati</b>o 🏡",
+          "tip": "«Patio» sin la o, con la a larga. La r casi desaparece: nada de «parti»."
+        },
+        {
+          "de": "Büro",
+          "ipa": "byˈʁoː",
+          "say": "büróo",
+          "es": "oficina",
+          "icon": "🏢",
+          "anchor": "<s>buró</s> 🪑 → bü-<b>róo</b>",
+          "tip": "Ancla de aviso: no es el «buró» español. Pon labios de u diciendo i: bü-RÓO."
+        },
+        {
+          "de": "Garage",
+          "ipa": "ɡaˈʁaːʒə",
+          "say": "garáazhə",
+          "es": "garaje",
+          "icon": "🚗",
+          "anchor": "ga<b>ra</b> + «<b>yo</b>» argentino 🇦🇷",
+          "tip": "La «g» del medio es la ll de un argentino («sho», pero con voz). Y la e final suena: ə."
+        },
+        {
+          "de": "Restaurant",
+          "ipa": "ʁɛstoˈʁaŋ",
+          "say": "restoráng",
+          "es": "restaurante",
+          "icon": "🍽️",
+          "anchor": "<b>restorán</b> + n de «ta<b>ng</b>o» 🍽️",
+          "tip": "Lo fino es una a nasal francesa, pero en Alemania casi todos dicen «restoráng». La t final no suena."
+        },
+        {
+          "de": "Information",
+          "ipa": "ɪnfɔʁmaˈtsi̯oːn",
+          "say": "informatsióon",
+          "es": "información",
+          "icon": "ℹ️",
+          "anchor": "<b>informa</b>ción ℹ️",
+          "tip": "Como en español, pero la «c» suena ts y la o es larga: informa-TSIÓON."
+        },
+        {
+          "de": "Tourismus",
+          "ipa": "tuˈʁɪsmʊs",
+          "say": "turísmus",
+          "es": "turismo",
+          "icon": "🧳",
+          "anchor": "<b>turism</b>o 🧳",
+          "tip": "«Turismo» con -us al final y la r de garganta: tu-RÍS-mus."
+        },
+        {
+          "de": "Musik",
+          "ipa": "muˈziːk",
+          "say": "mu<u>s</u>íik",
+          "es": "música",
+          "icon": "🎵",
+          "anchor": "<s>música</s> 🎵 → mu-<b>síik</b>",
+          "tip": "Ancla de aviso: el golpe salta al final y la s zumba como una abeja."
+        },
+        {
+          "de": "Physik",
+          "ipa": "fyˈziːk",
+          "say": "fü<u>s</u>íik",
+          "es": "física",
+          "icon": "🔭",
+          "anchor": "<s>física</s> 🔭 → fü-<b>síik</b>",
+          "tip": "Ph = f, y = ü y golpe al final. Igual que Musik."
+        }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        { "q": "Meeting", "es": "reunión" },
+        { "q": "Computer", "es": "ordenador" },
+        { "q": "Restaurant", "es": "restaurante" },
+        { "q": "Garage", "es": "garaje" },
+        { "q": "Information", "es": "información" },
+        { "q": "Büro", "es": "oficina" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Cada origen, su sonido",
+      "title_de": "Jede Herkunft, ihr Klang",
+      "icon": "🧭",
+      "head": ["Origen", "Se escribe", "Suena", "Ejemplos"],
+      "rows": [
+        ["🇬🇧 inglés", "-er final", "<code>a</code>", "Computer, Manager, Beamer"],
+        ["🇬🇧 inglés", "-ing", "<code>ing</code> (ng sin g)", "Meeting, Training, Marketing"],
+        ["🇬🇧 inglés", "j, g blanda", "<code>dy</code>", "Job, Jeans, Manager"],
+        ["🇬🇧 inglés", "a (de «apple»)", "<code>e</code>", "Handy, App, Laptop"],
+        ["🇫🇷 francés", "ch", "<code>sh</code>", "Chef, Chance"],
+        ["🇫🇷 francés", "g / j suaves", "<code>zh</code>", "Garage, Etage, Journalist"],
+        ["🇫🇷 francés", "-eur", "<code>ööa</code>", "Friseur, Ingenieur"],
+        ["🇫🇷 francés", "nasal (-ant, -on)", "<code>ng</code>", "Restaurant, Balkon"],
+        ["🏛️ latín", "-tion", "<code>tsióon</code>", "Information, Station"],
+        ["🏛️ latín", "-ismus, -ik, -ie, -tät", "golpe al final", "Tourismus, Musik, Biologie, Universität"],
+        ["🏛️ griego", "y · ph · th", "<code>ü</code> · <code>f</code> · <code>t</code>", "Physik, Typ · Philosophie · Theater"]
+      ],
+      "note": "La regla de oro: <b>inglés, casi como en inglés</b>; <b>francés y latín, golpe al final</b>. Y en todas, la r alemana y la e final que suena.",
+      "note_de": "Englisch: fast englisch. Französisch und Latein: Akzent am Ende."
+    },
+    {
+      "t": "pairs",
+      "title": "El golpe se mueve",
+      "title_de": "Der Akzent wandert",
+      "icon": "👯",
+      "items": [
+        {
+          "a": { "de": "Musik", "ipa": "muˈziːk", "say": "mu<u>s</u>íik", "es": "música", "icon": "🎵" },
+          "b": { "de": "Musiker", "ipa": "ˈmuːzikɐ", "say": "múu<u>s</u>ika", "es": "músico", "icon": "🎸" },
+          "tip": "La música golpea al final; el músico, al principio."
+        },
+        {
+          "a": { "de": "Politik", "ipa": "poliˈtiːk", "say": "politíik", "es": "política", "icon": "🏛️" },
+          "b": { "de": "Politiker", "ipa": "poˈliːtikɐ", "say": "políitika", "es": "político", "icon": "🎙️" },
+          "tip": "Con -er, el golpe salta hacia atrás."
+        },
+        {
+          "a": { "de": "Kaffee", "ipa": "ˈkafe", "say": "káfe", "es": "café (bebida)", "icon": "☕" },
+          "b": { "de": "Café", "ipa": "kaˈfeː", "say": "kafée", "es": "cafetería", "icon": "🏠" },
+          "tip": "Tomas Kaffee (KÁ-fe) en un Café (ka-FÉE). <i>En el sur también se oye Kaffée.</i>"
+        },
+        {
+          "a": { "de": "Technik", "ipa": "ˈtɛçnɪk", "say": "téçnik", "es": "técnica", "icon": "⚙️" },
+          "b": { "de": "Physik", "ipa": "fyˈziːk", "say": "fü<u>s</u>íik", "es": "física", "icon": "🔭" },
+          "tip": "Las dos acaban en -ik, pero Technik golpea delante y la i es corta."
+        }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡Falsos ingleses!",
+      "es": "Algunas palabras <b>parecen inglesas pero un inglés no las entiende</b>: <das>das Handy</das> (el móvil), <der>der Beamer</der> (el proyector), <das>das Homeoffice</das> (el teletrabajo), <der>der Oldtimer</der> (el coche clásico), <das>das Public Viewing</das> (ver el fútbol en pantalla gigante). Úsalas en Alemania… y no en Londres.",
+      "de": "Scheinanglizismen: Handy, Beamer, Homeoffice, Oldtimer. Engländer verstehen sie nicht."
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Das Meeting ist um zehn im Büro.", "say": "das míiting ist um tseen im büróo", "es": "La reunión es a las diez en la oficina.", "icon": "👥" },
+        { "de": "Mein Laptop ist schon wieder kaputt.", "say": "main léptop ist shoon víida kapút", "es": "Mi portátil se ha vuelto a estropear.", "icon": "💻" },
+        { "de": "Herr Weber schreibt eine E-Mail an das Team.", "say": "her véeba shraipt áinə íimeil an das tiim", "es": "El señor Weber escribe un correo al equipo.", "icon": "📧" },
+        { "de": "Jonas hat den ganzen Tag gechillt.", "say": "yóonas hat deen gántsən taak gəchílt", "es": "Jonas se ha pasado el día tirado.", "icon": "🛋️" },
+        { "de": "Das Restaurant ist neben der Garage.", "say": "das restoráng ist néebən deea garáazhə", "es": "El restaurante está al lado del garaje.", "icon": "🍽️" },
+        { "de": "Sophie ist Journalistin in München.", "say": "<u>s</u>ofíi ist zhurnalístin in münçən", "es": "Sophie es periodista en Múnich.", "icon": "📰" },
+        { "de": "Mein Bruder ist Ingenieur.", "say": "main brúuda ist inzhenyööa", "es": "Mi hermano es ingeniero.", "icon": "👷" },
+        { "de": "Ich brauche mehr Informationen.", "say": "iç bráujə meea informatsióonən", "es": "Necesito más información.", "icon": "ℹ️" },
+        { "de": "Physik war nie mein Lieblingsfach.", "say": "fü<u>s</u>íik vaa nii main líiplingsfaj", "es": "La física nunca fue mi asignatura favorita.", "icon": "🔭" },
+        { "de": "Hast du die Tickets für die Party?", "say": "hast du dii tíkəts füüa dii páati?", "es": "¿Tienes las entradas para la fiesta?", "icon": "🎫" },
+        { "de": "Der Chef hat den Beamer vergessen.", "say": "deea shef hat deen bíima feaguésən", "es": "El jefe se ha olvidado el proyector.", "icon": "📽️" },
+        { "de": "Der Tourismus ist wichtig für die Stadt.", "say": "deea turísmus ist víçtiç füüa dii shtat", "es": "El turismo es importante para la ciudad.", "icon": "🧳" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza a las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        { "bad": "Computer → <code>komputér</code>", "good": "<code>kompyúuta</code>", "why": "Golpe en «pyú» y -er final = a, sin r.", "why_de": "Computer: [kɔmˈpjuːtɐ]." },
+        { "bad": "Büro → <code>búro</code>", "good": "<code>büróo</code>", "why": "Es ü, no u, y el golpe va al final, como en francés.", "why_de": "Büro hat ü und den Akzent am Ende." },
+        { "bad": "Garage → <code>garáje</code>", "good": "<code>garáazhə</code>", "why": "Nada de jota: la g francesa suena zh, como la ll argentina.", "why_de": "g in Garage ist /ʒ/." },
+        { "bad": "Musik → <code>mú<u>s</u>ik</code>", "good": "<code>mu<u>s</u>íik</code>", "why": "No copies el acento de «música»: el golpe va al final.", "why_de": "Musik betont man am Ende." },
+        { "bad": "Job → <code>yob</code>", "good": "<code>dyop</code>", "why": "La j inglesa empieza con una d pegada, y la b final suena p.", "why_de": "Job: [dʒɔp]." },
+        { "bad": "Information → <code>informasión</code>", "good": "<code>informatsióon</code>", "why": "-tion = tsióon: una t delante de la s y la o larga.", "why_de": "-tion spricht man [tsi̯oːn]." },
+        { "bad": "die Parties", "good": "<pl>die Partys</pl>", "why": "En alemán el plural es -s a secas, sin -ies inglés.", "why_de": "Plural: die Partys." },
+        { "bad": "der Meeting", "good": "<das>das Meeting</das>", "why": "Las palabras en -ing son casi siempre das.", "why_de": "Wörter auf -ing sind meistens neutral." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Denglisch en la oficina",
+      "title_de": "Denglisch im Büro",
+      "lines": [
+        { "who": "Lena", "de": "Hi! Hast du meine E-Mail gelesen?", "say": "hai! hast du máinə íimeil gəlée<u>s</u>ən?", "es": "¡Hola! ¿Has leído mi correo?" },
+        { "who": "Tú", "de": "Nein, mein Laptop hat ein Update gemacht.", "say": "nain, main léptop hat ain ápdeit gəmájt", "es": "No, mi portátil se estaba actualizando." },
+        { "who": "Lena", "de": "Kein Problem. Das Meeting mit dem Team ist um drei.", "say": "kain probléem. das míiting mit deem tiim ist um drai", "es": "No pasa nada. La reunión con el equipo es a las tres." },
+        { "who": "Tú", "de": "Im Büro von Herrn Weber?", "say": "im büróo fon hern véeba?", "es": "¿En el despacho del señor Weber?" },
+        { "who": "Lena", "de": "Nein, der Beamer dort ist kaputt. Wir gehen ins Café.", "say": "nain, deea bíima dort ist kapút. viia guéeən ins kafée", "es": "No, el proyector de allí no funciona. Nos vamos a la cafetería." },
+        { "who": "Tú", "de": "Super! Ein Meeting mit Kaffee und Kuchen.", "say": "<u>s</u>úupa! ain míiting mit káfe unt kúujən", "es": "¡Genial! Una reunión con café y pastel." },
+        { "who": "Lena", "de": "Genau. Und danach chillen wir ein bisschen.", "say": "gənáu. unt danáaj chílən viia ain bísçən", "es": "Eso es. Y luego nos relajamos un poco." }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas",
+      "title_de": "Zungenbrecher",
+      "items": [
+        { "de": "Der Manager managt das Meeting im Büro.", "say": "deea ménidya ménidyt das míiting im büróo", "es": "El gerente dirige la reunión en la oficina." },
+        { "de": "Die Journalistin parkt in der Garage auf der Etage.", "say": "dii zhurnalístin paakt in deea garáazhə auf deea etáazhə", "es": "La periodista aparca en el garaje de la planta." },
+        { "de": "Physik, Musik, Politik: Information ohne Ende!", "say": "fü<u>s</u>íik, mu<u>s</u>íik, politíik: informatsióon óonə éndə!", "es": "Física, música, política: ¡información sin fin!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El pasaporte de la palabra",
+      "title_de": "Der Pass des Wortes",
+      "es": "Antes de leer un préstamo, mírale el <b>pasaporte</b> 🛂. ¿Inglés? Dilo casi en inglés, con -er = <code>a</code>. ¿Francés (-age, -eur, -ant, ch-, ou)? Golpe al final y labios finos. ¿Latín o griego (-tion, -ik, -ismus, y, ph)? Golpe al final. Y para el género, busca la palabra alemana escondida o la cola (-ing → das).",
+      "de": "Schau auf die Herkunft: Englisch fast englisch, Französisch und Latein mit Akzent am Ende."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Cómo se dice?",
+      "title_de": "Wie spricht man das aus?",
+      "icon": "🔍",
+      "es": "Rodea la pronunciación correcta en alemán.",
+      "de": "Kreise die richtige Aussprache ein.",
+      "items": [
+        { "q": "Computer → [kompyúuta|komputér|kompúter]", "a": "kompyúuta" },
+        { "q": "Garage → [garáje|garáazhə|garéich]", "a": "garáazhə" },
+        { "q": "Büro → [búro|büróo|buróo]", "a": "büróo" },
+        { "q": "Chef → [chef|shef|kef]", "a": "shef" },
+        { "q": "Job → [yob|dyop|jop]", "a": "dyop" },
+        { "q": "Station → [estasión|shtatsióon|stéishən]", "a": "shtatsióon" },
+        { "q": "Information → [informasión|informatsióon|informéishən]", "a": "informatsióon" },
+        { "q": "Handy → [hándi|héndi|ándi]", "a": "héndi" },
+        { "q": "Meeting → [míiting|mitín|méeting]", "a": "míiting" },
+        { "q": "Etage → [etáje|etáazhə|étach]", "a": "etáazhə" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Der, die o das",
+      "title_de": "Nach Artikel sortieren",
+      "icon": "🎨",
+      "es": "Escribe cada préstamo en su columna. Pista: palabra alemana escondida, -ing → das, -er → der.",
+      "de": "Sortiere die Fremdwörter nach Artikel.",
+      "cats": [
+        { "name": "🔵 der", "words": ["Laptop", "Computer", "Job", "Manager", "Song", "Chef"] },
+        { "name": "🔴 die", "words": ["E-Mail", "App", "Party", "Homepage", "Garage", "Information"] },
+        { "name": "🟢 das", "words": ["Meeting", "Team", "Handy", "Ticket", "Training", "Büro"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une palabra y sonido",
+      "title_de": "Verbinde Wort und Klang",
+      "icon": "🔗",
+      "es": "Une cada préstamo con su pronunciación figurada.",
+      "de": "Verbinde jedes Wort mit seiner Aussprache.",
+      "pairs": [
+        ["Team", "<code>tiim</code>"],
+        ["Ticket", "<code>tíkət</code>"],
+        ["Party", "<code>páati</code>"],
+        ["Journalist", "<code>zhurnalíst</code>"],
+        ["Ingenieur", "<code>inzhenyööa</code>"],
+        ["Tourismus", "<code>turísmus</code>"],
+        ["Technik", "<code>téçnik</code>"],
+        ["Restaurant", "<code>restoráng</code>"]
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte. Recuerda: francés y latín, casi siempre al final.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        { "syl": ["Bü", "ro"], "s": 1, "es": "oficina" },
+        { "syl": ["Mu", "sik"], "s": 1, "es": "música" },
+        { "syl": ["Mu", "si", "ker"], "s": 0, "es": "músico" },
+        { "syl": ["Tech", "nik"], "s": 0, "es": "técnica" },
+        { "syl": ["Com", "pu", "ter"], "s": 1, "es": "ordenador" },
+        { "syl": ["Ga", "ra", "ge"], "s": 1, "es": "garaje" },
+        { "syl": ["In", "for", "ma", "tion"], "s": 3, "es": "información" },
+        { "syl": ["Tou", "ris", "mus"], "s": 1, "es": "turismo" },
+        { "syl": ["Po", "li", "tik"], "s": 2, "es": "política" },
+        { "syl": ["Mee", "ting"], "s": 0, "es": "reunión" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El plural",
+      "title_de": "Der Plural",
+      "icon": "📦",
+      "es": "Escribe el plural. Casi todos llevan -s… pero no todos.",
+      "de": "Schreib den Plural.",
+      "items": [
+        { "q": "📱 das Handy → die ____", "a": "Handys" },
+        { "q": "🏢 das Büro → die ____", "a": "Büros" },
+        { "q": "💻 der Laptop → die ____", "a": "Laptops" },
+        { "q": "🎉 die Party → die ____", "a": "Partys" },
+        { "q": "🍽️ das Restaurant → die ____", "a": "Restaurants" },
+        { "q": "💻 der Computer → die ____", "a": "Computer" },
+        { "q": "👥 das Meeting → die ____", "a": "Meetings" },
+        { "q": "🎫 das Ticket → die ____", "a": "Tickets" },
+        { "q": "👔 der Manager → die ____", "a": "Manager" },
+        { "q": "🏛️ das Museum → die ____", "a": "Museen" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa los huecos: artículo, origen (inglés, francés, latín o griego) y cómo suena.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Palabra", "Artículo", "Origen", "Suena"],
+      "rows": [
+        ["Meeting", "?das", "?inglés", "míiting"],
+        ["Büro", "?das", "francés", "?büróo"],
+        ["Garage", "?die", "?francés", "garáazhə"],
+        ["Information", "die", "?latín", "?informatsióon"],
+        ["Laptop", "?der", "inglés", "léptop"],
+        ["Physik", "die", "?griego", "?fü<u>s</u>íik"],
+        ["E-Mail", "?die", "?inglés", "íimeil"],
+        ["Chef", "der", "francés", "?shef"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En «Computer», la -er final suena como una a relajada.", "a": true },
+        { "q": "«Handy» es una palabra inglesa que significa «móvil» en Londres.", "a": false, "why": "es un falso inglés: en inglés es «mobile» o «cell phone»" },
+        { "q": "En las palabras francesas, el golpe suele ir al final.", "a": true },
+        { "q": "El plural de «Party» es «Parties».", "a": false, "why": "en alemán es Partys" },
+        { "q": "En «Physik», la y suena como ü.", "a": true },
+        { "q": "«Musik» y «Musiker» llevan el golpe en la misma sílaba.", "a": false, "why": "mu<u>s</u>ÍIK, pero MÚU<u>s</u>ika" },
+        { "q": "Casi todas las palabras en -ing son das.", "a": true },
+        { "q": "En «Garage», la g del medio suena como la jota española.", "a": false, "why": "suena <code>zh</code>, como la ll argentina" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Verbos ingleses en Perfekt",
+      "title_de": "Englische Verben im Perfekt",
+      "icon": "🔁",
+      "es": "Pasa la frase al Perfekt (haben + participio con ge-…-t). Todos estos verbos van con haben.",
+      "de": "Schreib den Satz im Perfekt.",
+      "items": [
+        { "q": "Ich chille im Park.", "a": "Ich habe im Park gechillt." },
+        { "q": "Jonas googelt die Adresse.", "a": "Jonas hat die Adresse gegoogelt." },
+        { "q": "Lena likt das Foto.", "a": "Lena hat das Foto gelikt." },
+        { "q": "Sophie checkt ihre E-Mails.", "a": "Sophie hat ihre E-Mails gecheckt." },
+        { "q": "Herr Weber managt das Projekt.", "a": "Herr Weber hat das Projekt gemanagt." },
+        { "q": "Wir shoppen in der Stadt.", "a": "Wir haben in der Stadt geshoppt." },
+        { "q": "Mehmet postet ein Foto vom Döner.", "a": "Mehmet hat ein Foto vom Döner gepostet." },
+        { "q": "Ich chatte mit Sophie.", "a": "Ich habe mit Sophie gechattet." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la pronunciación",
+      "title_de": "Korrigiere die Aussprache",
+      "icon": "🩹",
+      "es": "Cada pronunciación figurada tiene un fallo. Escríbela bien.",
+      "de": "Jede Aussprache hat einen Fehler. Korrigiere sie.",
+      "items": [
+        { "q": "Computer → <code>komputér</code>", "a": "kompyúuta" },
+        { "q": "Büro → <code>búro</code>", "a": "büróo" },
+        { "q": "Garage → <code>garáje</code>", "a": "garáazhə" },
+        { "q": "Information → <code>informasión</code>", "a": "informatsióon" },
+        { "q": "Physik → <code>fí<u>s</u>ik</code>", "a": "fü<u>s</u>íik" },
+        { "q": "Team → <code>team</code>", "a": "tiim" },
+        { "q": "Journalist → <code>jurnalíst</code>", "a": "zhurnalíst" },
+        { "q": "Restaurant → <code>restauránt</code>", "a": "restoráng" }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez.",
+      "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        { "q": "Das Meeting ist im Büro.", "say": "das míiting ist im büróo" },
+        { "q": "Mein Computer ist kaputt.", "say": "main kompyúuta ist kapút" },
+        { "q": "Wo ist die Garage?", "say": "voo ist dii garáazhə?" },
+        { "q": "Ich habe gechillt.", "say": "iç háabə gəchílt" },
+        { "q": "Der Chef hat einen neuen Job.", "say": "deea shef hat áinən nóiən dyop" },
+        { "q": "Musik und Physik", "say": "mu<u>s</u>íik unt fü<u>s</u>íik" },
+        { "q": "Danke für die Information!", "say": "dánkə füüa dii informatsióon!" },
+        { "q": "Gehen wir ins Restaurant?", "say": "guéeən viia ins restoráng?" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce con un préstamo y su artículo. Después dilo en voz alta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        { "q": "el portátil", "a": "der Laptop" },
+        { "q": "el correo electrónico", "a": "die E-Mail" },
+        { "q": "el móvil", "a": "das Handy" },
+        { "q": "la oficina", "a": "das Büro" },
+        { "q": "el garaje", "a": "die Garage" },
+        { "q": "el restaurante", "a": "das Restaurant" },
+        { "q": "el turismo", "a": "der Tourismus" },
+        { "q": "la física", "a": "die Physik" },
+        { "q": "los ordenadores", "a": "die Computer" },
+        { "q": "El jefe es ingeniero.", "a": "Der Chef ist Ingenieur." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje en voz alta, cuidando cada préstamo. Después contesta.",
+      "de": "Lies die Nachricht laut und beantworte die Fragen.",
+      "text_title": "Ein Tag im Start-up",
+      "text": [
+        "Hallo Sophie! Mein neuer Job ist super. Unser Büro ist modern, aber der Beamer ist immer kaputt. Jeden Morgen um neun haben wir ein Meeting mit dem Team.",
+        "Mein Chef ist Ingenieur und spricht nur Denglisch: „Wir müssen das Feedback checken und das Update downloaden.“ Mittags gehen wir in ein Restaurant neben der Garage. Und am Freitag gibt es eine Party!"
+      ],
+      "items": [
+        { "q": "El proyector de la oficina funciona bien.", "tf": true, "a": false, "why": "der Beamer ist immer kaputt" },
+        { "q": "La reunión con el equipo es todas las mañanas.", "tf": true, "a": true },
+        { "q": "¿Qué profesión tiene el jefe?", "a": "Es ingeniero: Ingenieur (<code>inzhenyööa</code>)." },
+        { "q": "Copia un préstamo francés y uno inglés del texto.", "a": "Francés: Büro, Chef, Ingenieur, Restaurant, Garage. Inglés: Job, Beamer, Meeting, Team, Feedback, Update, Party (uno de cada)." },
+        { "q": "¿Qué palabra del texto es un «falso inglés»?", "a": "Beamer (en inglés, «projector»)." },
+        { "q": "Escribe el plural de Party y de Meeting.", "a": "die Partys, die Meetings" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de préstamos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Dila en voz alta cada vez que encuentres una: ¿de dónde viene?",
+      "de": "Finde die 10 Fremdwörter.",
+      "words": ["Computer", "Meeting", "Handy", "Garage", "Restaurant", "Physik", "Musik", "Ticket", "Party", "Team"],
+      "clues": [
+        "der Computer · el ordenador",
+        "das Meeting · la reunión",
+        "das Handy · el móvil",
+        "die Garage · el garaje",
+        "das Restaurant · el restaurante",
+        "die Physik · la física",
+        "die Musik · la música",
+        "das Ticket · la entrada",
+        "die Party · la fiesta",
+        "das Team · el equipo"
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe 3 frases con préstamos de esta ficha. Léelas en voz alta y grábate.",
+      "de": "Schreib drei Sätze und nimm dich auf.",
+      "items": [
+        { "q": "Describe tu trabajo o tus estudios (Job, Büro, Team, Computer…).", "lines": 2, "a": "Ej.: Ich habe einen neuen Job. Das Büro ist klein, aber das Team ist super." },
+        { "q": "Cuenta qué hiciste el fin de semana con un verbo inglés (chillen, shoppen, googeln…).", "lines": 2, "a": "Ej.: Am Samstag habe ich gechillt und am Sonntag haben wir geshoppt." },
+        { "q": "Invita a alguien a un restaurante o a una fiesta.", "lines": 2, "a": "Ej.: Kommst du am Freitag mit ins Restaurant? Danach gibt es eine Party." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Digo los préstamos ingleses con -er = <code>a</code>: <code>kompyúuta</code>.", "de": "Ich spreche englische Wörter deutsch aus." },
+    { "es": "Pongo el golpe al final en las palabras francesas y latinas: <code>büróo</code>, <code>mu<u>s</u>íik</code>.", "de": "Ich betone französische und lateinische Wörter am Ende." },
+    { "es": "Hago la <code>zh</code> de Garage y la <code>ü</code> de Physik.", "de": "Ich kann /ʒ/ und /y/ sagen." },
+    { "es": "Conjugo verbos ingleses: ich chille, ich habe gechillt.", "de": "Ich konjugiere englische Verben." },
+    { "es": "Sé hacer el plural en -s: <pl>die Handys</pl>, <pl>die Partys</pl>.", "de": "Ich kenne den Plural auf -s." },
+    { "es": "Sé el género de los préstamos más comunes: <der>der Laptop</der>, <die>die E-Mail</die>, <das>das Meeting</das>.", "de": "Ich kenne den Artikel der wichtigsten Fremdwörter." }
+  ]
+}

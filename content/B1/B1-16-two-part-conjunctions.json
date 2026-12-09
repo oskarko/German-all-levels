@@ -1,0 +1,616 @@
+{
+  "id": "B1-16",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "ZWAR… ABER, JE… DESTO",
+  "file_title": "Zweiteilige Konnektoren",
+  "subtitle": "Zweiteilige Konnektoren · conectores de dos piezas",
+  "icon": "🧩",
+  "map": {
+    "center": "Conectores de dos piezas: la primera anuncia, la segunda remata. ¡Ojo al verbo en cada mitad!",
+    "listen": "Je mehr, desto besser.",
+    "nodes": [
+      {
+        "title": "zwar … aber",
+        "icon": "⚖️",
+        "color": "blue",
+        "items": [
+          "«sí…, pero»: admites algo y lo contrastas",
+          "Es ist <b>zwar</b> teuer, <b>aber</b> gut."
+        ]
+      },
+      {
+        "title": "entweder … oder",
+        "icon": "🔀",
+        "color": "green",
+        "items": [
+          "«o… o»: una cosa u otra",
+          "<b>entweder</b> heute <b>oder</b> morgen"
+        ]
+      },
+      {
+        "title": "weder … noch",
+        "icon": "🚫",
+        "color": "red",
+        "items": [
+          "«ni… ni»: ya es negativo",
+          "<b>weder</b> Zeit <b>noch</b> Geld (¡sin nicht ni kein!)"
+        ]
+      },
+      {
+        "title": "sowohl … als auch",
+        "icon": "➕",
+        "color": "orange",
+        "items": [
+          "«tanto… como»: las dos cosas",
+          "<b>sowohl</b> Tee <b>als auch</b> Kaffee"
+        ]
+      },
+      {
+        "title": "nicht nur … sondern auch",
+        "icon": "🎁",
+        "color": "purple",
+        "items": [
+          "«no solo… sino también»: y encima…",
+          "<b>nicht nur</b> nett, <b>sondern auch</b> klug"
+        ]
+      },
+      {
+        "title": "je … desto / umso",
+        "icon": "📈",
+        "color": "teal",
+        "items": [
+          "«cuanto más…, más»: dos comparativos",
+          "<b>Je</b> mehr ich <b>übe</b>, <b>desto</b> besser <b>spreche ich</b>."
+        ]
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Je mehr ich lerne, desto ich spreche besser."],
+      "good": ["Je mehr ich lerne, <b>desto besser spreche ich</b>."],
+      "note": "desto va pegado a su comparativo y ocupan juntos la posición 1: el verbo va justo detrás y el sujeto, después."
+    },
+    "mini": {
+      "es": "Completa con la pieza que falta:",
+      "de": "Ergänze das fehlende Wort.",
+      "items": [
+        {"q": "⏰ Ich habe ___ Zeit noch Geld.", "a": "weder"},
+        {"q": "😴 Er ist zwar müde, ___ er arbeitet.", "a": "aber"},
+        {"q": "📅 ___ heute oder morgen.", "a": "Entweder"},
+        {"q": "☕ sowohl Tee ___ Kaffee", "a": "als auch"},
+        {"q": "📈 Je mehr, ___ besser.", "a": "desto"}
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Conectores que van en pareja",
+      "title_de": "Konnektoren mit zwei Teilen",
+      "icon": "🧩",
+      "es": "En español decimos «<b>o</b> vienes <b>o</b> te quedas», «<b>ni</b> fumo <b>ni</b> bebo», «<b>cuanto más</b> leo, <b>más</b> entiendo». El alemán tiene lo mismo: conectores de <mark>dos piezas</mark>. La primera pieza avisa de lo que viene y la segunda cierra la idea. Son seis parejas fijas: no se pueden mezclar (nada de «nicht nur… aber auch»). Y lo difícil no es el significado, sino el <b>orden del verbo</b> en cada mitad: algunas piezas no cuentan como posición, otras ocupan la posición 1 y <b>je</b> manda el verbo al final.",
+      "de": "Zweiteilige Konnektoren: zwar … aber, entweder … oder, weder … noch, sowohl … als auch, nicht nur … sondern auch, je … desto. Achte auf die Position des Verbs.",
+      "formula": [
+        "*zwar* … *aber* · *entweder* … *oder* · *weder* … *noch*",
+        "*sowohl* … *als auch* · *nicht nur* … *sondern auch* · *je* … *desto*"
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · zwar … aber: «sí…, pero»",
+      "title_de": "zwar … aber: Einschränkung",
+      "icon": "⚖️",
+      "color": "blue",
+      "es": "Sirve para <mark>admitir algo y luego contrastarlo</mark>: «es pequeño, sí, pero…». <b>zwar</b> suele ir en medio de la primera frase, detrás del verbo. Si lo pones al principio, ocupa la posición 1 y el verbo va justo detrás: <b>Zwar ist</b> der Kurs teuer. <b>aber</b> no cuenta como posición (→ A2-12): detrás va el orden normal, sujeto y verbo. Delante de aber, siempre coma.",
+      "de": "zwar steht meist im Mittelfeld. Am Satzanfang: Zwar + Verb + Subjekt. aber steht auf Position 0.",
+      "formula": [
+        "Die Wohnung ist *zwar* klein, *aber* sie ist hell.",
+        "*Zwar ist* die Wohnung klein, *aber sie ist* hell."
+      ],
+      "examples": [
+        {"de": "Die Wohnung ist <b>zwar</b> klein, <b>aber</b> sie ist sehr hell.", "es": "El piso es pequeño, sí, pero es muy luminoso.", "icon": "🏠"},
+        {"de": "Ich habe <b>zwar</b> wenig Zeit, <b>aber</b> ich helfe dir gern.", "es": "Tengo poco tiempo, pero te ayudo con gusto.", "icon": "🤝"},
+        {"de": "<b>Zwar</b> ist der Kurs teuer, <b>aber</b> er lohnt sich.", "es": "El curso es caro, sí, pero merece la pena.", "icon": "🎓"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · entweder … oder: «o… o»",
+      "title_de": "entweder … oder: Alternative",
+      "icon": "🔀",
+      "color": "green",
+      "es": "Presenta <mark>dos opciones y solo vale una</mark>. Si une palabras o grupos, va dentro de la frase: Wir fahren <b>entweder</b> mit dem Zug <b>oder</b> mit dem Bus. Si une dos frases enteras, <b>entweder</b> abre la primera y es flexible: puede no contar (Entweder <b>du kommst</b>…) o ocupar la posición 1 (Entweder <b>kommst du</b>…). Las dos son correctas. <b>oder</b> nunca cuenta: detrás, sujeto y verbo.",
+      "de": "entweder am Satzanfang: Position 0 oder Position 1, beides ist richtig. oder steht immer auf Position 0.",
+      "formula": [
+        "*Entweder* du kommst jetzt, *oder* du bleibst hier.",
+        "*Entweder kommst du* jetzt, *oder du bleibst* hier."
+      ],
+      "examples": [
+        {"de": "Wir fahren <b>entweder</b> mit dem Zug <b>oder</b> mit dem Bus.", "es": "Vamos o en tren o en autobús.", "icon": "🚆"},
+        {"de": "<b>Entweder</b> du kommst jetzt, <b>oder</b> ich gehe allein.", "es": "O vienes ahora o me voy solo.", "icon": "⏳"},
+        {"de": "<b>Entweder</b> rufst du ihn an, <b>oder</b> du schreibst ihm eine Nachricht.", "es": "O lo llamas o le escribes un mensaje.", "icon": "📱"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · weder … noch: «ni… ni»",
+      "title_de": "weder … noch: doppelte Verneinung",
+      "icon": "🚫",
+      "color": "red",
+      "es": "Niega <mark>las dos cosas a la vez</mark>. ¡Ojo! weder… noch <b>ya es negativo</b>: no añadas <b>nicht</b> ni <b>kein</b> (Ich habe weder Zeit noch Lust, nunca «keine Lust»). Si une dos frases, <b>noch</b> ocupa la posición 1 de la segunda y el verbo va justo detrás: …, <b>noch hat sie</b> geschrieben. Lo mismo <b>weder</b> si abre la frase: <b>Weder habe ich</b>…",
+      "de": "weder … noch verneint beide Teile. Kein nicht und kein kein! noch und weder am Satzanfang: danach kommt das Verb.",
+      "formula": [
+        "weder + A + noch + B (sin nicht ni kein)",
+        "…, *noch* + verbo + sujeto …"
+      ],
+      "examples": [
+        {"de": "Ich habe <b>weder</b> Zeit <b>noch</b> Lust.", "es": "No tengo ni tiempo ni ganas.", "icon": "🙅"},
+        {"de": "Er trinkt <b>weder</b> Kaffee <b>noch</b> Tee.", "es": "No bebe ni café ni té.", "icon": "☕"},
+        {"de": "Sie hat <b>weder</b> angerufen, <b>noch</b> hat sie geschrieben.", "es": "No ha llamado ni ha escrito.", "icon": "📵"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · sowohl … als auch: «tanto… como»",
+      "title_de": "sowohl … als auch: beides",
+      "icon": "➕",
+      "color": "orange",
+      "es": "Suma <mark>las dos cosas</mark>, con un poco más de énfasis que <b>und</b>. Casi siempre une palabras o grupos dentro de una frase, así que no toca el orden del verbo. La segunda pieza es <b>als auch</b>, las dos palabras juntas: nunca solo «als». Si une dos sujetos, el verbo va en plural: Sowohl Lena als auch Jonas <b>kommen</b>.",
+      "de": "sowohl … als auch verbindet meist Wörter oder Satzteile. Zwei Subjekte: Verb im Plural.",
+      "formula": [
+        "*sowohl* A *als auch* B = A und B (con énfasis)"
+      ],
+      "examples": [
+        {"de": "Sie spricht <b>sowohl</b> Englisch <b>als auch</b> Französisch.", "es": "Habla tanto inglés como francés.", "icon": "🗣️"},
+        {"de": "Das Hotel ist <b>sowohl</b> günstig <b>als auch</b> zentral.", "es": "El hotel es tanto barato como céntrico.", "icon": "🏨"},
+        {"de": "<b>Sowohl</b> Lena <b>als auch</b> Jonas kommen zur Party.", "es": "Tanto Lena como Jonas vienen a la fiesta.", "icon": "🎉"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · nicht nur … sondern auch: «no solo… sino también»",
+      "title_de": "nicht nur … sondern auch: und dazu noch",
+      "icon": "🎁",
+      "color": "purple",
+      "es": "Añade algo <mark>que sorprende o pesa más</mark>: «y encima…». La segunda pieza es <b>sondern auch</b>, nunca «aber auch» (→ A2-12: sondern corrige o amplía tras una negación). Delante de sondern va siempre coma. Si después de sondern viene una frase entera, sondern no cuenta: …, sondern <b>sie hat</b> auch abgewaschen.",
+      "de": "nicht nur … sondern auch, nie «aber auch». Vor sondern steht immer ein Komma.",
+      "formula": [
+        "*nicht nur* A, *sondern auch* B"
+      ],
+      "examples": [
+        {"de": "Er ist <b>nicht nur</b> Arzt, <b>sondern auch</b> Musiker.", "es": "No solo es médico, sino también músico.", "icon": "🎸"},
+        {"de": "Ich lerne <b>nicht nur</b> Grammatik, <b>sondern auch</b> viele neue Wörter.", "es": "No solo aprendo gramática, sino también muchas palabras nuevas.", "icon": "📚"},
+        {"de": "Das Restaurant ist <b>nicht nur</b> billig, <b>sondern auch</b> sehr gut.", "es": "El restaurante no solo es barato, sino también muy bueno.", "icon": "🍝"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · je … desto / umso: «cuanto más…, más»",
+      "title_de": "je … desto / umso: Komparativ + Komparativ",
+      "icon": "📈",
+      "color": "teal",
+      "es": "Une <mark>dos comparativos</mark> (→ A2-15): mehr, besser, früher, älter… La frase con <b>je</b> es subordinada: <b>verbo al final</b> (→ A2-13). La segunda empieza por <b>desto</b> (o <b>umso</b>, igual de correcto) pegado a su comparativo; los dos juntos ocupan la posición 1, así que luego va el <b>verbo</b> y después el sujeto. Coma obligatoria entre las dos mitades. Atajo coloquial sin verbos: <b>Je früher, desto besser.</b>",
+      "de": "je + Komparativ … Verb am Ende, desto/umso + Komparativ + Verb + Subjekt.",
+      "formula": [
+        "*Je* + comparativo + sujeto … + *verbo*,",
+        "*desto / umso* + comparativo + *verbo* + sujeto …"
+      ],
+      "examples": [
+        {"de": "<b>Je</b> mehr ich übe, <b>desto</b> besser spreche ich.", "es": "Cuanto más practico, mejor hablo.", "icon": "🗣️"},
+        {"de": "<b>Je</b> früher wir losfahren, <b>desto</b> weniger Stau gibt es.", "es": "Cuanto antes salgamos, menos atasco hay.", "icon": "🚗"},
+        {"de": "<b>Je</b> älter ich werde, <b>umso</b> ruhiger werde ich.", "es": "Cuanto mayor me hago, más tranquilo me vuelvo.", "icon": "🧘"}
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las seis parejas de un vistazo",
+      "title_de": "Die sechs Paare auf einen Blick",
+      "icon": "📋",
+      "head": ["Pareja", "Español", "Para…", "Ejemplo"],
+      "rows": [
+        ["<b>zwar</b> … <b>aber</b>", "sí…, pero", "admitir y contrastar", "Es ist zwar teuer, aber gut."],
+        ["<b>entweder</b> … <b>oder</b>", "o… o", "elegir una opción", "entweder heute oder morgen"],
+        ["<b>weder</b> … <b>noch</b>", "ni… ni", "negar las dos", "weder Zeit noch Geld"],
+        ["<b>sowohl</b> … <b>als auch</b>", "tanto… como", "sumar las dos", "sowohl Tee als auch Kaffee"],
+        ["<b>nicht nur</b> … <b>sondern auch</b>", "no solo… sino también", "sumar con sorpresa", "nicht nur nett, sondern auch klug"],
+        ["<b>je</b> … <b>desto / umso</b>", "cuanto más…, más", "dos cambios a la vez", "Je mehr ich übe, desto besser spreche ich."]
+      ],
+      "note": "Las parejas son fijas: no mezcles piezas de parejas distintas (je admite desto o umso).",
+      "note_de": "Jeder erste Teil hat genau einen Partner."
+    },
+    {
+      "t": "compare",
+      "title": "¿Dónde va el verbo?",
+      "title_de": "Wo steht das Verb?",
+      "es": "Cuando la pieza abre una frase entera, mira en qué grupo está. <b>entweder</b> es el único flexible: puede ir en el grupo 0 o en el 1. Más adelante (→ B1-19) añadirás deshalb y trotzdem al grupo del medio.",
+      "de": "Position 0: aber, oder, sondern. Position 1: zwar, weder, noch, desto, umso. Verb am Ende: je.",
+      "cols": [
+        {"head": "0️⃣ No cuentan", "color": "blue", "items": ["aber · oder · sondern", "…, aber <b>sie ist</b> hell.", "…, oder <b>du bleibst</b> hier."]},
+        {"head": "1️⃣ Verbo justo detrás", "color": "orange", "items": ["Zwar · Weder · noch · desto · umso", "<b>Zwar ist</b> es teuer, …", "…, desto besser <b>spreche ich</b>."]},
+        {"head": "🔚 Verbo al final", "color": "purple", "items": ["je (como weil o dass)", "Je mehr ich <b>übe</b>, …", "Je älter er <b>wird</b>, …"]}
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¿Y la coma?",
+      "es": "<b>Siempre coma</b> delante de <b>aber</b> y <b>sondern</b>, y entre las dos mitades de <b>je… desto</b>. <b>Sin coma</b> delante de <b>oder</b>, <b>noch</b> y <b>als auch</b> cuando unen palabras: weder Zeit noch Geld. Si unen dos frases enteras, la coma es opcional, y casi todo el mundo la pone.",
+      "de": "Komma vor aber und sondern und bei je … desto. Kein Komma vor oder, noch und als auch, wenn sie nur Wörter verbinden."
+    },
+    {
+      "t": "vocab",
+      "title": "Las piezas y cómo suenan",
+      "title_de": "Die Teile und ihre Aussprache",
+      "icon": "🧩",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        {"de": "zwar", "es": "sí (… pero)", "icon": "⚖️", "say": "tsvaa"},
+        {"de": "aber", "es": "pero", "icon": "↩️"},
+        {"de": "entweder", "es": "o (1.ª pieza)", "icon": "🔀", "say": "entvéeda"},
+        {"de": "oder", "es": "o", "icon": "🔀"},
+        {"de": "weder", "es": "ni (1.ª pieza)", "icon": "🚫", "say": "véeda"},
+        {"de": "noch", "es": "ni (2.ª pieza)", "icon": "🚫", "say": "noj"},
+        {"de": "sowohl", "es": "tanto", "icon": "➕", "say": "<u>s</u>ovóol"},
+        {"de": "als auch", "es": "como (también)", "icon": "➕", "say": "als auj"},
+        {"de": "nicht nur", "es": "no solo", "icon": "🎁", "say": "niçt nuua"},
+        {"de": "sondern auch", "es": "sino también", "icon": "🎁", "say": "<u>s</u>óndan auj"},
+        {"de": "je", "es": "cuanto", "icon": "📈", "say": "yee"},
+        {"de": "desto / umso", "es": "más (2.ª pieza)", "icon": "📈", "say": "désto / úm<u>s</u>o"}
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {"de": "Das Handy ist <b>zwar</b> alt, <b>aber</b> es funktioniert noch gut.", "es": "El móvil es viejo, sí, pero aún funciona bien.", "icon": "📱"},
+        {"de": "<b>Entweder</b> wir kochen heute, <b>oder</b> wir bestellen Pizza.", "es": "O cocinamos hoy o pedimos pizza.", "icon": "🍕"},
+        {"de": "Ich trinke <b>weder</b> Alkohol <b>noch</b> Cola.", "es": "No bebo ni alcohol ni cola.", "icon": "🥤"},
+        {"de": "Mein Chef spricht <b>sowohl</b> Spanisch <b>als auch</b> Italienisch.", "es": "Mi jefe habla tanto español como italiano.", "icon": "👔"},
+        {"de": "Berlin ist <b>nicht nur</b> groß, <b>sondern auch</b> sehr grün.", "es": "Berlín no solo es grande, sino también muy verde.", "icon": "🌳"},
+        {"de": "<b>Je</b> länger ich in Deutschland lebe, <b>desto</b> besser verstehe ich die Leute.", "es": "Cuanto más tiempo vivo en Alemania, mejor entiendo a la gente.", "icon": "🇩🇪"},
+        {"de": "<b>Zwar</b> regnet es, <b>aber</b> wir gehen trotzdem spazieren.", "es": "Llueve, sí, pero salimos a pasear igualmente.", "icon": "🌧️"},
+        {"de": "Du kannst <b>entweder</b> heute <b>oder</b> morgen kommen.", "es": "Puedes venir o hoy o mañana.", "icon": "📅"},
+        {"de": "Wir haben <b>weder</b> ein Auto <b>noch</b> ein Fahrrad.", "es": "No tenemos ni coche ni bici.", "icon": "🚲"},
+        {"de": "Ich mag <b>sowohl</b> Hunde <b>als auch</b> Katzen.", "es": "Me gustan tanto los perros como los gatos.", "icon": "🐶"},
+        {"de": "Sie hat <b>nicht nur</b> die Prüfung bestanden, <b>sondern auch</b> eine Stelle gefunden.", "es": "No solo ha aprobado el examen, sino que también ha encontrado trabajo.", "icon": "🏆"},
+        {"de": "<b>Je</b> mehr Sport ich mache, <b>umso</b> besser schlafe ich.", "es": "Cuanto más deporte hago, mejor duermo.", "icon": "😴"}
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "items": [
+        {"bad": "Je mehr ich lerne, desto ich spreche besser.", "good": "Je mehr ich lerne, <b>desto besser spreche ich</b>.", "why": "desto y su comparativo van juntos en la posición 1; luego, el verbo.", "why_de": "desto + Komparativ, dann das Verb."},
+        {"bad": "Je mehr ich lerne, desto besser ich spreche.", "good": "Je mehr ich lerne, desto besser <b>spreche ich</b>.", "why": "Tras desto + comparativo no va el sujeto, sino el verbo.", "why_de": "Nach desto + Komparativ kommt das Verb."},
+        {"bad": "Je ich mehr lerne, desto besser spreche ich.", "good": "<b>Je mehr ich</b> lerne, desto besser spreche ich.", "why": "je va pegado a su comparativo, y el verbo al final.", "why_de": "je + Komparativ, Verb am Ende."},
+        {"bad": "Ich habe weder Zeit noch keine Lust.", "good": "Ich habe weder Zeit noch <b>Lust</b>.", "why": "weder… noch ya niega: sobra kein.", "why_de": "weder … noch ist schon negativ."},
+        {"bad": "Er spricht nicht nur Deutsch, aber auch Englisch.", "good": "Er spricht nicht nur Deutsch, <b>sondern auch</b> Englisch.", "why": "La pareja de nicht nur es sondern auch.", "why_de": "nicht nur … sondern auch, nie aber auch."},
+        {"bad": "Zwar das Essen ist gut, aber es ist teuer.", "good": "<b>Zwar ist</b> das Essen gut, aber es ist teuer.", "why": "Zwar al principio ocupa la posición 1: el verbo va detrás.", "why_de": "Zwar auf Position 1, dann das Verb."},
+        {"bad": "Das Essen ist zwar gut, aber ist es teuer.", "good": "Das Essen ist zwar gut, aber <b>es ist</b> teuer.", "why": "aber no cuenta como posición: sujeto y luego verbo.", "why_de": "aber steht auf Position 0."},
+        {"bad": "Sie spielt sowohl Tennis als Fußball.", "good": "Sie spielt sowohl Tennis <b>als auch</b> Fußball.", "why": "La segunda pieza es als auch, entera.", "why_de": "sowohl … als auch, nicht nur als."}
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Construye la frase en 4 pasos",
+      "title_de": "In vier Schritten zum Satz",
+      "color": "teal",
+      "items": [
+        {"es": "Elige la <b>idea</b>: ¿contraste, opción, ni lo uno ni lo otro, las dos cosas, sorpresa o «cuanto más»?", "de": "Was willst du sagen?"},
+        {"es": "Coge la <b>pareja completa</b>: si pones la primera pieza, la segunda es obligatoria y fija.", "de": "Nimm immer beide Teile."},
+        {"es": "Mira el <b>verbo</b> en cada mitad: ¿la pieza no cuenta (0), ocupa la posición 1 o es <b>je</b> (verbo al final)?", "de": "Position 0, Position 1 oder Verb am Ende?"},
+        {"es": "Pon la <b>coma</b>: siempre antes de aber y sondern, y entre las dos mitades de je… desto.", "de": "Komma vor aber, sondern und desto."}
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "¿Qué piso me quedo?",
+      "title_de": "Welche Wohnung nehme ich?",
+      "lines": [
+        {"who": "Lena", "de": "Und? Nimmst du die Wohnung in der Altstadt?", "es": "¿Y bien? ¿Te quedas el piso del casco antiguo?"},
+        {"who": "Tú", "de": "Ich weiß nicht. Sie ist <b>zwar</b> schön, <b>aber</b> sie ist ziemlich teuer.", "es": "No sé. Es bonito, sí, pero es bastante caro."},
+        {"who": "Lena", "de": "Und die Wohnung am Stadtrand?", "es": "¿Y el piso de las afueras?"},
+        {"who": "Tú", "de": "Die hat <b>weder</b> einen Balkon <b>noch</b> einen Aufzug.", "es": "Ese no tiene ni balcón ni ascensor."},
+        {"who": "Lena", "de": "Hm. <b>Entweder</b> du zahlst mehr, <b>oder</b> du verzichtest auf den Balkon.", "es": "Mmm. O pagas más o renuncias al balcón."},
+        {"who": "Tú", "de": "Stimmt. Und <b>je</b> länger ich warte, <b>desto</b> weniger Wohnungen gibt es.", "es": "Cierto. Y cuanto más espero, menos pisos hay."},
+        {"who": "Lena", "de": "Dann nimm die in der Altstadt. Sie ist <b>nicht nur</b> schön, <b>sondern auch</b> nah an deiner Arbeit.", "es": "Pues quédate el del casco antiguo. No solo es bonito, sino que también está cerca de tu trabajo."},
+        {"who": "Tú", "de": "Du hast recht. Ich rufe <b>sowohl</b> den Makler <b>als auch</b> meine Bank an.", "es": "Tienes razón. Llamo tanto al agente inmobiliario como a mi banco."}
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Parejas de baile",
+      "title_de": "Tanzpaare",
+      "es": "Piensa en cada conector como una <b>pareja de baile</b>: si sale a la pista la primera pieza, la segunda tiene que llegar, y siempre es la misma. zwar baila con aber, entweder con oder, weder con noch, sowohl con als auch, nicht nur con sondern auch, je con desto. Si oyes «weder», ya sabes que viene un «noch», y si dices «je», prepara tu comparativo y tu «desto». Repite en voz alta el lema: <b>Je mehr, desto besser!</b>",
+      "de": "Jeder erste Teil hat seinen festen Partner. Je mehr, desto besser!"
+    }
+  ],
+  "exercises": [
+    {
+      "t": "match",
+      "title": "Une las mitades",
+      "title_de": "Verbinde die Satzhälften",
+      "icon": "🔗",
+      "es": "Une cada principio con su final. Fíjate en la pareja y en el pronombre.",
+      "de": "Verbinde die Satzhälften.",
+      "pairs": [
+        ["Die Wohnung ist zwar klein,", "aber sie ist sehr hell."],
+        ["Entweder wir nehmen den Bus,", "oder wir gehen zu Fuß."],
+        ["Ich habe weder Hunger", "noch Durst."],
+        ["Er spricht sowohl Deutsch", "als auch Spanisch."],
+        ["Sie ist nicht nur meine Chefin,", "sondern auch eine gute Freundin."],
+        ["Je mehr ich schlafe,", "desto müder bin ich."],
+        ["Der Film war zwar lang,", "aber er war nie langweilig."],
+        ["Du kannst entweder heute", "oder morgen anrufen."]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "Busca la pareja",
+      "title_de": "Finde den Partner",
+      "icon": "💃",
+      "es": "Rodea la pieza que completa la pareja.",
+      "de": "Kreise das richtige Wort ein.",
+      "items": [
+        {"q": "Ich habe weder Zeit [noch|oder] Geld.", "a": "noch"},
+        {"q": "Er ist zwar nett, [aber|sondern] ein bisschen langweilig.", "a": "aber"},
+        {"q": "Entweder du hilfst mir, [oder|noch] ich mache es allein.", "a": "oder"},
+        {"q": "Sie spielt sowohl Gitarre [als auch|sondern auch] Klavier.", "a": "als auch"},
+        {"q": "Das ist nicht nur billig, [sondern auch|als auch] praktisch.", "a": "sondern auch"},
+        {"q": "Je mehr du liest, [desto|als] mehr lernst du.", "a": "desto"},
+        {"q": "[Zwar|Weder] ist es spät, aber ich bin noch wach.", "a": "Zwar"},
+        {"q": "Wir fahren [entweder|weder] nach Italien oder nach Spanien.", "a": "entweder"},
+        {"q": "Er hat [weder|entweder] angerufen noch geschrieben.", "a": "weder"},
+        {"q": "Ich mag [sowohl|nicht nur] Fisch als auch Fleisch.", "a": "sowohl"}
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Dónde va el verbo?",
+      "title_de": "Wo steht das Verb?",
+      "icon": "🧭",
+      "es": "Cuando la palabra abre una frase entera, ¿qué le pasa al verbo? Escribe cada palabra en su columna.",
+      "de": "Position 0, Position 1 oder Verb am Ende? Sortiere.",
+      "cats": [
+        {"name": "0️⃣ no cuenta (sujeto + verbo)", "words": ["aber", "oder", "sondern", "und"]},
+        {"name": "1️⃣ verbo justo detrás", "words": ["zwar", "weder", "noch", "desto", "umso"]},
+        {"name": "🔚 verbo al final", "words": ["je", "weil", "dass", "obwohl"]}
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa la pareja",
+      "title_de": "Ergänze den Konnektor",
+      "icon": "✏️",
+      "es": "Escribe la pieza que falta. Pista: mira la otra mitad de la pareja.",
+      "de": "Ergänze den fehlenden Teil.",
+      "items": [
+        {"q": "Die Jacke ist ___ schön, aber zu teuer.", "a": "zwar"},
+        {"q": "Wir gehen ___ ins Kino oder ins Theater.", "a": "entweder"},
+        {"q": "Ich esse weder Fleisch ___ Fisch.", "a": "noch"},
+        {"q": "Mein Vater spricht ___ Englisch als auch Französisch.", "a": "sowohl"},
+        {"q": "Sie ist nicht nur klug, ___ auch sehr lustig.", "a": "sondern"},
+        {"q": "___ mehr Kaffee ich trinke, desto nervöser bin ich.", "a": "Je"},
+        {"q": "Je wärmer es ist, ___ mehr Leute gehen schwimmen.", "a": "desto (o umso)"},
+        {"q": "Er hat ___ Zeit noch Lust.", "a": "weder"},
+        {"q": "Wir können entweder hier essen, ___ wir gehen nach Hause.", "a": "oder"},
+        {"q": "Das Hotel war zwar alt, ___ sehr sauber.", "a": "aber"}
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {"q": "Después de aber va el verbo: «aber ist sie hell».", "a": false, "why": "aber no cuenta: aber sie ist hell"},
+        {"q": "Con weder… noch no se añade nicht ni kein.", "a": true},
+        {"q": "En la mitad con je, el verbo va al final.", "a": true},
+        {"q": "Tras desto + comparativo va el sujeto: «desto besser ich spreche».", "a": false, "why": "va el verbo: desto besser spreche ich"},
+        {"q": "umso puede sustituir a desto.", "a": true},
+        {"q": "sowohl… als auch significa «o… o».", "a": false, "why": "significa «tanto… como»; «o… o» es entweder… oder"},
+        {"q": "Delante de aber y de sondern siempre va coma.", "a": true},
+        {"q": "La pareja de nicht nur puede ser aber auch.", "a": false, "why": "siempre sondern auch"}
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Verbo o sujeto primero?",
+      "title_de": "Verb oder Subjekt zuerst?",
+      "icon": "🧳",
+      "es": "Rodea el orden correcto. Piensa: ¿la pieza cuenta como posición?",
+      "de": "Kreise die richtige Wortstellung ein.",
+      "items": [
+        {"q": "Je mehr ich übe, desto besser [spreche ich|ich spreche].", "a": "spreche ich"},
+        {"q": "Je [mehr ich arbeite|ich mehr arbeite|mehr arbeite ich], desto müder bin ich.", "a": "mehr ich arbeite"},
+        {"q": "Zwar [ist das Wetter|das Wetter ist] schlecht, aber wir gehen raus.", "a": "ist das Wetter"},
+        {"q": "Die Pizza ist zwar kalt, aber [sie schmeckt|schmeckt sie] gut.", "a": "sie schmeckt"},
+        {"q": "Er ruft mich weder an, noch [schreibt er|er schreibt] mir.", "a": "schreibt er"},
+        {"q": "Entweder du kommst jetzt, oder [du bleibst|bleibst du] zu Hause.", "a": "du bleibst"},
+        {"q": "Je früher wir aufstehen, umso mehr [sehen wir|wir sehen].", "a": "sehen wir"},
+        {"q": "Sie hat nicht nur gekocht, sondern [sie hat|hat sie] auch abgewaschen.", "a": "sie hat"}
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Dos frases, una pareja",
+      "title_de": "Zwei Sätze, ein Paar",
+      "icon": "🔁",
+      "es": "Une las dos frases con la pareja del paréntesis.",
+      "de": "Verbinde die Sätze mit dem Konnektor.",
+      "items": [
+        {"q": "Das Zimmer ist klein. Es ist gemütlich. (zwar … aber)", "a": "Das Zimmer ist zwar klein, aber es ist gemütlich. (También: Zwar ist das Zimmer klein, aber …)"},
+        {"q": "Ich habe kein Auto. Ich habe kein Fahrrad. (weder … noch)", "a": "Ich habe weder ein Auto noch ein Fahrrad."},
+        {"q": "Sie spricht Deutsch. Sie spricht auch Arabisch. (sowohl … als auch)", "a": "Sie spricht sowohl Deutsch als auch Arabisch."},
+        {"q": "Wir nehmen den Zug. Oder wir nehmen das Auto. (entweder … oder)", "a": "Wir nehmen entweder den Zug oder das Auto. (También: Entweder wir nehmen den Zug, oder wir nehmen das Auto.)"},
+        {"q": "Er ist Lehrer. Er ist auch Schriftsteller. (nicht nur … sondern auch)", "a": "Er ist nicht nur Lehrer, sondern auch Schriftsteller."},
+        {"q": "Der Laptop ist teuer. Er ist sehr schnell. (zwar … aber)", "a": "Der Laptop ist zwar teuer, aber er ist sehr schnell."},
+        {"q": "Lena trinkt keinen Kaffee. Sie trinkt keinen Tee. (weder … noch)", "a": "Lena trinkt weder Kaffee noch Tee."},
+        {"q": "Ich lerne Vokabeln. Ich lerne auch Grammatik. (nicht nur … sondern auch)", "a": "Ich lerne nicht nur Vokabeln, sondern auch Grammatik."}
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cuanto más…, más",
+      "title_de": "Je …, desto …",
+      "icon": "📈",
+      "es": "Transforma la frase con wenn en una con je… desto. Con umso también vale.",
+      "de": "Schreib die Sätze mit je … desto.",
+      "items": [
+        {"q": "Wenn ich mehr übe, spreche ich besser.", "a": "Je mehr ich übe, desto besser spreche ich."},
+        {"q": "Wenn das Wetter wärmer ist, sind die Leute fröhlicher.", "a": "Je wärmer das Wetter ist, desto fröhlicher sind die Leute."},
+        {"q": "Wenn du früher kommst, haben wir mehr Zeit.", "a": "Je früher du kommst, desto mehr Zeit haben wir."},
+        {"q": "Wenn der Film länger ist, werde ich müder.", "a": "Je länger der Film ist, desto müder werde ich."},
+        {"q": "Wenn ich mehr Geld verdiene, gebe ich mehr aus.", "a": "Je mehr Geld ich verdiene, desto mehr gebe ich aus."},
+        {"q": "Wenn die Wohnung größer ist, ist die Miete höher.", "a": "Je größer die Wohnung ist, desto höher ist die Miete."},
+        {"q": "Wenn man älter wird, wird man ruhiger.", "a": "Je älter man wird, desto ruhiger wird man."}
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las piezas y escribe la frase.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        {"q": "Je mehr ich übe / ich / besser / spreche / desto", "a": "Je mehr ich übe, desto besser spreche ich."},
+        {"q": "wir / früher / desto weniger Stau gibt es / losfahren / Je", "a": "Je früher wir losfahren, desto weniger Stau gibt es."},
+        {"q": "noch / weder Zeit / habe / Ich / Lust", "a": "Ich habe weder Zeit noch Lust."},
+        {"q": "fahren / entweder / mit dem Zug / Wir / oder mit dem Bus", "a": "Wir fahren entweder mit dem Zug oder mit dem Bus."},
+        {"q": "Sie / sowohl / spricht / Englisch / als auch Polnisch", "a": "Sie spricht sowohl Englisch als auch Polnisch."},
+        {"q": "Er / nicht nur / ist / Arzt / sondern auch Musiker", "a": "Er ist nicht nur Arzt, sondern auch Musiker."},
+        {"q": "teuer / Zwar / das Hotel / ist / aber es ist schön", "a": "Zwar ist das Hotel teuer, aber es ist schön."}
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        {"q": "Je mehr ich lerne, desto ich weiß mehr.", "a": "Je mehr ich lerne, desto mehr weiß ich."},
+        {"q": "Ich habe weder Zeit noch keine Lust.", "a": "Ich habe weder Zeit noch Lust."},
+        {"q": "Er spricht nicht nur Deutsch, aber auch Englisch.", "a": "Er spricht nicht nur Deutsch, sondern auch Englisch."},
+        {"q": "Sie spielt sowohl Tennis als Fußball.", "a": "Sie spielt sowohl Tennis als auch Fußball."},
+        {"q": "Zwar das Essen ist gut, aber es ist teuer.", "a": "Zwar ist das Essen gut, aber es ist teuer."},
+        {"q": "Das Essen ist zwar gut, aber ist es teuer.", "a": "Das Essen ist zwar gut, aber es ist teuer."},
+        {"q": "Entweder wir gehen ins Kino, noch wir bleiben zu Hause.", "a": "Entweder wir gehen ins Kino, oder wir bleiben zu Hause."},
+        {"q": "Je ich älter werde, desto ruhiger werde ich.", "a": "Je älter ich werde, desto ruhiger werde ich."}
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Primero elige la pareja; después, cuida el verbo.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        {"q": "No tengo ni hambre ni sed.", "a": "Ich habe weder Hunger noch Durst."},
+        {"q": "El piso es caro, sí, pero es bonito.", "a": "Die Wohnung ist zwar teuer, aber sie ist schön."},
+        {"q": "O vienes conmigo o te quedas en casa.", "a": "Entweder du kommst mit mir, oder du bleibst zu Hause. (También: Entweder kommst du mit mir, …)"},
+        {"q": "Hablo tanto inglés como alemán.", "a": "Ich spreche sowohl Englisch als auch Deutsch."},
+        {"q": "No solo es simpático, sino también muy inteligente.", "a": "Er ist nicht nur nett, sondern auch sehr intelligent."},
+        {"q": "Cuanto más leo, más entiendo.", "a": "Je mehr ich lese, desto (o umso) mehr verstehe ich."},
+        {"q": "Cuanto antes, mejor.", "a": "Je früher, desto besser."},
+        {"q": "Este verano vamos o a Italia o a Grecia.", "a": "Diesen Sommer fahren wir entweder nach Italien oder nach Griechenland."}
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el email en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die E-Mail und beantworte die Fragen.",
+      "text_title": "Grüße aus Hamburg",
+      "text": [
+        "Liebe Lena, ich bin jetzt seit drei Monaten in Hamburg. Die Stadt ist zwar oft grau und nass, aber sie gefällt mir sehr. Ich arbeite nicht nur in einem Büro am Hafen, sondern ich gebe auch zweimal pro Woche Spanischunterricht.",
+        "Meine Wohnung ist leider weder groß noch billig, aber sie liegt sehr zentral. Am Wochenende fahre ich entweder mit dem Fahrrad an die Elbe, oder ich treffe mich mit Kollegen. Und mein Deutsch? Je mehr ich mit den Leuten spreche, desto sicherer werde ich.",
+        "Im Sommer kommen sowohl meine Eltern als auch mein Bruder zu Besuch. Kommst du auch? Liebe Grüße, Pablo"
+      ],
+      "items": [
+        {"q": "A Pablo no le gusta Hamburgo porque llueve mucho.", "tf": true, "a": false, "why": "Die Stadt ist zwar oft grau und nass, aber sie gefällt mir sehr."},
+        {"q": "Pablo tiene dos trabajos.", "tf": true, "a": true},
+        {"q": "Su piso es grande pero caro.", "tf": true, "a": false, "why": "weder groß noch billig: ni grande ni barato."},
+        {"q": "¿Qué hace los fines de semana?", "a": "O va en bici al Elba o queda con colegas."},
+        {"q": "¿Cómo va su alemán?", "a": "Cuanto más habla con la gente, más seguro se siente."},
+        {"q": "¿Quién va a visitarlo en verano?", "a": "Sus padres y su hermano (sowohl… als auch)."},
+        {"q": "Copia la frase con weder… noch y tradúcela.", "a": "Meine Wohnung ist leider weder groß noch billig: mi piso, por desgracia, no es ni grande ni barato."}
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Escribe las dos piezas alemanas de cada pareja.",
+      "de": "Ergänze beide Teile.",
+      "head": ["Español", "1.ª pieza", "2.ª pieza"],
+      "rows": [
+        ["sí…, pero", "?zwar", "?aber"],
+        ["o… o", "?entweder", "?oder"],
+        ["ni… ni", "?weder", "?noch"],
+        ["tanto… como", "?sowohl", "?als auch"],
+        ["no solo… sino también", "?nicht nur", "?sondern auch"],
+        ["cuanto más…, más", "?je", "?desto (umso)"]
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de piezas",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 piezas. Cuando encuentres una, di en voz alta su pareja.",
+      "de": "Finde die 10 Wörter und sag den Partner.",
+      "words": ["Zwar", "Aber", "Entweder", "Oder", "Noch", "Sowohl", "Sondern", "Desto", "Umso", "Nicht"],
+      "clues": [
+        "zwar · sí (… pero)",
+        "aber · pero",
+        "entweder · o (1.ª pieza)",
+        "oder · o",
+        "noch · ni (2.ª pieza)",
+        "sowohl · tanto",
+        "sondern · sino",
+        "desto · más (2.ª pieza)",
+        "umso · = desto",
+        "nicht (nur) · no (solo)"
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases tuyas con las parejas.",
+      "de": "Schreib eigene Sätze mit den Konnektoren.",
+      "items": [
+        {"q": "Describe tu ciudad con zwar… aber.", "lines": 2, "a": "Ej.: Madrid ist zwar laut, aber es ist sehr lebendig."},
+        {"q": "Di qué comida o música no te gusta nada (weder… noch) y cuál te gusta (sowohl… als auch).", "lines": 2, "a": "Ej.: Ich mag weder Oper noch Jazz. Ich höre sowohl Pop als auch Rock."},
+        {"q": "Escribe 2 frases con je… desto sobre tu alemán.", "lines": 2, "a": "Ej.: Je mehr ich lese, desto mehr Wörter kenne ich. Je öfter ich spreche, umso weniger Angst habe ich."}
+      ]
+    }
+  ],
+  "checklist": [
+    {"es": "Conozco las seis parejas y no las mezclo.", "de": "Ich kenne die sechs Paare."},
+    {"es": "Sé que weder… noch ya niega: sin nicht ni kein.", "de": "Bei weder … noch kein nicht und kein kein."},
+    {"es": "Pongo bien el verbo tras zwar, noch y desto (posición 1).", "de": "Nach Zwar, noch und desto kommt das Verb."},
+    {"es": "Sé que aber, oder y sondern no cuentan como posición.", "de": "aber, oder und sondern stehen auf Position 0."},
+    {"es": "Construyo frases con je… desto con el verbo de la primera mitad al final.", "de": "Je mehr ich übe, desto besser spreche ich."},
+    {"es": "Pongo coma delante de aber y sondern y entre las mitades de je… desto.", "de": "Ich setze die Kommas richtig."}
+  ]
+}

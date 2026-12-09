@@ -1,0 +1,614 @@
+{
+  "id": "A2-03",
+  "level": "A2",
+  "kind": "sound",
+  "title": "-EN, -EL, -ER <em>EN LA CALLE</em>",
+  "file_title": "-en -el -er en la calle",
+  "subtitle": "Reduktionen im Alltag · cómo suenan de verdad -en, -el y -er",
+  "icon": "🗣️",
+  "map": {
+    "center": "En el habla real, la <b>e</b> de -en y -el se <b>esfuma</b>: haben = <code>háabm</code>, Apfel = <code>ápfl</code>.",
+    "listen": "haben",
+    "nodes": [
+      {
+        "title": "-en → n",
+        "icon": "👅",
+        "color": "green",
+        "rows": [
+          ["machen", "<code>májn</code>"],
+          ["arbeiten", "<code>árbaitn</code>"]
+        ],
+        "after": "la lengua va <b>directa</b> a la n"
+      },
+      {
+        "title": "-ben → m",
+        "icon": "👄",
+        "color": "blue",
+        "rows": [
+          ["haben", "<code>háabm</code>"],
+          ["sieben", "<code><u>s</u>íibm</code>"]
+        ],
+        "after": "tras b o p, los labios <b>no se abren</b>"
+      },
+      {
+        "title": "-el → l",
+        "icon": "🍎",
+        "color": "orange",
+        "rows": [
+          ["Apfel", "<code>ápfl</code>"],
+          ["Nebel", "<code>néebl</code>"]
+        ],
+        "after": "sin e: «ap» + «fl» de <b>fl</b>an"
+      },
+      {
+        "title": "-er → a",
+        "icon": "🔪",
+        "color": "purple",
+        "rows": [
+          ["Messer", "<code>mésa</code>"],
+          ["gestern", "<code>guéstan</code>"]
+        ],
+        "after": "nunca r vibrante (→ A1-05)"
+      },
+      {
+        "title": "La e que se come",
+        "icon": "🍪",
+        "color": "pink",
+        "items": [
+          "Ich hab' keine Zeit.",
+          "Ich geh' jetzt. · heut'"
+        ],
+        "after": "la <b>-e</b> final cae en el habla"
+      },
+      {
+        "title": "Palabras pegadas",
+        "icon": "🧩",
+        "color": "yellow",
+        "html": "<b>Wie geht's?</b> <b>Gibt's</b> hier WLAN? <b>Haste</b> Zeit? Reconócelas al oír; con <b>Sie</b>, formas completas.",
+        "art": "👂"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["haben → <code>hában</code>", "Apfel → <code>ápfel</code>"],
+      "good": ["<code>háabm</code>", "<code>ápfl</code>"],
+      "note": "No leas letra a letra: la a de haben es <b>larga</b> y la e de -en, -el casi <b>no suena</b>."
+    },
+    "mini": {
+      "es": "Escribe cómo suena de verdad:",
+      "de": "Wie klingt es im Alltag?",
+      "items": [
+        { "q": "🍎 Apfel → ____", "a": "ápfl" },
+        { "q": "🤲 haben → ____", "a": "háabm" },
+        { "q": "🔪 Messer → ____", "a": "mésa" },
+        { "q": "🚶 gehen → ____", "a": "gueen" },
+        { "q": "🛠️ machen → ____", "a": "májn" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué pasa con la e floja?",
+      "title_de": "Was passiert mit dem Schwa?",
+      "icon": "🔎",
+      "es": "Ya conoces la <b>ə</b>, la e floja de bitte (<code>bítə</code>), y la -er que suena a (→ A1-05). Ahora, el paso siguiente: en el alemán de la calle, la ə de <b>-en</b> y <b>-el</b> casi <b>desaparece</b>. La lengua salta directa a la n o a la l: haben = <code>háabm</code>, Apfel = <code>ápfl</code>. Además, la -e final se cae (ich hab') y algunas palabras se pegan (gibt's, haste). <mark>Si no lo sabes, oyes «háabm» y no reconoces «haben».</mark> Objetivo: imitar lo básico y reconocer todo lo demás.",
+      "de": "Im Alltag fällt das Schwa in -en und -el oft weg: haben klingt wie „habm“, Apfel wie „Apfl“. Das End-e fällt weg (ich hab’), und Wörter verschmelzen (gibt’s, haste)."
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        { "part": "tongue", "es": "En -ten, -den, -sen: la lengua ya está arriba, detrás de los dientes. <b>No la bajes</b> para decir «e»: déjala ahí y suelta la n. <code>árbaitn</code>.", "de": "Die Zunge bleibt oben und geht direkt zum n." },
+        { "part": "nose", "es": "La n y la m finales salen por la <b>nariz</b>: el aire no sale por la boca y suena un «mmm» o un «nnn» corto, como una sílaba sin vocal.", "de": "n und m klingen durch die Nase, ohne Vokal davor." },
+        { "part": "lips", "es": "Tras b o p, los labios ya están cerrados: <b>no los abras</b>. Por eso haben suena <code>háabm</code> y Lippen <code>lípm</code>.", "de": "Nach b und p bleiben die Lippen zu: -ben klingt wie m." },
+        { "part": "jaw", "es": "La sílaba fuerte va delante (HA-, AP-). Después, la mandíbula casi no se mueve: todo lo demás es corto y flojo.", "de": "Die betonte Silbe ist vorne, der Rest ist kurz und schwach." },
+        { "part": "voice", "es": "La l y la n finales <b>llevan voz</b>, como un zumbido: <code>ápfl</code> se oye como dos sílabas, aunque la segunda no tenga vocal.", "de": "l und n sind stimmhaft und bilden eine eigene Silbe." }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · -en: la lengua va directa a la n",
+      "title_de": "-en klingt wie n",
+      "icon": "👅",
+      "es": "En la terminación <b>-en</b> sin acento (verbos, plurales…), la e casi no suena: la lengua salta de la consonante a la <b>n</b>, que forma ella sola una sílaba. Sucede sobre todo tras t, d, s, ch, f. Tras vocal, la -en se funde con ella: gehen = <code>gueen</code>, sehen = <code><u>s</u>een</code>. <mark>No es pereza: así habla todo el mundo, también en la tele.</mark>",
+      "de": "In unbetontem -en fällt das e oft weg; das n bildet allein eine Silbe: machen, arbeiten, lesen.",
+      "formula": ["ma*CHEN* → ma + ch + n → májn", "ar*BEITEN* → árbai + t + n → árbaitn"],
+      "examples": [
+        { "de": "machen", "say": "májn", "es": "hacer", "icon": "🛠️" },
+        { "de": "arbeiten", "say": "árbaitn", "es": "trabajar", "icon": "💼" },
+        { "de": "lesen", "say": "lée<u>s</u>n", "es": "leer", "icon": "📖" },
+        { "de": "warten", "say": "vártn", "es": "esperar", "icon": "⏳" },
+        { "de": "essen", "say": "ésn", "es": "comer", "icon": "🍽️" },
+        { "de": "wissen", "say": "vísn", "es": "saber", "icon": "🧠" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · -ben, -pen: suena m",
+      "title_de": "-ben, -pen klingt wie m",
+      "icon": "👄",
+      "es": "Si antes de -en hay una <b>b</b> o una <b>p</b>, los labios ya están cerrados. La lengua hace la n, pero la boca sigue cerrada, así que lo que se oye es una <b>m</b>: haben = <code>háabm</code>. Es la reducción más típica del alemán hablado. <i>Por escrito, siempre -en: nunca «habm».</i>",
+      "de": "Nach b oder p klingt -en wie m, weil die Lippen geschlossen bleiben: haben → „habm“.",
+      "formula": ["ha*BEN* → háab + m → háabm", "Lip*PEN* → líp + m → lípm"],
+      "examples": [
+        { "de": "haben", "say": "háabm", "es": "tener", "icon": "🤲" },
+        { "de": "leben", "say": "léebm", "es": "vivir", "icon": "🌱" },
+        { "de": "sieben", "say": "<u>s</u>íibm", "es": "siete", "icon": "7️⃣" },
+        { "de": "schreiben", "say": "shráibm", "es": "escribir", "icon": "✍️" },
+        { "de": "bleiben", "say": "bláibm", "es": "quedarse", "icon": "🏠" },
+        { "de": "<pl>die Lippen</pl>", "say": "dii lípm", "es": "los labios", "icon": "👄" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · -el: sin e, directo a la l",
+      "title_de": "-el klingt wie l",
+      "icon": "🍎",
+      "es": "En <b>-el</b> final pasa lo mismo: la e desaparece y la <b>l</b> forma la sílaba. Apfel no es «Á-pfel» sino <code>ápfl</code>: di «ap» y luego «fl», como al empezar la palabra <b>fl</b>an. Ojo con el plural en -eln: <code>kartófln</code>.",
+      "de": "In -el fällt das e weg; das l bildet die Silbe: Apfel, Löffel, Himmel.",
+      "formula": ["Ap*FEL* → áp + fl → ápfl", "Löf*FEL* → lö + fl → löfl"],
+      "examples": [
+        { "de": "<der>der Apfel</der>", "say": "deea ápfl", "es": "la manzana", "icon": "🍎" },
+        { "de": "<der>der Löffel</der>", "say": "deea löfl", "es": "la cuchara", "icon": "🥄" },
+        { "de": "<der>der Himmel</der>", "say": "deea híml", "es": "el cielo", "icon": "🌤️" },
+        { "de": "<der>der Onkel</der>", "say": "deea ónkl", "es": "el tío", "icon": "👨" },
+        { "de": "<die>die Kartoffel</die>", "say": "dii kartófl", "es": "la patata", "icon": "🥔" },
+        { "de": "<der>der Schlüssel</der>", "say": "deea shlüsl", "es": "la llave", "icon": "🔑" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · -er, -ern: suena a, an",
+      "title_de": "-er klingt wie a",
+      "icon": "🔪",
+      "es": "Repaso rápido (→ A1-05): la <b>-er</b> final no tiene ni e ni r vibrante; suena a una <b>a</b> corta y floja: Messer = <code>mésa</code>. Y <b>-ern</b> suena <b>an</b>: gestern = <code>guéstan</code>. <mark>Esta no es «de la calle»: es la pronunciación normal, también la más cuidada.</mark>",
+      "de": "-er klingt immer wie ein kurzes a, -ern wie „an“: Messer, gestern, Eltern.",
+      "formula": ["Mes*SER* → més + a → mésa", "ges*TERN* → gués + tan → guéstan"],
+      "examples": [
+        { "de": "<die>die Mutter</die>", "say": "dii múta", "es": "la madre", "icon": "👩" },
+        { "de": "<das>das Messer</das>", "say": "das mésa", "es": "el cuchillo", "icon": "🔪" },
+        { "de": "<die>die Butter</die>", "say": "dii búta", "es": "la mantequilla", "icon": "🧈" },
+        { "de": "gestern", "say": "guéstan", "es": "ayer", "icon": "📅" },
+        { "de": "<pl>die Eltern</pl>", "say": "dii éltan", "es": "los padres", "icon": "👪" },
+        { "de": "wandern", "say": "vándan", "es": "hacer senderismo", "icon": "🥾" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · La -e final que se come",
+      "title_de": "Das End-e fällt weg",
+      "icon": "🍪",
+      "es": "En el habla, la <b>-e</b> de ich habe, ich gehe, ich komme, heute… <b>se cae</b>. Al quedar la b al final, suena p: ich hab' = <code>iç haap</code>. Por escrito informal (chats) verás hab', geh' o hab sin apóstrofo. <i>En un examen o un correo formal, escribe la forma completa.</i>",
+      "de": "Im Gespräch fällt das End-e oft weg: ich hab’, ich geh’, heut’. Im formellen Text schreibt man die volle Form.",
+      "examples": [
+        { "de": "Ich hab' keine Zeit.", "say": "iç haap káinə tsait", "es": "No tengo tiempo.", "icon": "⏰" },
+        { "de": "Ich hab' Hunger.", "say": "iç haap húnga", "es": "Tengo hambre.", "icon": "🍔" },
+        { "de": "Ich geh' jetzt.", "say": "iç guee yetst", "es": "Me voy ya.", "icon": "🚶" },
+        { "de": "Heut' nicht.", "say": "hoit niçt", "es": "Hoy no.", "icon": "🙅" },
+        { "de": "Ich komm' gleich.", "say": "iç kom glaiç", "es": "Ahora voy.", "icon": "🏃" },
+        { "de": "Ich mach' das schon.", "say": "iç maj das shoon", "es": "Ya lo hago yo.", "icon": "💪" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Palabras que se pegan",
+      "title_de": "Wörter verschmelzen",
+      "icon": "🧩",
+      "es": "Las palabritas <b>es</b> y <b>du</b> se pegan a la anterior: geht es → <b>geht's</b>, gibt es → <b>gibt's</b>, hast du → <b>haste</b>, ist es → <b>isses</b>. Wie geht's? y gibt's se usan a diario y también se escriben en mensajes y textos informales. Haste, biste, isses, en cambio, son <b>solo orales</b> y entre amigos. <mark>Tu meta: reconocerlas al oírlas.</mark> <i>Más formas (willste, kannste, ham…) → B2-01.</i>",
+      "de": "es und du verschmelzen mit dem Wort davor: geht’s, gibt’s, haste, isses. Haste und isses sind nur mündlich und informell.",
+      "examples": [
+        { "de": "Wie geht's?", "say": "vii gueets", "es": "¿Qué tal?", "icon": "👋" },
+        { "de": "Gibt's hier WLAN?", "say": "guiipts hiia véelaan", "es": "¿Hay wifi aquí?", "icon": "📶" },
+        { "de": "Ich hab's vergessen.", "say": "iç haaps feaguésn", "es": "Se me ha olvidado.", "icon": "🤦" },
+        { "de": "Haste Zeit? (= Hast du Zeit?)", "say": "hástə tsait", "es": "¿Tienes tiempo?", "icon": "🕐" },
+        { "de": "Biste müde? (= Bist du müde?)", "say": "bístə müüdə", "es": "¿Estás cansado?", "icon": "😴" },
+        { "de": "Isses kalt? (= Ist es kalt?)", "say": "ísəs kalt", "es": "¿Hace frío?", "icon": "🥶" }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        { "de": "haben", "ipa": "ˈhaːbm̩", "say": "háabm", "es": "tener", "icon": "🤲", "anchor": "<b>HA</b>ba 🫘 + ¡mmm!", "tip": "Di «haaa» largo y cierra los labios en un «mmm» de «¡qué rico!». Nada de «hában»." },
+        { "de": "sieben", "ipa": "ˈziːbm̩", "say": "<u>s</u>íibm", "es": "siete", "icon": "7️⃣", "anchor": "<b>SÍ</b>… + mmm 🤔", "tip": "Un «sííí» largo con s zumbona y labios cerrados: <code><u>s</u>íibm</code>." },
+        { "de": "Lippen", "ipa": "ˈlɪpm̩", "say": "lípm", "es": "labios", "icon": "👄", "anchor": "<b>LIP</b>… + mmm 💋", "tip": "La i es corta. Los labios se cierran en la p y ya no se abren." },
+        { "de": "machen", "ipa": "ˈmaxn̩", "say": "májn", "es": "hacer", "icon": "🛠️", "anchor": "<b>MA</b>jo 😎 + nnn", "tip": "Di «majo» pero cambia la o por un «nnn» por la nariz." },
+        { "de": "Apfel", "ipa": "ˈapfl̩", "say": "ápfl", "es": "manzana", "icon": "🍎", "anchor": "<b>AP</b> + <b>fl</b>an 🍮", "tip": "«ap» y luego el «fl» de flan, sin el «an». Nunca <s>ápfel</s>." },
+        { "de": "Nebel", "ipa": "ˈneːbl̩", "say": "néebl", "es": "niebla", "icon": "🌫️", "anchor": "<b>NE</b>blina 🌫️", "tip": "¡Hasta significan lo mismo! Di «nee-bl» y para antes de «-ina»." },
+        { "de": "Möbel", "ipa": "ˈmøːbl̩", "say": "mööbl", "es": "muebles", "icon": "🛋️", "anchor": "<b>mue</b>ble 🪑 (casi)", "tip": "Como «mueble» sin la e final, con ö larga (labios de o, di e)." },
+        { "de": "Messer", "ipa": "ˈmɛsɐ", "say": "mésa", "es": "cuchillo", "icon": "🔪", "anchor": "<b>ME</b>sa 🍽️", "tip": "El cuchillo, sobre la mesa. Suena igual. Ni e ni r al final." },
+        { "de": "Teller", "ipa": "ˈtɛlɐ", "say": "téla", "es": "plato", "icon": "🍽️", "anchor": "<b>TE</b>la 🧵", "tip": "Un plato envuelto en tela: «téla». Una sola l." },
+        { "de": "Kinder", "ipa": "ˈkɪndɐ", "say": "kínda", "es": "niños", "icon": "🧒", "anchor": "<b>KIN</b>der 🥚 sin r", "tip": "El huevo de chocolate, pero en alemán termina en a: «kín-da»." }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        { "q": "haben", "es": "tener" },
+        { "q": "Apfel", "es": "manzana" },
+        { "q": "gestern", "es": "ayer" },
+        { "q": "Messer", "es": "cuchillo" },
+        { "q": "wie geht's", "es": "¿qué tal?" },
+        { "q": "Kartoffel", "es": "patata" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Escrito, despacio y en la calle",
+      "title_de": "Geschrieben, langsam, im Alltag",
+      "icon": "🧭",
+      "head": ["Escrito", "Muy despacio (letra a letra)", "Habla real", "¿Lo imito?"],
+      "rows": [
+        ["haben", "<code>háabən</code>", "<code>háabm</code>", "✅ sí"],
+        ["arbeiten", "<code>árbaitən</code>", "<code>árbaitn</code>", "✅ sí"],
+        ["Apfel", "<code>ápfəl</code>", "<code>ápfl</code>", "✅ sí"],
+        ["Messer", "<code>mésa</code>", "<code>mésa</code>", "✅ siempre igual"],
+        ["gehen", "<code>guéeən</code>", "<code>gueen</code>", "✅ sí"],
+        ["ich habe", "<code>iç háabə</code>", "<code>iç haap</code>", "✅ con amigos"],
+        ["gibt es", "<code>guiipt es</code>", "<code>guiipts</code> (gibt's)", "✅ sí"],
+        ["hast du", "<code>hast du</code>", "<code>hástə</code> (haste)", "👂 reconócelo"],
+        ["ist es", "<code>ist es</code>", "<code>ísəs</code> (isses)", "👂 reconócelo"]
+      ],
+      "note": "✅ = suena natural si lo imitas. 👂 = basta con entenderlo; con Sie, nunca.",
+      "note_de": "✅ = nachmachen. 👂 = nur verstehen."
+    },
+    {
+      "t": "spoken",
+      "title": "Así se escribe, así se dice",
+      "items": [
+        { "written": "Hast du Zeit?", "spoken": "Haste Zeit?", "say": "hástə tsait", "es": "¿Tienes tiempo?" },
+        { "written": "Bist du müde?", "spoken": "Biste müde?", "say": "bístə müüdə", "es": "¿Estás cansado?" },
+        { "written": "Ist es kalt?", "spoken": "Isses kalt?", "say": "ísəs kalt", "es": "¿Hace frío?" },
+        { "written": "Gibt es hier WLAN?", "spoken": "Gibt's hier WLAN?", "say": "guiipts hiia véelaan", "es": "¿Hay wifi aquí?" },
+        { "written": "Wie geht es dir?", "spoken": "Wie geht's dir?", "say": "vii gueets diia", "es": "¿Qué tal estás?" },
+        { "written": "Ich habe es vergessen.", "spoken": "Ich hab's vergessen.", "say": "iç haaps feaguésn", "es": "Se me ha olvidado." },
+        { "written": "Wir gehen heute ins Kino.", "spoken": "Wir gehn heut' ins Kino.", "say": "viia gueen hoit ins kíino", "es": "Hoy vamos al cine." }
+      ]
+    },
+    {
+      "t": "pairs",
+      "title": "¿ə o a? Escucha la diferencia",
+      "items": [
+        { "a": { "de": "bitte", "ipa": "ˈbɪtə", "say": "bítə", "es": "por favor", "icon": "🙏" }, "b": { "de": "bitter", "ipa": "ˈbɪtɐ", "say": "bíta", "es": "amargo", "icon": "☕" }, "tip": "ə: boca relajada, una «e» apagada. ɐ: abre la boca hacia la a." },
+        { "a": { "de": "Messe", "ipa": "ˈmɛsə", "say": "mésə", "es": "feria", "icon": "🎪" }, "b": { "de": "Messer", "ipa": "ˈmɛsɐ", "say": "mésa", "es": "cuchillo", "icon": "🔪" }, "tip": "La feria termina en e floja; el cuchillo, en a." },
+        { "a": { "de": "Liebe", "ipa": "ˈliːbə", "say": "líibə", "es": "amor", "icon": "❤️" }, "b": { "de": "lieber", "ipa": "ˈliːbɐ", "say": "líiba", "es": "mejor (prefiero)", "icon": "👍" }, "tip": "Ich trinke lieber Tee: «líiba», con a." },
+        { "a": { "de": "diese", "ipa": "ˈdiːzə", "say": "díi<u>s</u>ə", "es": "esta", "icon": "👉" }, "b": { "de": "dieser", "ipa": "ˈdiːzɐ", "say": "díi<u>s</u>a", "es": "este", "icon": "👈" }, "tip": "Una letra cambia el género: diese Frau, dieser Mann." }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Wir haben keine Zeit.", "say": "viia háabm káinə tsait", "es": "No tenemos tiempo.", "icon": "🕐" },
+        { "de": "Ich muss morgen arbeiten.", "say": "iç mus mórgn árbaitn", "es": "Mañana tengo que trabajar.", "icon": "💼" },
+        { "de": "Ich lese gern Bücher.", "say": "iç lée<u>s</u>ə guern büüça", "es": "Me gusta leer libros.", "icon": "📚" },
+        { "de": "Wir warten auf den Bus.", "say": "viia vártn auf deen bus", "es": "Esperamos el autobús.", "icon": "🚌" },
+        { "de": "Der Apfel liegt im Kühlschrank.", "say": "deea ápfl liikt im küülshrank", "es": "La manzana está en la nevera.", "icon": "🍎" },
+        { "de": "Morgens gibt es oft Nebel.", "say": "mórgns guiipt es oft néebl", "es": "Por las mañanas suele haber niebla.", "icon": "🌫️" },
+        { "de": "Wo ist der Schlüssel?", "say": "voo ist deea shlüsl", "es": "¿Dónde está la llave?", "icon": "🔑" },
+        { "de": "Meine Eltern wandern gern.", "say": "máinə éltan vándan guern", "es": "A mis padres les gusta hacer senderismo.", "icon": "🥾" },
+        { "de": "Gestern war ich bei meiner Mutter.", "say": "guéstan vaa iç bai máina múta", "es": "Ayer estuve en casa de mi madre.", "icon": "👩" },
+        { "de": "Gib mir bitte das Messer.", "say": "guiip miia bítə das mésa", "es": "Pásame el cuchillo, por favor.", "icon": "🔪" },
+        { "de": "Ich hab' keine Lust.", "say": "iç haap káinə lust", "es": "No me apetece.", "icon": "😑" },
+        { "de": "Wie geht's dir? Gut, danke!", "say": "vii gueets diia? guut, dánkə", "es": "¿Qué tal estás? ¡Bien, gracias!", "icon": "👋" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        { "bad": "haben → <code>hában</code>", "good": "<code>háabm</code>", "why": "La a es larga y la e final casi no suena. Nada de «HA-ben» a la española.", "why_de": "Langes a, kein volles e am Ende." },
+        { "bad": "Apfel → <code>ápfel</code>", "good": "<code>ápfl</code>", "why": "En -el, la lengua va directa a la l, sin e.", "why_de": "-el ohne e: Apfl." },
+        { "bad": "Mutter → <code>múter</code>", "good": "<code>múta</code>", "why": "La -er final suena a (→ A1-05). Nada de r vibrante.", "why_de": "-er klingt wie a." },
+        { "bad": "gehen → <code>guéjen</code>", "good": "<code>guéeən</code> o <code>gueen</code>", "why": "La h entre vocales no suena: solo alarga la e.", "why_de": "Das h zwischen Vokalen ist stumm." },
+        { "bad": "arbeiten → <code>arbáiten</code>", "good": "<code>árbaitn</code>", "why": "El golpe va delante (AR) y -ten suena «tn».", "why_de": "ARbeiten, -ten wie tn." },
+        { "bad": "Haste morgen Zeit, Herr Weber?", "good": "Haben Sie morgen Zeit, Herr Weber?", "why": "haste = hast du: solo con amigos. Con Sie, formas completas.", "why_de": "haste ist informell; mit Sie die volle Form." },
+        { "bad": "gestern → <code>guéstern</code>", "good": "<code>guéstan</code>", "why": "-ern suena «an», sin e ni r vibrante.", "why_de": "-ern klingt wie an." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "En el Späti de Mehmet",
+      "title_de": "Im Späti bei Mehmet",
+      "lines": [
+        { "who": "Mehmet", "de": "Na, wie geht's?", "say": "na, vii gueets?", "es": "¿Qué tal?" },
+        { "who": "Tú", "de": "Gut, danke. Gibt es heute Döner?", "say": "guut, dánkə. guiipt es hóitə dööna?", "es": "Bien, gracias. ¿Hay döner hoy?" },
+        { "who": "Mehmet", "de": "Klar! Mit Zwiebeln?", "say": "klaa! mit tsvíibln?", "es": "¡Claro! ¿Con cebolla?" },
+        { "who": "Tú", "de": "Ja, gern. Und eine Flasche Wasser, bitte.", "say": "yaa, guern. unt áinə fláshə vása, bítə", "es": "Sí, gracias. Y una botella de agua, por favor." },
+        { "who": "Mehmet", "de": "Isses für hier oder zum Mitnehmen?", "say": "ísəs füüa hiia óoda tsum mítneemən?", "es": "¿Es para tomar aquí o para llevar?" },
+        { "who": "Tú", "de": "Zum Mitnehmen. Ich muss gleich arbeiten.", "say": "tsum mítneemən. iç mus glaiç árbaitn", "es": "Para llevar. Ahora tengo que trabajar." },
+        { "who": "Mehmet", "de": "Kein Problem. Sieben Euro, bitte.", "say": "kain probléem. <u>s</u>íibm óiro, bítə", "es": "Sin problema. Siete euros, por favor." },
+        { "who": "Tú", "de": "Hier, bitte. Bis morgen!", "say": "hiia, bítə. bis mórgn!", "es": "Aquí tienes. ¡Hasta mañana!" }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas",
+      "title_de": "Zungenbrecher",
+      "items": [
+        { "de": "Meine Mutter schneidet Butter mit dem Messer auf dem Teller.", "say": "máinə múta shnáidət búta mit deem mésa auf deem téla", "es": "Mi madre corta mantequilla con el cuchillo en el plato." },
+        { "de": "Wir haben sieben Äpfel, elf Kartoffeln und sieben Löffel Zucker.", "say": "viia háabm <u>s</u>íibm épfl, elf kartófln unt <u>s</u>íibm löfl tsúka", "es": "Tenemos siete manzanas, once patatas y siete cucharadas de azúcar." },
+        { "de": "Gibt's heut' Apfelstrudel? Hab' ich gestern gegessen!", "say": "guiipts hoit ápflshtruudl? haap iç guéstan gəguésn!", "es": "¿Hay strudel de manzana hoy? ¡Lo comí ayer!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El murmullo perezoso",
+      "title_de": "Das faule Murmeln",
+      "es": "Imagina que hablas con <b>poca energía</b> al final de cada palabra: golpe fuerte delante (HA-, AP-, MES-) y luego un murmullo: «mmm», «nnn», «l», «a». <mark>Imita -en, -el, -er siempre; las palabras pegadas (haste, isses), solo reconócelas.</mark> Y por escrito, letra completa: haben, Apfel, hast du.",
+      "de": "Vorne stark, hinten ein Murmeln. -en, -el, -er nachmachen; haste und isses nur verstehen. Schreiben: immer die volle Form."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "classify",
+      "title": "¿m, n o l?",
+      "title_de": "m, n oder l?",
+      "icon": "🗂️",
+      "es": "Di cada palabra en habla real y escríbela en su columna según cómo termina.",
+      "de": "Sag jedes Wort im Alltagston und ordne es zu.",
+      "cats": [
+        { "name": "👄 -en suena m", "words": ["haben", "leben", "sieben", "schreiben", "bleiben", "geben"] },
+        { "name": "👅 -en suena n", "words": ["machen", "arbeiten", "lesen", "warten", "essen", "wissen"] },
+        { "name": "🍎 -el suena l", "words": ["Apfel", "Nebel", "Himmel", "Löffel", "Onkel", "Schlüssel"] }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Qué palabra has oído?",
+      "title_de": "Welches Wort hörst du?",
+      "icon": "👂",
+      "es": "Lee la figurada en voz alta y rodea la palabra escrita que esconde.",
+      "de": "Welches Wort steckt dahinter?",
+      "items": [
+        { "q": "<code>háabm</code> → [haben|hab|Hafen]", "a": "haben" },
+        { "q": "<code>ápfl</code> → [Apfel|Äpfel|Apfels]", "a": "Apfel" },
+        { "q": "<code>mésa</code> → [Messe|Messer|messen]", "a": "Messer" },
+        { "q": "<code>bíta</code> → [bitte|bitter|bitten]", "a": "bitter" },
+        { "q": "<code>guéstan</code> → [gestern|Gäste|gestehen]", "a": "gestern" },
+        { "q": "<code>shráibm</code> → [schreiben|Schreiber|schrieb]", "a": "schreiben" },
+        { "q": "<code>iç haaps</code> → [ich hab's|ich hast|ich habt]", "a": "ich hab's" },
+        { "q": "<code>hástə tsait</code> → [Hast du Zeit?|Hast Zeit?|Habt ihr Zeit?]", "a": "Hast du Zeit?" },
+        { "q": "<code>ísəs kalt</code> → [Ist es kalt?|Ist kalt?|Eis kalt?]", "a": "Ist es kalt?" },
+        { "q": "<code>díi<u>s</u>a</code> → [diese|dieser|dies]", "a": "dieser" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Escrito y dicho",
+      "title_de": "Geschrieben und gesprochen",
+      "icon": "🔗",
+      "es": "Une cada palabra escrita con cómo suena en la calle.",
+      "de": "Verbinde Schrift und Aussprache.",
+      "pairs": [
+        ["haben", "<code>háabm</code>"],
+        ["machen", "<code>májn</code>"],
+        ["Apfel", "<code>ápfl</code>"],
+        ["Messer", "<code>mésa</code>"],
+        ["gestern", "<code>guéstan</code>"],
+        ["Hast du…?", "<code>hástə</code>"],
+        ["Wie geht's?", "<code>vii gueets</code>"],
+        ["Ich hab's.", "<code>iç haaps</code>"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa el final",
+      "title_de": "Ergänze das Ende",
+      "icon": "✏️",
+      "es": "Escribe el final de la figurada tal como suena en habla real (sin ə).",
+      "de": "Wie klingt das Wortende im Alltag?",
+      "items": [
+        { "q": "leben → lée____", "a": "bm" },
+        { "q": "geben → guée____", "a": "bm" },
+        { "q": "arbeiten → árbai____", "a": "tn" },
+        { "q": "warten → vár____", "a": "tn" },
+        { "q": "Löffel → lö____", "a": "fl" },
+        { "q": "Himmel → hí____", "a": "ml" },
+        { "q": "Kartoffel → kartó____", "a": "fl" },
+        { "q": "Mutter → mú____", "a": "ta" },
+        { "q": "Eltern → él____", "a": "tan" },
+        { "q": "wandern → ván____", "a": "dan" }
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "⭕",
+      "es": "Rodea la sílaba fuerte. Pista: la sílaba con ə (e floja) nunca lo es.",
+      "de": "Kreise die betonte Silbe ein. Die Silbe mit Schwa ist nie betont.",
+      "items": [
+        { "syl": ["Kar", "tof", "fel"], "s": 1, "es": "patata" },
+        { "syl": ["ges", "tern"], "s": 0, "es": "ayer" },
+        { "syl": ["be", "zah", "len"], "s": 1, "es": "pagar" },
+        { "syl": ["Zwie", "bel"], "s": 0, "es": "cebolla" },
+        { "syl": ["Ge", "mü", "se"], "s": 1, "es": "verdura" },
+        { "syl": ["ver", "ges", "sen"], "s": 1, "es": "olvidar" },
+        { "syl": ["ge", "schrie", "ben"], "s": 1, "es": "escrito" },
+        { "syl": ["Be", "ruf"], "s": 1, "es": "profesión" },
+        { "syl": ["Schlüs", "sel"], "s": 0, "es": "llave" },
+        { "syl": ["ar", "bei", "ten"], "s": 0, "es": "trabajar" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Escribe la figurada que falta: muy despacio (con ə) o en habla real (sin ə).",
+      "de": "Ergänze die Aussprache: langsam oder im Alltag.",
+      "head": ["Escrito", "Muy despacio", "Habla real"],
+      "rows": [
+        ["haben", "<code>háabən</code>", "?háabm"],
+        ["machen", "<code>májən</code>", "?májn"],
+        ["Apfel", "<code>ápfəl</code>", "?ápfl"],
+        ["Löffel", "?löfəl", "<code>löfl</code>"],
+        ["gehen", "<code>guéeən</code>", "?gueen"],
+        ["schreiben", "?shráibən", "<code>shráibm</code>"],
+        ["Nebel", "?néebəl", "<code>néebl</code>"],
+        ["arbeiten", "<code>árbaitən</code>", "?árbaitn"],
+        ["ich habe", "<code>iç háabə</code>", "?iç haap"],
+        ["leben", "?léebən", "<code>léebm</code>"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En «haben», la e de -en casi desaparece al hablar.", "a": true },
+        { "q": "«Messer» termina con una r vibrante.", "a": false, "why": "-er suena a: <code>mésa</code> (→ A1-05)" },
+        { "q": "En «Apfel» se oye una e clara: «ápfel».", "a": false, "why": "la e desaparece: <code>ápfl</code>" },
+        { "q": "«Haste Zeit?» está bien para hablar con Herr Weber.", "a": false, "why": "con Sie: Haben Sie Zeit? Haste es solo con amigos" },
+        { "q": "La sílaba con ə nunca lleva el golpe.", "a": true },
+        { "q": "«bitte» y «bitter» suenan igual.", "a": false, "why": "<code>bítə</code> frente a <code>bíta</code>" },
+        { "q": "«Wie geht's?» también se escribe así en mensajes informales.", "a": true },
+        { "q": "Si dices las formas completas (haben, ist es), te entienden perfectamente.", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De la calle al papel",
+      "title_de": "Vom Gesprochenen zum Geschriebenen",
+      "icon": "📝",
+      "es": "Escribe cada frase oral con la forma completa, como en un correo formal.",
+      "de": "Schreib die volle Form.",
+      "items": [
+        { "q": "Haste Zeit?", "a": "Hast du Zeit?" },
+        { "q": "Biste müde?", "a": "Bist du müde?" },
+        { "q": "Isses kalt?", "a": "Ist es kalt?" },
+        { "q": "Gibt's hier WLAN?", "a": "Gibt es hier WLAN?" },
+        { "q": "Wie geht's dir?", "a": "Wie geht es dir?" },
+        { "q": "Ich hab's vergessen.", "a": "Ich habe es vergessen." },
+        { "q": "Ich geh' jetzt.", "a": "Ich gehe jetzt." },
+        { "q": "Wir gehn heut' ins Kino.", "a": "Wir gehen heute ins Kino." },
+        { "q": "Ich hab' keine Zeit.", "a": "Ich habe keine Zeit." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la figurada",
+      "title_de": "Korrigiere die Aussprache",
+      "icon": "🩹",
+      "es": "Estas figuradas suenan «a la española». Escribe cómo suenan en habla real.",
+      "de": "Korrigiere die Aussprache.",
+      "items": [
+        { "q": "haben → <code>hában</code>", "a": "háabm" },
+        { "q": "Apfel → <code>ápfel</code>", "a": "ápfl" },
+        { "q": "Mutter → <code>múter</code>", "a": "múta" },
+        { "q": "gehen → <code>guéjen</code>", "a": "gueen" },
+        { "q": "arbeiten → <code>arbáiten</code>", "a": "árbaitn" },
+        { "q": "gestern → <code>guéstern</code>", "a": "guéstan" },
+        { "q": "Messer → <code>mesér</code>", "a": "mésa" },
+        { "q": "Löffel → <code>lófel</code>", "a": "löfl" },
+        { "q": "schreiben → <code>shréiben</code>", "a": "shráibm" }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez. En la rápida, deja que las e se esfumen.",
+      "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        { "q": "Wir haben sieben Äpfel.", "say": "viia háabm <u>s</u>íibm épfl" },
+        { "q": "Ich muss heute arbeiten.", "say": "iç mus hóitə árbaitn" },
+        { "q": "Das Messer liegt auf dem Teller.", "say": "das mésa liikt auf deem téla" },
+        { "q": "Meine Mutter macht Kartoffeln.", "say": "máinə múta majt kartófln" },
+        { "q": "Wie geht's? Gut, und dir?", "say": "vii gueets? guut, unt diia" },
+        { "q": "Ich hab' keine Zeit.", "say": "iç haap káinə tsait" },
+        { "q": "Gestern gab es viel Nebel.", "say": "guéstan gaap es fiil néebl" },
+        { "q": "Haste den Schlüssel?", "say": "hástə deen shlüsl" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán (forma escrita) y después dilo en habla real.",
+      "de": "Übersetze und sag es im Alltagston.",
+      "items": [
+        { "q": "¿Tienes tiempo? (a un amigo)", "a": "Hast du Zeit? (oral: <code>hástə tsait</code>)" },
+        { "q": "Tenemos siete cucharas.", "a": "Wir haben sieben Löffel. (<code>viia háabm <u>s</u>íibm löfl</code>)" },
+        { "q": "Ayer hice senderismo con mis padres.", "a": "Gestern bin ich mit meinen Eltern gewandert. (<code>guéstan bin iç mit máinən éltan gəvándat</code>)" },
+        { "q": "El cuchillo está en la mesa.", "a": "Das Messer liegt auf dem Tisch. (<code>das mésa liikt auf deem tish</code>)" },
+        { "q": "¿Qué tal?", "a": "Wie geht's? (<code>vii gueets</code>)" },
+        { "q": "¿Hay wifi aquí?", "a": "Gibt es hier WLAN? / Gibt's hier WLAN? (<code>guiipts hiia véelaan</code>)" },
+        { "q": "Se me ha olvidado.", "a": "Ich habe es vergessen. (oral: <code>iç haaps feaguésn</code>)" },
+        { "q": "Mi tío come una manzana.", "a": "Mein Onkel isst einen Apfel. (<code>main ónkl ist áinən ápfl</code>)" },
+        { "q": "Me voy ya.", "a": "Ich gehe jetzt. (oral: <code>iç guee yetst</code>)" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "El audio de Jonas",
+      "title_de": "Die Sprachnachricht von Jonas",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Di el mensaje de Jonas con habla real y la respuesta de Lena, despacio. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Eine Sprachnachricht",
+      "text": [
+        "Lena bekommt eine Sprachnachricht von Jonas. Er spricht schnell: „Hey Lena, wie geht's? Haste heut' Zeit? Ich geh' um sieben ins Kino. Gibt's bei dir noch Äpfel? Ich hab' Hunger!“",
+        "Lena antwortet langsam und deutlich: „Hallo Jonas! Ja, ich habe heute Zeit. Äpfel haben wir, aber keine Butter.“"
+      ],
+      "items": [
+        { "q": "¿Qué forma completa esconde «Haste»?", "a": "Hast du." },
+        { "q": "¿Cómo suena «sieben» en el audio de Jonas?", "a": "<code><u>s</u>íibm</code>" },
+        { "q": "Escribe «Gibt's» en forma completa.", "a": "Gibt es." },
+        { "q": "Lena contesta con formas reducidas.", "tf": true, "a": false, "why": "habla despacio, con formas completas: ich habe, haben" },
+        { "q": "En «Butter», la -er suena como una «a» corta.", "tf": true, "a": true, "why": "<code>búta</code>" },
+        { "q": "«Ich hab' Hunger» es un error de Jonas.", "tf": true, "a": false, "why": "es habla normal entre amigos; por escrito formal: Ich habe Hunger" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de murmullos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 palabras. Cada vez que encuentres una, dila en habla real: sin e en -en y -el, con a en -er.",
+      "de": "Finde 10 Wörter und sag sie laut.",
+      "words": ["Apfel", "Messer", "Teller", "Butter", "Nebel", "haben", "Himmel", "gestern", "Mutter", "Löffel"],
+      "clues": ["Apfel · manzana", "Messer · cuchillo", "Teller · plato", "Butter · mantequilla", "Nebel · niebla", "haben · tener", "Himmel · cielo", "gestern · ayer", "Mutter · madre", "Löffel · cuchara"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe en forma completa y léelo en voz alta con habla real. Grábate.",
+      "de": "Schreib und lies laut im Alltagston.",
+      "items": [
+        { "q": "Escribe 3 cosas de tu cocina que terminen en -er o -el, con su artículo.", "lines": 2, "a": "Ej.: das Messer (<code>mésa</code>), der Löffel (<code>löfl</code>), der Teller (<code>téla</code>)." },
+        { "q": "Escribe un mensaje de voz corto para un amigo (Wie geht's?…).", "lines": 2, "a": "Ej.: Hey Jonas, wie geht's? Ich habe heute keine Zeit. Hast du morgen Zeit?" },
+        { "q": "Haz la misma pregunta a Frau Schmidt (con Sie, sin reducciones).", "lines": 2, "a": "Ej.: Frau Schmidt, haben Sie morgen Zeit?" }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Digo -ben como m: <code>háabm</code>, <code><u>s</u>íibm</code>.", "de": "Ich spreche -ben wie m." },
+    { "es": "Digo -en y -el sin e: <code>árbaitn</code>, <code>ápfl</code>.", "de": "Ich spreche -en und -el ohne e." },
+    { "es": "Digo -er como a y -ern como an: <code>mésa</code>, <code>guéstan</code>.", "de": "Ich spreche -er wie a." },
+    { "es": "Distingo de oído bitte y bitter, diese y dieser.", "de": "Ich höre den Unterschied zwischen -e und -er." },
+    { "es": "Reconozco haste, isses, gibt's y wie geht's cuando los oigo.", "de": "Ich verstehe haste, isses, gibt’s." },
+    { "es": "Escribo siempre la forma completa y uso Sie sin reducciones.", "de": "Ich schreibe die volle Form." }
+  ]
+}

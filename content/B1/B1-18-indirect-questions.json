@@ -1,0 +1,545 @@
+{
+  "id": "B1-18",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "PREGUNTAS INDIRECTAS",
+  "file_title": "preguntas indirectas",
+  "subtitle": "Indirekte Fragen · preguntar con educación",
+  "icon": "🛎️",
+  "map": {
+    "center": "Una pregunta dentro de otra frase: Können Sie mir sagen, wo der Bahnhof <em>ist</em>? ¡El verbo se va al final!",
+    "listen": "Können Sie mir sagen",
+    "nodes": [
+      { "title": "Con W: la W hace de enlace", "icon": "❓", "color": "blue", "rows": [["Wo ist der Bahnhof?", "pregunta directa"], ["…, wo der Bahnhof <b>ist</b>?", "indirecta"]] },
+      { "title": "Sí o no: ob", "icon": "🔀", "color": "green", "rows": [["Kommt der Zug?", "pregunta directa"], ["…, <b>ob</b> der Zug <b>kommt</b>?", "indirecta"]] },
+      { "title": "Verbo al final", "icon": "🔚", "color": "purple", "items": ["modal: …, ob ich hier parken <b>darf</b>", "separable: …, wann der Zug <b>ankommt</b>", "Perfekt: …, ob er angerufen <b>hat</b>"] },
+      { "title": "¿Interrogación o punto?", "icon": "✍️", "color": "orange", "rows": [["Wissen Sie, wo…<b>?</b>", "el arranque pregunta"], ["Ich weiß nicht, wo…<b>.</b>", "el arranque afirma"]] },
+      { "title": "ob o wenn", "icon": "⚖️", "color": "pink", "rows": [["<b>ob</b>", "si… (o no): duda"], ["<b>wenn</b>", "si: condición"]], "after": "¿Cabe «o no» detrás? Entonces ob.", "art": "🤔" },
+      { "title": "Frases de ventanilla", "icon": "🏢", "color": "teal", "items": ["Können Sie mir sagen, …?", "Wissen Sie zufällig, …?", "Ich wollte fragen, ob …"] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Können Sie mir sagen, wo <em>ist</em> der Bahnhof?"],
+      "good": ["Können Sie mir sagen, wo der Bahnhof <b>ist</b>? ✅"],
+      "note": "Tras la coma ya no es una pregunta normal, es una subordinada: el verbo conjugado se va al final."
+    },
+    "mini": {
+      "es": "Completa la pregunta indirecta:",
+      "de": "Ergänze.",
+      "items": [
+        { "q": "🚉 Wissen Sie, wo der Bahnhof ___? (sein)", "a": "ist" },
+        { "q": "🚆 Weißt du, ___ der Zug pünktlich ist?", "a": "ob" },
+        { "q": "🎬 Weißt du, wann der Film ___? (beginnen)", "a": "beginnt" },
+        { "q": "☔ ___ es regnet, bleibe ich zu Hause.", "a": "Wenn" },
+        { "q": "💶 Wissen Sie, wie viel das ___? (kosten)", "a": "kostet" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es una pregunta indirecta?",
+      "title_de": "Was ist eine indirekte Frage?",
+      "icon": "🔎",
+      "es": "«¿Dónde está la estación?» es una pregunta <b>directa</b>: seca, al grano. «¿<b>Me puede decir</b> dónde está la estación?» es <b>indirecta</b>: la pregunta va metida dentro de otra frase. En alemán suena <mark>mucho más educada</mark>, y la vas a usar en la ventanilla, en el Bürgeramt y al teléfono. Solo tiene un truco: la pregunta escondida es una <b>subordinada</b> (→ A2-13), así que su verbo se va <em>al final</em>.",
+      "de": "Eine indirekte Frage ist ein Nebensatz: Können Sie mir sagen, wo der Bahnhof ist? Das Verb steht am Ende. Das ist höflicher.",
+      "formula": ["Wo + *ist* + der Bahnhof?", "Können Sie mir sagen, + wo + der Bahnhof + *ist*?"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Preguntas con W: la W se queda",
+      "title_de": "W-Fragen: das W-Wort bleibt",
+      "icon": "❓",
+      "color": "blue",
+      "es": "Si la pregunta empieza por una <b>palabra W</b> (wo, wann, wie, was, wer, warum…), esa palabra se queda y hace de <mark>enlace</mark>. Receta: 1) pon el arranque y una coma, 2) la palabra W, 3) el sujeto y lo demás, 4) el verbo conjugado <b>al final</b>. Como en español, pero con el verbo de viaje.",
+      "de": "Bei W-Fragen bleibt das W-Wort. Das Verb geht ans Ende.",
+      "formula": ["Wann + *fährt* + der Zug?", "Wissen Sie, + wann + der Zug + *fährt*?"],
+      "examples": [
+        { "de": "Können Sie mir sagen, wo die Toilette ist?", "es": "¿Me puede decir dónde está el baño?", "icon": "🚻" },
+        { "de": "Wissen Sie, wann der nächste Zug nach Hamburg fährt?", "es": "¿Sabe cuándo sale el próximo tren a Hamburgo?", "icon": "🚆" },
+        { "de": "Ich weiß nicht, warum Jonas so spät kommt.", "es": "No sé por qué Jonas llega tan tarde.", "icon": "🤷" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Preguntas de sí o no: ob",
+      "title_de": "Ja/Nein-Fragen: ob",
+      "icon": "🔀",
+      "color": "green",
+      "es": "Si la pregunta se contesta con <b>ja</b> o <b>nein</b> (Kommt der Zug pünktlich?), no hay palabra W que sirva de enlace. Entonces se pone <mark>ob</mark> <code>op</code>: «si». El verbo, otra vez, al final. En español hacemos lo mismo: «¿Sabe <b>si</b> el tren llega puntual?».",
+      "de": "Bei Ja/Nein-Fragen steht ob am Anfang des Nebensatzes.",
+      "formula": ["*Kommt* + der Zug + pünktlich?", "Wissen Sie, + *ob* + der Zug + pünktlich + *kommt*?"],
+      "examples": [
+        { "de": "Wissen Sie, ob der Zug pünktlich kommt?", "es": "¿Sabe si el tren llega puntual?", "icon": "⏱️" },
+        { "de": "Ich weiß nicht, ob Lena heute im Büro ist.", "es": "No sé si Lena está hoy en la oficina.", "icon": "🏢" },
+        { "de": "Darf ich fragen, ob hier noch frei ist?", "es": "¿Puedo preguntar si está libre este sitio?", "icon": "🪑" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · ¿Interrogación o punto?",
+      "title_de": "Fragezeichen oder Punkt?",
+      "icon": "✍️",
+      "color": "orange",
+      "es": "El signo final lo decide el <b>arranque</b>, no la pregunta escondida. Si el arranque pregunta (Können Sie mir sagen…? Wissen Sie…?), acaba en <b>?</b>. Si el arranque afirma (Ich weiß nicht… Ich möchte wissen… Ich frage mich…), acaba en <b>punto</b>. Y la coma antes de la W o de ob es <mark>obligatoria</mark> siempre. <i>Ojo: en alemán solo hay signo al final, nunca «¿» al principio.</i>",
+      "de": "Fragt der Hauptsatz, steht ein Fragezeichen. Sonst ein Punkt. Vor dem Nebensatz immer ein Komma.",
+      "formula": ["Wissen Sie, wo er wohnt*?*", "Ich weiß nicht, wo er wohnt*.*"],
+      "examples": [
+        { "de": "Weißt du, wie spät es ist?", "es": "¿Sabes qué hora es?", "icon": "⌚" },
+        { "de": "Ich möchte wissen, wie viel das kostet.", "es": "Quiero saber cuánto cuesta.", "icon": "💶" },
+        { "de": "Ich frage mich, ob Frau Schmidt den Müll kontrolliert.", "es": "Me pregunto si la señora Schmidt revisa la basura.", "icon": "🗑️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Dos verbos: el conjugado, el último",
+      "title_de": "Zwei Verben: das konjugierte zuletzt",
+      "icon": "🔚",
+      "color": "purple",
+      "es": "Con modal o con Perfekt, el infinitivo o el participio ya estaban al final; el verbo conjugado se pone <mark>detrás de ellos</mark>: …, ob ich hier parken <b>darf</b>. Los <b>separables</b> se vuelven a pegar: Wann kommt der Zug an? → …, wann der Zug <b>ankommt</b>. Y los <b>reflexivos</b>: el sich se queda cerca del principio: …, wo ich <b>mich</b> anmelden muss.",
+      "de": "Modalverb oder Hilfsverb ganz am Ende. Trennbare Verben stehen zusammen: ankommt.",
+      "formula": ["Darf ich hier parken? → …, ob ich hier parken *darf*", "Wann kommt der Zug an? → …, wann der Zug *ankommt*"],
+      "examples": [
+        { "de": "Können Sie mir sagen, wo ich mich anmelden muss?", "say": "'ánmeldən", "es": "¿Me puede decir dónde me tengo que empadronar?", "icon": "🏛️" },
+        { "de": "Wissen Sie, wann der Zug in München ankommt?", "es": "¿Sabe cuándo llega el tren a Múnich?", "icon": "🚄" },
+        { "de": "Ich weiß nicht, ob Herr Weber schon angerufen hat.", "es": "No sé si el señor Weber ya ha llamado.", "icon": "📞" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · ob o wenn: los dos «si»",
+      "title_de": "ob oder wenn?",
+      "icon": "⚖️",
+      "color": "pink",
+      "es": "El español usa «si» para dos cosas y el alemán no perdona la confusión. <b>ob</b> = una duda, una pregunta escondida de sí o no. <b>wenn</b> = una <b>condición</b> (si pasa esto, pasa lo otro). El truco: <mark>si detrás cabe «o no», es ob</mark>. «No sé si viene (o no)» → ob. «Si viene, cocino» → wenn. Otra pista: ob va casi siempre con wissen, fragen, sagen, unsicher sein…",
+      "de": "ob = Ja oder nein? (indirekte Frage). wenn = Bedingung.",
+      "formula": ["Ich weiß nicht, *ob* er kommt. → ¿viene o no?", "*Wenn* er kommt, koche ich. → condición"],
+      "examples": [
+        { "de": "Ich weiß nicht, ob es morgen regnet.", "es": "No sé si mañana llueve (o no).", "icon": "🌦️" },
+        { "de": "Wenn es morgen regnet, bleiben wir zu Hause.", "es": "Si mañana llueve, nos quedamos en casa.", "icon": "☔" },
+        { "de": "Sophie fragt, ob du am Samstag Zeit hast.", "es": "Sophie pregunta si tienes tiempo el sábado.", "icon": "📅" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Palabras W largas: van enteras",
+      "title_de": "Lange W-Wörter bleiben zusammen",
+      "icon": "🚂",
+      "color": "teal",
+      "es": "Algunas preguntas empiezan con un bloque: <b>wie viel</b>, <b>wie lange</b>, <b>wie oft</b>, <b>welcher Bus</b>, <b>was für ein</b>, <b>mit wem</b>, <b>worauf</b> (→ B1-13). Ese bloque viaja <mark>entero</mark> detrás de la coma, como una locomotora con sus vagones. Y si <b>wer</b> o <b>was</b> es el sujeto, el orden queda igual que en la directa, salvo el verbo: Wer kommt? → …, wer <b>kommt</b>.",
+      "de": "Wie viel, wie lange, welcher Bus, mit wem: Das ganze Fragewort steht am Anfang des Nebensatzes.",
+      "formula": ["Welchen Bus muss ich nehmen?", "Wissen Sie, + *welchen Bus* + ich + nehmen + *muss*?"],
+      "examples": [
+        { "de": "Können Sie mir sagen, wie lange das dauert?", "es": "¿Me puede decir cuánto tarda?", "icon": "⏳" },
+        { "de": "Wissen Sie, welchen Bus ich nehmen muss?", "es": "¿Sabe qué autobús tengo que coger?", "icon": "🚌" },
+        { "de": "Weißt du, mit wem Lena telefoniert?", "es": "¿Sabes con quién está hablando Lena por teléfono?", "icon": "☎️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Cortesía en ventanilla y al teléfono",
+      "title_de": "Höflich am Schalter und am Telefon",
+      "icon": "🏢",
+      "color": "yellow",
+      "es": "Una pregunta directa no es grosera, pero con un desconocido suena brusca. Sube un escalón de cortesía con el arranque: Können Sie mir sagen… → <b>Könnten</b> Sie mir sagen… (→ A2-19). Al teléfono, los alemanes dicen mucho <mark>Ich wollte fragen, ob…</mark> (quería preguntar si…): el pasado suaviza, igual que en español. Y entre amigos: <b>Weißt du zufällig</b> <code>tsúufeliç</code>, …? (¿sabes por casualidad…?).",
+      "de": "Höflicher: Könnten Sie mir sagen …? Am Telefon: Ich wollte fragen, ob …",
+      "formula": ["Wo ist …? → Können Sie mir sagen, wo … ist? → *Könnten* Sie mir sagen, wo … ist?"],
+      "examples": [
+        { "de": "Guten Tag, ich wollte fragen, ob Sie heute noch einen Termin frei haben.", "es": "Buenos días, quería preguntar si les queda hoy alguna cita libre.", "icon": "📞" },
+        { "de": "Könnten Sie mir bitte sagen, wer hier zuständig ist?", "say": "tsúushtendiç", "es": "¿Podría decirme quién se encarga de esto aquí?", "icon": "🙋" },
+        { "de": "Weißt du zufällig, wo mein Schlüssel ist?", "es": "¿Sabes por casualidad dónde está mi llave?", "icon": "🔑" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡Ojo! Nada de «dass wo»",
+      "es": "No mezcles enlaces: la palabra W o ob <b>ya son</b> el enlace. <s>Ich weiß nicht, dass wo er wohnt</s> ❌ → Ich weiß nicht, <b>wo</b> er wohnt. Y la respuesta a una pregunta indirecta es normal: «Wissen Sie, wo der Bahnhof ist?» — «Ja, <b>er ist</b> gleich da vorne.» <i>Lo que escondes es la pregunta, no la respuesta.</i>",
+      "de": "Nicht „dass wo“: Ich weiß nicht, wo er wohnt. Die Antwort ist ein normaler Satz."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "De directa a indirecta",
+      "title_de": "Von der direkten zur indirekten Frage",
+      "icon": "🔄",
+      "head": ["Tipo", "Pregunta directa", "Arranque", "Pregunta indirecta"],
+      "rows": [
+        ["W", "Wo <b>ist</b> der Bahnhof?", "Können Sie mir sagen,", "wo der Bahnhof <b>ist</b>?"],
+        ["W + separable", "Wann <b>kommt</b> der Zug <b>an</b>?", "Wissen Sie,", "wann der Zug <b>ankommt</b>?"],
+        ["W + modal", "Wo <b>kann</b> ich parken?", "Ich möchte wissen,", "wo ich parken <b>kann</b>."],
+        ["W larga", "Wie viel <b>kostet</b> das?", "Darf ich fragen,", "wie viel das <b>kostet</b>?"],
+        ["sí / no", "<b>Hat</b> der Laden noch offen?", "Weißt du,", "ob der Laden noch offen <b>hat</b>?"],
+        ["sí / no + Perfekt", "<b>Hat</b> Lena angerufen?", "Ich weiß nicht,", "ob Lena angerufen <b>hat</b>."],
+        ["W sujeto", "Wer <b>ist</b> zuständig?", "Könnten Sie mir sagen,", "wer zuständig <b>ist</b>?"]
+      ],
+      "note": "Pregunta directa: verbo en posición 2 (o 1). Pregunta indirecta: verbo al final. El signo final depende del arranque.",
+      "note_de": "Direkte Frage: Verb auf Position 1 oder 2. Indirekte Frage: Verb am Ende."
+    },
+    {
+      "t": "vocab",
+      "title": "Arranques para preguntar con educación",
+      "title_de": "Höfliche Einleitungen",
+      "icon": "🎩",
+      "wide": true,
+      "cols": 3,
+      "items": [
+        { "de": "Können Sie mir sagen, …?", "es": "¿Me puede decir…?", "icon": "🙋" },
+        { "de": "Könnten Sie mir bitte sagen, …?", "es": "¿Podría decirme, por favor…?", "icon": "🎩" },
+        { "de": "Wissen Sie, …?", "es": "¿Sabe…?", "icon": "🧠" },
+        { "de": "Weißt du zufällig, …?", "es": "¿Sabes por casualidad…?", "icon": "🎲", "say": "tsúufeliç" },
+        { "de": "Darf ich fragen, …?", "es": "¿Puedo preguntar…?", "icon": "✋" },
+        { "de": "Ich wollte fragen, ob …", "es": "Quería preguntar si…", "icon": "📞" },
+        { "de": "Ich möchte wissen, …", "es": "Quisiera saber…", "icon": "💭" },
+        { "de": "Ich frage mich, …", "es": "Me pregunto…", "icon": "🤔" },
+        { "de": "Haben Sie eine Ahnung, …?", "es": "¿Tiene idea de…?", "icon": "💡", "say": "'áanung" },
+        { "de": "Ich weiß nicht, …", "es": "No sé…", "icon": "🤷" },
+        { "de": "Ich bin mir nicht sicher, ob …", "es": "No estoy seguro de si…", "icon": "😕" },
+        { "de": "Es ist unklar, ob …", "es": "No está claro si…", "icon": "🌫️" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Los dos «si» del español",
+      "title_de": "ob oder wenn?",
+      "es": "Haz la prueba del «o no»: si encaja, ob. Si no encaja y hay un «entonces» escondido, wenn.",
+      "de": "Passt „oder nicht“? Dann ob. Sonst wenn.",
+      "cols": [
+        { "head": "🤔 ob · ¿sí o no?", "color": "pink", "items": ["Ich weiß nicht, <b>ob</b> ich Zeit habe.", "Frag Jonas, <b>ob</b> er mitkommt.", "Er ist unsicher, <b>ob</b> das stimmt.", "Weißt du, <b>ob</b> der Späti offen hat?"] },
+        { "head": "🔑 wenn · condición", "color": "blue", "items": ["<b>Wenn</b> ich Zeit habe, komme ich.", "<b>Wenn</b> Jonas mitkommt, nehmen wir das Auto.", "<b>Wenn</b> das stimmt, ist es super.", "<b>Wenn</b> der Späti offen hat, kaufe ich Chips."] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Entschuldigung, können Sie mir sagen, wo hier eine Apotheke ist?", "es": "Perdone, ¿me puede decir dónde hay una farmacia por aquí?", "icon": "💊" },
+        { "de": "Wissen Sie, ob dieser Zug in Fulda hält?", "es": "¿Sabe si este tren para en Fulda?", "icon": "🚆" },
+        { "de": "Könnten Sie mir sagen, welche Unterlagen ich mitbringen muss?", "say": "úntalaagən", "es": "¿Podría decirme qué documentos tengo que traer?", "icon": "📂" },
+        { "de": "Ich weiß leider nicht, wie das Passwort lautet.", "es": "Por desgracia no sé cuál es la contraseña.", "icon": "🔐" },
+        { "de": "Darf ich fragen, wie lange die Wartezeit ist?", "es": "¿Puedo preguntar cuánto hay que esperar?", "icon": "⏳" },
+        { "de": "Weißt du, wann Mehmet seinen Späti aufmacht?", "say": "shpéeti", "es": "¿Sabes cuándo abre Mehmet su tienda?", "icon": "🏪" },
+        { "de": "Ich habe vergessen, wie die neue Kollegin heißt.", "es": "Se me ha olvidado cómo se llama la compañera nueva.", "icon": "😳" },
+        { "de": "Sophie will wissen, ob wir uns am Freitag treffen.", "es": "Sophie quiere saber si quedamos el viernes.", "icon": "☕" },
+        { "de": "Haben Sie eine Ahnung, warum der Zug Verspätung hat?", "es": "¿Tiene idea de por qué el tren va con retraso?", "icon": "🐌" },
+        { "de": "Sag mir bitte, wann du ankommst.", "es": "Dime, por favor, cuándo llegas.", "icon": "📲" },
+        { "de": "Ich bin mir nicht sicher, ob ich das Formular richtig ausgefüllt habe.", "es": "No estoy seguro de si he rellenado bien el formulario.", "icon": "📝" },
+        { "de": "Kannst du Frau Schmidt fragen, wann die Mülltonnen geleert werden?", "es": "¿Puedes preguntar a la señora Schmidt cuándo vacían los cubos de basura?", "icon": "🗑️" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "items": [
+        { "bad": "Können Sie mir sagen, wo ist der Bahnhof?", "good": "Können Sie mir sagen, wo der Bahnhof <b>ist</b>?", "why": "Tras la coma es una subordinada: verbo al final.", "why_de": "Im Nebensatz steht das Verb am Ende." },
+        { "bad": "Ich weiß nicht, wenn er kommt.", "good": "Ich weiß nicht, <b>ob</b> er kommt.", "why": "Es un «si… o no», una duda: ob. wenn es condición.", "why_de": "Indirekte Ja/Nein-Frage: ob." },
+        { "bad": "Wissen Sie, ob kommt der Zug?", "good": "Wissen Sie, ob der Zug <b>kommt</b>?", "why": "Con ob también va el verbo al final.", "why_de": "Auch nach ob: Verb am Ende." },
+        { "bad": "Ich weiß nicht, wann der Zug kommt an.", "good": "Ich weiß nicht, wann der Zug <b>ankommt</b>.", "why": "Al final, el separable se vuelve a juntar.", "why_de": "Trennbare Verben im Nebensatz zusammen." },
+        { "bad": "Weißt du, ob ich hier darf parken?", "good": "Weißt du, ob ich hier parken <b>darf</b>?", "why": "El modal conjugado, el último de todos.", "why_de": "Das Modalverb steht ganz am Ende." },
+        { "bad": "Ich weiß nicht, dass wo er wohnt.", "good": "Ich weiß nicht, <b>wo</b> er wohnt.", "why": "La W ya es el enlace: nada de dass.", "why_de": "Kein dass vor dem W-Wort." },
+        { "bad": "Ich möchte wissen, wie viel kostet das?", "good": "Ich möchte wissen, wie viel das <b>kostet</b>.", "why": "Verbo al final y punto: el arranque no pregunta.", "why_de": "Verb ans Ende, und Punkt statt Fragezeichen." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo esconder una pregunta",
+      "title_de": "So baust du eine indirekte Frage",
+      "color": "orange",
+      "items": [
+        { "es": "Escribe la pregunta directa: <b>Wann fährt der Bus?</b>", "de": "Schreib die direkte Frage." },
+        { "es": "Elige un arranque educado y pon <b>coma</b>: <b>Wissen Sie,</b>", "de": "Wähle eine Einleitung und setz ein Komma." },
+        { "es": "¿Tiene palabra W? Se queda. ¿No la tiene? Pon <b>ob</b>.", "de": "W-Wort bleibt, sonst ob." },
+        { "es": "Coloca el sujeto y el resto, y manda el verbo conjugado <mark>al final</mark>: …, wann der Bus <b>fährt</b>", "de": "Das konjugierte Verb geht ans Ende." },
+        { "es": "Mira el arranque: si pregunta, <b>?</b>; si afirma, <b>.</b>", "de": "Fragezeichen oder Punkt? Das entscheidet die Einleitung." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Llamada al Bürgeramt",
+      "title_de": "Anruf beim Bürgeramt",
+      "lines": [
+        { "who": "Bürgeramt", "de": "Bürgeramt Mitte, guten Tag. Was kann ich für Sie tun?", "es": "Oficina del ciudadano Mitte, buenos días. ¿En qué puedo ayudarle?" },
+        { "who": "Tú", "de": "Guten Tag! Ich wollte fragen, ob ich ohne Termin vorbeikommen kann.", "es": "¡Buenos días! Quería preguntar si puedo pasar sin cita." },
+        { "who": "Bürgeramt", "de": "Leider nicht. Für die Anmeldung brauchen Sie einen Termin.", "say": "'ánmeldung", "es": "Por desgracia, no. Para empadronarse necesita cita." },
+        { "who": "Tú", "de": "Okay. Können Sie mir sagen, wann der nächste Termin frei ist?", "es": "Vale. ¿Me puede decir cuándo es la próxima cita libre?" },
+        { "who": "Bürgeramt", "de": "Moment … am Dienstag um halb zehn.", "es": "Un momento… el martes a las nueve y media." },
+        { "who": "Tú", "de": "Super. Und wissen Sie, welche Unterlagen ich mitbringen muss?", "es": "Genial. ¿Y sabe qué documentos tengo que llevar?" },
+        { "who": "Bürgeramt", "de": "Ihren Pass und die Wohnungsgeberbestätigung von Ihrer Vermieterin.", "say": "vóonungsgueebabəshteetigung", "es": "Su pasaporte y el certificado de la casera de que vive allí." },
+        { "who": "Tú", "de": "Oh … ich weiß nicht, ob Frau Schmidt mir die schon gegeben hat. Ich frage sie. Danke!", "es": "Oh… no sé si la señora Schmidt ya me lo ha dado. Se lo pregunto. ¡Gracias!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La caja de regalo 🎁",
+      "title_de": "Das Geschenkpaket",
+      "es": "Imagina que la pregunta directa es un regalo y el arranque es la <b>caja</b>. Para que quepa en la caja, el verbo (que es el lazo 🎀) se quita de delante y se pone <mark>al final, cerrando el paquete</mark>: «Können Sie mir sagen, wo der Bahnhof <b>ist</b>?» Y si la pregunta no trae palabra W, le pones la etiqueta <b>ob</b>. Cuanto más bonito el envoltorio (Könnten Sie…, Wissen Sie zufällig…), más sonríe el funcionario.",
+      "de": "Die Einleitung ist das Paket, das Verb ist die Schleife: Sie kommt ans Ende."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Palabra W u ob?",
+      "title_de": "W-Wort oder ob?",
+      "icon": "⭕",
+      "es": "Rodea el enlace correcto. Piensa en la pregunta directa que hay detrás.",
+      "de": "Kreise das richtige Wort ein.",
+      "items": [
+        { "q": "Wissen Sie, [ob|wo|wann] die Post ist? <i>(¿Dónde está?)</i>", "a": "wo" },
+        { "q": "Ich weiß nicht, [ob|wo|wer] Lena morgen kommt. <i>(¿Viene?)</i>", "a": "ob" },
+        { "q": "Können Sie mir sagen, [ob|wann|was] der Kurs beginnt? <i>(¿Cuándo?)</i>", "a": "wann" },
+        { "q": "Weißt du, [ob|wer|wie] das gemacht hat? <i>(¿Quién?)</i>", "a": "wer" },
+        { "q": "Darf ich fragen, [ob|wie|was] hier frei ist? <i>(¿Está libre?)</i>", "a": "ob" },
+        { "q": "Ich frage mich, [ob|warum|wo] Jonas nie einkauft. <i>(¿Por qué?)</i>", "a": "warum" },
+        { "q": "Wissen Sie, [ob|was|wie] das auf Deutsch heißt? <i>(¿Qué?)</i>", "a": "was" },
+        { "q": "Sophie fragt, [ob|wann|wo] du Zeit hast. <i>(¿Tienes tiempo?)</i>", "a": "ob" },
+        { "q": "Ich weiß nicht, [ob|wie|wer] man das ausspricht. <i>(¿Cómo?)</i>", "a": "wie" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Interrogación o punto?",
+      "title_de": "Fragezeichen oder Punkt?",
+      "icon": "✍️",
+      "es": "¿Cómo termina la frase que empieza así? Clasifica los arranques.",
+      "de": "Ordne die Einleitungen zu.",
+      "cats": [
+        { "name": "termina en ?", "words": ["Können Sie mir sagen, …", "Wissen Sie, …", "Darf ich fragen, …", "Weißt du zufällig, …", "Haben Sie eine Ahnung, …"] },
+        { "name": "termina en .", "words": ["Ich weiß nicht, …", "Ich frage mich, …", "Ich möchte wissen, …", "Ich wollte fragen, ob …", "Sag mir bitte, …"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une arranque y traducción",
+      "title_de": "Verbinde",
+      "icon": "🔗",
+      "es": "Une cada arranque alemán con su traducción.",
+      "de": "Verbinde die Einleitungen.",
+      "pairs": [
+        ["Können Sie mir sagen, …?", "¿Me puede decir…?"],
+        ["Weißt du zufällig, …?", "¿Sabes por casualidad…?"],
+        ["Ich wollte fragen, ob …", "Quería preguntar si…"],
+        ["Haben Sie eine Ahnung, …?", "¿Tiene idea de…?"],
+        ["Ich frage mich, …", "Me pregunto…"],
+        ["Ich bin mir nicht sicher, ob …", "No estoy seguro de si…"],
+        ["Darf ich fragen, …?", "¿Puedo preguntar…?"],
+        ["Es ist unklar, ob …", "No está claro si…"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿ob o wenn?",
+      "title_de": "ob oder wenn?",
+      "icon": "⚖️",
+      "es": "Escribe ob o wenn. Haz la prueba del «o no».",
+      "de": "Schreib ob oder wenn.",
+      "bank": ["ob", "wenn", "Wenn"],
+      "items": [
+        { "q": "Ich weiß nicht, ___ ich am Montag arbeiten muss.", "a": "ob" },
+        { "q": "___ du Hunger hast, mache ich Spaghetti.", "a": "Wenn" },
+        { "q": "Frag Herrn Weber, ___ das Meeting heute oder morgen ist.", "a": "ob" },
+        { "q": "Ich rufe dich an, ___ ich in Berlin bin.", "a": "wenn" },
+        { "q": "Weißt du, ___ der Supermarkt sonntags offen hat?", "a": "ob" },
+        { "q": "___ der Zug Verspätung hat, nehme ich ein Taxi.", "a": "Wenn" },
+        { "q": "Lena ist nicht sicher, ___ sie zur Party kommt.", "a": "ob" },
+        { "q": "Wir gehen in den Biergarten, ___ die Sonne scheint.", "a": "wenn" },
+        { "q": "Darf ich fragen, ___ der Platz noch frei ist?", "a": "ob" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Dónde va el verbo?",
+      "title_de": "Wo steht das Verb?",
+      "icon": "🔚",
+      "es": "Rodea la parte correcta de la frase.",
+      "de": "Kreise die richtige Wortstellung ein.",
+      "items": [
+        { "q": "Weißt du, wann [der Film beginnt|beginnt der Film]?", "a": "der Film beginnt" },
+        { "q": "Können Sie mir sagen, wo [ist die Bank|die Bank ist]?", "a": "die Bank ist" },
+        { "q": "Ich weiß nicht, ob [ich kommen kann|ich kann kommen].", "a": "ich kommen kann" },
+        { "q": "Wissen Sie, wann [der Bus abfährt|der Bus fährt ab]?", "a": "der Bus abfährt" },
+        { "q": "Ich frage mich, ob [er hat angerufen|er angerufen hat].", "a": "er angerufen hat" },
+        { "q": "Darf ich fragen, wie viel [das kostet|kostet das]?", "a": "das kostet" },
+        { "q": "Weißt du, wo [ich mich anmelden muss|muss ich mich anmelden]?", "a": "ich mich anmelden muss" },
+        { "q": "Sag mir bitte, wann [du ankommst|kommst du an].", "a": "du ankommst" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Esconde la pregunta W",
+      "title_de": "Mach eine indirekte W-Frage",
+      "icon": "🎁",
+      "es": "Empieza con «Können Sie mir sagen, …?».",
+      "de": "Beginne mit „Können Sie mir sagen, …?“.",
+      "items": [
+        { "q": "Wo ist die U-Bahn?", "a": "Können Sie mir sagen, wo die U-Bahn ist?" },
+        { "q": "Wann öffnet das Bürgeramt?", "a": "Können Sie mir sagen, wann das Bürgeramt öffnet?" },
+        { "q": "Wie viel kostet das Ticket?", "a": "Können Sie mir sagen, wie viel das Ticket kostet?" },
+        { "q": "Welchen Zug muss ich nehmen?", "a": "Können Sie mir sagen, welchen Zug ich nehmen muss?" },
+        { "q": "Wann kommt der Zug in Köln an?", "a": "Können Sie mir sagen, wann der Zug in Köln ankommt?" },
+        { "q": "Wer ist hier zuständig?", "a": "Können Sie mir sagen, wer hier zuständig ist?" },
+        { "q": "Wie lange dauert die Fahrt?", "a": "Können Sie mir sagen, wie lange die Fahrt dauert?" },
+        { "q": "Wo kann ich mein Fahrrad abstellen?", "a": "Können Sie mir sagen, wo ich mein Fahrrad abstellen kann?" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Esconde la pregunta de sí o no",
+      "title_de": "Mach eine indirekte Ja/Nein-Frage",
+      "icon": "🔀",
+      "es": "Empieza con «Wissen Sie, ob …?».",
+      "de": "Beginne mit „Wissen Sie, ob …?“.",
+      "items": [
+        { "q": "Fährt dieser Bus zum Bahnhof?", "a": "Wissen Sie, ob dieser Bus zum Bahnhof fährt?" },
+        { "q": "Ist Herr Weber heute im Büro?", "a": "Wissen Sie, ob Herr Weber heute im Büro ist?" },
+        { "q": "Hat die Apotheke am Sonntag offen?", "a": "Wissen Sie, ob die Apotheke am Sonntag offen hat?" },
+        { "q": "Kann ich hier mit Karte bezahlen?", "a": "Wissen Sie, ob ich hier mit Karte bezahlen kann?" },
+        { "q": "Hält der ICE in Fulda?", "a": "Wissen Sie, ob der ICE in Fulda hält?" },
+        { "q": "Hat Lena die E-Mail schon geschickt?", "a": "Wissen Sie, ob Lena die E-Mail schon geschickt hat?" },
+        { "q": "Fängt der Kurs um sechs an?", "a": "Wissen Sie, ob der Kurs um sechs anfängt?" },
+        { "q": "Muss ich einen Termin machen?", "a": "Wissen Sie, ob ich einen Termin machen muss?" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe la pregunta que falta: directa o indirecta.",
+      "de": "Ergänze die direkte oder indirekte Frage.",
+      "head": ["Pregunta directa", "Indirecta: Ich weiß nicht, …"],
+      "rows": [
+        ["Wo wohnt Jonas?", "?Ich weiß nicht, wo Jonas wohnt."],
+        ["?Kommt Sophie am Samstag?", "Ich weiß nicht, ob Sophie am Samstag kommt."],
+        ["Warum ist Frau Schmidt so streng?", "?Ich weiß nicht, warum Frau Schmidt so streng ist."],
+        ["?Wann macht der Späti auf?", "Ich weiß nicht, wann der Späti aufmacht."],
+        ["Darf man hier rauchen?", "?Ich weiß nicht, ob man hier rauchen darf."],
+        ["?Wie heißt die neue Kollegin?", "Ich weiß nicht, wie die neue Kollegin heißt."],
+        ["Hat Mehmet heute geöffnet?", "?Ich weiß nicht, ob Mehmet heute geöffnet hat."]
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. La coma ya está pegada al arranque.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "Sie / Können / sagen, / mir / wo / ist / Bahnhof / der / ?", "a": "Können Sie mir sagen, wo der Bahnhof ist?" },
+        { "q": "weiß / Ich / nicht, / er / ob / kommt", "a": "Ich weiß nicht, ob er kommt." },
+        { "q": "Sie, / Wissen / Zug / der / wann / fährt / ?", "a": "Wissen Sie, wann der Zug fährt?" },
+        { "q": "fragen, / Darf / ich / das / kostet / wie viel / ?", "a": "Darf ich fragen, wie viel das kostet?" },
+        { "q": "mich, / frage / Ich / Jonas / warum / lacht", "a": "Ich frage mich, warum Jonas lacht." },
+        { "q": "du, / Weißt / Kurs / der / anfängt / wann / ?", "a": "Weißt du, wann der Kurs anfängt?" },
+        { "q": "fragen, / wollte / Ich / ob / frei / Sie / Termin / einen / haben", "a": "Ich wollte fragen, ob Sie einen Termin frei haben." },
+        { "q": "nicht, / Ich / weiß / ich / parken / wo / kann", "a": "Ich weiß nicht, wo ich parken kann." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En una pregunta indirecta, el verbo conjugado va al final.", "a": true },
+        { "q": "«Können Sie mir sagen, wo ist die Post?» es correcto.", "a": false, "why": "…, wo die Post ist?" },
+        { "q": "Si la pregunta se contesta con ja o nein, el enlace es ob.", "a": true },
+        { "q": "«Ich weiß nicht, wo er wohnt» termina en signo de interrogación.", "a": false, "why": "el arranque afirma: punto" },
+        { "q": "«Si tengo tiempo, voy» se dice con ob.", "a": false, "why": "es una condición: Wenn ich Zeit habe, …" },
+        { "q": "Entre el arranque y la palabra W u ob siempre va coma.", "a": true },
+        { "q": "En la indirecta, el separable se junta: …, wann der Zug ankommt.", "a": true },
+        { "q": "«Ich wollte fragen, ob…» habla de algo que quise preguntar ayer.", "a": false, "why": "es una fórmula de cortesía para preguntar ahora" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler.",
+      "items": [
+        { "q": "Wissen Sie, wo ist die Apotheke?", "a": "Wissen Sie, wo die Apotheke ist?" },
+        { "q": "Ich weiß nicht, wenn Lena heute kommt.", "a": "Ich weiß nicht, ob Lena heute kommt." },
+        { "q": "Können Sie mir sagen, wann der Zug fährt ab?", "a": "Können Sie mir sagen, wann der Zug abfährt?" },
+        { "q": "Weißt du, ob ich muss einen Termin machen?", "a": "Weißt du, ob ich einen Termin machen muss?" },
+        { "q": "Ich frage mich, dass wo Jonas ist.", "a": "Ich frage mich, wo Jonas ist." },
+        { "q": "Darf ich fragen wie viel das kostet?", "a": "Darf ich fragen, wie viel das kostet?" },
+        { "q": "Ich weiß nicht, ob er hat das gemacht.", "a": "Ich weiß nicht, ob er das gemacht hat." },
+        { "q": "Ob du Zeit hast, gehen wir ins Kino.", "a": "Wenn du Zeit hast, gehen wir ins Kino." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Usa Sie con desconocidos y du con amigos.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "¿Me puede decir dónde está la estación? <i>(Sie)</i>", "a": "Können Sie mir sagen, wo der Bahnhof ist?" },
+        { "q": "No sé si tengo tiempo mañana.", "a": "Ich weiß nicht, ob ich morgen Zeit habe." },
+        { "q": "¿Sabes por casualidad cuándo abre el supermercado?", "a": "Weißt du zufällig, wann der Supermarkt aufmacht? (También: … öffnet?)" },
+        { "q": "Quería preguntar si todavía hay entradas. <i>(Karten)</i>", "a": "Ich wollte fragen, ob es noch Karten gibt." },
+        { "q": "¿Sabe cuánto cuesta un billete a Múnich? <i>(Sie)</i>", "a": "Wissen Sie, wie viel ein Ticket nach München kostet? (También: … eine Fahrkarte …)" },
+        { "q": "Me pregunto por qué Jonas nunca friega.", "a": "Ich frage mich, warum Jonas nie abwäscht. (También: … nie spült.)" },
+        { "q": "Si llueve, nos quedamos en casa.", "a": "Wenn es regnet, bleiben wir zu Hause." },
+        { "q": "¿Podría decirme qué documentos necesito? <i>(Sie)</i>", "a": "Könnten Sie mir sagen, welche Unterlagen ich brauche?" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el correo a la escuela de idiomas. Después marca V o F y contesta.",
+      "de": "Lies die E-Mail und beantworte die Fragen.",
+      "text_title": "Anfrage: Deutschkurs B1",
+      "text": [
+        "Sehr geehrte Damen und Herren, ich interessiere mich für Ihren Abendkurs Deutsch B1. Könnten Sie mir bitte sagen, wann der nächste Kurs beginnt und wie viel er kostet?",
+        "Ich arbeite bis 18 Uhr. Deshalb möchte ich gern wissen, ob der Kurs erst um 18:30 Uhr anfängt. Ich bin mir auch nicht sicher, ob ich vorher einen Einstufungstest machen muss.",
+        "Und noch eine Frage: Wissen Sie, ob die Firma einen Teil der Kosten übernehmen kann? Mein Chef, Herr Weber, findet die Idee gut. Vielen Dank im Voraus! Mit freundlichen Grüßen, Ana García"
+      ],
+      "items": [
+        { "q": "Ana ya sabe cuánto cuesta el curso.", "tf": true, "a": false, "why": "Pregunta: «wie viel er kostet»." },
+        { "q": "Ana trabaja hasta las seis de la tarde.", "tf": true, "a": true },
+        { "q": "Ana sabe que tiene que hacer una prueba de nivel.", "tf": true, "a": false, "why": "Ich bin mir nicht sicher, ob …" },
+        { "q": "¿Cuántas preguntas indirectas hay en el correo? Escribe sus enlaces.", "a": "Cinco: wann, wie viel, ob, ob, ob." },
+        { "q": "¿Por qué la frase «Ich bin mir auch nicht sicher, ob …» acaba en punto?", "a": "Porque el arranque no pregunta, afirma." },
+        { "q": "Escribe la pregunta directa de «…, ob der Kurs erst um 18:30 Uhr anfängt».", "a": "Fängt der Kurs erst um 18:30 Uhr an?" }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe preguntas indirectas para tu vida en Alemania.",
+      "de": "Schreib indirekte Fragen.",
+      "items": [
+        { "q": "En la estación: pregunta con educación por un andén y por un horario.", "lines": 2, "a": "Ej.: Können Sie mir sagen, wo Gleis 7 ist? Wissen Sie, wann der Zug nach Leipzig fährt?" },
+        { "q": "Al teléfono con la consulta del médico: pide una cita.", "lines": 2, "a": "Ej.: Guten Tag, ich wollte fragen, ob Sie diese Woche noch einen Termin frei haben." },
+        { "q": "Escribe 2 cosas que no sabes de tu barrio, con Ich weiß nicht, …", "lines": 2, "a": "Ej.: Ich weiß nicht, wo die nächste Post ist. Ich weiß nicht, ob es hier einen Markt gibt." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Convierto una pregunta W en indirecta: …, wo der Bahnhof ist?", "de": "Ich kann indirekte W-Fragen bilden." },
+    { "es": "Uso ob para las preguntas de sí o no.", "de": "Ich benutze ob für Ja/Nein-Fragen." },
+    { "es": "Mando el verbo al final, también con modales y separables.", "de": "Das Verb steht am Ende, auch bei Modal- und trennbaren Verben." },
+    { "es": "Distingo ob (duda) y wenn (condición).", "de": "Ich unterscheide ob und wenn." },
+    { "es": "Sé si va ? o punto según el arranque.", "de": "Ich weiß: Fragezeichen oder Punkt." },
+    { "es": "Pregunto con educación en la ventanilla y al teléfono.", "de": "Ich frage höflich am Schalter und am Telefon." }
+  ]
+}

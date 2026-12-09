@@ -1,0 +1,5 @@
+node_modules/
+output/
+pdf/libros/
+.DS_Store
+*.log

@@ -1,0 +1,548 @@
+{
+  "id": "B1-06",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "EL FUTURO CON <em>WERDEN</em>",
+  "file_title": "Futur I mit werden",
+  "subtitle": "Futur I und das Verb werden · el futuro y sus trucos",
+  "icon": "🔮",
+  "map": {
+    "center": "<b>werden</b> + infinitivo al final = futuro. Pero ojo: para planes normales, el alemán prefiere el <b>presente</b>.",
+    "listen": "Das wird schon",
+    "nodes": [
+      { "title": "Conjugación", "icon": "🧪", "color": "blue", "rows": [["ich werde", "wir werden"], ["du <b>wirst</b>", "ihr <b>werdet</b>"], ["er/sie/es <b>wird</b>", "sie/Sie werden"]] },
+      { "title": "La fórmula", "icon": "🔮", "color": "purple", "html": "Ich <b>werde</b> dich morgen <b>anrufen</b>.<br><i>werde + … + infinitivo al final</i>", "art": "📞" },
+      { "title": "Lo normal: presente", "icon": "📅", "color": "green", "html": "<b>Morgen fahre</b> ich nach Köln.<br><i>presente + palabra de tiempo = futuro (→ A1-13)</i>", "art": "🚆" },
+      { "title": "¿Cuándo werden?", "icon": "🤝", "color": "orange", "chips": ["promesas", "predicciones", "decisiones firmes", "anuncios"], "after": "y cuando no hay palabra de tiempo" },
+      { "title": "Suposición", "icon": "🤔", "color": "red", "html": "Er <b>wird wohl</b> krank <b>sein</b>.<br><i>= estará enfermo (ahora)</i>", "art": "🤒" },
+      { "title": "Los 3 werden", "icon": "🎭", "color": "teal", "rows": [["+ adjetivo / sustantivo", "ponerse, hacerse"], ["+ infinitivo", "futuro"], ["+ participio", "pasiva (→ B1-14)"]] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich <b>will</b> morgen kommen. (= vendré)"],
+      "good": ["Ich <b>werde</b> morgen kommen. ✅", "Morgen <b>komme</b> ich. ✅"],
+      "note": "will viene de wollen: «quiero». El «will» inglés es un falso amigo."
+    },
+    "mini": {
+      "es": "Completa con la forma correcta de werden:",
+      "de": "Ergänze werden in der richtigen Form.",
+      "items": [
+        { "q": "🌧️ Morgen ___ es regnen.", "a": "wird" },
+        { "q": "📞 Ich ___ dich anrufen.", "a": "werde" },
+        { "q": "🩺 Sie ___ Ärztin.", "a": "wird" },
+        { "q": "💪 Wir ___ das schaffen.", "a": "werden" },
+        { "q": "😴 Ihr ___ müde sein.", "a": "werdet" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Cómo se habla del futuro?",
+      "title_de": "Wie spricht man über die Zukunft?",
+      "icon": "🔎",
+      "es": "En español tienes «iré» y «voy a ir». En alemán el futuro se forma con <b>werden</b> + infinitivo: <i>Ich werde gehen</i>. Pero los alemanes lo usan <mark>mucho menos</mark> que tú: para planes normales basta el presente con una palabra de tiempo. Además, <b>werden</b> es un verbo con tres trabajos: futuro, «ponerse / hacerse» y la pasiva.",
+      "de": "Das Futur I bildet man mit werden + Infinitiv. Für normale Pläne benutzt man meistens das Präsens mit einer Zeitangabe.",
+      "formula": ["*werde* + … + infinitivo → futuro", "morgen + *presente* → futuro normal"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Conjugación de werden",
+      "title_de": "Konjugation von werden",
+      "icon": "🧪",
+      "es": "<b>werden</b> es irregular en <b>du</b> y <b>er</b>: la e se convierte en i y desaparece la d de du: <mark>du wirst, er wird</mark>. Con <b>ihr</b> se añade una e: <b>ihr werdet</b>. El resto es regular: ich werde, wir werden, sie werden.",
+      "de": "werden ist unregelmäßig: du wirst, er wird, ihr werdet.",
+      "formula": ["ich werde · du *wirst* · er *wird*", "wir werden · ihr *werdet* · sie werden"],
+      "examples": [
+        { "de": "Ich werde dir helfen.", "es": "Te ayudaré.", "icon": "🤝" },
+        { "de": "Du wirst es schaffen.", "es": "Lo conseguirás.", "icon": "💪" },
+        { "de": "Ihr werdet sehen.", "es": "Ya veréis.", "icon": "👀" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · werden + infinitivo al final",
+      "title_de": "werden + Infinitiv am Ende",
+      "icon": "🔮",
+      "color": "purple",
+      "es": "El futuro funciona como los verbos modales (→ A1-24): <b>werden</b> conjugado en la <b>posición 2</b> y el <mark>infinitivo al final</mark>, sin conjugar. Es como «voy a + infinitivo», pero con el infinitivo al fondo de la frase. En la pregunta, werden va primero.",
+      "de": "werden steht auf Position 2, der Infinitiv am Ende.",
+      "formula": ["Ich *werde* morgen nach Köln *fahren*.", "*Wirst* du mir *helfen*?"],
+      "examples": [
+        { "de": "Wir werden nächste Woche umziehen.", "es": "Nos mudaremos la semana que viene.", "icon": "📦" },
+        { "de": "Lena wird die Präsentation machen.", "es": "Lena hará la presentación.", "icon": "📊" },
+        { "de": "Werdet ihr am Samstag kommen?", "es": "¿Vendréis el sábado?", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Lo normal: el presente",
+      "title_de": "Präsens mit Zeitangabe",
+      "icon": "📅",
+      "color": "green",
+      "es": "Sorpresa: si hay una palabra de tiempo (<b>morgen, nächste Woche, im Sommer</b>), basta el <mark>presente</mark> (→ A1-13). «Mañana voy a Colonia» = <i>Morgen fahre ich nach Köln.</i> Es lo más natural en la conversación. Con werden no está mal, pero suena más serio o más formal.",
+      "de": "Mit einer Zeitangabe benutzt man meistens das Präsens.",
+      "formula": ["*Morgen* + fahre ich → futuro natural", "Ich *werde* morgen *fahren* → correcto, más serio"],
+      "examples": [
+        { "de": "Morgen fahre ich nach Köln.", "es": "Mañana voy a Colonia.", "icon": "🚆" },
+        { "de": "Nächste Woche habe ich Urlaub.", "es": "La semana que viene tengo vacaciones.", "icon": "🏖️" },
+        { "de": "Im Sommer ziehen wir um.", "es": "En verano nos mudamos.", "icon": "☀️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · ¿Cuándo sí uso werden?",
+      "title_de": "Wann benutzt man werden?",
+      "icon": "🤝",
+      "color": "orange",
+      "es": "Usa werden cuando quieres dar <mark>fuerza</mark> a lo que dices: <b>promesas</b> (te llamaré), <b>predicciones</b> (lloverá), <b>decisiones firmes</b> (dejaré de fumar) y <b>anuncios formales</b>. También cuando no hay palabra de tiempo y el presente podría entenderse como «ahora».",
+      "de": "werden für Versprechen, Vorhersagen, feste Vorsätze und offizielle Ankündigungen.",
+      "formula": ["promesa: Ich *werde* dich *anrufen*.", "decisión: Ich *werde* *aufhören*."],
+      "examples": [
+        { "de": "Ich werde dich nie vergessen.", "es": "Nunca te olvidaré.", "icon": "❤️" },
+        { "de": "Es wird morgen regnen.", "es": "Mañana lloverá.", "icon": "🌧️" },
+        { "de": "Ich werde mit dem Rauchen aufhören.", "es": "Dejaré de fumar.", "icon": "🚭" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Suposición con wohl",
+      "title_de": "Vermutung mit wohl",
+      "icon": "🤔",
+      "color": "red",
+      "es": "werden + infinitivo también expresa una <mark>suposición sobre el presente</mark>, igual que el futuro español de probabilidad: «Estará enfermo» = <i>Er wird krank sein</i>. Casi siempre lleva <b>wohl</b>, <b>sicher</b> o <b>bestimmt</b>: <i>Er wird wohl krank sein.</i> No hablas del futuro: imaginas lo que pasa ahora.",
+      "de": "werden + Infinitiv mit wohl drückt eine Vermutung über die Gegenwart aus.",
+      "formula": ["Er *wird wohl* krank *sein*. → Estará enfermo.", "Sie *wird wohl* noch *schlafen*. → Estará durmiendo."],
+      "examples": [
+        { "de": "Jonas ist nicht da. Er wird wohl krank sein.", "es": "Jonas no está. Estará enfermo.", "icon": "🤒" },
+        { "de": "Lena wird sicher noch im Büro sein.", "es": "Lena seguramente estará aún en la oficina.", "icon": "🏢" },
+        { "de": "Das wird schon stimmen.", "es": "Será verdad.", "icon": "✔️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · werden solo: ponerse, hacerse",
+      "title_de": "werden als Vollverb",
+      "icon": "🌱",
+      "color": "teal",
+      "es": "Sin infinitivo, werden es un verbo normal que significa <mark>cambiar, llegar a ser</mark>: ponerse (<i>Ich werde nervös</i>), hacerse o llegar a ser (<i>Sie wird Ärztin</i>), cumplir años (<i>Ich werde 30</i>) y el tiempo o la luz (<i>Es wird dunkel</i>). Pasado: <b>wurde</b>; Perfekt: <b>ist geworden</b> (con sein, porque es un cambio de estado).",
+      "de": "werden + Adjektiv oder Nomen bedeutet eine Veränderung. Präteritum: wurde, Perfekt: ist geworden.",
+      "formula": ["werden + *adjetivo* → ponerse", "werden + *sustantivo / número* → hacerse, cumplir"],
+      "examples": [
+        { "de": "Ich werde im Mai 30.", "es": "En mayo cumplo 30.", "icon": "🎂" },
+        { "de": "Sophie wird Ärztin.", "es": "Sophie va a ser médica.", "icon": "🩺" },
+        { "de": "Es wird dunkel.", "es": "Está oscureciendo.", "icon": "🌆" },
+        { "de": "Er wurde rot.", "es": "Se puso rojo.", "icon": "😳" },
+        { "de": "Jonas ist Vater geworden.", "es": "Jonas ha sido padre.", "icon": "👶" },
+        { "de": "Mir wird schlecht.", "es": "Me estoy mareando.", "icon": "🤢" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · En la subordinada, werden al final",
+      "title_de": "Im Nebensatz steht werden am Ende",
+      "icon": "🧱",
+      "es": "Con <b>dass, weil, ob, wenn</b>… (→ A2-13) el verbo conjugado salta al final. En el futuro eso significa: <mark>infinitivo + werden</mark>, en ese orden. «Creo que lloverá» = <i>Ich glaube, dass es regnen wird.</i>",
+      "de": "Im Nebensatz: Infinitiv + werden am Ende.",
+      "formula": ["…, dass es *regnen wird*", "…, ob ich es *schaffen werde*"],
+      "examples": [
+        { "de": "Ich glaube, dass es morgen regnen wird.", "es": "Creo que mañana lloverá.", "icon": "☔" },
+        { "de": "Lena sagt, dass sie später kommen wird.", "es": "Lena dice que vendrá más tarde.", "icon": "🕗" },
+        { "de": "Ich verspreche dir, dass ich pünktlich sein werde.", "es": "Te prometo que seré puntual.", "icon": "⏰" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "werden de un vistazo",
+      "title_de": "werden auf einen Blick",
+      "icon": "🧭",
+      "head": ["Persona", "werden", "futuro (fahren)", "ponerse (müde)", "Español"],
+      "rows": [
+        ["ich", "<b>werde</b>", "ich <b>werde</b> fahren", "ich <b>werde</b> müde", "iré · me canso"],
+        ["du", "<b>wirst</b>", "du <b>wirst</b> fahren", "du <b>wirst</b> müde", "irás · te cansas"],
+        ["er / sie / es", "<b>wird</b>", "er <b>wird</b> fahren", "sie <b>wird</b> müde", "irá · se cansa"],
+        ["wir", "<b>werden</b>", "wir <b>werden</b> fahren", "wir <b>werden</b> müde", "iremos · nos cansamos"],
+        ["ihr", "<b>werdet</b>", "ihr <b>werdet</b> fahren", "ihr <b>werdet</b> müde", "iréis · os cansáis"],
+        ["sie / Sie", "<b>werden</b>", "Sie <b>werden</b> fahren", "sie <b>werden</b> müde", "irán · se cansan"]
+      ],
+      "note": "Las formas de werden son las mismas en todos sus usos: solo cambia la palabra que lo acompaña. Ojo: <b>du wirst</b> (sin d) y <b>er wird</b> (sin e).",
+      "note_de": "Die Formen sind immer gleich. Nur das zweite Wort ändert die Bedeutung."
+    },
+    {
+      "t": "compare",
+      "title": "Los tres trabajos de werden",
+      "title_de": "Die drei Aufgaben von werden",
+      "icon": "🎭",
+      "es": "Mismo verbo, tres significados. Te lo dice la otra palabra.",
+      "de": "Ein Verb, drei Bedeutungen.",
+      "cols": [
+        { "head": "🔮 + infinitivo", "color": "purple", "items": ["Ich werde kommen.", "«vendré»", "futuro o suposición", "infinitivo al final"] },
+        { "head": "🌱 + adjetivo / sustantivo", "color": "green", "items": ["Ich werde müde.", "Sie wird Ärztin.", "«ponerse, hacerse»", "Perfekt: ist geworden"] },
+        { "head": "🏗️ + participio", "color": "orange", "items": ["Das Haus wird gebaut.", "«se construye»", "es la pasiva", "la verás en → B1-14"] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Palabras para hablar del futuro",
+      "title_de": "Wörter für die Zukunft",
+      "icon": "🗓️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<die>die Zukunft</die>", "es": "el futuro", "icon": "🔭", "say": "tsúukunft" },
+        { "de": "übermorgen", "es": "pasado mañana", "icon": "📆", "say": "üübamorguən" },
+        { "de": "irgendwann", "es": "algún día", "icon": "🌈", "say": "írguəntvan" },
+        { "de": "demnächst", "es": "próximamente", "icon": "⏳", "say": "déemneeçst" },
+        { "de": "wahrscheinlich", "es": "probablemente", "icon": "🎲", "say": "vaasháinliç" },
+        { "de": "bestimmt", "es": "seguro, seguramente", "icon": "✅", "say": "bəshtímt" },
+        { "de": "wohl", "es": "seguramente (suposición)", "icon": "🤔", "say": "vool" },
+        { "de": "<der>der Vorsatz</der>, ¨-e", "es": "el propósito", "icon": "📝", "say": "fóoa<u>s</u>ats" },
+        { "de": "an Silvester", "es": "en Nochevieja", "icon": "🎆", "say": "an <u>s</u>ilvésta" },
+        { "de": "versprechen (hat versprochen)", "es": "prometer", "icon": "🤞", "say": "fashpréçən" },
+        { "de": "vorhaben (hat vorgehabt)", "es": "tener previsto", "icon": "🗺️", "say": "fóoahaabən" },
+        { "de": "schaffen (hat geschafft)", "es": "conseguir, lograr", "icon": "🏆", "say": "sháfən" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich werde mehr Sport machen.", "es": "Haré más deporte.", "icon": "🏃" },
+        { "de": "Morgen wird es schneien.", "es": "Mañana nevará.", "icon": "❄️" },
+        { "de": "Wirst du mich anrufen?", "es": "¿Me llamarás?", "icon": "📱" },
+        { "de": "Nächstes Jahr ziehen wir nach Hamburg.", "es": "El año que viene nos mudamos a Hamburgo.", "icon": "⚓" },
+        { "de": "Herr Weber wird das Meeting leiten.", "es": "El señor Weber dirigirá la reunión.", "icon": "💼" },
+        { "de": "Keine Sorge, das wird schon!", "es": "Tranquilo, ¡saldrá bien!", "icon": "👍" },
+        { "de": "Mehmet wird wohl noch im Laden sein.", "es": "Mehmet estará todavía en la tienda.", "icon": "🥙" },
+        { "de": "Ich weiß nicht, ob ich das schaffen werde.", "es": "No sé si lo conseguiré.", "icon": "🤷" },
+        { "de": "Sophie wird im Juni 40.", "es": "Sophie cumple 40 en junio.", "icon": "🎂" },
+        { "de": "Es wird langsam kalt.", "es": "Empieza a hacer frío.", "icon": "🍂" },
+        { "de": "Ihr werdet das bestimmt schaffen.", "es": "Seguro que lo conseguiréis.", "icon": "💪" },
+        { "de": "Wir werden Sie so bald wie möglich informieren.", "es": "Le informaremos lo antes posible.", "icon": "📢" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "Ich will morgen kommen. (= vendré)", "good": "Ich <b>werde</b> morgen kommen.", "why": "will es de wollen: «quiero venir». El futuro va con werden.", "why_de": "will = wollen, nicht Futur." },
+        { "bad": "Ich werde morgen nach Köln fahre.", "good": "Ich werde morgen nach Köln <b>fahren</b>.", "why": "Tras werden, el infinitivo sin conjugar.", "why_de": "Nach werden steht der Infinitiv." },
+        { "bad": "Du werdst das schaffen.", "good": "Du <b>wirst</b> das schaffen.", "why": "Forma irregular: du wirst.", "why_de": "du wirst ist unregelmäßig." },
+        { "bad": "Er werdet bald 40.", "good": "Er <b>wird</b> bald 40.", "why": "er/sie/es → wird.", "why_de": "er wird." },
+        { "bad": "Ich werde fahren morgen nach Köln.", "good": "Ich werde morgen nach Köln <b>fahren</b>.", "why": "El infinitivo va al final del todo.", "why_de": "Der Infinitiv steht am Ende." },
+        { "bad": "Ich glaube, dass es wird regnen.", "good": "Ich glaube, dass es regnen <b>wird</b>.", "why": "En la subordinada, werden va al final.", "why_de": "Im Nebensatz steht werden am Ende." },
+        { "bad": "Jonas hat Vater geworden.", "good": "Jonas <b>ist</b> Vater geworden.", "why": "werden es un cambio de estado: Perfekt con sein.", "why_de": "werden bildet das Perfekt mit sein." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo hablar del futuro",
+      "title_de": "So sprichst du über die Zukunft",
+      "color": "orange",
+      "items": [
+        { "es": "¿Es un plan normal con palabra de tiempo? → <b>presente</b> y listo.", "de": "Normaler Plan mit Zeitangabe → Präsens." },
+        { "es": "¿Promesa, predicción, decisión firme o suposición? → <b>werden</b>.", "de": "Versprechen, Vorhersage, Vorsatz, Vermutung → werden." },
+        { "es": "Conjuga werden: ich werde, du <b>wirst</b>, er <b>wird</b>…", "de": "Konjugiere werden." },
+        { "es": "Infinitivo al final, sin tocar. En subordinada: infinitivo + werden.", "de": "Der Infinitiv steht am Ende." },
+        { "es": "¿Es una suposición? Añade <b>wohl</b>. ¡Y dilo en voz alta!", "de": "Vermutung → wohl." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Propósitos de Año Nuevo",
+      "title_de": "Gute Vorsätze",
+      "lines": [
+        { "who": "Jonas", "de": "Und? Hast du gute Vorsätze für das neue Jahr?", "es": "¿Y? ¿Tienes buenos propósitos para el año nuevo?" },
+        { "who": "Tú", "de": "Ja! Ich werde jeden Tag Deutsch lernen.", "es": "¡Sí! Estudiaré alemán todos los días." },
+        { "who": "Jonas", "de": "Das sagst du jedes Jahr. 😄", "es": "Eso lo dices todos los años." },
+        { "who": "Tú", "de": "Diesmal wirklich. Und ich werde mehr Sport machen.", "es": "Esta vez de verdad. Y haré más deporte." },
+        { "who": "Jonas", "de": "Ich werde mit dem Rauchen aufhören. Versprochen!", "es": "Yo dejaré de fumar. ¡Prometido!" },
+        { "who": "Tú", "de": "Wo ist eigentlich Lena? Sie wollte doch kommen.", "es": "Por cierto, ¿dónde está Lena? Quería venir." },
+        { "who": "Jonas", "de": "Sie wird wohl noch im Büro sein. Sie kommt bestimmt gleich.", "es": "Estará todavía en la oficina. Seguro que viene enseguida." }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "wird, würde, will: no los mezcles",
+      "es": "Tres palabras parecidas, tres significados: <b>wird</b> = futuro («hará»); <b>würde</b> = condicional («haría», → A2-19 y B1-11); <b>will</b> = «quiere», del verbo wollen. Si sabes inglés, cuidado: «I will come» es <i>Ich werde kommen</i>; <i>Ich will kommen</i> significa «quiero venir».",
+      "de": "wird = Futur, würde = Konjunktiv II, will = wollen."
+    },
+    {
+      "t": "tip",
+      "title": "Mira la otra palabra",
+      "title_de": "Schau auf das zweite Wort",
+      "es": "Cuando veas <b>werden</b>, no traduzcas todavía: busca la <mark>otra palabra</mark> de la frase. ¿Un infinitivo al final (kommen, sein)? → futuro, o suposición si hay wohl. ¿Un adjetivo, sustantivo o número (müde, Ärztin, 30)? → ponerse, hacerse, cumplir. ¿Un participio (gebaut)? → pasiva.",
+      "de": "Infinitiv → Futur. Adjektiv oder Nomen → Veränderung. Partizip → Passiv."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Qué forma de werden?",
+      "title_de": "Welche Form von werden?",
+      "icon": "🧪",
+      "es": "Rodea la forma correcta.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich [werde|wird] dich anrufen.", "a": "werde" },
+        { "q": "Du [wirst|wird] das schaffen.", "a": "wirst" },
+        { "q": "Morgen [wird|werdet] es regnen.", "a": "wird" },
+        { "q": "Wir [werden|werdet] nächstes Jahr umziehen.", "a": "werden" },
+        { "q": "Ihr [werden|werdet] bestimmt müde sein.", "a": "werdet" },
+        { "q": "Lena [wird|wirst] Ärztin.", "a": "wird" },
+        { "q": "[Wirst|Wird] du mir helfen?", "a": "Wirst" },
+        { "q": "Herr Weber [wird|werden] das Meeting leiten.", "a": "wird" },
+        { "q": "Die Kinder [werden|wird] schnell groß.", "a": "werden" },
+        { "q": "Sie <i>(usted)</i> [wird|werden] eine E-Mail bekommen.", "a": "werden" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Los tres werden",
+      "title_de": "Die drei werden",
+      "icon": "🗂️",
+      "es": "Escribe cada frase en su columna. Mira la otra palabra.",
+      "de": "Sortiere die Sätze.",
+      "cats": [
+        { "name": "futuro", "words": ["Ich werde dich anrufen", "Morgen wird es regnen", "Wir werden umziehen", "Wirst du kommen?"] },
+        { "name": "ponerse / hacerse / cumplir", "words": ["Ich werde müde", "Sie wird Ärztin", "Er wird 30", "Es wird dunkel"] },
+        { "name": "suposición (ahora)", "words": ["Er wird wohl krank sein", "Sie wird wohl noch schlafen", "Das wird wohl stimmen", "Lena wird wohl im Büro sein"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada frase con su traducción. ¡Cuidado con las parecidas!",
+      "de": "Verbinde die Sätze.",
+      "pairs": [
+        ["Ich werde kommen.", "Vendré."],
+        ["Ich würde kommen.", "Vendría."],
+        ["Ich will kommen.", "Quiero venir."],
+        ["Er wird wohl krank sein.", "Estará enfermo."],
+        ["Ich werde 30.", "Cumplo 30 años."],
+        ["Sie wird Ärztin.", "Va a ser médica."],
+        ["Es wird kalt.", "Empieza a hacer frío."],
+        ["Wir werden sehen.", "Ya veremos."]
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe las formas de werden en sus dos usos.",
+      "de": "Ergänze die Formen von werden.",
+      "head": ["Persona", "werden", "futuro: fahren", "ponerse: müde"],
+      "rows": [
+        ["ich", "?werde", "?werde fahren", "werde müde"],
+        ["du", "?wirst", "?wirst fahren", "?wirst müde"],
+        ["er / sie / es", "wird", "?wird fahren", "?wird müde"],
+        ["wir", "?werden", "werden fahren", "?werden müde"],
+        ["ihr", "?werdet", "?werdet fahren", "?werdet müde"],
+        ["sie / Sie", "?werden", "?werden fahren", "werden müde"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Formas de werden",
+      "title_de": "Formen von werden",
+      "icon": "✏️",
+      "es": "Completa con la forma correcta de werden.",
+      "de": "Ergänze werden in der richtigen Form.",
+      "bank": ["werde", "wirst", "wird", "werden", "werdet"],
+      "items": [
+        { "q": "Ich ___ dich morgen anrufen.", "a": "werde" },
+        { "q": "Es ___ heute Nacht schneien.", "a": "wird" },
+        { "q": "___ du am Samstag kommen?", "a": "Wirst" },
+        { "q": "Wir ___ nächstes Jahr heiraten.", "a": "werden" },
+        { "q": "Ihr ___ das bestimmt schaffen.", "a": "werdet" },
+        { "q": "Mein Bruder ___ im Mai 30.", "a": "wird" },
+        { "q": "Ich glaube, dass du die Prüfung bestehen ___.", "a": "wirst" },
+        { "q": "Die Gäste ___ wohl gleich kommen.", "a": "werden" },
+        { "q": "Du ___ vor Prüfungen immer so nervös.", "a": "wirst" },
+        { "q": "Lena und Jonas ___ uns im Sommer besuchen.", "a": "werden" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿wird, will o würde?",
+      "title_de": "wird, will oder würde?",
+      "icon": "⚠️",
+      "es": "Rodea la palabra que corresponde a la traducción.",
+      "de": "Kreise das richtige Wort ein.",
+      "items": [
+        { "q": "Er [wird|will|würde] kommen. <i>(vendrá)</i>", "a": "wird" },
+        { "q": "Er [wird|will|würde] kommen. <i>(quiere venir)</i>", "a": "will" },
+        { "q": "Er [wird|will|würde] gern kommen. <i>(vendría con gusto)</i>", "a": "würde" },
+        { "q": "Es [wird|will|würde] morgen regnen. <i>(lloverá)</i>", "a": "wird" },
+        { "q": "Ich [werde|will|würde] Pizza essen. <i>(quiero comer pizza)</i>", "a": "will" },
+        { "q": "[Wird|Will|Würde] Jonas Arzt? <i>(¿Jonas va a ser médico?)</i>", "a": "Wird" },
+        { "q": "An deiner Stelle [werde|will|würde] ich das nicht machen. <i>(yo no lo haría)</i>", "a": "würde" },
+        { "q": "Lena [wird|will|würde] Lehrerin werden. <i>(quiere ser profesora)</i>", "a": "will" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Pásalo al futuro",
+      "title_de": "Schreib im Futur I",
+      "icon": "🔮",
+      "es": "Escribe la frase con werden + infinitivo.",
+      "de": "Schreib den Satz im Futur I.",
+      "items": [
+        { "q": "Ich rufe dich an.", "a": "Ich werde dich anrufen." },
+        { "q": "Es regnet.", "a": "Es wird regnen." },
+        { "q": "Wir ziehen nach Hamburg.", "a": "Wir werden nach Hamburg ziehen." },
+        { "q": "Lena hilft dir.", "a": "Lena wird dir helfen." },
+        { "q": "Kommst du zur Party?", "a": "Wirst du zur Party kommen?" },
+        { "q": "Ich höre mit dem Rauchen auf.", "a": "Ich werde mit dem Rauchen aufhören." },
+        { "q": "Ihr lernt viel.", "a": "Ihr werdet viel lernen." },
+        { "q": "Herr Weber schreibt den Bericht.", "a": "Herr Weber wird den Bericht schreiben." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Haz una suposición",
+      "title_de": "Mach eine Vermutung",
+      "icon": "🤔",
+      "es": "Cambia «vielleicht» por werden + wohl.",
+      "de": "Schreib den Satz mit werden + wohl.",
+      "items": [
+        { "q": "Vielleicht ist Jonas krank.", "a": "Jonas wird wohl krank sein." },
+        { "q": "Vielleicht schläft Lena noch.", "a": "Lena wird wohl noch schlafen." },
+        { "q": "Vielleicht ist Mehmet im Laden.", "a": "Mehmet wird wohl im Laden sein." },
+        { "q": "Vielleicht hat Herr Weber keine Zeit.", "a": "Herr Weber wird wohl keine Zeit haben." },
+        { "q": "Vielleicht stimmt das.", "a": "Das wird wohl stimmen." },
+        { "q": "Vielleicht sind die Kinder müde.", "a": "Die Kinder werden wohl müde sein." },
+        { "q": "Vielleicht arbeitet Sophie noch.", "a": "Sophie wird wohl noch arbeiten." },
+        { "q": "Vielleicht kennst du ihn.", "a": "Du wirst ihn wohl kennen." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La mayúscula te dice cuál va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "werde / Ich / anrufen / dich", "a": "Ich werde dich anrufen." },
+        { "q": "wird / Es / regnen / morgen", "a": "Es wird morgen regnen." },
+        { "q": "helfen / mir / du / Wirst", "a": "Wirst du mir helfen?" },
+        { "q": "wohl / Jonas / sein / krank / wird", "a": "Jonas wird wohl krank sein." },
+        { "q": "nächstes Jahr / Sophie / Ärztin / wird", "a": "Sophie wird nächstes Jahr Ärztin." },
+        { "q": "dass / Ich / es / glaube, / regnen / wird", "a": "Ich glaube, dass es regnen wird." },
+        { "q": "werden / Wir / am Montag / fahren / nach Köln", "a": "Wir werden am Montag nach Köln fahren." },
+        { "q": "ob / Ich / nicht, / weiß / ich / schaffen / es / werde", "a": "Ich weiß nicht, ob ich es schaffen werde." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler.",
+      "items": [
+        { "q": "Ich will morgen kommen. <i>(= vendré)</i>", "a": "Ich werde morgen kommen." },
+        { "q": "Du werdst das schaffen.", "a": "Du wirst das schaffen." },
+        { "q": "Er werdet bald 40.", "a": "Er wird bald 40." },
+        { "q": "Ich werde morgen nach Köln fahre.", "a": "Ich werde morgen nach Köln fahren." },
+        { "q": "Ich werde fahren morgen nach Köln.", "a": "Ich werde morgen nach Köln fahren." },
+        { "q": "Ich glaube, dass es wird regnen.", "a": "Ich glaube, dass es regnen wird." },
+        { "q": "Jonas hat Vater geworden.", "a": "Jonas ist Vater geworden." },
+        { "q": "Wir werdet euch helfen.", "a": "Wir werden euch helfen." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Qué significa?",
+      "title_de": "Was bedeutet das?",
+      "icon": "🎭",
+      "es": "Lee la frase alemana y marca si la afirmación es verdadera o falsa.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "<b>Ich werde dich anrufen.</b> → Es una promesa para el futuro.", "a": true },
+        { "q": "<b>Ich werde müde.</b> → Significa «estaré cansado mañana».", "a": false, "why": "Significa «me estoy cansando»: werden + adjetivo." },
+        { "q": "<b>Er wird wohl krank sein.</b> → Hablo de ahora: supongo que está enfermo.", "a": true },
+        { "q": "<b>Morgen fahre ich nach Köln.</b> → Está mal: para el futuro hace falta werden.", "a": false, "why": "Con palabra de tiempo, el presente es lo normal." },
+        { "q": "<b>Ich will kommen.</b> → Significa «vendré».", "a": false, "why": "Significa «quiero venir» (wollen)." },
+        { "q": "<b>Sophie wird 40.</b> → Sophie va a cumplir 40 años.", "a": true },
+        { "q": "<b>Ich würde kommen.</b> → Es futuro: «vendré».", "a": false, "why": "Es condicional: «vendría»." },
+        { "q": "<b>Das Haus wird gebaut.</b> → Aquí werden no es futuro.", "a": true, "why": "werden + participio = pasiva (→ B1-14)." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Fíjate en las pistas.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Te llamaré mañana. <i>(con werden)</i>", "a": "Ich werde dich morgen anrufen." },
+        { "q": "Mañana lloverá.", "a": "Morgen wird es regnen. (O: Es wird morgen regnen.)" },
+        { "q": "¿Me ayudarás?", "a": "Wirst du mir helfen?" },
+        { "q": "Lena estará todavía en la oficina. <i>(suposición)</i>", "a": "Lena wird wohl noch im Büro sein." },
+        { "q": "Mi hermana va a ser médica. <i>(werden + profesión)</i>", "a": "Meine Schwester wird Ärztin." },
+        { "q": "En junio cumplo 30 años.", "a": "Im Juni werde ich 30." },
+        { "q": "Creo que lo conseguiremos. <i>(dass · schaffen)</i>", "a": "Ich glaube, dass wir es schaffen werden." },
+        { "q": "El mes que viene me mudo a Berlín. <i>(sin werden · umziehen)</i>", "a": "Nächsten Monat ziehe ich nach Berlin um." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto. Después marca V o F y contesta.",
+      "de": "Lies den Text und beantworte die Fragen.",
+      "text_title": "Jonas und seine Vorsätze",
+      "text": [
+        "An Silvester sitzen Jonas und Lena auf dem Balkon. Jonas hat eine Liste geschrieben: „Nächstes Jahr werde ich jeden Morgen joggen. Ich werde weniger Kaffee trinken, und ich werde endlich Spanisch lernen.“",
+        "Lena lacht. „Das hast du letztes Jahr auch gesagt!“ Jonas wird ein bisschen rot. „Diesmal wird es anders. Ich habe schon einen Kurs gebucht. Er fängt im Januar an.“",
+        "Lena hat nur einen Vorsatz: Sie wird im Sommer mit Sophie nach Chile reisen. „Und wo ist eigentlich Mehmet?“, fragt Jonas. „Er wird wohl noch im Laden sein“, sagt Lena. „An Silvester hat er immer viele Kunden.“"
+      ],
+      "items": [
+        { "q": "Jonas quiere beber más café.", "tf": true, "a": false, "why": "«Ich werde weniger Kaffee trinken.»" },
+        { "q": "Jonas ya hizo propósitos parecidos el año pasado.", "tf": true, "a": true },
+        { "q": "El curso de español empieza en enero.", "tf": true, "a": true },
+        { "q": "En «Jonas wird ein bisschen rot», ¿qué significa wird?", "a": "Se pone (un poco) rojo: werden + adjetivo = ponerse." },
+        { "q": "¿Sabe Lena seguro dónde está Mehmet? ¿Cómo lo sabes?", "a": "No, es una suposición: «Er wird wohl noch im Laden sein» (wohl)." },
+        { "q": "Copia del texto una frase sobre el futuro sin werden.", "a": "Er fängt im Januar an." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre ti.",
+      "de": "Schreib über dich.",
+      "items": [
+        { "q": "Escribe 3 propósitos para el año que viene con werden.", "lines": 2, "a": "Ej.: Ich werde jeden Tag Deutsch lernen. Ich werde mehr schlafen. Ich werde weniger Zucker essen." },
+        { "q": "Un amigo no contesta al teléfono. Escribe 2 suposiciones con wohl.", "lines": 2, "a": "Ej.: Er wird wohl noch schlafen. Er wird wohl im Kino sein." },
+        { "q": "¿Qué haces el fin de semana que viene? 2 frases en presente con palabra de tiempo.", "lines": 2, "a": "Ej.: Am Samstag besuche ich meine Eltern. Am Sonntag gehe ich ins Kino." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Conjugo werden: ich werde, du <b>wirst</b>, er <b>wird</b>, ihr <b>werdet</b>.", "de": "Ich konjugiere werden." },
+    { "es": "Formo el futuro: werden + infinitivo al final.", "de": "Ich bilde das Futur I." },
+    { "es": "Para planes normales uso el presente con palabra de tiempo.", "de": "Ich benutze das Präsens mit Zeitangabe." },
+    { "es": "Hago promesas, predicciones y suposiciones con werden (y wohl).", "de": "Ich mache Versprechen, Vorhersagen und Vermutungen." },
+    { "es": "Uso werden como «ponerse / hacerse / cumplir»: Ich werde 30.", "de": "Ich benutze werden als Vollverb." },
+    { "es": "No confundo wird, würde y will.", "de": "Ich unterscheide wird, würde und will." }
+  ]
+}

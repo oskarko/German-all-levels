@@ -1,0 +1,847 @@
+{
+  "id": "A1-05",
+  "level": "A1",
+  "kind": "sound",
+  "title": "LA R ALEMANA",
+  "file_title": "La r alemana",
+  "subtitle": "Das deutsche R · gárgara delante, «a» detrás",
+  "icon": "🦁",
+  "map": {
+    "center": "La r alemana <b>no vibra</b>: al principio es una gárgara suave; al final, casi siempre suena <code>a</code>.",
+    "listen": "rot",
+    "nodes": [
+      {
+        "title": "r delante de vocal",
+        "icon": "🔴",
+        "color": "green",
+        "rows": [
+          ["rot", "<code>root</code>"],
+          ["Brot", "<code>broot</code>"],
+          ["warum", "<code>varúm</code>"]
+        ],
+        "after": "gárgara suave al fondo, sin vibrar"
+      },
+      {
+        "title": "Tras vocal larga = a",
+        "icon": "🕐",
+        "color": "blue",
+        "rows": [
+          ["hier", "<code>hiia</code>"],
+          ["Uhr", "<code>uua</code>"],
+          ["der", "<code>deea</code>"]
+        ],
+        "after": "la r final se vuelve una a breve"
+      },
+      {
+        "title": "-er final = a",
+        "icon": "👨",
+        "color": "purple",
+        "rows": [
+          ["Vater", "<code>fáata</code>"],
+          ["Wasser", "<code>vása</code>"],
+          ["aber", "<code>áaba</code>"]
+        ],
+        "after": "nunca «-er» con r de «pera»"
+      },
+      {
+        "title": "ver- er- zer-",
+        "icon": "🧩",
+        "color": "orange",
+        "rows": [
+          ["verstehen", "<code>feashtéeən</code>"],
+          ["erklären", "<code>eakléerən</code>"]
+        ],
+        "after": "suenan fea, ea, tsea; sin acento"
+      },
+      {
+        "title": "¡Nunca rr!",
+        "icon": "🏍️",
+        "color": "red",
+        "html": "La r alemana <b>no vibra</b> con la punta de la lengua: nada de «rrrot» de moto. Es un roce suave al fondo.",
+        "art": "🚫"
+      },
+      {
+        "title": "Receta rápida",
+        "icon": "⚡",
+        "color": "yellow",
+        "html": "Di «aja» muy suave y <b>con voz</b>: esa jota sonora es casi la r alemana. ¡Gárgaras sin agua!",
+        "art": "😮"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["rot → <code>rrot</code> (r de «perro»)"],
+      "good": ["<code>root</code> 🔴"],
+      "note": "La r alemana no vibra con la punta de la lengua: roza al fondo, como una jota suave con voz."
+    },
+    "mini": {
+      "es": "Escribe cómo suena:",
+      "de": "Schreib, wie es klingt.",
+      "items": [
+        { "q": "🔴 rot → ____", "a": "root" },
+        { "q": "👨 Vater → ____", "a": "fáata" },
+        { "q": "📍 hier → ____", "a": "hiia" },
+        { "q": "🍞 Brot → ____", "a": "broot" },
+        { "q": "💧 Wasser → ____", "a": "vása" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Cómo es la r alemana?",
+      "title_de": "Wie klingt das deutsche R?",
+      "icon": "🔎",
+      "es": "El español tiene una de las r más vibrantes de Europa, y por eso la alemana nos cuesta… al revés. En alemán la r <b>no vibra</b> con la punta de la lengua: delante de vocal es un roce suave al fondo de la garganta, casi una jota con voz. Y detrás de vocal larga o en <b>-er</b>, <b>se convierte en <code>a</code></b>: Vater = <code>fáata</code>. <mark>Dos sonidos: gárgara delante, «a» detrás.</mark>",
+      "de": "Das deutsche R hat zwei Formen: vor Vokalen ein weicher Laut hinten im Rachen (rot), nach langen Vokalen und in -er ein vokalisches R, fast wie a (Vater).",
+      "formula": [
+        "*r* + vocal → gárgara (rot)",
+        "vocal larga + *r* → *a* (hier)",
+        "*-er* → *a* (Vater)"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {
+          "part": "tongue",
+          "es": "La punta de la lengua se queda <b>quieta y abajo</b>, detrás de los dientes de abajo. ¡No la levantes! Trabaja la parte de atrás.",
+          "de": "Die Zungenspitze bleibt unten. Der hintere Teil der Zunge arbeitet."
+        },
+        {
+          "part": "throat",
+          "es": "El sonido se hace <b>al fondo</b>, donde haces gárgaras o la jota. El aire roza la campanilla, sin carraspear fuerte.",
+          "de": "Der Laut entsteht hinten, wo man gurgelt."
+        },
+        {
+          "part": "voice",
+          "es": "A diferencia de la jota, la r lleva <b>voz</b>: la garganta vibra (pon la mano en el cuello). Es una jota «con motor».",
+          "de": "Das R ist stimmhaft: Der Hals vibriert."
+        },
+        {
+          "part": "jaw",
+          "es": "Para la r que suena a (Vater, hier), relaja la mandíbula y deja la boca medio abierta, como en una a corta y floja.",
+          "de": "Beim vokalischen R: Kiefer locker, Mund halb offen."
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · r al principio: gárgara suave",
+      "title_de": "R am Wortanfang",
+      "icon": "🔴",
+      "es": "Al principio de palabra, la r es un <b>roce suave al fondo</b> de la garganta: como la jota de «ajo», pero con voz y más flojita. Piensa en la r francesa de «Paris». <mark>Ni vibra ni raspa fuerte.</mark>",
+      "de": "Am Wortanfang spricht man das R hinten im Rachen, weich und stimmhaft.",
+      "formula": [
+        "*r* + ot → *r*oot (rot)"
+      ],
+      "examples": [
+        { "de": "rot", "say": "root", "es": "rojo", "icon": "🔴" },
+        { "de": "das Rad", "say": "das raat", "es": "la rueda, la bici", "icon": "🚲" },
+        { "de": "der Reis", "say": "deea rais", "es": "el arroz", "icon": "🍚" },
+        { "de": "richtig", "say": "ríçtiç", "es": "correcto", "icon": "✅" },
+        { "de": "der Rücken", "say": "deea rükən", "es": "la espalda", "icon": "🎒" },
+        { "de": "der Regen", "say": "deea réeguən", "es": "la lluvia", "icon": "🌧️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Tras consonante y entre vocales",
+      "title_de": "Nach Konsonanten und zwischen Vokalen",
+      "icon": "🍞",
+      "es": "Lo mismo pasa cuando la r va <b>detrás de una consonante</b> (br, fr, dr, gr, tr) o <b>entre dos vocales</b>: Brot, Frau, warum, hören. Siempre es la r suave de garganta, nunca la de «pero» ni la de «perro». En br-, fr-, gr-, deja que la r casi se esconda.",
+      "de": "Nach Konsonanten und zwischen Vokalen ist das R auch konsonantisch: Brot, warum.",
+      "formula": [
+        "B + *r* + ot → b*r*oot (Brot)",
+        "wa + *r* + um → va*r*úm (warum)"
+      ],
+      "examples": [
+        { "de": "das Brot", "say": "das broot", "es": "el pan", "icon": "🍞" },
+        { "de": "die Frau", "say": "dii frau", "es": "la mujer", "icon": "👩" },
+        { "de": "drei", "say": "drai", "es": "tres", "icon": "3️⃣" },
+        { "de": "grün", "say": "grüün", "es": "verde", "icon": "🟢" },
+        { "de": "warum?", "say": "varúm", "es": "¿por qué?", "icon": "🤔" },
+        { "de": "hören", "say": "höörən", "es": "oír", "icon": "👂" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Tras vocal larga = a",
+      "title_de": "Nach langem Vokal: vokalisches R",
+      "icon": "🕐",
+      "es": "Cuando la r va <b>al final de sílaba, detrás de una vocal larga</b>, ya no es gárgara: se vuelve una <code>a</code> breve. hier = <code>hiia</code>, Uhr = <code>uua</code>. Por eso der suena <code>deea</code>. <i>Tras una a larga, la r casi desaparece: Jahr = <code>yaa</code>.</i>",
+      "de": "Nach langem Vokal am Silbenende wird das R vokalisch, fast wie a: hier, Uhr, der.",
+      "formula": [
+        "h + ie + *r* → hii*a* (hier)",
+        "U + h + *r* → uu*a* (Uhr)"
+      ],
+      "examples": [
+        { "de": "hier", "say": "hiia", "es": "aquí", "icon": "📍" },
+        { "de": "mir", "say": "miia", "es": "a mí", "icon": "🙋" },
+        { "de": "die Uhr", "say": "dii uua", "es": "el reloj", "icon": "🕐" },
+        { "de": "die Tür", "say": "dii tüüa", "es": "la puerta", "icon": "🚪" },
+        { "de": "sehr", "say": "<u>s</u>eea", "es": "muy", "icon": "💯" },
+        { "de": "das Jahr", "say": "das yaa", "es": "el año", "icon": "📆" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · -er al final = a",
+      "title_de": "Die Endung -er",
+      "icon": "👨",
+      "es": "La terminación átona <b>-er</b> suena como una <code>a</code> corta y relajada: Vater = <code>fáata</code>, Lehrer = <code>léera</code>. Igual con <b>-ern</b> y <b>-ers</b>: Eltern = <code>éltan</code>, anders = <code>ándas</code>. <mark>Nunca «-er» con r de «pera».</mark>",
+      "de": "Die Endung -er spricht man wie ein kurzes a: Vater, Lehrer, Wasser.",
+      "formula": [
+        "Vat + *er* → fáat*a* (Vater)"
+      ],
+      "examples": [
+        { "de": "der Vater", "say": "deea fáata", "es": "el padre", "icon": "👨" },
+        { "de": "der Lehrer", "say": "deea léera", "es": "el profesor", "icon": "👨‍🏫" },
+        { "de": "das Wasser", "say": "das vása", "es": "el agua", "icon": "💧" },
+        { "de": "aber", "say": "áaba", "es": "pero", "icon": "🔄" },
+        { "de": "die Mutter", "say": "dii múta", "es": "la madre", "icon": "👩" },
+        { "de": "das Fenster", "say": "das fénsta", "es": "la ventana", "icon": "🪟" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Tras vocal corta: r ligera",
+      "title_de": "Nach kurzem Vokal",
+      "icon": "🪶",
+      "es": "Detrás de una <b>vocal corta</b> (Herr, Kirche, Morgen, Wort) muchos alemanes hacen una r de garganta muy suave, y otros casi la convierten en a. En esta colección la escribimos <code>r</code>, pero que sea <b>ligera</b>. <i>La r de punta de lengua se oye en Baviera, Austria y Suiza (→ B1-02); en el estándar, mejor la de garganta.</i>",
+      "de": "Nach kurzem Vokal: ein leichtes R oder fast ein a. Das Zungenspitzen-R ist regional.",
+      "examples": [
+        { "de": "der Herr", "say": "deea her", "es": "el señor", "icon": "🎩" },
+        { "de": "Berlin", "say": "berlíin", "es": "Berlín", "icon": "🐻" },
+        { "de": "die Kirche", "say": "dii kírçə", "es": "la iglesia", "icon": "⛪" },
+        { "de": "der Morgen", "say": "deea mórgən", "es": "la mañana", "icon": "🌅" },
+        { "de": "das Wort", "say": "das vort", "es": "la palabra", "icon": "💬" },
+        { "de": "die Arbeit", "say": "dii árbait", "es": "el trabajo", "icon": "💼" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · ver-, er-, zer- sin acento",
+      "title_de": "Die Vorsilben ver-, er-, zer-",
+      "icon": "🧩",
+      "es": "Los prefijos átonos <b>ver-</b>, <b>er-</b> y <b>zer-</b> suenan <code>fea</code>, <code>ea</code> y <code>tsea</code>: la r se vuelve a. Y el acento nunca cae en ellos, sino en la raíz (→ A1-10): verstehen = <code>feashtéeən</code>.",
+      "de": "Die unbetonten Vorsilben ver-, er- und zer- spricht man mit vokalischem R.",
+      "formula": [
+        "*ver* + stehen → *fea*shtéeən"
+      ],
+      "examples": [
+        { "de": "verstehen", "say": "feashtéeən", "es": "entender", "icon": "💡" },
+        { "de": "vergessen", "say": "feaguésən", "es": "olvidar", "icon": "🤷" },
+        { "de": "verkaufen", "say": "feakáufən", "es": "vender", "icon": "🏷️" },
+        { "de": "erzählen", "say": "eatséelən", "es": "contar (una historia)", "icon": "🗣️" },
+        { "de": "erklären", "say": "eakléerən", "es": "explicar", "icon": "👩‍🏫" },
+        { "de": "zerstören", "say": "tseashtöörən", "es": "destruir", "icon": "💥" }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {
+          "de": "rot",
+          "ipa": "ʁoːt",
+          "say": "root",
+          "es": "rojo",
+          "icon": "🔴",
+          "anchor": "<b>jo</b>ta con voz 🎤",
+          "tip": "Di «jota» muy flojito y con voz: esa es la r. Luego alarga la o: root."
+        },
+        {
+          "de": "Rose",
+          "ipa": "ˈʁoːzə",
+          "say": "róo<u>s</u>ə",
+          "es": "rosa",
+          "icon": "🌹",
+          "anchor": "<b>ro</b>sa a la francesa 🇫🇷",
+          "tip": "Di «rosa» como un francés, con la r al fondo y la s zumbando: RÓO-sə."
+        },
+        {
+          "de": "Frau",
+          "ipa": "fʁaʊ̯",
+          "say": "frau",
+          "es": "mujer",
+          "icon": "👩",
+          "anchor": "<b>frau</b>de 🕵️",
+          "tip": "«Fraude» sin «-de» y con la r escondida al fondo: frau."
+        },
+        {
+          "de": "Brot",
+          "ipa": "bʁoːt",
+          "say": "broot",
+          "es": "pan",
+          "icon": "🍞",
+          "anchor": "<b>bro</b>te 🌱",
+          "tip": "«Brote» con la o larga y sin la e: broot. La r, suavecita."
+        },
+        {
+          "de": "mir",
+          "ipa": "miːɐ̯",
+          "say": "miia",
+          "es": "a mí",
+          "icon": "🙋",
+          "anchor": "<b>mía</b> 💝",
+          "tip": "«Mía» con la i larga: mii-a. ¡Sin r!"
+        },
+        {
+          "de": "dir",
+          "ipa": "diːɐ̯",
+          "say": "diia",
+          "es": "a ti",
+          "icon": "👉",
+          "anchor": "<b>día</b> ☀️",
+          "tip": "«Día» con la i larga: dii-a. Wie geht es dir? = ¿Qué tal estás?"
+        },
+        {
+          "de": "der",
+          "ipa": "deːɐ̯",
+          "say": "deea",
+          "es": "el",
+          "icon": "👨",
+          "anchor": "i<b>dea</b> 💡",
+          "tip": "«Idea» sin la i, con la e larga: deea. El artículo más frecuente del alemán."
+        },
+        {
+          "de": "Uhr",
+          "ipa": "uːɐ̯",
+          "say": "uua",
+          "es": "reloj, hora",
+          "icon": "🕐",
+          "anchor": "gr<b>úa</b> 🏗️",
+          "tip": "«Grúa» sin la gr: uu-a. ¿Qué hora es? Wie viel Uhr ist es?"
+        },
+        {
+          "de": "Vater",
+          "ipa": "ˈfaːtɐ",
+          "say": "fáata",
+          "es": "padre",
+          "icon": "👨",
+          "anchor": "<b>fata</b> morgana 🏜️",
+          "tip": "«Fata» con la primera a larga: FÁA-ta. La v alemana suena f."
+        },
+        {
+          "de": "aber",
+          "ipa": "ˈaːbɐ",
+          "say": "áaba",
+          "es": "pero",
+          "icon": "🔄",
+          "anchor": "<b>haba</b> 🫘",
+          "tip": "«Haba» con la primera a larga: ÁA-ba."
+        },
+        {
+          "de": "Messer",
+          "ipa": "ˈmɛsɐ",
+          "say": "mésa",
+          "es": "cuchillo",
+          "icon": "🔪",
+          "anchor": "<b>mesa</b> 🍽️",
+          "tip": "El cuchillo está en la mesa: Messer suena casi igual que «mesa»."
+        },
+        {
+          "de": "Butter",
+          "ipa": "ˈbʊtɐ",
+          "say": "búta",
+          "es": "mantequilla",
+          "icon": "🧈",
+          "anchor": "<b>buta</b>no 🔥",
+          "tip": "«Butano» sin «-no»: BÚ-ta. Nada de «búter»."
+        },
+        {
+          "de": "oder",
+          "ipa": "ˈoːdɐ",
+          "say": "óoda",
+          "es": "o",
+          "icon": "🔀",
+          "anchor": "<b>oda</b> 📜",
+          "tip": "Una oda, con la o larga: ÓO-da. Tee oder Kaffee?"
+        },
+        {
+          "de": "Wasser",
+          "ipa": "ˈvasɐ",
+          "say": "vása",
+          "es": "agua",
+          "icon": "💧",
+          "anchor": "<s>váser</s> → <b>vasa</b> 🥛",
+          "tip": "Ancla de aviso: nunca «váser». Piensa en un vaso de agua y acaba en a: VÁ-sa."
+        }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        { "q": "rot", "es": "rojo" },
+        { "q": "Vater", "es": "padre" },
+        { "q": "hier", "es": "aquí" },
+        { "q": "warum", "es": "por qué" },
+        { "q": "Wasser", "es": "agua" },
+        { "q": "verstehen", "es": "entender" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "¿Gárgara o «a»?",
+      "title_de": "Konsonantisches oder vokalisches R?",
+      "icon": "🧭",
+      "head": ["Dónde va la r", "Suena", "Figurada", "Ejemplos"],
+      "rows": [
+        ["al principio", "gárgara suave", "<code>r</code>", "rot, Rad, Regen"],
+        ["tras consonante", "gárgara suave", "<code>r</code>", "Brot, Frau, grün"],
+        ["entre vocales", "gárgara suave", "<code>r</code>", "warum, hören, Tiere"],
+        ["tras vocal larga, al final", "a breve", "<code>a</code>", "hier, Uhr, der"],
+        ["tras a larga", "a larga", "<code>aa</code>", "Jahr, Haar"],
+        ["-er, -ern, -ers átonos", "a corta", "<code>a</code>", "Vater, Eltern, anders"],
+        ["ver-, er-, zer-", "a breve", "<code>ea</code>", "verstehen, erklären"],
+        ["tras vocal corta", "r ligera (o casi a)", "<code>r</code>", "Herr, Kirche, Wort"]
+      ],
+      "note": "La pregunta clave: ¿qué hay <b>detrás</b> de la r? Si es una vocal, gárgara. Si no, casi siempre <code>a</code>. Por eso, si el plural añade una vocal, ¡vuelve la gárgara!: Tür → Türen.",
+      "note_de": "Vor einem Vokal: konsonantisches R. Sonst meistens vokalisches R."
+    },
+    {
+      "t": "pairs",
+      "title": "La r vuelve en el plural",
+      "title_de": "Das R kommt zurück",
+      "icon": "👯",
+      "items": [
+        {
+          "a": { "de": "Tür", "ipa": "tyːɐ̯", "say": "tüüa", "es": "puerta", "icon": "🚪" },
+          "b": { "de": "Türen", "ipa": "ˈtyːʁən", "say": "tüürən", "es": "puertas", "icon": "🚪" },
+          "tip": "Una puerta con «a»; muchas puertas con gárgara."
+        },
+        {
+          "a": { "de": "Uhr", "ipa": "uːɐ̯", "say": "uua", "es": "reloj", "icon": "🕐" },
+          "b": { "de": "Uhren", "ipa": "ˈuːʁən", "say": "úurən", "es": "relojes", "icon": "⌚" },
+          "tip": "Detrás de la r aparece una vocal: vuelve la r."
+        },
+        {
+          "a": { "de": "Jahr", "ipa": "jaːɐ̯", "say": "yaa", "es": "año", "icon": "📆" },
+          "b": { "de": "Jahre", "ipa": "ˈjaːʁə", "say": "yáarə", "es": "años", "icon": "🗓️" },
+          "tip": "«Ein Jahr» casi sin r; «zehn Jahre» con r suave."
+        },
+        {
+          "a": { "de": "Lehrer", "ipa": "ˈleːʁɐ", "say": "léera", "es": "profesor", "icon": "👨‍🏫" },
+          "b": { "de": "Lehrerin", "ipa": "ˈleːʁəʁɪn", "say": "léerərin", "es": "profesora", "icon": "👩‍🏫" },
+          "tip": "Con -in detrás, la -er deja de ser a: LÉE-rə-rin."
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Der Lehrer trinkt Wasser.", "say": "deea léera trinkt vása", "es": "El profesor bebe agua.", "icon": "💧" },
+        { "de": "Mein Vater ist hier.", "say": "main fáata ist hiia", "es": "Mi padre está aquí.", "icon": "👨" },
+        { "de": "Warum? Ich verstehe das nicht.", "say": "varúm? iç feashtéeə das niçt", "es": "¿Por qué? No lo entiendo.", "icon": "🤔" },
+        { "de": "Wie viel Uhr ist es?", "say": "vii fiil uua ist es", "es": "¿Qué hora es?", "icon": "🕐" },
+        { "de": "Das Brot ist sehr gut.", "say": "das broot ist <u>s</u>eea guut", "es": "El pan está muy bueno.", "icon": "🍞" },
+        { "de": "Die Tür ist rot.", "say": "dii tüüa ist root", "es": "La puerta es roja.", "icon": "🚪" },
+        { "de": "Meine Mutter wohnt in Berlin.", "say": "máinə múta voont in berlíin", "es": "Mi madre vive en Berlín.", "icon": "🐻" },
+        { "de": "Ich höre Radio.", "say": "iç höörə ráadio", "es": "Escucho la radio.", "icon": "📻" },
+        { "de": "Wir trinken Wasser oder Bier.", "say": "viia trínkən vása óoda biia", "es": "Bebemos agua o cerveza.", "icon": "🍺" },
+        { "de": "Das Fenster ist offen.", "say": "das fénsta ist ófən", "es": "La ventana está abierta.", "icon": "🪟" },
+        { "de": "Herr Weber ist Lehrer.", "say": "her véeba ist léera", "es": "El señor Weber es profesor.", "icon": "👨‍🏫" },
+        { "de": "Guten Morgen, Frau Schmidt!", "say": "gúutən mórgən, frau shmit", "es": "¡Buenos días, señora Schmidt!", "icon": "🌅" },
+        { "de": "Ich vergesse immer alles.", "say": "iç feaguésə íma áləs", "es": "Siempre me olvido de todo.", "icon": "🤷" },
+        { "de": "Zwei Brötchen und Butter, bitte.", "say": "tsvai bröötçən unt búta, bítə", "es": "Dos panecillos y mantequilla, por favor.", "icon": "🥐" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "carraspeo",
+      "title": "¡Caza al Carraspeo!",
+      "title_de": "Fang das Räuspern!",
+      "items": [
+        {
+          "bad": "rot → <code>rrot</code>",
+          "good": "<code>root</code>",
+          "why": "Nada de r de «perro»: la alemana no vibra. Y la o es larga.",
+          "why_de": "Das deutsche R ist kein Zungenspitzen-R."
+        },
+        {
+          "bad": "Vater → <code>fáter</code>",
+          "good": "<code>fáata</code>",
+          "why": "La -er final suena a. Y la v suena f.",
+          "why_de": "-er spricht man wie a."
+        },
+        {
+          "bad": "hier → <code>hiir</code>",
+          "good": "<code>hiia</code>",
+          "why": "Tras vocal larga, la r final suena a.",
+          "why_de": "Nach langem Vokal ist das R vokalisch."
+        },
+        {
+          "bad": "Wasser → <code>váser</code>",
+          "good": "<code>vása</code>",
+          "why": "-er = a. Con «váser» suena muy de guiri.",
+          "why_de": "Wasser endet auf a."
+        },
+        {
+          "bad": "verstehen → <code>berstéjen</code>",
+          "good": "<code>feashtéeən</code>",
+          "why": "ver- = fea; st- = sht; y la h entre vocales no suena.",
+          "why_de": "ver- spricht man mit vokalischem R."
+        },
+        {
+          "bad": "Brot → <code>brot</code> (r de «brote»)",
+          "good": "<code>broot</code>",
+          "why": "Tras consonante, la r también es de garganta. Y la o es larga.",
+          "why_de": "Auch nach Konsonanten: R hinten im Rachen."
+        },
+        {
+          "bad": "Lehrer → <code>lérer</code>",
+          "good": "<code>léera</code>",
+          "why": "La h no suena y alarga la e; la -er final es a: LÉE-ra.",
+          "why_de": "Lehrer: langes e und -er wie a."
+        },
+        {
+          "bad": "Uhr → <code>ur</code>",
+          "good": "<code>uua</code>",
+          "why": "u larga y una a suave. Con «ur» suena muy español.",
+          "why_de": "Uhr: langes u und vokalisches R."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "En la panadería",
+      "title_de": "In der Bäckerei",
+      "lines": [
+        { "who": "Frau Schmidt", "de": "Guten Morgen! Was darf es sein?", "say": "gúutən mórgən! vas darf es <u>s</u>ain?", "es": "¡Buenos días! ¿Qué le pongo?" },
+        { "who": "Lena", "de": "Guten Morgen! Ein Brot und vier Brötchen, bitte.", "say": "gúutən mórgən! ain broot unt fiia bröötçən, bítə", "es": "¡Buenos días! Un pan y cuatro panecillos, por favor." },
+        { "who": "Frau Schmidt", "de": "Gern. Sonst noch etwas?", "say": "guern. <u>s</u>onst noj étvas?", "es": "Con gusto. ¿Algo más?" },
+        { "who": "Lena", "de": "Ja, Butter und eine Flasche Wasser.", "say": "yaa, búta unt áinə fláshə vása", "es": "Sí, mantequilla y una botella de agua." },
+        { "who": "Frau Schmidt", "de": "Das macht zehn Euro dreißig.", "say": "das majt tseen óiro dráisiç", "es": "Son diez euros con treinta." },
+        { "who": "Lena", "de": "Vier Euro?", "say": "fiia óiro?", "es": "¿Cuatro euros?" },
+        { "who": "Frau Schmidt", "de": "Nein, zehn! Nicht vier.", "say": "nain, tseen! niçt fiia", "es": "¡No, diez! No cuatro." },
+        { "who": "Lena", "de": "Ach so! Hier, bitte. Danke sehr!", "say": "aj <u>s</u>oo! hiia, bítə. dánkə <u>s</u>eea!", "es": "¡Ah, vale! Aquí tiene. ¡Muchas gracias!" }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo entrenarlo en 5 pasos",
+      "title_de": "In 5 Schritten trainieren",
+      "items": [
+        { "es": "Di «ajo» y quédate en la jota, alargándola: «jjj».", "de": "Sag ein langes ch wie in ach." },
+        { "es": "Ahora <b>añade voz</b> y aflójala: la garganta vibra y la jota se vuelve una gárgara suave. Esa es la r.", "de": "Jetzt mit Stimme und weicher: Das ist das R." },
+        { "es": "Ponla delante de una vocal: ra, ro, ru… y luego: rot, Rad, Reis, warum.", "de": "Vor Vokalen üben: rot, Rad, Reis, warum." },
+        { "es": "Para la r final, no hagas nada raro: di la vocal larga y una «a» floja: hier = hii-a, Vater = fáa-ta.", "de": "Am Ende: langer Vokal plus a." },
+        { "es": "Lee las parejas Tür/Türen y Uhr/Uhren. Escanea los QR, escucha y <b>grábate</b>. Compara.", "de": "Paare üben, zuhören, dich aufnehmen und vergleichen." }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas",
+      "title_de": "Zungenbrecher",
+      "items": [
+        {
+          "de": "Blaukraut bleibt Blaukraut und Brautkleid bleibt Brautkleid.",
+          "say": "bláukraut blaipt bláukraut unt bráutklait blaipt bráutklait",
+          "es": "La lombarda sigue siendo lombarda y el vestido de novia sigue siendo vestido de novia."
+        },
+        {
+          "de": "Der Lehrer trinkt Wasser, aber der Vater trinkt Bier.",
+          "say": "deea léera trinkt vása, áaba deea fáata trinkt biia",
+          "es": "El profesor bebe agua, pero el padre bebe cerveza."
+        },
+        {
+          "de": "Rudi rennt rückwärts rund um Rom.",
+          "say": "rúudi rent rükverts runt um room",
+          "es": "Rudi corre hacia atrás alrededor de Roma."
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Delante, gárgara; detrás, «a»",
+      "title_de": "Vorne gurgeln, hinten a",
+      "es": "Para saber qué r toca, mira <b>qué hay detrás</b>. ¿Una vocal? Gárgara suave: rot, warum, Türen. ¿Nada, o una consonante tras vocal larga? <code>a</code>: hier, Vater, Uhr. Y si se te escapa una r española, tranquilo: te entenderán. Pero la «a» final te hará sonar muchísimo más alemán.",
+      "de": "Vor einem Vokal gurgelst du leicht. Am Ende sagst du a."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Gárgara o «a»?",
+      "title_de": "R oder a?",
+      "icon": "🔍",
+      "es": "Mira qué hay detrás de la r y rodea cómo suena: <b>r</b> (gárgara) o <b>a</b>.",
+      "de": "Kreise ein: r oder a?",
+      "items": [
+        { "q": "rot → [r|a]", "a": "r" },
+        { "q": "Vater → [r|a]", "a": "a" },
+        { "q": "hier → [r|a]", "a": "a" },
+        { "q": "Brot → [r|a]", "a": "r" },
+        { "q": "warum → [r|a]", "a": "r" },
+        { "q": "Uhr → [r|a]", "a": "a" },
+        { "q": "Wasser → [r|a]", "a": "a" },
+        { "q": "Regen → [r|a]", "a": "r" },
+        { "q": "mir → [r|a]", "a": "a" },
+        { "q": "hören → [r|a]", "a": "r" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Clasifica",
+      "title_de": "Ordne zu",
+      "icon": "🗂️",
+      "es": "Di cada palabra en voz alta y escríbela en su columna.",
+      "de": "Sag jedes Wort laut und schreib es in die richtige Spalte.",
+      "cats": [
+        { "name": "🔴 gárgara (r)", "words": ["rot", "Brot", "Frau", "warum", "Regen", "grün", "hören", "Reis"] },
+        { "name": "🕐 a tras vocal larga", "words": ["hier", "mir", "Uhr", "Tür", "sehr", "vier"] },
+        { "name": "👨 -er = a", "words": ["Vater", "Lehrer", "Wasser", "aber", "Mutter", "Butter"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une cada palabra con su sonido",
+      "title_de": "Verbinde Wort und Klang",
+      "icon": "🔗",
+      "es": "Une la palabra con su pronunciación figurada.",
+      "de": "Verbinde jedes Wort mit seiner Aussprache.",
+      "pairs": [
+        ["rot", "<code>root</code>"],
+        ["Vater", "<code>fáata</code>"],
+        ["hier", "<code>hiia</code>"],
+        ["Uhr", "<code>uua</code>"],
+        ["Brot", "<code>broot</code>"],
+        ["Wasser", "<code>vása</code>"],
+        ["warum", "<code>varúm</code>"],
+        ["verstehen", "<code>feashtéeən</code>"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Escribe cómo suena",
+      "title_de": "Schreib, wie es klingt",
+      "icon": "✍️",
+      "es": "Escribe la pronunciación figurada: <b>r</b> para la gárgara, <b>a</b> para la r vocálica. Vocal larga = doble.",
+      "de": "Schreib die Aussprache auf.",
+      "items": [
+        { "q": "🚲 Rad → ____", "a": "raat" },
+        { "q": "🙋 mir → ____", "a": "miia" },
+        { "q": "👨‍🏫 Lehrer → ____", "a": "léera" },
+        { "q": "🟢 grün → ____", "a": "grüün" },
+        { "q": "🔄 aber → ____", "a": "áaba" },
+        { "q": "🚪 Tür → ____", "a": "tüüa" },
+        { "q": "3️⃣ drei → ____", "a": "drai" },
+        { "q": "👩 Mutter → ____", "a": "múta" },
+        { "q": "👨 der → ____", "a": "deea" },
+        { "q": "🪟 Fenster → ____", "a": "fénsta" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Completa los huecos. En la última columna escribe r (gárgara) o a.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Alemán", "Español", "Suena", "¿r o a?"],
+      "rows": [
+        ["rot", "rojo", "?root", "?r"],
+        ["Vater", "?padre", "fáata", "?a"],
+        ["?hier", "aquí", "hiia", "a"],
+        ["Brot", "?pan", "?broot", "r"],
+        ["Uhr", "?reloj", "uua", "?a"],
+        ["?Wasser", "agua", "vása", "?a"],
+        ["warum", "?por qué", "?varúm", "r"],
+        ["Frau", "mujer", "?frau", "?r"]
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte. Pista: ver-, er- y zer- nunca llevan el acento.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        { "syl": ["ver", "ste", "hen"], "s": 1, "es": "entender" },
+        { "syl": ["ver", "ges", "sen"], "s": 1, "es": "olvidar" },
+        { "syl": ["er", "zäh", "len"], "s": 1, "es": "contar" },
+        { "syl": ["er", "klä", "ren"], "s": 1, "es": "explicar" },
+        { "syl": ["zer", "stö", "ren"], "s": 1, "es": "destruir" },
+        { "syl": ["Va", "ter"], "s": 0, "es": "padre" },
+        { "syl": ["Leh", "rer"], "s": 0, "es": "profesor" },
+        { "syl": ["wa", "rum"], "s": 1, "es": "por qué" },
+        { "syl": ["Ber", "lin"], "s": 1, "es": "Berlín" },
+        { "syl": ["ver", "kau", "fen"], "s": 1, "es": "vender" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "La r alemana vibra como la de «perro».", "a": false, "why": "es un roce suave de garganta" },
+        { "q": "En «Vater», la -er final suena casi como una a.", "a": true },
+        { "q": "En «hier» se oye una r fuerte al final.", "a": false, "why": "suena <code>hiia</code>" },
+        { "q": "En «Brot» la r es de garganta.", "a": true },
+        { "q": "El prefijo ver- suena <code>fea</code>.", "a": true },
+        { "q": "En «Türen» vuelve a oírse la r.", "a": true },
+        { "q": "La r de punta de lengua no se oye nunca en alemán.", "a": false, "why": "se oye en Baviera, Austria y Suiza" },
+        { "q": "«Messer» suena casi como «mesa».", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Del singular al plural",
+      "title_de": "Vom Singular zum Plural",
+      "icon": "🔁",
+      "es": "Escribe el plural y cómo suena. Fíjate: la terminación pone una vocal detrás de la r, así que la <code>a</code> vuelve a ser <code>r</code>.",
+      "de": "Schreib den Plural und die Aussprache.",
+      "items": [
+        { "q": "die Tür (puerta)", "a": "die Türen · <code>tüürən</code>" },
+        { "q": "die Uhr (reloj)", "a": "die Uhren · <code>úurən</code>" },
+        { "q": "das Jahr (año)", "a": "die Jahre · <code>yáarə</code>" },
+        { "q": "das Tier (animal)", "a": "die Tiere · <code>tíirə</code>" },
+        { "q": "das Haar (pelo)", "a": "die Haare · <code>háarə</code>" },
+        { "q": "das Ohr (oreja)", "a": "die Ohren · <code>óorən</code>" },
+        { "q": "das Meer (mar)", "a": "die Meere · <code>méerə</code>" },
+        { "q": "das Bier (cerveza)", "a": "die Biere · <code>bíirə</code>" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la pronunciación",
+      "title_de": "Korrigiere die Aussprache",
+      "icon": "🩹",
+      "es": "Cada pronunciación figurada tiene un fallo. Escríbela bien.",
+      "de": "Jede Aussprache hat einen Fehler. Korrigiere sie.",
+      "items": [
+        { "q": "rot → <code>rrot</code>", "a": "root" },
+        { "q": "Vater → <code>fáter</code>", "a": "fáata" },
+        { "q": "hier → <code>hiir</code>", "a": "hiia" },
+        { "q": "Wasser → <code>váser</code>", "a": "vása" },
+        { "q": "Uhr → <code>ur</code>", "a": "uua" },
+        { "q": "aber → <code>áber</code>", "a": "áaba" },
+        { "q": "verstehen → <code>berstéjen</code>", "a": "feashtéeən" },
+        { "q": "Lehrer → <code>lérer</code>", "a": "léera" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena y dilo",
+      "title_de": "Ordne und sag es",
+      "icon": "🧱",
+      "es": "Ordena las palabras y lee la frase en voz alta. ¿Qué r suenan a?",
+      "de": "Ordne die Wörter und lies den Satz laut.",
+      "items": [
+        { "q": "trinkt / Der / Wasser / Lehrer", "a": "Der Lehrer trinkt Wasser." },
+        { "q": "ist / hier / Mein / Vater", "a": "Mein Vater ist hier." },
+        { "q": "nicht / verstehe / Ich / das", "a": "Ich verstehe das nicht." },
+        { "q": "ist / rot / Die / Tür", "a": "Die Tür ist rot." },
+        { "q": "Uhr / Wie / ist / es / viel", "a": "Wie viel Uhr ist es?" },
+        { "q": "Brot / sehr / Das / ist / gut", "a": "Das Brot ist sehr gut." }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez.",
+      "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        { "q": "Rot!", "say": "root" },
+        { "q": "Hier, bitte.", "say": "hiia, bítə" },
+        { "q": "Warum?", "say": "varúm" },
+        { "q": "Der Vater.", "say": "deea fáata" },
+        { "q": "Wasser oder Bier?", "say": "vása óoda biia" },
+        { "q": "Ich verstehe.", "say": "iç feashtéeə" },
+        { "q": "Drei Brote, bitte.", "say": "drai bróotə, bítə" },
+        { "q": "Herr Weber ist mein Lehrer.", "say": "her véeba ist main léera" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán (los sustantivos, con su artículo). Después dilo en voz alta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        { "q": "rojo", "a": "rot (<code>root</code>)" },
+        { "q": "el padre", "a": "der Vater (<code>deea fáata</code>)" },
+        { "q": "aquí", "a": "hier (<code>hiia</code>)" },
+        { "q": "el pan", "a": "das Brot (<code>das broot</code>)" },
+        { "q": "el agua", "a": "das Wasser (<code>das vása</code>)" },
+        { "q": "el reloj", "a": "die Uhr (<code>dii uua</code>)" },
+        { "q": "¿por qué?", "a": "warum? (<code>varúm</code>)" },
+        { "q": "pero", "a": "aber (<code>áaba</code>)" },
+        { "q": "la puerta", "a": "die Tür (<code>dii tüüa</code>)" },
+        { "q": "entender", "a": "verstehen (<code>feashtéeən</code>)" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de erres",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 palabras con r. Dila en voz alta cada vez que encuentres una: ¿gárgara o «a»?",
+      "de": "Finde 10 Wörter mit R.",
+      "words": ["Vater", "Brot", "Wasser", "Uhr", "rot", "Lehrer", "Mutter", "Butter", "Regen", "Tier"],
+      "clues": ["Vater · padre", "Brot · pan", "Wasser · agua", "Uhr · reloj", "rot · rojo", "Lehrer · profesor", "Mutter · madre", "Butter · mantequilla", "Regen · lluvia", "Tier · animal"]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y caza las erres",
+      "title_de": "Lies und finde das R",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Frühstück bei Sophie",
+      "text": [
+        "Sophie und ihr Vater frühstücken. Es gibt Brot, Butter und Kaffee.",
+        "Der Vater fragt: „Warum trinkst du Wasser?“ Sophie sagt: „Ich trinke immer Wasser. Kaffee ist nicht gut für mich.“ Um acht Uhr gehen sie zur Arbeit."
+      ],
+      "items": [
+        { "q": "¿Qué bebe Sophie?", "a": "Agua (Wasser, <code>vása</code>)." },
+        { "q": "Escribe 3 palabras del texto con r de garganta.", "a": "Brot, frühstücken, fragt, Warum, trinkst, trinke (tres cualesquiera)." },
+        { "q": "Escribe 3 palabras del texto con una r que suena a.", "a": "ihr, Der, Vater, Butter, Wasser, immer, für, Uhr, zur (tres cualesquiera)." },
+        { "q": "Sophie toma café.", "tf": true, "a": false },
+        { "q": "Van al trabajo a las ocho.", "tf": true, "a": true },
+        { "q": "En «Vater» la r suena <code>a</code>.", "tf": true, "a": true }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe 3 frases tuyas con palabras de esta ficha. Léelas en voz alta y grábate.",
+      "de": "Schreib drei Sätze und nimm dich auf.",
+      "items": [
+        { "q": "Pide algo en la panadería (Brot, Brötchen, Butter…).", "lines": 2, "a": "Ej.: Ein Brot und drei Brötchen, bitte." },
+        { "q": "Una frase sobre tu familia (Vater, Mutter…).", "lines": 2, "a": "Ej.: Mein Vater ist Lehrer." },
+        { "q": "Una pregunta con warum.", "lines": 2, "a": "Ej.: Warum trinkst du Wasser?" }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Digo la r de garganta sin vibrar: <code>root</code>, <code>broot</code>.", "de": "Ich spreche das R hinten, ohne zu rollen." },
+    { "es": "Digo la -er final como <code>a</code>: Vater, Wasser, aber.", "de": "-er spreche ich wie a." },
+    { "es": "Tras vocal larga, mi r suena a: hier = <code>hiia</code>.", "de": "Nach langem Vokal: vokalisches R." },
+    { "es": "Digo ver- y er- sin acento: <code>feashtéeən</code>.", "de": "Ich spreche ver- und er- richtig." },
+    { "es": "Oigo cómo vuelve la r en el plural: Tür → Türen.", "de": "Ich höre das R im Plural: Türen." },
+    { "es": "Sé decir el trabalenguas del Blaukraut.", "de": "Ich kann den Zungenbrecher sagen." }
+  ]
+}

@@ -1,0 +1,891 @@
+{
+  "id": "A1-03",
+  "level": "A1",
+  "kind": "sound",
+  "title": "LAS <em>DIÉRESIS</em>: Ä, Ö, Ü",
+  "file_title": "Las diéresis Ä Ö Ü",
+  "subtitle": "Die Umlaute · los dos puntitos que cambian el sonido",
+  "icon": "🫧",
+  "map": {
+    "center": "Los dos puntitos (<b>Umlaut</b>) cambian el sonido <b>y la palabra</b>: <b>schon</b> es «ya», <b>schön</b> es «bonito».",
+    "listen": "schön",
+    "nodes": [
+      {
+        "title": "ä = e",
+        "icon": "🧀",
+        "color": "green",
+        "rows": [
+          ["Käse", "<code>kée<u>s</u>ə</code>"],
+          ["Äpfel", "<code>épfəl</code>"]
+        ],
+        "after": "la más fácil: es nuestra e"
+      },
+      {
+        "title": "ö = e con labios de o",
+        "icon": "😗",
+        "color": "blue",
+        "rows": [
+          ["schön", "<code>shöön</code>"],
+          ["zwölf", "<code>tsvölf</code>"]
+        ],
+        "after": "lengua de e, morritos de o"
+      },
+      {
+        "title": "ü = i con labios de u",
+        "icon": "😙",
+        "color": "purple",
+        "rows": [
+          ["Tür", "<code>tüüa</code>"],
+          ["fünf", "<code>fünf</code>"]
+        ],
+        "after": "lengua de i, morritos de u"
+      },
+      {
+        "title": "Largas y cortas",
+        "icon": "⏳",
+        "color": "orange",
+        "rows": [
+          ["schön · können", "<code>shöön · könən</code>"],
+          ["Tür · Hütte", "<code>tüüa · hütə</code>"]
+        ],
+        "after": "mismas señales que en A1-02"
+      },
+      {
+        "title": "¡Cambia el sentido!",
+        "icon": "⚠️",
+        "color": "pink",
+        "rows": [
+          ["schon · schön", "ya · bonito"],
+          ["Mutter · Mütter", "madre · madres"],
+          ["vier · für", "cuatro · para"]
+        ]
+      },
+      {
+        "title": "Sin teclado alemán",
+        "icon": "⌨️",
+        "color": "red",
+        "rows": [
+          ["ä ö ü ß", "ae oe ue ss"],
+          ["Typ", "<code>tüüp</code> (y = ü)"]
+        ],
+        "after": "München → Muenchen"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["für → «fir»", "schön → «shon»"],
+      "good": ["<code>füüa</code>", "<code>shöön</code>"],
+      "note": "Sin morritos, für suena a vier («cuatro») y schön a schon («ya»). ¡Redondea los labios!"
+    },
+    "mini": {
+      "es": "Escribe cómo suena:",
+      "de": "Schreib, wie es klingt.",
+      "items": [
+        { "q": "🧀 Käse → ____", "a": "kée<u>s</u>ə" },
+        { "q": "😍 schön → ____", "a": "shöön" },
+        { "q": "🚪 Tür → ____", "a": "tüüa" },
+        { "q": "🖐️ fünf → ____", "a": "fünf" },
+        { "q": "👬 Brüder → ____", "a": "brüüda" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Tres letras con puntitos",
+      "title_de": "Drei Buchstaben mit Punkten",
+      "icon": "🔎",
+      "es": "El alemán tiene tres vocales con dos puntos encima, el <b>Umlaut</b>: <b>ä, ö, ü</b>. No son adornos: <mark>cambian el sonido y el significado</mark>. Mutter es «madre»; Mütter, «madres». La ä es fácil (es nuestra e). La ö y la ü no existen en español, pero salen con un truco de boca. En la figurada las verás tal cual: <code>ö</code>, <code>ü</code>, y dobles si son largas: <code>shöön</code>, <code>tüüa</code>.",
+      "de": "ä, ö und ü heißen Umlaute. Sie ändern den Klang und die Bedeutung.",
+      "formula": [
+        "ä → *e* (Käse → kée<u>s</u>ə)",
+        "ö → *e* + labios de o · ü → *i* + labios de u"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {
+          "part": "tongue",
+          "es": "La lengua <b>no cambia</b>: para la ö, ponla como para decir <b>e</b>; para la ü, como para decir <b>i</b>. Delante y alta, como siempre.",
+          "de": "Die Zunge ist wie bei e (für ö) und wie bei i (für ü)."
+        },
+        {
+          "part": "lips",
+          "es": "Lo que cambia son los <b>labios</b>: redondos y hacia delante, en morritos, como para silbar o dar un beso. Para la ö, redondos como en «o»; para la ü, más cerrados, como en «u».",
+          "de": "Die Lippen sind rund und nach vorne: wie bei o oder u."
+        },
+        {
+          "part": "jaw",
+          "es": "Truco: di <code>iiiii</code> sin parar y, mientras suena, cierra los labios en morritos. Sin mover la lengua, la i se convierte en <code>üüüüü</code>. Haz lo mismo con <code>eeeee</code> → <code>ööööö</code>.",
+          "de": "Sag iiii und mach die Lippen rund: Dann hörst du üüüü."
+        },
+        {
+          "part": "ear",
+          "es": "Escúchate: si suena a <b>u</b>, la lengua se ha ido hacia atrás. Si suena a <b>i</b>, te faltan los morritos. Usa un espejo: los labios tienen que verse redondos.",
+          "de": "Klingt es wie u? Dann ist die Zunge zu weit hinten."
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · ä suena e",
+      "title_de": "ä klingt wie e",
+      "icon": "🧀",
+      "es": "La <b>ä</b> es la más fácil: suena como una <b>e</b> española, algo más abierta. Larga en Käse, corta en Äpfel. <i>Muchas veces viene de una a: Apfel → Äpfel, Mann → Männer, Hand → Hände.</i> <mark>Nunca la digas «a»</mark>: Käse no es «kase».",
+      "de": "ä spricht man wie e. Oft kommt es von a: Apfel → Äpfel.",
+      "formula": [
+        "K + *ä* + se → kée<u>s</u>ə",
+        "Apfel → *Ä*pfel (plural) → épfəl"
+      ],
+      "examples": [
+        { "de": "der Käse", "say": "deea kée<u>s</u>ə", "es": "el queso", "icon": "🧀" },
+        { "de": "der Bär", "say": "deea beea", "es": "el oso", "icon": "🐻" },
+        { "de": "spät", "say": "shpeet", "es": "tarde", "icon": "🕙" },
+        { "de": "die Äpfel", "say": "dii épfəl", "es": "las manzanas", "icon": "🍎" },
+        { "de": "die Männer", "say": "dii ména", "es": "los hombres", "icon": "👨" },
+        { "de": "die Hände", "say": "dii héndə", "es": "las manos", "icon": "🙌" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · ö: e con labios de o",
+      "title_de": "ö: e mit runden Lippen",
+      "icon": "😗",
+      "es": "Para la <b>ö</b>: pon la lengua como para decir <b>e</b> y los labios redondos como para decir <b>o</b>. Suena entre las dos, pero no es ninguna. <mark>Si dices «o», cambias la palabra</mark>: schön (bonito) se vuelve schon (ya).",
+      "de": "ö: Die Zunge sagt e, die Lippen sagen o.",
+      "formula": [
+        "lengua *e* + labios *o* = ö",
+        "sch + *ö* + n → shöön"
+      ],
+      "examples": [
+        { "de": "schön", "say": "shöön", "es": "bonito", "icon": "😍" },
+        { "de": "hören", "say": "höörən", "es": "oír, escuchar", "icon": "👂" },
+        { "de": "Österreich", "say": "ööstəraiç", "es": "Austria", "icon": "🇦🇹" },
+        { "de": "das Brötchen", "say": "das bröötçən", "es": "el panecillo", "icon": "🥖" },
+        { "de": "zwölf", "say": "tsvölf", "es": "doce", "icon": "🕛" },
+        { "de": "können", "say": "könən", "es": "poder, saber", "icon": "💪" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · ü: i con labios de u",
+      "title_de": "ü: i mit runden Lippen",
+      "icon": "😙",
+      "es": "Para la <b>ü</b>: lengua de <b>i</b> y labios de <b>u</b>, bien redondos y hacia delante. Es la «u» francesa de «tu». <mark>Ni «u» ni «i»</mark>: si dices «u», Brüder (hermanos) se vuelve Bruder (hermano); si dices «i», für (para) suena a vier (cuatro).",
+      "de": "ü: Die Zunge sagt i, die Lippen sagen u.",
+      "formula": [
+        "lengua *i* + labios *u* = ü",
+        "T + *ü* + r → tüüa"
+      ],
+      "examples": [
+        { "de": "die Tür", "say": "dii tüüa", "es": "la puerta", "icon": "🚪" },
+        { "de": "grün", "say": "grüün", "es": "verde", "icon": "🟢" },
+        { "de": "müde", "say": "müüdə", "es": "cansado", "icon": "😴" },
+        { "de": "der Schüler", "say": "deea shüüla", "es": "el alumno", "icon": "🧑‍🎓" },
+        { "de": "fünf", "say": "fünf", "es": "cinco", "icon": "🖐️" },
+        { "de": "das Glück", "say": "das glük", "es": "la suerte", "icon": "🍀" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · También son largas o cortas",
+      "title_de": "Lang oder kurz",
+      "icon": "⏳",
+      "es": "Las diéresis siguen las <b>mismas señales</b> que el resto de vocales (→ A1-02): una consonante o h, <b>larga</b>; consonante doble, ck o dos consonantes, <b>corta</b>. La ö y la ü cortas son más relajadas y con los labios algo menos cerrados.",
+      "de": "Auch Umlaute sind lang oder kurz: schön (lang), können (kurz).",
+      "formula": [
+        "Öl → *öö*l (larga) · öffnen → *ö*fnən (corta)",
+        "Bücher → *üü* (larga) · Brücke → *ü* (corta)"
+      ],
+      "examples": [
+        { "de": "das Öl", "say": "das ööl", "es": "el aceite", "icon": "🫒" },
+        { "de": "öffnen", "say": "öfnən", "es": "abrir", "icon": "📂" },
+        { "de": "die Bücher", "say": "dii büüça", "es": "los libros", "icon": "📚" },
+        { "de": "die Brücke", "say": "dii brükə", "es": "el puente", "icon": "🌉" },
+        { "de": "die Zähne", "say": "dii tséenə", "es": "los dientes", "icon": "🦷" },
+        { "de": "die Gäste", "say": "dii guéstə", "es": "los invitados", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Los puntitos cambian la palabra",
+      "title_de": "Umlaut ändert die Bedeutung",
+      "icon": "🔀",
+      "es": "Muchas veces el Umlaut marca el <b>plural</b> (Mutter → Mütter) o es otra palabra distinta (zahlen «pagar», zählen «contar»). Por eso <mark>no basta con «más o menos»</mark>: la diéresis se oye.",
+      "de": "Der Umlaut macht oft den Plural: Mutter → Mütter. Oder ein anderes Wort: zahlen, zählen.",
+      "formula": [
+        "Mutter (madre) → M*ü*tter (madres)",
+        "zahlen (pagar) · z*ä*hlen (contar)"
+      ],
+      "examples": [
+        { "de": "die Mutter", "say": "dii múta", "es": "la madre", "icon": "👩" },
+        { "de": "die Mütter", "say": "dii müta", "es": "las madres", "icon": "👩‍👩‍👧" },
+        { "de": "der Bruder", "say": "deea brúuda", "es": "el hermano", "icon": "👦" },
+        { "de": "die Brüder", "say": "dii brüüda", "es": "los hermanos", "icon": "👬" },
+        { "de": "zahlen", "say": "tsáalən", "es": "pagar", "icon": "💳" },
+        { "de": "zählen", "say": "tséelən", "es": "contar (números)", "icon": "🔢" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · ü no es i, ö no es e",
+      "title_de": "ü ist nicht i, ö ist nicht e",
+      "icon": "🙅",
+      "es": "El error más frecuente de los españoles es <b>olvidar los morritos</b>: entonces la ü sale como i y la ö como e. Y hay parejas que solo se distinguen por eso: vier/für, Tier/Tür, lesen/lösen. <mark>Lengua igual, labios distintos.</mark>",
+      "de": "Ohne runde Lippen wird ü zu i und ö zu e: vier oder für?",
+      "formula": [
+        "vier (labios planos) → *fiia*",
+        "für (labios redondos) → *füüa*"
+      ],
+      "examples": [
+        { "de": "vier", "say": "fiia", "es": "cuatro", "icon": "4️⃣" },
+        { "de": "für", "say": "füüa", "es": "para", "icon": "🎁" },
+        { "de": "das Tier", "say": "das tiia", "es": "el animal", "icon": "🐾" },
+        { "de": "die Tür", "say": "dii tüüa", "es": "la puerta", "icon": "🚪" },
+        { "de": "lesen", "say": "lée<u>s</u>ən", "es": "leer", "icon": "📖" },
+        { "de": "lösen", "say": "löö<u>s</u>ən", "es": "resolver", "icon": "🧩" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Sin teclado: ae, oe, ue · y = ü",
+      "title_de": "Ohne Tastatur: ae, oe, ue",
+      "icon": "⌨️",
+      "es": "Sin teclado alemán se escribe <b>ae, oe, ue</b> (y <b>ss</b> por ß): Muenchen, Oesterreich. Lo verás en webs, en apellidos y en el <b>Goethe-Institut</b> (cursos y exámenes de alemán): Goethe se dice <code>göötə</code>. <i>Ojo: en aktuell o Duell la u y la e son dos vocales.</i> Y la <b>y</b> de palabras griegas suena <b>ü</b>: Typ, Physik. <i>En préstamos ingleses no: Handy <code>héndi</code>. Y ay suena ai: Bayern <code>báian</code>.</i>",
+      "de": "ae = ä, oe = ö, ue = ü. Das y spricht man meistens wie ü: Typ, Physik.",
+      "formula": [
+        "G + *oe* + the → göötə",
+        "T + *y* + p → tüüp"
+      ],
+      "examples": [
+        { "de": "das Goethe-Institut", "say": "das göötə-'institúut", "es": "el Instituto Goethe (cursos y exámenes)", "icon": "🎓" },
+        { "de": "der Typ", "say": "deea tüüp", "es": "el tipo", "icon": "🧔" },
+        { "de": "die Physik", "say": "dii fü<u>s</u>íik", "es": "la física", "icon": "⚛️" },
+        { "de": "Ägypten", "say": "egüptən", "es": "Egipto", "icon": "🐫" },
+        { "de": "das Handy (inglés)", "say": "das héndi", "es": "el móvil", "icon": "📱" },
+        { "de": "Bayern", "say": "báian", "es": "Baviera", "icon": "🥨" }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {
+          "de": "Käse",
+          "ipa": "ˈkɛːzə",
+          "say": "kée<u>s</u>ə",
+          "es": "queso",
+          "icon": "🧀",
+          "anchor": "¿<b>qué se</b>…? 🤔",
+          "tip": "«¿Qué se…?» con la e larga y la s zumbando como una abeja: KÉE-sə. Nunca «kase»."
+        },
+        {
+          "de": "Bär",
+          "ipa": "bɛːɐ̯",
+          "say": "beea",
+          "es": "oso",
+          "icon": "🐻",
+          "anchor": "<b>be</b>bé 👶",
+          "tip": "La «be» de «bebé», estirada, y una a floja en lugar de r: beea."
+        },
+        {
+          "de": "Mädchen",
+          "ipa": "ˈmɛːtçən",
+          "say": "méetçən",
+          "es": "chica",
+          "icon": "👧",
+          "anchor": "<b>mé</b>dico 🩺",
+          "tip": "«Mé» larga, luego t y la ç suave de «ich» (→ A1-06): MÉET-çən."
+        },
+        {
+          "de": "Äpfel",
+          "ipa": "ˈɛpfl̩",
+          "say": "épfəl",
+          "es": "manzanas",
+          "icon": "🍎",
+          "anchor": "<b>ép</b>ico ⚔️",
+          "tip": "Una e corta, como en «épico», y luego pf: ÉP-fəl. De un Apfel, muchos Äpfel."
+        },
+        {
+          "de": "schön",
+          "ipa": "ʃøːn",
+          "say": "shöön",
+          "es": "bonito",
+          "icon": "😍",
+          "anchor": "<s>shon</s> → «shéen» con morritos",
+          "tip": "Di «shéen» y, sin parar, redondea los labios como para «o»: shöön."
+        },
+        {
+          "de": "Österreich",
+          "ipa": "ˈøːstəʁaɪ̯ç",
+          "say": "ööstəraiç",
+          "es": "Austria",
+          "icon": "🇦🇹",
+          "anchor": "<b>e</b>stera con labios de <b>o</b> 😗",
+          "tip": "Empieza con «ee» en morritos: ÖÖ-stə-raiç. Termina con la ç de «ich»."
+        },
+        {
+          "de": "zwölf",
+          "ipa": "tsvœlf",
+          "say": "tsvölf",
+          "es": "doce",
+          "icon": "🕛",
+          "anchor": "«tsvelf» con morritos 😗",
+          "tip": "Una ö corta y relajada: di «tsvelf» redondeando los labios. ¡No «tsvolf»!"
+        },
+        {
+          "de": "Döner",
+          "ipa": "ˈdøːnɐ",
+          "say": "dööna",
+          "es": "kebab",
+          "icon": "🥙",
+          "anchor": "<s>dóner</s> 🥙 → <b>dööna</b>",
+          "tip": "Ancla de aviso: en España decimos «dóner», pero en alemán es ö larga y -er = a: DÖÖ-na."
+        },
+        {
+          "de": "Tür",
+          "ipa": "tyːɐ̯",
+          "say": "tüüa",
+          "es": "puerta",
+          "icon": "🚪",
+          "anchor": "«tii» con morritos de <b>u</b> 😙",
+          "tip": "Di «tiii» y cierra los labios como para «u»: tüüa. La r final es una a floja."
+        },
+        {
+          "de": "für",
+          "ipa": "fyːɐ̯",
+          "say": "füüa",
+          "es": "para",
+          "icon": "🎁",
+          "anchor": "<s>vier</s> 4️⃣ → <b>füüa</b> 🎁",
+          "tip": "Ancla de aviso: con labios planos dices vier, «cuatro». Para «para», morritos."
+        },
+        {
+          "de": "Müsli",
+          "ipa": "ˈmyːsli",
+          "say": "müüsli",
+          "es": "muesli",
+          "icon": "🥣",
+          "anchor": "<s>musli</s> 🥣 → <b>müüsli</b>",
+          "tip": "Ancla de aviso: en España «muesli» o «musli»; en alemán, ü larga: MÜÜ-sli."
+        },
+        {
+          "de": "grün",
+          "ipa": "ɡʁyːn",
+          "say": "grüün",
+          "es": "verde",
+          "icon": "🟢",
+          "anchor": "«griin» con morritos 😙",
+          "tip": "Di «griin» y redondea los labios mientras suena la i: grüün."
+        },
+        {
+          "de": "fünf",
+          "ipa": "fʏnf",
+          "say": "fünf",
+          "es": "cinco",
+          "icon": "🖐️",
+          "anchor": "«finf» con morritos 😙",
+          "tip": "Una ü corta: «finf» con los labios redondos. Si dices «funf», suena raro."
+        },
+        {
+          "de": "Goethe",
+          "ipa": "ˈɡøːtə",
+          "say": "göötə",
+          "es": "(Instituto) Goethe",
+          "icon": "✒️",
+          "anchor": "<s>gué-te</s> → <b>göö</b>-tə",
+          "tip": "Ancla de aviso: oe = ö. El Instituto Goethe se dice GÖÖ-tə."
+        }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        { "q": "schön", "es": "bonito" },
+        { "q": "schon", "es": "ya" },
+        { "q": "für", "es": "para" },
+        { "q": "vier", "es": "cuatro" },
+        { "q": "Mütter", "es": "madres" },
+        { "q": "Mutter", "es": "madre" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las diéresis de un vistazo",
+      "title_de": "Die Umlaute auf einen Blick",
+      "icon": "🧭",
+      "head": ["Letra", "Truco", "Larga", "Corta", "Sin teclado"],
+      "rows": [
+        ["ä", "como nuestra e", "Käse <code>kée<u>s</u>ə</code>", "Äpfel <code>épfəl</code>", "ae: Kaese"],
+        ["ö", "lengua de e + labios de o", "schön <code>shöön</code>", "zwölf <code>tsvölf</code>", "oe: Goethe"],
+        ["ü", "lengua de i + labios de u", "Tür <code>tüüa</code>", "fünf <code>fünf</code>", "ue: Muenchen"],
+        ["y (griega)", "suena ü", "Typ <code>tüüp</code>", "Ägypten <code>egüptən</code>", "y"],
+        ["ß", "s sorda, tras vocal larga (→ A1-07)", "groß <code>groos</code>", "", "ss: Strasse"]
+      ],
+      "note": "La lengua hace la vocal (e, i); los labios la redondean (o, u). <b>Sin morritos no hay ö ni ü.</b> Y äu suena <code>oi</code>: Häuser (→ A1-04).",
+      "note_de": "Die Zunge macht e oder i, die Lippen machen o oder u."
+    },
+    {
+      "t": "pairs",
+      "title": "Parejas que cambian el sentido",
+      "title_de": "Minimalpaare",
+      "icon": "👯",
+      "items": [
+        {
+          "a": { "de": "schon", "ipa": "ʃoːn", "say": "shoon", "es": "ya", "icon": "⌛" },
+          "b": { "de": "schön", "ipa": "ʃøːn", "say": "shöön", "es": "bonito", "icon": "😍" },
+          "tip": "«Ya es bonito»: Das ist schon schön."
+        },
+        {
+          "a": { "de": "Mutter", "ipa": "ˈmʊtɐ", "say": "múta", "es": "madre", "icon": "👩" },
+          "b": { "de": "Mütter", "ipa": "ˈmʏtɐ", "say": "müta", "es": "madres", "icon": "👩‍👩‍👧" },
+          "tip": "El Umlaut hace el plural: una madre, muchas madres."
+        },
+        {
+          "a": { "de": "zahlen", "ipa": "ˈtsaːlən", "say": "tsáalən", "es": "pagar", "icon": "💳" },
+          "b": { "de": "zählen", "ipa": "ˈtsɛːlən", "say": "tséelən", "es": "contar", "icon": "🔢" },
+          "tip": "En el bar: «Zahlen, bitte!» (¡la cuenta!). Con ä, te pones a contar."
+        },
+        {
+          "a": { "de": "vier", "ipa": "fiːɐ̯", "say": "fiia", "es": "cuatro", "icon": "4️⃣" },
+          "b": { "de": "für", "ipa": "fyːɐ̯", "say": "füüa", "es": "para", "icon": "🎁" },
+          "tip": "Misma lengua; para «für», labios en morritos."
+        },
+        {
+          "a": { "de": "Tier", "ipa": "tiːɐ̯", "say": "tiia", "es": "animal", "icon": "🐾" },
+          "b": { "de": "Tür", "ipa": "tyːɐ̯", "say": "tüüa", "es": "puerta", "icon": "🚪" },
+          "tip": "Das Tier ist vor der Tür: el animal está delante de la puerta."
+        },
+        {
+          "a": { "de": "lesen", "ipa": "ˈleːzn̩", "say": "lée<u>s</u>ən", "es": "leer", "icon": "📖" },
+          "b": { "de": "lösen", "ipa": "ˈløːzn̩", "say": "löö<u>s</u>ən", "es": "resolver", "icon": "🧩" },
+          "tip": "e con labios planos para leer; con morritos, para resolver."
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Die Tür ist offen.", "say": "dii tüüa ist ófən", "es": "La puerta está abierta.", "icon": "🚪" },
+        { "de": "Das ist schön!", "say": "das ist shöön!", "es": "¡Qué bonito!", "icon": "😍" },
+        { "de": "Ich bin müde.", "say": "iç bin müüdə", "es": "Estoy cansado.", "icon": "😴" },
+        { "de": "Ich habe zwei Brüder.", "say": "iç háabə tsvai brüüda", "es": "Tengo dos hermanos.", "icon": "👬" },
+        { "de": "Der Käse ist aus Österreich.", "say": "deea kée<u>s</u>ə ist aus ööstəraiç", "es": "El queso es de Austria.", "icon": "🧀" },
+        { "de": "Zwölf Brötchen, bitte!", "say": "tsvölf bröötçən, bítə!", "es": "¡Doce panecillos, por favor!", "icon": "🥖" },
+        { "de": "Die Äpfel sind grün.", "say": "dii épfəl <u>s</u>int grüün", "es": "Las manzanas son verdes.", "icon": "🍏" },
+        { "de": "Das Geschenk ist für dich.", "say": "das gəshénk ist füüa diç", "es": "El regalo es para ti.", "icon": "🎁" },
+        { "de": "Lena hört Musik.", "say": "léena höört mu<u>s</u>íik", "es": "Lena escucha música.", "icon": "🎧" },
+        { "de": "Sophie wohnt in München.", "say": "<u>s</u>ofíi voont in münçən", "es": "Sophie vive en Múnich.", "icon": "🏙️" },
+        { "de": "Wir zählen bis fünf.", "say": "viia tséelən bis fünf", "es": "Contamos hasta cinco.", "icon": "🖐️" },
+        { "de": "Jonas ist schon da.", "say": "yóonas ist shoon daa", "es": "Jonas ya está aquí.", "icon": "🙋" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "puntitos",
+      "title": "¡Caza al Monstruo de los Puntitos!",
+      "title_de": "Fang das Pünktchen-Monster!",
+      "items": [
+        {
+          "bad": "schön → «shon»",
+          "good": "<code>shöön</code>",
+          "why": "Sin ö dices schon, «ya». Lengua de e, labios de o.",
+          "why_de": "Ohne ö sagst du schon."
+        },
+        {
+          "bad": "für → «fir»",
+          "good": "<code>füüa</code>",
+          "why": "Con i suena a vier, «cuatro». Pon morritos.",
+          "why_de": "Mit i klingt es wie vier."
+        },
+        {
+          "bad": "Tür → «tur»",
+          "good": "<code>tüüa</code>",
+          "why": "La ü no es u: la lengua va delante, como para la i.",
+          "why_de": "ü ist kein u."
+        },
+        {
+          "bad": "Brüder → <code>brúuda</code>",
+          "good": "<code>brüüda</code>",
+          "why": "Con u dices Bruder: un solo hermano.",
+          "why_de": "Bruder ist Singular, Brüder ist Plural."
+        },
+        {
+          "bad": "Käse → «kase»",
+          "good": "<code>kée<u>s</u>ə</code>",
+          "why": "ä suena e, nunca a. Y la e final suena ə.",
+          "why_de": "ä spricht man wie e."
+        },
+        {
+          "bad": "Döner → «dóner»",
+          "good": "<code>dööna</code>",
+          "why": "Es ö larga, y -er final suena a floja.",
+          "why_de": "Döner hat ein langes ö."
+        },
+        {
+          "bad": "Goethe → «gué-te»",
+          "good": "<code>göötə</code>",
+          "why": "oe es otra forma de escribir ö.",
+          "why_de": "oe ist ö."
+        },
+        {
+          "bad": "Typ → «tip»",
+          "good": "<code>tüüp</code>",
+          "why": "La y de las palabras griegas suena ü, y aquí larga.",
+          "why_de": "y spricht man hier wie ü."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "En la panadería",
+      "title_de": "In der Bäckerei",
+      "lines": [
+        { "who": "Verkäuferin", "de": "Guten Morgen! Was möchten Sie?", "say": "gúutən mórgən! vas möçtən <u>s</u>ii?", "es": "¡Buenos días! ¿Qué desea?" },
+        { "who": "Mehmet", "de": "Zwölf Brötchen, bitte.", "say": "tsvölf bröötçən, bítə", "es": "Doce panecillos, por favor." },
+        { "who": "Verkäuferin", "de": "Zwölf? Für wen?", "say": "tsvölf? füüa veen?", "es": "¿Doce? ¿Para quién?" },
+        { "who": "Mehmet", "de": "Für meine Brüder. Wir sind fünf.", "say": "füüa máinə brüüda. viia <u>s</u>int fünf", "es": "Para mis hermanos. Somos cinco." },
+        { "who": "Verkäuferin", "de": "Und Käse?", "say": "unt kée<u>s</u>ə?", "es": "¿Y queso?" },
+        { "who": "Mehmet", "de": "Ja, Käse aus Österreich, bitte. Und ein Müsli für Sophie.", "say": "yaa, kée<u>s</u>ə aus ööstəraiç, bítə. unt ain müüsli füüa <u>s</u>ofíi", "es": "Sí, queso de Austria, por favor. Y un muesli para Sophie." },
+        { "who": "Verkäuferin", "de": "Schön! Das macht zwölf Euro.", "say": "shöön! das majt tsvölf óiro", "es": "¡Estupendo! Son doce euros." },
+        { "who": "Mehmet", "de": "Danke schön! Tschüss!", "say": "dánkə shöön! chüs!", "es": "¡Muchas gracias! ¡Adiós!" }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas",
+      "title_de": "Zungenbrecher",
+      "items": [
+        {
+          "de": "Zwölf schöne Brötchen für fünf müde Schüler.",
+          "say": "tsvölf shöönə bröötçən füüa fünf müüdə shüüla",
+          "es": "Doce panecillos bonitos para cinco alumnos cansados."
+        },
+        {
+          "de": "Der Bär isst Käse in der Hütte.",
+          "say": "deea beea ist kée<u>s</u>ə in deea hütə",
+          "es": "El oso come queso en la cabaña."
+        },
+        {
+          "de": "Vier Tiere vor der Tür, für dich und für mich.",
+          "say": "fiia tíirə fooa deea tüüa, füüa diç unt füüa miç",
+          "es": "Cuatro animales delante de la puerta, para ti y para mí."
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El truco del beso",
+      "title_de": "Der Kuss-Trick",
+      "es": "¿Te atascas con la ü? Sonríe y di <code>iiii</code>. Ahora, <b>sin mover la lengua</b>, pon los labios como para dar un beso: sale <code>üüüü</code>. Con <code>eeee</code> + beso sale <code>öööö</code>. Practica delante del espejo con <b>schön</b> y <b>für</b>: si ves los morritos, lo estás haciendo bien.",
+      "de": "Sag iiii und mach einen Kussmund: Das ist ü."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Qué significa?",
+      "title_de": "Was bedeutet das?",
+      "icon": "🔍",
+      "es": "Fíjate en los puntitos y rodea el significado.",
+      "de": "Kreise die richtige Bedeutung ein.",
+      "items": [
+        { "q": "schon = [ya|bonito]", "a": "ya" },
+        { "q": "schön = [ya|bonito]", "a": "bonito" },
+        { "q": "Mutter = [madre|madres]", "a": "madre" },
+        { "q": "Mütter = [madre|madres]", "a": "madres" },
+        { "q": "Bruder = [hermano|hermanos]", "a": "hermano" },
+        { "q": "Brüder = [hermano|hermanos]", "a": "hermanos" },
+        { "q": "zahlen = [pagar|contar]", "a": "pagar" },
+        { "q": "zählen = [pagar|contar]", "a": "contar" },
+        { "q": "vier = [cuatro|para]", "a": "cuatro" },
+        { "q": "für = [cuatro|para]", "a": "para" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Qué sonido tiene?",
+      "title_de": "Welcher Laut?",
+      "icon": "🗂️",
+      "es": "Di cada palabra en voz alta y clasifícala por el sonido. ¡Cuidado con las que no llevan puntitos!",
+      "de": "Sag jedes Wort laut und ordne es zu.",
+      "cats": [
+        { "name": "🧀 suena e (ä)", "words": ["Käse", "Bär", "Äpfel", "Mädchen", "Zähne"] },
+        { "name": "😗 suena ö", "words": ["schön", "zwölf", "Goethe", "Öl", "Brötchen"] },
+        { "name": "😙 suena ü", "words": ["Tür", "fünf", "Typ", "Physik", "Müsli"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une cada palabra con su significado",
+      "title_de": "Verbinde Wort und Bedeutung",
+      "icon": "🔗",
+      "es": "Une la palabra alemana con su significado.",
+      "de": "Verbinde jedes Wort mit seiner Bedeutung.",
+      "pairs": [
+        ["Tür", "puerta"],
+        ["Tier", "animal"],
+        ["Käse", "queso"],
+        ["Bär", "oso"],
+        ["Brötchen", "panecillo"],
+        ["müde", "cansado"],
+        ["grün", "verde"],
+        ["zwölf", "doce"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Escribe cómo suena",
+      "title_de": "Schreib, wie es klingt",
+      "icon": "✍️",
+      "es": "Escribe la figurada. ä = e; ö y ü se quedan; larga = doble (öö, üü); e sin acento = ə; -er final = a.",
+      "de": "Schreib die Aussprache auf.",
+      "items": [
+        { "q": "🧀 Käse → ____", "a": "kée<u>s</u>ə" },
+        { "q": "😍 schön → ____", "a": "shöön" },
+        { "q": "🚪 Tür → ____", "a": "tüüa" },
+        { "q": "🖐️ fünf → ____", "a": "fünf" },
+        { "q": "🟢 grün → ____", "a": "grüün" },
+        { "q": "🕛 zwölf → ____", "a": "tsvölf" },
+        { "q": "👬 Brüder → ____", "a": "brüüda" },
+        { "q": "😴 müde → ____", "a": "müüdə" },
+        { "q": "👂 hören → ____", "a": "höörən" },
+        { "q": "🧔 Typ → ____", "a": "tüüp" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Completa los huecos. En «Vocal» escribe larga o corta.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Alemán", "Español", "Suena", "Vocal"],
+      "rows": [
+        ["Käse", "queso", "?kée<u>s</u>ə", "?larga"],
+        ["?Tür", "puerta", "tüüa", "larga"],
+        ["zwölf", "?doce", "tsvölf", "?corta"],
+        ["grün", "?verde", "?grüün", "larga"],
+        ["Äpfel", "manzanas", "?épfəl", "?corta"],
+        ["?schön", "bonito", "shöön", "?larga"],
+        ["fünf", "?cinco", "fünf", "?corta"],
+        ["Brötchen", "panecillo", "?bröötçən", "?larga"]
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte. Pista: be- y ge- nunca llevan el acento.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        { "syl": ["Ös", "ter", "reich"], "s": 0, "es": "Austria" },
+        { "syl": ["Mäd", "chen"], "s": 0, "es": "chica" },
+        { "syl": ["Ge", "mü", "se"], "s": 1, "es": "verdura" },
+        { "syl": ["Phy", "sik"], "s": 1, "es": "física" },
+        { "syl": ["Ä", "gyp", "ten"], "s": 1, "es": "Egipto" },
+        { "syl": ["Ge", "schäft"], "s": 1, "es": "tienda" },
+        { "syl": ["be", "grü", "ßen"], "s": 1, "es": "saludar" },
+        { "syl": ["Fran", "zö", "sisch"], "s": 1, "es": "francés" },
+        { "syl": ["Mün", "chen"], "s": 0, "es": "Múnich" },
+        { "syl": ["Schü", "ler"], "s": 0, "es": "alumno" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "La ä suena como una e.", "a": true },
+        { "q": "Para la ü: lengua de i y labios de u.", "a": true },
+        { "q": "Para la ö: lengua de o y labios de e.", "a": false, "why": "al revés: lengua de e, labios de o" },
+        { "q": "schon y schön significan lo mismo.", "a": false, "why": "schon = ya, schön = bonito" },
+        { "q": "«für» se pronuncia igual que «vier».", "a": false, "why": "<code>füüa</code> frente a <code>fiia</code>" },
+        { "q": "Sin teclado alemán, ü se escribe ue.", "a": true },
+        { "q": "Goethe se pronuncia «gué-te».", "a": false, "why": "oe = ö: <code>göötə</code>" },
+        { "q": "La y de «Typ» suena como ü.", "a": true },
+        { "q": "Los puntitos son solo decoración.", "a": false, "why": "cambian el sonido y la palabra: Mutter/Mütter" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Sin teclado alemán",
+      "title_de": "Ohne deutsche Tastatur",
+      "icon": "⌨️",
+      "es": "Reescribe cada palabra sin ä, ö, ü ni ß (ae, oe, ue, ss).",
+      "de": "Schreib ohne Umlaute und ohne ß.",
+      "items": [
+        { "q": "München", "a": "Muenchen" },
+        { "q": "Österreich", "a": "Oesterreich" },
+        { "q": "Käse", "a": "Kaese" },
+        { "q": "grün", "a": "gruen" },
+        { "q": "Straße", "a": "Strasse" },
+        { "q": "Müller", "a": "Mueller" },
+        { "q": "Brötchen", "a": "Broetchen" },
+        { "q": "Düsseldorf", "a": "Duesseldorf" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in die richtige Reihenfolge",
+      "icon": "🧱",
+      "es": "Ordena las fichas. Después lee la frase en voz alta, con morritos en ö y ü.",
+      "de": "Ordne die Wörter und lies den Satz laut.",
+      "items": [
+        { "q": "ist / Die / offen / Tür", "a": "Die Tür ist offen." },
+        { "q": "bin / Ich / müde", "a": "Ich bin müde." },
+        { "q": "zwei / habe / Ich / Brüder", "a": "Ich habe zwei Brüder." },
+        { "q": "Käse / Der / aus / ist / Österreich", "a": "Der Käse ist aus Österreich." },
+        { "q": "sind / Äpfel / grün / Die", "a": "Die Äpfel sind grün." },
+        { "q": "für / ist / Das / dich / Geschenk", "a": "Das Geschenk ist für dich." },
+        { "q": "hört / Musik / Lena", "a": "Lena hört Musik." },
+        { "q": "wohnt / München / in / Sophie", "a": "Sophie wohnt in München." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la pronunciación",
+      "title_de": "Korrigiere die Aussprache",
+      "icon": "🩹",
+      "es": "Cada figurada tiene un fallo con la diéresis. Escríbela bien.",
+      "de": "Jede Aussprache hat einen Fehler. Korrigiere sie.",
+      "items": [
+        { "q": "schön → <code>shoon</code>", "a": "shöön" },
+        { "q": "für → <code>fiia</code>", "a": "füüa" },
+        { "q": "Tür → <code>tuua</code>", "a": "tüüa" },
+        { "q": "Döner → <code>dóna</code>", "a": "dööna" },
+        { "q": "Müsli → <code>músli</code>", "a": "müüsli" },
+        { "q": "Käse → <code>káasə</code>", "a": "kée<u>s</u>ə" },
+        { "q": "Goethe → <code>guéetə</code>", "a": "göötə" },
+        { "q": "Brüder → <code>brúuda</code>", "a": "brüüda" },
+        { "q": "Typ → <code>tip</code>", "a": "tüüp" }
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "Escribe la palabra",
+      "title_de": "Schreib das Wort",
+      "icon": "🧩",
+      "es": "Ordena las letras. ¡No olvides los puntitos!",
+      "de": "Schreib das Wort.",
+      "items": [
+        { "q": "🚪 puerta", "a": "Tür" },
+        { "q": "🧀 queso", "a": "Käse" },
+        { "q": "😍 bonito", "a": "schön" },
+        { "q": "🟢 verde", "a": "grün" },
+        { "q": "🖐️ cinco", "a": "fünf" },
+        { "q": "🕛 doce", "a": "zwölf" },
+        { "q": "😴 cansado", "a": "müde" },
+        { "q": "🐻 oso", "a": "Bär" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán (los sustantivos, con su artículo). Después dilo en voz alta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        { "q": "la puerta", "a": "die Tür (<code>dii tüüa</code>)" },
+        { "q": "el queso", "a": "der Käse (<code>deea kée<u>s</u>ə</code>)" },
+        { "q": "bonito", "a": "schön (<code>shöön</code>)" },
+        { "q": "cinco", "a": "fünf (<code>fünf</code>)" },
+        { "q": "doce", "a": "zwölf (<code>tsvölf</code>)" },
+        { "q": "verde", "a": "grün (<code>grüün</code>)" },
+        { "q": "cansado", "a": "müde (<code>müüdə</code>)" },
+        { "q": "los hermanos", "a": "die Brüder (<code>dii brüüda</code>)" },
+        { "q": "para ti", "a": "für dich (<code>füüa diç</code>)" }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada línea 3 veces (despacio, normal, rápido) y marca una casilla cada vez. Exagera los morritos.",
+      "de": "Lies jede Zeile dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        { "q": "schon, schön", "say": "shoon, shöön" },
+        { "q": "Mutter, Mütter", "say": "múta, müta" },
+        { "q": "vier, für", "say": "fiia, füüa" },
+        { "q": "Tier, Tür", "say": "tiia, tüüa" },
+        { "q": "lesen, lösen", "say": "lée<u>s</u>ən, löö<u>s</u>ən" },
+        { "q": "zahlen, zählen", "say": "tsáalən, tséelən" },
+        { "q": "Zwölf Brötchen, bitte!", "say": "tsvölf bröötçən, bítə!" },
+        { "q": "Das ist schon schön.", "say": "das ist shoon shöön" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Mehmet in München",
+      "text": [
+        "Mehmet wohnt in München. Er hat vier Brüder. Am Morgen isst er zwei Brötchen mit Käse.",
+        "Heute kommen seine Brüder aus Österreich. Sie sind müde, aber München ist schön. Am Abend essen sie zusammen Döner."
+      ],
+      "items": [
+        { "q": "¿Dónde vive Mehmet?", "a": "En Múnich (München)." },
+        { "q": "¿Qué desayuna Mehmet?", "a": "Dos panecillos con queso." },
+        { "q": "¿De dónde vienen sus hermanos?", "a": "De Austria (Österreich)." },
+        { "q": "Mehmet tiene cuatro hermanos.", "tf": true, "a": true, "why": "«Er hat vier Brüder»" },
+        { "q": "Los hermanos llegan con mucha energía.", "tf": true, "a": false, "why": "están cansados: «Sie sind müde»" },
+        { "q": "En «Brüder» la ü suena como una u española.", "tf": true, "a": false, "why": "es i con labios de u: <code>brüüda</code>" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de puntitos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 palabras. Cuando encuentres una, dila en voz alta con morritos.",
+      "de": "Finde 10 Wörter.",
+      "words": ["Tür", "Käse", "Bär", "schön", "grün", "fünf", "zwölf", "müde", "Brüder", "Mütter"],
+      "clues": ["Tür · puerta", "Käse · queso", "Bär · oso", "schön · bonito", "grün · verde", "fünf · cinco", "zwölf · doce", "müde · cansado", "Brüder · hermanos", "Mütter · madres"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe 3 frases con palabras de esta ficha. Léelas en voz alta y grábate.",
+      "de": "Schreib drei Sätze und nimm dich auf.",
+      "items": [
+        { "q": "Una frase con schön.", "lines": 2, "a": "Ej.: Die Stadt ist schön." },
+        { "q": "Una frase con für.", "lines": 2, "a": "Ej.: Das Geschenk ist für dich." },
+        { "q": "Pide algo en la panadería con un número (fünf, zwölf…).", "lines": 2, "a": "Ej.: Fünf Brötchen, bitte!" }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Pronuncio la ä como una e: <code>kée<u>s</u>ə</code>.", "de": "Ich spreche ä wie e." },
+    { "es": "Hago la ö con lengua de e y labios de o: <code>shöön</code>.", "de": "Ich kann ö sagen." },
+    { "es": "Hago la ü con lengua de i y labios de u: <code>tüüa</code>.", "de": "Ich kann ü sagen." },
+    { "es": "No confundo schon/schön, vier/für ni Mutter/Mütter.", "de": "Ich verwechsle schon und schön nicht." },
+    { "es": "Sé escribir sin teclado alemán: ae, oe, ue, ss.", "de": "Ich kann ae, oe, ue schreiben." },
+    { "es": "Sé que la y de Typ o Physik suena ü.", "de": "Ich weiß: y klingt oft wie ü." }
+  ]
+}

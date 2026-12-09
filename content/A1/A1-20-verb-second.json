@@ -1,0 +1,547 @@
+{
+  "id": "A1-20",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "EL VERBO EN <em>POSICIÓN 2</em>",
+  "file_title": "El verbo en posicion 2",
+  "subtitle": "Verbzweitstellung · el verbo siempre en la casilla 2",
+  "icon": "🚃",
+  "map": {
+    "center": "En la frase afirmativa, el verbo conjugado va <b>siempre en la casilla 2</b>. Pongas lo que pongas delante, ¡no se mueve!",
+    "listen": "heute habe ich",
+    "nodes": [
+      { "title": "La regla de oro", "icon": "🥇", "color": "blue", "items": ["casilla 1: <b>una</b> pieza", "casilla 2: el <b>verbo</b> conjugado", "después: todo lo demás"] },
+      { "title": "La inversión", "icon": "🔄", "color": "red", "rows": [["Ich <b>fahre</b> morgen.", "normal"], ["Morgen <b>fahre</b> ich.", "¡inversión!"]], "after": "El sujeto salta detrás del verbo." },
+      { "title": "Casilla 1: tú eliges", "icon": "🎯", "color": "green", "chips": ["ich", "heute", "morgen", "am Montag", "leider", "dann"], "after": "una sola pieza, nunca dos" },
+      { "title": "Posición 0: no cuentan", "icon": "0️⃣", "color": "purple", "rows": [["und", "y"], ["aber", "pero"], ["oder", "o"]], "after": "…, aber heute <b>habe</b> ich Zeit." },
+      { "title": "Fórmula de casillas", "icon": "🧮", "color": "orange", "rows": [["1", "Heute"], ["2", "<b>kaufe</b>"], ["resto", "ich Brot."]] },
+      { "title": "El tren alemán", "icon": "🚆", "color": "yellow", "html": "El <b>vagón 2</b> lleva el cartel «Reserviert»: solo se sienta el verbo.", "art": "🚃" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Heute ich arbeite. (como en español)"],
+      "good": ["Heute <b>arbeite</b> ich."],
+      "note": "Si la casilla 1 no es el sujeto, el sujeto cede el sitio y va detrás del verbo."
+    },
+    "mini": {
+      "es": "Escribe verbo + sujeto:",
+      "de": "Schreib Verb und Subjekt.",
+      "items": [
+        { "q": "☕ Morgen ____ Tee. (ich / trinken)", "a": "trinke ich" },
+        { "q": "🏢 Heute ____ zu Hause. (Lena / arbeiten)", "a": "arbeitet Lena" },
+        { "q": "🍕 Dann ____ Pizza. (wir / kaufen)", "a": "kaufen wir" },
+        { "q": "⚽ Am Sonntag ____ Fußball. (er / spielen)", "a": "spielt er" },
+        { "q": "📚 Jetzt ____ Deutsch. (ich / lernen)", "a": "lerne ich" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es la posición 2?",
+      "title_de": "Was ist Position 2?",
+      "icon": "🔎",
+      "es": "El <b>verbo conjugado</b> es el que lleva persona: «trabaj<b>o</b>», «trabaj<b>as</b>» (no el infinitivo «trabajar»). El <b>sujeto</b> es quien hace la acción: <i>yo</i> trabajo. En español los colocas a tu gusto: «Hoy trabajo yo», «Yo hoy trabajo». En alemán, no: el verbo conjugado tiene <mark>asiento reservado en la casilla 2</mark>. Delante va una sola pieza (el sujeto, un «hoy», un «en Berlín»…) y, si no es el sujeto, el sujeto salta detrás del verbo.",
+      "de": "Im deutschen Aussagesatz steht das konjugierte Verb immer auf Position 2. Davor steht genau ein Satzteil.",
+      "formula": ["Ich + *arbeite* + heute", "Heute + *arbeite* + ich"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · El verbo, en la casilla 2",
+      "title_de": "Das Verb auf Position 2",
+      "icon": "🥇",
+      "color": "blue",
+      "es": "Piensa en la frase como en una fila de casillas. La casilla 2 es <mark>siempre</mark> del verbo conjugado. En la frase más normal, la casilla 1 es el sujeto: <b>Ich</b> wohne… Es el orden que ya conoces del español: sujeto + verbo + resto. Hasta aquí, nada raro.",
+      "de": "Das konjugierte Verb steht immer auf Position 2. Oft steht das Subjekt auf Position 1.",
+      "formula": ["1 Ich + 2 *wohne* + in Berlin", "1 Lena + 2 *trinkt* + Kaffee"],
+      "examples": [
+        { "de": "Ich <b>wohne</b> in Berlin.", "say": "iç vóonə in berlíin", "es": "Vivo en Berlín.", "icon": "🏙️" },
+        { "de": "Lena <b>trinkt</b> Kaffee.", "say": "léena trinkt káfe", "es": "Lena bebe café.", "icon": "☕" },
+        { "de": "Mein Chef <b>heißt</b> Weber.", "say": "main shef haist véeba", "es": "Mi jefe se llama Weber.", "icon": "👔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Se cuentan piezas, no palabras",
+      "title_de": "Satzteile zählen, nicht Wörter",
+      "icon": "🧩",
+      "color": "green",
+      "es": "«Posición 2» no significa «segunda palabra», sino <mark>segunda pieza</mark>. Una pieza puede tener varias palabras: <b>am Montag</b> (el lunes), <b>der Zug nach München</b> (el tren a Múnich). Pregúntate: ¿esto responde a una sola pregunta (¿cuándo?, ¿quién?, ¿dónde?)? Entonces es una pieza y cabe en la casilla 1.",
+      "de": "Position 2 heißt: zweiter Satzteil, nicht zweites Wort. Ein Satzteil kann mehrere Wörter haben.",
+      "formula": ["1 Am Montag + 2 *arbeite* + ich", "1 Der Zug nach München + 2 *kommt* + um acht"],
+      "examples": [
+        { "de": "Am Montag <b>arbeite</b> ich.", "say": "am móontaak árbaitə iç", "es": "El lunes trabajo.", "icon": "📅" },
+        { "de": "Der Zug nach München <b>kommt</b> um acht.", "say": "deea tsuuk naaj münçən komt um ajt", "es": "El tren a Múnich llega a las ocho.", "icon": "🚆" },
+        { "de": "Mein Mitbewohner Jonas <b>kocht</b> heute.", "say": "main mítbəvoona yóonas kojt hóitə", "es": "Mi compañero de piso, Jonas, cocina hoy.", "icon": "🍳" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · La inversión",
+      "title_de": "Die Inversion",
+      "icon": "🔄",
+      "color": "red",
+      "es": "¿Quieres empezar por otra cosa, como «mañana»? Perfecto, pero el verbo <em>no se mueve</em> de la casilla 2. El sujeto pierde su sitio y <mark>salta justo detrás del verbo</mark>. A esto se le llama <b>inversión</b>: verbo y sujeto se dan la vuelta. Es lo más típico del alemán y lo que más delata a un español: <s>Morgen ich fahre</s>.",
+      "de": "Steht etwas anderes auf Position 1, kommt das Subjekt direkt nach dem Verb.",
+      "formula": ["Ich + *fahre* + morgen nach Hamburg", "Morgen + *fahre* + ich + nach Hamburg"],
+      "examples": [
+        { "de": "Morgen <b>fahre</b> ich nach Hamburg.", "say": "mórgən fáarə iç naaj hámburk", "es": "Mañana voy a Hamburgo.", "icon": "🚄" },
+        { "de": "Heute <b>arbeite</b> ich zu Hause.", "say": "hóitə árbaitə iç tsu háu<u>s</u>ə", "es": "Hoy trabajo en casa.", "icon": "🏠" },
+        { "de": "Am Wochenende <b>spielen</b> wir Fußball.", "say": "am vójən'endə shpíilən viia fúusbal", "es": "El fin de semana jugamos al fútbol.", "icon": "⚽" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · ¿Qué cabe en la casilla 1?",
+      "title_de": "Was steht auf Position 1?",
+      "icon": "🎯",
+      "color": "purple",
+      "es": "Casi cualquier pieza: el sujeto, un <b>tiempo</b> (heute, morgen, am Montag), un <b>lugar</b> (in Berlin), una <b>cosa</b> (Kaffee) o palabras como <b>leider</b> (por desgracia), <b>vielleicht</b> (quizá), <b>dann</b> (luego) o <b>zum Glück</b> (por suerte). Pones delante lo que quieres destacar o lo que enlaza con lo anterior. Pero <mark>solo una pieza</mark>: <s>Leider heute habe ich…</s> son dos.",
+      "de": "Auf Position 1 kann fast jeder Satzteil stehen: Zeit, Ort, Objekt, leider, dann … Aber nur einer!",
+      "formula": ["Leider + *habe* + ich + keine Zeit", "In Berlin + *wohnt* + Lena"],
+      "examples": [
+        { "de": "Leider <b>habe</b> ich keine Zeit.", "say": "láida háabə iç káinə tsait", "es": "Por desgracia no tengo tiempo.", "icon": "😞" },
+        { "de": "In Berlin <b>wohnt</b> Lena.", "say": "in berlíin voont léena", "es": "En Berlín vive Lena.", "icon": "🐻" },
+        { "de": "Kaffee <b>trinke</b> ich nicht.", "say": "káfe trínkə iç niçt", "es": "Café no bebo.", "icon": "🚫" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Posición 0: und, aber, oder",
+      "title_de": "Position 0: und, aber, oder",
+      "icon": "0️⃣",
+      "color": "orange",
+      "es": "<b>und</b> (y), <b>aber</b> (pero) y <b>oder</b> (o) unen dos frases, pero <mark>no ocupan casilla</mark>: se quedan en la posición 0, como en el andén. Detrás empieza una frase normal, con su casilla 1 y su verbo en la 2. También se quedan fuera <b>ja</b>, <b>nein</b> y un nombre con coma: «Ja, ich komme». ⚠️ Ojo: <b>dann</b> (luego) <em>sí</em> ocupa casilla: <b>Dann gehe</b> ich.",
+      "de": "und, aber, oder stehen auf Position 0. Danach kommt ein normaler Satz. Achtung: dann steht auf Position 1!",
+      "formula": ["…, + 0 *aber* + 1 ich + 2 *arbeite*", "…, + 0 *aber* + 1 heute + 2 *regnet* + es"],
+      "examples": [
+        { "de": "Ich bin müde, <b>aber</b> ich arbeite.", "say": "iç bin müüdə, áaba iç árbaitə", "es": "Estoy cansado, pero trabajo.", "icon": "😴" },
+        { "de": "Ich koche <b>und</b> Jonas spielt Gitarre.", "say": "iç kójə unt yóonas shpiilt guitárə", "es": "Yo cocino y Jonas toca la guitarra.", "icon": "🎸" },
+        { "de": "Ich habe Zeit, <b>aber</b> heute <b>regnet</b> es.", "say": "iç háabə tsait, áaba hóitə réegnət es", "es": "Tengo tiempo, pero hoy llueve.", "icon": "🌧️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · El resto, detrás",
+      "title_de": "Der Rest kommt danach",
+      "icon": "🧳",
+      "color": "teal",
+      "es": "Tras el verbo va el sujeto (si no estaba en la 1) y luego <b>el resto</b>: cuándo, dónde, nicht… Spoiler: algunos verbos tienen <mark>dos trozos</mark>. El conjugado se queda en la 2 y el otro se va <b>al final</b>, como una pinza que abraza la frase: el prefijo de los separables (→ A1-23) y el infinitivo con können, müssen… (→ A1-24).",
+      "de": "Nach dem Verb kommt der Rest. Der zweite Verbteil steht ganz am Ende: Ich stehe um sieben auf.",
+      "formula": ["Ich + *stehe* + morgen um sieben + *auf*", "Heute + *muss* + ich + lange + *arbeiten*"],
+      "examples": [
+        { "de": "Heute <b>kommt</b> Jonas nicht.", "say": "hóitə komt yóonas niçt", "es": "Hoy no viene Jonas.", "icon": "🙅" },
+        { "de": "Ich <b>stehe</b> morgen um sieben <b>auf</b>.", "say": "iç shtéeə mórgən um <u>s</u>íibən auf", "es": "Mañana me levanto a las siete.", "icon": "⏰" },
+        { "de": "Heute <b>muss</b> ich lange <b>arbeiten</b>.", "say": "hóitə mus iç láng-ə árbaitən", "es": "Hoy tengo que trabajar mucho.", "icon": "💼" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¿Y las preguntas?",
+      "es": "Las preguntas con palabra W (wo, wann, was…) cumplen la regla: la palabra W va en la casilla 1 y el verbo en la 2: <b>Wo wohnst</b> du? Las preguntas de sí o no son la excepción: el verbo salta a la casilla 1 (<b>Wohnst</b> du in Berlin?). Lo tienes en → A1-19.",
+      "de": "W-Fragen: Verb auf Position 2. Ja/Nein-Fragen: Verb auf Position 1."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "La fórmula de casillas",
+      "title_de": "Das Satzschema",
+      "icon": "🧮",
+      "head": ["Posición 0", "Casilla 1", "Casilla 2: VERBO", "El resto", "Final"],
+      "rows": [
+        ["", "Ich", "<b>arbeite</b>", "heute zu Hause.", ""],
+        ["", "Heute", "<b>arbeite</b>", "ich zu Hause.", ""],
+        ["", "Zu Hause", "<b>arbeite</b>", "ich heute.", ""],
+        ["", "Am Montag um acht", "<b>beginnt</b>", "das Meeting.", ""],
+        ["und", "dann", "<b>trinke</b>", "ich Tee.", ""],
+        ["aber", "morgen", "<b>habe</b>", "ich Zeit.", ""],
+        ["", "Wo", "<b>wohnst</b>", "du?", "<i>(→ A1-19)</i>"],
+        ["", "Morgen", "<b>stehe</b>", "ich um sechs", "<b>auf</b>. <i>(→ A1-23)</i>"],
+        ["", "Heute", "<b>muss</b>", "ich lange", "<b>arbeiten</b>. <i>(→ A1-24)</i>"]
+      ],
+      "note": "La casilla 2 es sagrada: el verbo conjugado nunca se mueve de ahí. Lo demás puede bailar.",
+      "note_de": "Position 2 ist heilig: Dort steht immer das konjugierte Verb."
+    },
+    {
+      "t": "compare",
+      "title": "Español libre, alemán con reserva",
+      "title_de": "Spanisch frei, Deutsch mit Reservierung",
+      "icon": "⚖️",
+      "es": "En español casi todo vale. En alemán, solo los órdenes con el verbo en la 2.",
+      "de": "Im Spanischen ist die Wortstellung frei. Im Deutschen steht das Verb auf Position 2.",
+      "cols": [
+        { "head": "🇪🇸 Español: orden libre", "color": "orange", "items": ["Hoy trabajo yo. ✅", "Hoy yo trabajo. ✅", "Yo hoy trabajo. ✅", "Trabajo hoy. ✅"] },
+        { "head": "🇩🇪 Alemán: verbo en la 2", "color": "blue", "items": ["Heute <b>arbeite</b> ich. ✅", "Ich <b>arbeite</b> heute. ✅", "<s>Heute ich arbeite.</s> ❌", "<s>Ich heute arbeite.</s> ❌"] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Piezas para la casilla 1",
+      "title_de": "Wörter für Position 1",
+      "icon": "🎯",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "heute", "es": "hoy", "icon": "📅", "say": "hóitə" },
+        { "de": "morgen", "es": "mañana", "icon": "🌅", "say": "mórgən" },
+        { "de": "jetzt", "es": "ahora", "icon": "⏱️", "say": "yetst" },
+        { "de": "dann", "es": "luego, entonces", "icon": "👉", "say": "dan" },
+        { "de": "danach", "es": "después", "icon": "🔜", "say": "danáaj" },
+        { "de": "leider", "es": "por desgracia", "icon": "😞", "say": "láida" },
+        { "de": "vielleicht", "es": "quizá", "icon": "🤷", "say": "filáiçt" },
+        { "de": "zum Glück", "es": "por suerte", "icon": "🍀", "say": "tsum glük" },
+        { "de": "am Montag", "es": "el lunes", "icon": "📆", "say": "am móontaak" },
+        { "de": "am Wochenende", "es": "el fin de semana", "icon": "🎉", "say": "am vójən'endə" },
+        { "de": "abends", "es": "por las noches", "icon": "🌙", "say": "áabənts" },
+        { "de": "hier", "es": "aquí", "icon": "📍", "say": "hiia" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Heute <b>arbeite</b> ich zu Hause.", "say": "hóitə árbaitə iç tsu háu<u>s</u>ə", "es": "Hoy trabajo en casa.", "icon": "🏠" },
+        { "de": "Am Montag <b>hat</b> Herr Weber ein Meeting.", "say": "am móontaak hat her véeba ain míiting", "es": "El lunes el señor Weber tiene una reunión.", "icon": "👔" },
+        { "de": "Leider <b>hat</b> der Zug Verspätung.", "say": "láida hat deea tsuuk feashpéetung", "es": "Por desgracia, el tren lleva retraso.", "icon": "🚆" },
+        { "de": "Dann <b>gehen</b> wir zu Mehmet.", "say": "dan guéeən viia tsu méhmet", "es": "Luego vamos a casa de Mehmet.", "icon": "🥙" },
+        { "de": "Vielleicht <b>kommt</b> Jonas heute.", "say": "filáiçt komt yóonas hóitə", "es": "Quizá viene Jonas hoy.", "icon": "🤷" },
+        { "de": "In der WG <b>wohnen</b> drei Leute.", "say": "in deea veeguée vóonən drai lóitə", "es": "En el piso compartido viven tres personas.", "icon": "🏘️" },
+        { "de": "Jetzt <b>lerne</b> ich Deutsch.", "say": "yetst lérnə iç doich", "es": "Ahora aprendo alemán.", "icon": "📚" },
+        { "de": "Ich bin müde, aber ich <b>bin</b> glücklich.", "say": "iç bin müüdə, áaba iç bin glükliç", "es": "Estoy cansado, pero soy feliz.", "icon": "😊" },
+        { "de": "Lena <b>trinkt</b> Tee und Jonas <b>trinkt</b> Bier.", "say": "léena trinkt tee unt yóonas trinkt biia", "es": "Lena bebe té y Jonas bebe cerveza.", "icon": "🍺" },
+        { "de": "Zum Glück <b>ist</b> morgen Freitag!", "say": "tsum glük ist mórgən fráitaak", "es": "¡Por suerte mañana es viernes!", "icon": "🎉" },
+        { "de": "Am Sonntag <b>schlafe</b> ich lange.", "say": "am <u>s</u>óntaak shláafə iç láng-ə", "es": "El domingo duermo hasta tarde.", "icon": "😴" },
+        { "de": "Kaffee <b>trinke</b> ich nur im Büro.", "say": "káfe trínkə iç nuua im büróo", "es": "Café solo bebo en la oficina.", "icon": "☕" },
+        { "de": "Frau Schmidt <b>wohnt</b> unten.", "say": "frau shmit voont úntən", "es": "La señora Schmidt vive abajo.", "icon": "🗑️" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "title": "¡Caza al Verbo Viajero!",
+      "title_de": "Fang das reisende Verb!",
+      "items": [
+        { "bad": "Heute ich arbeite.", "good": "Heute <b>arbeite</b> ich.", "why": "Si la casilla 1 no es el sujeto, el sujeto salta detrás del verbo.", "why_de": "Verb auf Position 2, Subjekt danach." },
+        { "bad": "Morgen, ich fahre nach Hamburg.", "good": "Morgen <b>fahre</b> ich nach Hamburg.", "why": "La coma no te salva: morgen ocupa la casilla 1.", "why_de": "Kein Komma: morgen ist Position 1." },
+        { "bad": "Ich heute arbeite.", "good": "Ich <b>arbeite</b> heute.", "why": "El verbo no espera: va en la 2, justo detrás del sujeto.", "why_de": "Das Verb kommt direkt nach Position 1." },
+        { "bad": "Dann ich gehe nach Hause.", "good": "Dann <b>gehe</b> ich nach Hause.", "why": "dann no es como und: ocupa la casilla 1, así que hay inversión.", "why_de": "dann steht auf Position 1." },
+        { "bad": "Ich bin müde, aber bin ich glücklich.", "good": "Ich bin müde, aber ich <b>bin</b> glücklich.", "why": "aber está en la posición 0: no cuenta. Detrás va una frase normal.", "why_de": "aber steht auf Position 0." },
+        { "bad": "Leider heute habe ich keine Zeit.", "good": "Leider <b>habe</b> ich heute keine Zeit.", "why": "En la casilla 1 cabe una sola pieza; leider y heute son dos.", "why_de": "Auf Position 1 steht nur ein Satzteil." },
+        { "bad": "Wo du wohnst?", "good": "Wo <b>wohnst</b> du?", "why": "En las preguntas con W, también: verbo en la 2 (→ A1-19).", "why_de": "W-Fragen: Verb auf Position 2." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo construir una frase alemana",
+      "title_de": "So baust du einen deutschen Satz",
+      "color": "orange",
+      "items": [
+        { "es": "Elige qué va en la <b>casilla 1</b>: el sujeto (lo normal) o lo que quieres destacar (heute, am Montag, leider…).", "de": "Wähle Position 1." },
+        { "es": "Pon el <b>verbo conjugado</b> en la casilla 2, bien conjugado: ich arbeit<b>e</b>, du arbeit<b>est</b>…", "de": "Das konjugierte Verb auf Position 2." },
+        { "es": "¿La casilla 1 no es el sujeto? Pon el sujeto <mark>justo detrás del verbo</mark>.", "de": "Subjekt direkt nach dem Verb." },
+        { "es": "Añade el resto: cuándo, dónde, nicht… Si el verbo tiene un segundo trozo, al final.", "de": "Dann der Rest. Der zweite Verbteil ans Ende." },
+        { "es": "¿Empiezas con und, aber u oder? Están en la posición 0: no cuentan. Vuelve al paso 1.", "de": "und, aber, oder zählen nicht." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Planes en la oficina",
+      "title_de": "Pläne im Büro",
+      "lines": [
+        { "who": "Lena", "de": "Guten Morgen! Heute <b>haben</b> wir viel Arbeit.", "say": "gúutən mórgən! hóitə háabən viia fiil árbait", "es": "¡Buenos días! Hoy tenemos mucho trabajo." },
+        { "who": "Tú", "de": "Ja, leider. Und morgen <b>kommt</b> der Chef, oder?", "say": "yaa, láida. unt mórgən komt deea shef, óoda?", "es": "Sí, por desgracia. Y mañana viene el jefe, ¿no?" },
+        { "who": "Lena", "de": "Nein, morgen <b>ist</b> er in Hamburg. Am Mittwoch <b>kommt</b> er.", "say": "nain, mórgən ist eea in hámburk. am mítvoj komt eea", "es": "No, mañana está en Hamburgo. Viene el miércoles." },
+        { "who": "Tú", "de": "Super! Dann <b>arbeite</b> ich morgen zu Hause.", "say": "<u>s</u>úupa! dan árbaitə iç mórgən tsu háu<u>s</u>ə", "es": "¡Genial! Entonces mañana trabajo en casa." },
+        { "who": "Lena", "de": "Gute Idee! Am Freitag <b>gehen</b> wir ins Kino. Kommst du auch?", "say": "gúutə idée! am fráitaak guéeən viia ins kíino. komst du auj?", "es": "¡Buena idea! El viernes vamos al cine. ¿Vienes tú también?" },
+        { "who": "Tú", "de": "Ja, gern! Aber zuerst <b>esse</b> ich bei Mehmet.", "say": "yaa, guern! áaba tsu'éeast ésə iç bai méhmet", "es": "¡Sí, claro! Pero antes ceno donde Mehmet." },
+        { "who": "Lena", "de": "Bei Mehmet? Dann <b>komme</b> ich auch!", "say": "bai méhmet? dan kómə iç auj!", "es": "¿Donde Mehmet? ¡Entonces voy yo también!" },
+        { "who": "Tú", "de": "Perfekt! Und Jonas? Am Freitag <b>hat</b> er immer Zeit. 😄", "say": "perfékt! unt yóonas? am fráitaak hat eea íma tsait", "es": "¡Perfecto! ¿Y Jonas? Los viernes siempre tiene tiempo." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El vagón reservado",
+      "title_de": "Der reservierte Wagen",
+      "es": "Imagina la frase como un tren de la Deutsche Bahn 🚆. El <b>vagón 2</b> lleva el cartel <b>«Reserviert»</b> y en él solo se sienta el verbo conjugado. En el vagón 1 sube <b>un solo</b> viajero (ich, heute, am Montag…); si no es el sujeto, el sujeto va en el vagón 3. Und, aber y oder se quedan en el andén: no cuentan. Y a diferencia de la DB, este tren nunca llega tarde: <mark>el verbo siempre está en la 2</mark>.",
+      "de": "Der Satz ist ein Zug: Wagen 2 ist für das Verb reserviert. Und, aber, oder bleiben auf dem Bahnsteig."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Verbo o sujeto primero?",
+      "title_de": "Verb oder Subjekt zuerst?",
+      "icon": "⭕",
+      "es": "Rodea el orden correcto. Mira qué hay en la casilla 1.",
+      "de": "Kreise die richtige Reihenfolge ein.",
+      "items": [
+        { "q": "Heute [arbeite ich|ich arbeite] zu Hause.", "a": "arbeite ich" },
+        { "q": "Morgen [fahre ich|ich fahre] nach Hamburg.", "a": "fahre ich" },
+        { "q": "Am Montag [hat Lena|Lena hat] keine Zeit.", "a": "hat Lena" },
+        { "q": "Ich bin müde, aber [ich koche|koche ich] heute.", "a": "ich koche" },
+        { "q": "Jetzt [wir lernen|lernen wir] Deutsch.", "a": "lernen wir" },
+        { "q": "Leider [ist der Kaffee|der Kaffee ist] kalt.", "a": "ist der Kaffee" },
+        { "q": "Jonas kocht und [ich spiele|spiele ich] Gitarre.", "a": "ich spiele" },
+        { "q": "Dann [gehen wir|wir gehen] nach Hause.", "a": "gehen wir" },
+        { "q": "In Berlin [Lena wohnt|wohnt Lena] seit Mai.", "a": "wohnt Lena" },
+        { "q": "Um acht [beginnt der Kurs|der Kurs beginnt].", "a": "beginnt der Kurs" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Casilla 1 o posición 0?",
+      "title_de": "Position 1 oder Position 0?",
+      "icon": "🗂️",
+      "es": "¿La palabra ocupa la casilla 1 (y provoca inversión) o se queda en la posición 0?",
+      "de": "Position 1 (mit Inversion) oder Position 0?",
+      "cats": [
+        { "name": "🔄 Casilla 1 (inversión)", "words": ["heute", "dann", "leider", "morgen", "vielleicht", "jetzt", "am Montag", "zum Glück"] },
+        { "name": "0️⃣ Posición 0 (no cuenta)", "words": ["und", "aber", "oder"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada palabra con su traducción.",
+      "de": "Verbinde die Wörter.",
+      "pairs": [
+        ["und", "y"],
+        ["aber", "pero"],
+        ["oder", "o"],
+        ["dann", "luego, entonces"],
+        ["leider", "por desgracia"],
+        ["vielleicht", "quizá"],
+        ["zum Glück", "por suerte"],
+        ["jetzt", "ahora"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Cuenta o no cuenta?",
+      "title_de": "Zählt es oder nicht?",
+      "icon": "0️⃣",
+      "es": "Cuidado con la posición 0 (und, aber, oder, ja, nombres con coma) y con dann, que sí cuenta. Rodea lo correcto.",
+      "de": "Position 0 oder Position 1? Kreise ein.",
+      "items": [
+        { "q": "Ich arbeite bis fünf. Dann [gehe ich|ich gehe] nach Hause.", "a": "gehe ich" },
+        { "q": "Ich arbeite bis fünf und dann [gehe ich|ich gehe] nach Hause.", "a": "gehe ich" },
+        { "q": "Ich habe Hunger, aber [ich habe|habe ich] kein Geld.", "a": "ich habe" },
+        { "q": "Ja, [ich komme|komme ich] morgen.", "a": "ich komme" },
+        { "q": "Lena, [ich bin|bin ich] gleich da!", "a": "ich bin" },
+        { "q": "Vielleicht [kommt Jonas|Jonas kommt] heute.", "a": "kommt Jonas" },
+        { "q": "Wir gehen ins Kino oder [wir bleiben|bleiben wir] zu Hause.", "a": "wir bleiben" },
+        { "q": "Zum Glück [ist der Zug|der Zug ist] pünktlich.", "a": "ist der Zug" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El verbo, a su casilla",
+      "title_de": "Das Verb auf Position 2",
+      "icon": "✍️",
+      "es": "Conjuga el verbo y escríbelo en la casilla 2.",
+      "de": "Konjugiere das Verb und schreib es auf Position 2.",
+      "items": [
+        { "q": "Heute ___ ich bis sechs. <i>(arbeiten)</i>", "a": "arbeite" },
+        { "q": "Am Wochenende ___ wir Fußball. <i>(spielen)</i>", "a": "spielen" },
+        { "q": "Morgen ___ Lena nach Wien. <i>(fliegen)</i>", "a": "fliegt" },
+        { "q": "Jetzt ___ du Deutsch. <i>(lernen)</i>", "a": "lernst" },
+        { "q": "Leider ___ ich keine Zeit. <i>(haben)</i>", "a": "habe" },
+        { "q": "Um neun ___ der Kurs. <i>(beginnen)</i>", "a": "beginnt" },
+        { "q": "Dann ___ ihr nach Hause. <i>(gehen)</i>", "a": "geht" },
+        { "q": "Am Montag ___ Herr Weber im Büro. <i>(sein)</i>", "a": "ist" },
+        { "q": "Zum Glück ___ wir heute frei. <i>(haben)</i>", "a": "haben" },
+        { "q": "In München ___ Sophie. <i>(wohnen)</i>", "a": "wohnt" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Cambia la casilla 1",
+      "title_de": "Ändere Position 1",
+      "icon": "📋",
+      "wide": true,
+      "es": "Reescribe cada frase empezando por la pieza de la casilla 1. Completa el verbo y el resto.",
+      "de": "Schreib den Satz neu. Beginne mit Position 1.",
+      "head": ["Frase de partida", "Casilla 1", "Casilla 2 (verbo)", "El resto"],
+      "rows": [
+        ["Ich arbeite heute.", "Heute", "?arbeite", "?ich."],
+        ["Lena wohnt jetzt in Berlin.", "Jetzt", "?wohnt", "?Lena in Berlin."],
+        ["Wir spielen am Sonntag Fußball.", "Am Sonntag", "?spielen", "?wir Fußball."],
+        ["Ich habe leider keine Zeit.", "Leider", "?habe", "?ich keine Zeit."],
+        ["Jonas kocht heute Abend.", "Heute Abend", "?kocht", "?Jonas."],
+        ["Du bist morgen in Hamburg.", "Morgen", "?bist", "?du in Hamburg."],
+        ["Ich trinke Kaffee nicht gern.", "Kaffee", "?trinke", "?ich nicht gern."],
+        ["Herr Weber kommt um neun.", "Um neun", "?kommt", "?Herr Weber."]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En una frase normal (no pregunta), el verbo conjugado va siempre en la posición 2.", "a": true },
+        { "q": "«Heute ich arbeite» es correcto.", "a": false, "why": "el verbo va en la 2: Heute arbeite ich" },
+        { "q": "«Am Montag» es una sola pieza, aunque tenga dos palabras.", "a": true },
+        { "q": "Und, aber y oder ocupan la casilla 1.", "a": false, "why": "están en la posición 0: no cuentan" },
+        { "q": "Dann ocupa la casilla 1: Dann gehe ich.", "a": true },
+        { "q": "Si la casilla 1 no es el sujeto, el sujeto va justo detrás del verbo.", "a": true },
+        { "q": "En español el verbo también tiene que ir siempre en la posición 2.", "a": false, "why": "en español el orden es libre: «Hoy yo trabajo» vale" },
+        { "q": "En «Wo wohnst du?» el verbo también está en la posición 2.", "a": true }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. Empieza por la ficha subrayada.",
+      "de": "Bring die Wörter in die richtige Reihenfolge. Beginne mit dem unterstrichenen Wort.",
+      "items": [
+        { "q": "ich / <u>Heute</u> / koche", "a": "Heute koche ich." },
+        { "q": "nach Hamburg / fahre / <u>Morgen</u> / ich", "a": "Morgen fahre ich nach Hamburg." },
+        { "q": "Lena / <u>Am Montag</u> / arbeitet / zu Hause", "a": "Am Montag arbeitet Lena zu Hause." },
+        { "q": "habe / ich / <u>Leider</u> / keine Zeit", "a": "Leider habe ich keine Zeit." },
+        { "q": "wir / <u>Dann</u> / gehen / nach Hause", "a": "Dann gehen wir nach Hause." },
+        { "q": "<u>Abends</u> / Jonas / Gitarre / spielt", "a": "Abends spielt Jonas Gitarre." },
+        { "q": "Kaffee / <u>Im Büro</u> / ich / trinke", "a": "Im Büro trinke ich Kaffee." },
+        { "q": "<u>Ich bin müde,</u> / arbeite / aber / ich", "a": "Ich bin müde, aber ich arbeite." },
+        { "q": "beginnt / <u>Um acht</u> / das Meeting", "a": "Um acht beginnt das Meeting." },
+        { "q": "du / <u>Wo</u> / wohnst", "a": "Wo wohnst du?" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Empieza de otra forma",
+      "title_de": "Beginne anders",
+      "icon": "🔁",
+      "es": "Reescribe la frase empezando por la palabra entre paréntesis. ¡No olvides la inversión!",
+      "de": "Schreib den Satz neu. Beginne mit dem Wort in Klammern.",
+      "items": [
+        { "q": "Ich arbeite heute im Büro. <i>(Heute)</i>", "a": "Heute arbeite ich im Büro." },
+        { "q": "Wir essen am Sonntag bei Mehmet. <i>(Am Sonntag)</i>", "a": "Am Sonntag essen wir bei Mehmet." },
+        { "q": "Lena kommt morgen nicht. <i>(Morgen)</i>", "a": "Morgen kommt Lena nicht." },
+        { "q": "Ich habe leider kein Auto. <i>(Leider)</i>", "a": "Leider habe ich kein Auto." },
+        { "q": "Der Zug kommt jetzt. <i>(Jetzt)</i>", "a": "Jetzt kommt der Zug." },
+        { "q": "Du bist am Freitag in Berlin. <i>(Am Freitag)</i>", "a": "Am Freitag bist du in Berlin." },
+        { "q": "Jonas spielt abends Gitarre. <i>(Abends)</i>", "a": "Abends spielt Jonas Gitarre." },
+        { "q": "Sophie wohnt in München. <i>(In München)</i>", "a": "In München wohnt Sophie." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Une con und, aber, oder",
+      "title_de": "Verbinde mit und, aber, oder",
+      "icon": "🪢",
+      "es": "Une las dos frases con la palabra entre paréntesis. Recuerda: está en la posición 0. Pon coma antes de aber.",
+      "de": "Verbinde die Sätze. Vor aber steht ein Komma.",
+      "items": [
+        { "q": "Ich bin müde. Ich arbeite. <i>(aber)</i>", "a": "Ich bin müde, aber ich arbeite." },
+        { "q": "Lena kocht. Jonas spielt Gitarre. <i>(und)</i>", "a": "Lena kocht und Jonas spielt Gitarre." },
+        { "q": "Wir gehen ins Kino. Wir bleiben zu Hause. <i>(oder)</i>", "a": "Wir gehen ins Kino oder wir bleiben zu Hause." },
+        { "q": "Ich habe Hunger. Ich habe kein Geld. <i>(aber)</i>", "a": "Ich habe Hunger, aber ich habe kein Geld." },
+        { "q": "Ich arbeite bis sechs. Dann gehe ich nach Hause. <i>(und)</i>", "a": "Ich arbeite bis sechs und dann gehe ich nach Hause." },
+        { "q": "Heute regnet es. Morgen scheint die Sonne. <i>(aber)</i>", "a": "Heute regnet es, aber morgen scheint die Sonne." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error de orden. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Heute ich arbeite zu Hause.", "a": "Heute arbeite ich zu Hause." },
+        { "q": "Morgen Lena fliegt nach Wien.", "a": "Morgen fliegt Lena nach Wien." },
+        { "q": "Ich bin müde, aber bin ich glücklich.", "a": "Ich bin müde, aber ich bin glücklich." },
+        { "q": "Dann ich gehe nach Hause.", "a": "Dann gehe ich nach Hause." },
+        { "q": "Leider ich habe keine Zeit.", "a": "Leider habe ich keine Zeit." },
+        { "q": "Ich heute arbeite im Büro.", "a": "Ich arbeite heute im Büro." },
+        { "q": "Am Sonntag wir spielen Fußball.", "a": "Am Sonntag spielen wir Fußball." },
+        { "q": "Um acht der Kurs beginnt.", "a": "Um acht beginnt der Kurs." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Empieza por la palabra en negrita y cuida la inversión.",
+      "de": "Übersetze. Beginne mit dem fett gedruckten Wort.",
+      "items": [
+        { "q": "<b>Hoy</b> trabajo en casa.", "a": "Heute arbeite ich zu Hause." },
+        { "q": "<b>Mañana</b> voy a Hamburgo. <i>(fahren)</i>", "a": "Morgen fahre ich nach Hamburg." },
+        { "q": "<b>Por desgracia</b> no tengo tiempo.", "a": "Leider habe ich keine Zeit." },
+        { "q": "<b>Luego</b> vamos a casa.", "a": "Dann gehen wir nach Hause." },
+        { "q": "<b>El lunes</b> Lena trabaja en la oficina.", "a": "Am Montag arbeitet Lena im Büro." },
+        { "q": "<b>Estoy</b> cansado, pero trabajo.", "a": "Ich bin müde, aber ich arbeite." },
+        { "q": "<b>Quizá</b> viene Jonas hoy.", "a": "Vielleicht kommt Jonas heute." },
+        { "q": "<b>En Múnich</b> vive Sophie.", "a": "In München wohnt Sophie." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje de Sophie en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht laut und beantworte die Fragen.",
+      "text_title": "Sophies Woche",
+      "text": [
+        "Hallo! Hier ist meine Woche. Am Montag arbeite ich bis sechs. Dann gehe ich nach Hause und koche.",
+        "Am Mittwoch haben wir Tandem: Du lernst Deutsch und ich lerne Spanisch. Am Freitag fahre ich nach Berlin, aber am Samstag bin ich wieder in München.",
+        "Am Sonntag schlafe ich lange! Und du? Wann hast du Zeit?"
+      ],
+      "items": [
+        { "q": "El lunes Sophie trabaja hasta las seis.", "tf": true, "a": true },
+        { "q": "El miércoles Sophie va a Berlín.", "tf": true, "a": false, "why": "Va el viernes: Am Freitag fahre ich nach Berlin." },
+        { "q": "El sábado Sophie está en Múnich.", "tf": true, "a": true },
+        { "q": "Copia una frase del texto con inversión.", "a": "Am Montag arbeite ich bis sechs. (También: Dann gehe ich…, Am Freitag fahre ich…, Am Sonntag schlafe ich lange.)" },
+        { "q": "En «aber am Samstag bin ich…», ¿en qué posición está aber? ¿Y bin?", "a": "aber, en la posición 0 (no cuenta); am Samstag es la casilla 1 y bin, la 2." },
+        { "q": "¿Qué hace Sophie el domingo?", "a": "Duerme hasta tarde: Am Sonntag schlafe ich lange." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de casillas",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Con cada una, di una frase en voz alta: ¿hay inversión o no?",
+      "de": "Finde die 10 Wörter und sag einen Satz.",
+      "words": ["heute", "morgen", "dann", "leider", "aber", "oder", "jetzt", "vielleicht", "danach", "und"],
+      "clues": ["heute · hoy", "morgen · mañana", "dann · luego", "leider · por desgracia", "aber · pero", "oder · o", "jetzt · ahora", "vielleicht · quizá", "danach · después", "und · y"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre tu semana. Empieza cada frase por una pieza distinta del sujeto.",
+      "de": "Schreib über deine Woche.",
+      "items": [
+        { "q": "Tres frases sobre tu semana que empiecen por am Montag, am Mittwoch, am Wochenende…", "lines": 2, "a": "Ej.: Am Montag arbeite ich. Am Mittwoch lerne ich Deutsch. Am Wochenende spiele ich Fußball." },
+        { "q": "Una frase con leider y otra con zum Glück.", "lines": 2, "a": "Ej.: Leider habe ich heute keine Zeit. Zum Glück ist morgen Freitag." },
+        { "q": "Una frase con aber y otra con und dann.", "lines": 2, "a": "Ej.: Ich bin müde, aber ich lerne. Ich arbeite bis fünf und dann koche ich." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Pongo el verbo conjugado siempre en la casilla 2.", "de": "Das Verb steht bei mir immer auf Position 2." },
+    { "es": "Hago la inversión: <b>Heute arbeite ich</b>, nunca «Heute ich arbeite».", "de": "Ich mache die Inversion: Heute arbeite ich." },
+    { "es": "Sé que una pieza puede tener varias palabras: <b>am Montag</b>.", "de": "Ein Satzteil kann mehrere Wörter haben." },
+    { "es": "Sé que und, aber y oder no cuentan (posición 0), pero dann sí.", "de": "und, aber, oder stehen auf Position 0, dann auf Position 1." },
+    { "es": "Empiezo frases por heute, morgen, leider o am Wochenende sin miedo.", "de": "Ich beginne Sätze mit heute, morgen, leider …" },
+    { "es": "Sé que el segundo trozo del verbo va al final (→ A1-23, A1-24).", "de": "Der zweite Verbteil steht am Ende." }
+  ]
+}

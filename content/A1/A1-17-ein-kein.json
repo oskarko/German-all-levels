@@ -1,0 +1,558 @@
+{
+  "id": "A1-17",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "EIN, EINE Y KEIN",
+  "file_title": "Ein, eine y kein",
+  "subtitle": "ein, eine, kein · un, una, ningún",
+  "icon": "☝️",
+  "map": {
+    "center": "<b>ein</b> = un · <b>eine</b> = una · <b>kein</b> = ningún. Y en plural, <b>ein</b> desaparece, pero <b>keine</b> no.",
+    "listen": "Das ist kein Hund!",
+    "nodes": [
+      { "title": "der → ein", "icon": "🔵", "color": "blue", "rows": [["<der>der Tisch</der>", "<der>ein Tisch</der>"], ["<der>der Hund</der>", "<der>ein Hund</der>"]], "after": "masculino: ein, sin -e" },
+      { "title": "die → eine", "icon": "🔴", "color": "red", "rows": [["<die>die Lampe</die>", "<die>eine Lampe</die>"], ["<die>die Katze</die>", "<die>eine Katze</die>"]], "after": "die acaba en -e → eine también" },
+      { "title": "das → ein", "icon": "🟢", "color": "green", "rows": [["<das>das Auto</das>", "<das>ein Auto</das>"], ["<das>das Kind</das>", "<das>ein Kind</das>"]], "after": "neutro: igual que el masculino" },
+      { "title": "Plural: nada", "icon": "🟠", "color": "orange", "items": ["un perro → <der>ein Hund</der>", "perros → <pl>Hunde</pl> <i>(sin artículo)</i>", "unos perros → <pl>ein paar Hunde</pl>"] },
+      { "title": "kein = k + ein", "icon": "🚫", "color": "purple", "items": ["<der>kein Hund</der> · <das>kein Auto</das>", "<die>keine Katze</die>", "<pl>keine Kinder</pl> (¡sí tiene plural!)"], "art": "🙅" },
+      { "title": "Sin artículo", "icon": "🫗", "color": "teal", "items": ["profesiones: Ich bin Lehrer.", "cosas sin contar: Ich trinke Kaffee.", "Ich habe Zeit / Hunger."] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich bin ein Lehrer.", "Das sind eine Äpfel."],
+      "good": ["Ich bin Lehrer.", "Das sind <pl>Äpfel</pl>."],
+      "note": "Profesión sin artículo. Y ein no tiene plural."
+    },
+    "mini": {
+      "es": "¿ein, eine o kein?",
+      "de": "ein, eine oder kein?",
+      "items": [
+        { "q": "🐕 Das ist ___ Hund. (un)", "a": "ein" },
+        { "q": "💡 Das ist ___ Lampe. (una)", "a": "eine" },
+        { "q": "🚗 Das ist ___ Auto. (un)", "a": "ein" },
+        { "q": "🙅 Das ist ___ Problem. (ningún)", "a": "kein" },
+        { "q": "⏰ Ich habe ___ Zeit. (ninguna)", "a": "keine" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es un artículo indeterminado?",
+      "title_de": "Was ist der unbestimmte Artikel?",
+      "icon": "🔎",
+      "es": "En español hay dos clases de artículo: <b>el/la</b> (cosa conocida: «<i>la</i> mesa de mi cocina») y <b>un/una</b> (cosa nueva o cualquiera: «<i>una</i> mesa»). Ese «un/una» se llama <mark>artículo indeterminado</mark>. En alemán es <b>ein / eine / ein</b>, y su versión negativa, «ningún / ninguna», es <b>kein / keine / kein</b>. Como siempre, depende del género: der, die o das (→ A1-15).",
+      "de": "Der unbestimmte Artikel heißt ein, eine, ein. Die Negation ist kein, keine, kein.",
+      "formula": ["der → *ein*", "die → *eine*", "das → *ein*", "Plural → *—*  /  *keine*"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · ein, eine, ein",
+      "title_de": "ein, eine, ein",
+      "icon": "☝️",
+      "color": "blue",
+      "es": "Cambia <b>der</b> por <b>ein</b>, <b>die</b> por <b>eine</b> y <b>das</b> por <b>ein</b>. Es decir: <mark>masculino y neutro comparten «ein»</mark>; solo el femenino tiene <b>-e</b>. Truco: <b>die</b> acaba en -e y <b>eine</b> también. <i>Por eso necesitas saber el género: «ein Auto» no te dice si es der o das.</i>",
+      "de": "der → ein, die → eine, das → ein. Maskulin und neutral sind gleich.",
+      "formula": ["*der* Tisch → *ein* Tisch", "*die* Lampe → *eine* Lampe", "*das* Auto → *ein* Auto"],
+      "examples": [
+        { "de": "Das ist <der>ein Tisch</der>.", "say": "das ist ain tish", "es": "Esto es una mesa.", "icon": "🍽️" },
+        { "de": "Das ist <die>eine Lampe</die>.", "say": "das ist áinə lámpə", "es": "Esto es una lámpara.", "icon": "💡" },
+        { "de": "Das ist <das>ein Auto</das>.", "say": "das ist ain áuto", "es": "Esto es un coche.", "icon": "🚗" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · ¿ein o der?",
+      "title_de": "ein oder der?",
+      "icon": "🆕",
+      "color": "green",
+      "es": "Igual que en español: <b>ein</b> para algo <mark>nuevo</mark>, que aparece por primera vez o que es «uno cualquiera». <b>der/die/das</b> para algo <mark>ya conocido</mark>: ya lo hemos nombrado o solo hay uno. Primero «<i>un</i> perro», después «<i>el</i> perro». <i>Es como en una serie: el personaje nuevo entra con «ein» y, a partir del segundo capítulo, ya es «der».</i>",
+      "de": "Neu oder unbekannt: ein. Schon bekannt: der, die, das.",
+      "formula": ["1.ª vez: *ein* Hund", "2.ª vez: *der* Hund"],
+      "examples": [
+        { "de": "Das ist <der>ein Hund</der>. <der>Der Hund</der> heißt Bruno.", "say": "das ist ain hunt. deea hunt haist brúuno", "es": "Es un perro. El perro se llama Bruno.", "icon": "🐕" },
+        { "de": "Hier ist <die>eine Bäckerei</die>. <die>Die Bäckerei</die> ist super.", "say": "hiia ist áinə bekərái. dii bekərái ist <u>s</u>úupa", "es": "Aquí hay una panadería. La panadería es genial.", "icon": "🥐" },
+        { "de": "Wo ist <die>die Küche</die>?", "say": "voo ist dii küçə?", "es": "¿Dónde está la cocina? (la del piso: solo hay una)", "icon": "🍳" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · ein no tiene plural",
+      "title_de": "ein hat keinen Plural",
+      "icon": "🫥",
+      "color": "orange",
+      "es": "«Un» significa «uno», así que no puede ir en plural. ¿Y «unos perros»? <mark>En alemán no se pone nada</mark>: solo el plural. Si quieres decir «unos cuantos», usa <b>ein paar</b> (→ A1-16 para los plurales). <i>Nunca digas «eine Äpfel»: sería como decir «una manzanas».</i>",
+      "de": "Im Plural gibt es keinen unbestimmten Artikel: ein Apfel → Äpfel.",
+      "formula": ["*ein* Apfel → Äpfel", "*eine* Katze → Katzen"],
+      "examples": [
+        { "de": "Das ist <der>ein Apfel</der>. Das sind <pl>Äpfel</pl>.", "say": "das ist ain ápfəl. das <u>s</u>int épfəl", "es": "Esto es una manzana. Esto son manzanas.", "icon": "🍎" },
+        { "de": "Frau Schmidt hat <pl>Katzen</pl>.", "say": "frau shmit hat kátsən", "es": "La señora Schmidt tiene gatos.", "icon": "🐈" },
+        { "de": "<pl>Ein paar Freunde</pl> sind hier.", "say": "ain paa fróində <u>s</u>int hiia", "es": "Unos cuantos amigos están aquí.", "icon": "👥" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Sin artículo",
+      "title_de": "Ohne Artikel",
+      "icon": "🫗",
+      "color": "teal",
+      "es": "Como en español, a veces <mark>no va ningún artículo</mark>: <b>profesiones y nacionalidades</b> con sein (Ich bin Lehrer → A1-12), <b>cosas que no se cuentan</b> en general (Ich trinke Kaffee, Ich mag Musik) y frases hechas como <b>Ich habe Zeit / Hunger / Durst</b>. <i>Pero en el bar «Ein Kaffee, bitte!» sí lleva ein: pides una taza, que se puede contar.</i>",
+      "de": "Kein Artikel: bei Berufen, bei Dingen ohne Zahl und in Ausdrücken wie Ich habe Hunger.",
+      "formula": ["Ich bin *Lehrer*.", "Ich trinke *Kaffee*.", "*Ein* Kaffee, bitte! (= una taza)"],
+      "examples": [
+        { "de": "Ich bin Lehrer.", "say": "iç bin léera", "es": "Soy profesor.", "icon": "🧑‍🏫" },
+        { "de": "Ich trinke Kaffee.", "say": "iç trínkə káfe", "es": "Tomo café.", "icon": "☕" },
+        { "de": "Jonas hat Hunger.", "say": "yóonas hat húng-a", "es": "Jonas tiene hambre.", "icon": "🍔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · kein = ningún, no…",
+      "title_de": "kein, keine, kein",
+      "icon": "🚫",
+      "color": "purple",
+      "es": "<b>kein</b> es simplemente <b>k + ein</b>: <b>kein / keine / kein</b>, con las mismas terminaciones. Traduce «ningún», pero en español casi siempre dirás «<b>no</b> … ». Das ist <b>kein</b> Hund = <i>No</i> es un perro. Ich habe <b>keine</b> Zeit = <i>No</i> tengo tiempo. <mark>kein niega un sustantivo que llevaría ein o ningún artículo</mark>. El duelo completo nicht contra kein está en → A1-18.",
+      "de": "kein = k + ein. Wir negieren ein Nomen mit ein oder ohne Artikel.",
+      "formula": ["*ein* Hund → *kein* Hund", "*eine* Katze → *keine* Katze", "Zeit → *keine* Zeit"],
+      "examples": [
+        { "de": "Das ist <der>kein Hund</der>!", "say": "das ist kain hunt!", "es": "¡Eso no es un perro!", "icon": "🐺" },
+        { "de": "Ich habe <die>keine Zeit</die>.", "say": "iç háabə káinə tsait", "es": "No tengo tiempo.", "icon": "⏰" },
+        { "de": "Jonas hat <das>kein Geld</das>.", "say": "yóonas hat kain guelt", "es": "Jonas no tiene dinero.", "icon": "💸" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · keine en plural",
+      "title_de": "keine im Plural",
+      "icon": "🙅",
+      "color": "red",
+      "es": "Aquí viene la sorpresa: <b>ein</b> no tiene plural, pero <mark>kein sí: keine</mark>. Es como die: plural = <b>-e</b>. <i>En español dices «no hay niños», sin artículo; en alemán, «keine Kinder».</i>",
+      "de": "ein hat keinen Plural, kein schon: keine.",
+      "formula": ["Kinder → *keine* Kinder", "Äpfel → *keine* Äpfel"],
+      "examples": [
+        { "de": "Herr Weber hat <pl>keine Kinder</pl>.", "say": "her véeba hat káinə kínda", "es": "El señor Weber no tiene hijos.", "icon": "👔" },
+        { "de": "Das sind <pl>keine Äpfel</pl>, das sind Tomaten!", "say": "das <u>s</u>int káinə épfəl, das <u>s</u>int tomáatən!", "es": "¡Esto no son manzanas, son tomates!", "icon": "🍅" },
+        { "de": "Hier sind <pl>keine Stühle</pl>.", "say": "hiia <u>s</u>int káinə shtüülə", "es": "Aquí no hay sillas.", "icon": "🪑" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · ein también es «uno»",
+      "title_de": "ein ist auch eine Zahl",
+      "icon": "1️⃣",
+      "color": "yellow",
+      "es": "Como en español, <b>ein</b> es a la vez artículo y número: <mark>ein Kaffee = un café = uno</mark>. Por eso pides en la panadería «<b>Ein</b> Brötchen, bitte», y si quieres más, cambias el número: «<b>Zwei</b> Brötchen». Cuando cuentas sin sustantivo, se dice <b>eins</b>: eins, zwei, drei (→ A1-26).",
+      "de": "ein ist auch die Zahl 1: ein Brötchen, zwei Brötchen. Beim Zählen: eins, zwei, drei.",
+      "formula": ["*ein* Brötchen", "*zwei* Brötchen", "eins, zwei, drei…"],
+      "examples": [
+        { "de": "<der>Ein Kaffee</der>, bitte!", "say": "ain káfe, bítə!", "es": "¡Un café, por favor!", "icon": "☕" },
+        { "de": "Zwei Brötchen, bitte!", "say": "tsvai bröötçən, bítə!", "es": "¡Dos panecillos, por favor!", "icon": "🥐" },
+        { "de": "Eins, zwei, drei… los!", "say": "ains, tsvai, drai… loos!", "es": "Una, dos, tres… ¡ya!", "icon": "🏁" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los tres artículos de un vistazo",
+      "title_de": "Die drei Artikel auf einen Blick",
+      "icon": "🧭",
+      "head": ["", "🔵 masculino", "🔴 femenino", "🟢 neutro", "🟠 plural"],
+      "rows": [
+        ["<b>el, la</b> (conocido)", "<der>der</der> Hund", "<die>die</die> Katze", "<das>das</das> Kind", "<pl>die</pl> Kinder"],
+        ["<b>un, una</b> (nuevo)", "<der>ein</der> Hund", "<die>eine</die> Katze", "<das>ein</das> Kind", "— Kinder"],
+        ["<b>ningún / no</b>", "<der>kein</der> Hund", "<die>keine</die> Katze", "<das>kein</das> Kind", "<pl>keine</pl> Kinder"],
+        ["<b>sin artículo</b>", "Ich bin Lehrer.", "Ich habe Zeit.", "Ich trinke Wasser.", "Ich habe Kinder."]
+      ],
+      "note": "¡Truco de color! La columna roja (femenino) y la naranja (plural) son las que terminan en <b>-e</b>: <b>die, eine, keine</b>.",
+      "note_de": "Feminin und Plural haben ein -e: die, eine, keine."
+    },
+    {
+      "t": "note",
+      "title": "Aviso para navegantes: einen",
+      "es": "Con verbos como <b>haben</b> o <b>brauchen</b>, el masculino cambia: «Ich habe <b>einen</b> Hund», «Jonas braucht <b>keinen</b> Kaffee». Es el acusativo, y lo verás con calma en → A1-21. De momento, quédate con esto: <mark>con haben, eine y ein (das) no cambian</mark>: Ich habe <b>eine</b> Katze. Ich habe <b>ein</b> Auto. Ich habe <b>kein</b> Geld.",
+      "de": "Mit haben: Ich habe einen Hund (→ A1-21). Aber: Ich habe eine Katze, ein Auto, kein Geld."
+    },
+    {
+      "t": "compare",
+      "title": "el, un, ningún",
+      "title_de": "der, ein, kein",
+      "icon": "🔍",
+      "es": "La misma cosa, tres puntos de vista.",
+      "de": "Ein Ding, drei Artikel.",
+      "cols": [
+        { "head": "👉 der / die / das", "color": "blue", "items": ["ya lo conoces", "<die>Die Katze</die> heißt Mimi.", "<pl>Die Kinder</pl> sind laut."] },
+        { "head": "☝️ ein / eine", "color": "green", "items": ["es nuevo o cualquiera", "Das ist <die>eine Katze</die>.", "plural: Das sind <pl>Kinder</pl>."] },
+        { "head": "🚫 kein / keine", "color": "red", "items": ["no hay, no es", "Das ist <die>keine Katze</die>.", "Das sind <pl>keine Kinder</pl>."] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Cosas de la oficina y de la WG",
+      "title_de": "Dinge im Büro und in der WG",
+      "icon": "🗃️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Kuli</der>, -s", "es": "el boli", "icon": "🖊️", "say": "deea kúuli" },
+        { "de": "<der>der Computer</der>, -", "es": "el ordenador", "icon": "💻", "say": "deea kompyúuta" },
+        { "de": "<der>der Schlüssel</der>, -", "es": "la llave", "icon": "🔑", "say": "deea shlüsəl" },
+        { "de": "<der>der Regenschirm</der>, -e", "es": "el paraguas", "icon": "☂️", "say": "deea réegənshirm" },
+        { "de": "<die>die Tasche</die>, -n", "es": "el bolso, la bolsa", "icon": "👜", "say": "dii táshə" },
+        { "de": "<die>die Uhr</die>, -en", "es": "el reloj", "icon": "⌚", "say": "dii uua" },
+        { "de": "<die>die Idee</die>, -n", "es": "la idea", "icon": "💡", "say": "dii idée" },
+        { "de": "<die>die Zeitung</die>, -en", "es": "el periódico", "icon": "📰", "say": "dii tsáitung" },
+        { "de": "<das>das Handy</das>, -s", "es": "el móvil", "icon": "📱", "say": "das héndi" },
+        { "de": "<das>das Fahrrad</das>, ¨-er", "es": "la bici", "icon": "🚲", "say": "das fáaraat" },
+        { "de": "<das>das Problem</das>, -e", "es": "el problema", "icon": "🤯", "say": "das probléem" },
+        { "de": "<das>das Geschenk</das>, -e", "es": "el regalo", "icon": "🎁", "say": "das gəshénk" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Das ist <das>ein Fahrrad</das>.", "say": "das ist ain fáaraat", "es": "Esto es una bici.", "icon": "🚲" },
+        { "de": "Ist das <die>eine Uhr</die>?", "say": "ist das áinə uua?", "es": "¿Esto es un reloj?", "icon": "⌚" },
+        { "de": "Nein, das ist <die>keine Uhr</die>. Das ist ein Handy.", "say": "nain, das ist káinə uua. das ist ain héndi", "es": "No, no es un reloj. Es un móvil.", "icon": "📱" },
+        { "de": "<das>Kein Problem</das>!", "say": "kain probléem!", "es": "¡No hay problema!", "icon": "👍" },
+        { "de": "Lena hat <die>eine Idee</die>.", "say": "léena hat áinə idée", "es": "Lena tiene una idea.", "icon": "💡" },
+        { "de": "Sophie ist Studentin.", "say": "<u>s</u>ofíi ist shtudéntin", "es": "Sophie es estudiante.", "icon": "🎓" },
+        { "de": "Ich habe keine Ahnung.", "say": "iç háabə káinə áanung", "es": "Ni idea.", "icon": "🤷" },
+        { "de": "Hier ist <das>kein Bier</das>, nur Wasser!", "say": "hiia ist kain biia, nuua vása!", "es": "¡Aquí no hay cerveza, solo agua!", "icon": "😱" },
+        { "de": "Mehmet, <der>ein Döner</der>, bitte!", "say": "méemet, ain dööna, bítə!", "es": "Mehmet, un kebab, por favor.", "icon": "🌯" },
+        { "de": "Das sind <pl>keine Brötchen</pl>, das sind Brezeln.", "say": "das <u>s</u>int káinə bröötçən, das <u>s</u>int bréetsəln", "es": "No son panecillos, son pretzels.", "icon": "🥨" },
+        { "de": "Der Zug hat Verspätung. Kein Witz!", "say": "deea tsuuk hat feashpéetung. kain vits!", "es": "El tren lleva retraso. ¡No es broma!", "icon": "🚆" },
+        { "de": "Ich habe Durst. Ein Wasser, bitte.", "say": "iç háabə durst. ain vása, bítə", "es": "Tengo sed. Un agua, por favor.", "icon": "💧" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "articulo",
+      "items": [
+        { "bad": "Das ist eine Tisch.", "good": "Das ist <der>ein Tisch</der>.", "why": "der Tisch es masculino: ein, sin -e. La -e es solo para die.", "why_de": "der Tisch → ein Tisch." },
+        { "bad": "Das ist ein Lampe.", "good": "Das ist <die>eine Lampe</die>.", "why": "die Lampe es femenina: eine.", "why_de": "die Lampe → eine Lampe." },
+        { "bad": "Das ist eine Haus.", "good": "Das ist <das>ein Haus</das>.", "why": "«casa» es femenino en español, pero das Haus es neutro: ein.", "why_de": "das Haus → ein Haus." },
+        { "bad": "Das sind eine Äpfel.", "good": "Das sind <pl>Äpfel</pl>.", "why": "ein no tiene plural. «Unas manzanas» = Äpfel, sin nada.", "why_de": "Plural ohne ein." },
+        { "bad": "Ich bin ein Lehrer.", "good": "Ich bin Lehrer.", "why": "Profesión con sein: sin artículo, igual que «soy profesor».", "why_de": "Beruf ohne Artikel." },
+        { "bad": "Ich habe nicht Zeit.", "good": "Ich habe <die>keine Zeit</die>.", "why": "Para negar un sustantivo sin artículo se usa kein (→ A1-18).", "why_de": "Nomen ohne Artikel → keine." },
+        { "bad": "Wir haben kein Kinder.", "good": "Wir haben <pl>keine Kinder</pl>.", "why": "En plural: keine, con -e.", "why_de": "Plural: keine." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo elegir el artículo",
+      "title_de": "So wählst du den Artikel",
+      "color": "green",
+      "items": [
+        { "es": "¿Es una profesión, una nacionalidad o algo que no se cuenta (café, tiempo, hambre)? → <b>sin artículo</b>.", "de": "Beruf oder Ding ohne Zahl? Kein Artikel." },
+        { "es": "¿Ya lo conocemos o solo hay uno? → <b>der / die / das</b>.", "de": "Bekannt? der, die, das." },
+        { "es": "¿Es nuevo o uno cualquiera? → <b>ein / eine</b>. Busca el género: die → <b>eine</b>; der y das → <b>ein</b>.", "de": "Neu? ein oder eine." },
+        { "es": "¿Es plural? → nada de ein: solo el plural (<pl>Äpfel</pl>).", "de": "Plural? Kein ein." },
+        { "es": "¿Quieres decir «no» o «ningún»? → pon una <b>k</b> delante: <b>kein, keine</b> (también en plural).", "de": "Negation: kein, keine." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Visita al piso con Frau Schmidt",
+      "title_de": "Wohnungsbesichtigung",
+      "lines": [
+        { "who": "Frau Schmidt", "de": "So. Das hier ist die Küche.", "say": "<u>s</u>oo. das hiia ist dii küçə", "es": "Bueno. Esto de aquí es la cocina." },
+        { "who": "Tú", "de": "Ist das ein Kühlschrank?", "say": "ist das ain küülshrank?", "es": "¿Esto es una nevera?" },
+        { "who": "Frau Schmidt", "de": "Nein, das ist kein Kühlschrank. Das ist ein Schrank.", "say": "nain, das ist kain küülshrank. das ist ain shrank", "es": "No, no es una nevera. Es un armario." },
+        { "who": "Jonas", "de": "Und wo ist die Waschmaschine?", "say": "unt voo ist dii váshmashiinə?", "es": "¿Y dónde está la lavadora?" },
+        { "who": "Frau Schmidt", "de": "Hier gibt es keine Waschmaschine.", "say": "hiia guipt es káinə váshmashiinə", "es": "Aquí no hay lavadora." },
+        { "who": "Jonas", "de": "Kein Kühlschrank, keine Waschmaschine… Ist das eine Wohnung oder ein Museum?", "say": "kain küülshrank, káinə váshmashiinə… ist das áinə vóonung óoda ain mu<u>s</u>éeum?", "es": "Ni nevera, ni lavadora… ¿Esto es un piso o un museo?" },
+        { "who": "Frau Schmidt", "de": "Das ist eine Wohnung, kein Hotel! Und hier ist der Müllplan. 🗑️", "say": "das ist áinə vóonung, kain hotél! unt hiia ist deea mülplaan", "es": "¡Esto es un piso, no un hotel! Y aquí está el calendario de la basura." },
+        { "who": "Tú", "de": "Kein Problem, Frau Schmidt! 😅", "say": "kain probléem, frau shmit!", "es": "¡Ningún problema, señora Schmidt!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Truco: la -e de las chicas y de la pandilla",
+      "title_de": "Der -e-Trick",
+      "es": "Imagina que el femenino y el plural llevan siempre una <b>-e</b> de recuerdo: <b>di<u>e</u> → ein<u>e</u> → kein<u>e</u></b>. El masculino y el neutro viajan ligeros, sin -e: <b>ein, kein</b>. Y para kein, piensa en el ruido de una puerta que se cierra: «¡<b>K</b>!». Ein + portazo = <b>kein</b> 🚪. ¿Lo pruebas? Señala cosas de tu casa y di «Das ist ein…», luego «Das ist kein…» con algo absurdo: «Das ist kein Hund, das ist Jonas!»",
+      "de": "Feminin und Plural mit -e: die, eine, keine. Maskulin und neutral ohne -e: ein, kein."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿ein o eine?",
+      "title_de": "ein oder eine?",
+      "icon": "⭕",
+      "es": "Rodea el artículo correcto. Si dudas, piensa en der, die o das.",
+      "de": "Kreise den richtigen Artikel ein.",
+      "items": [
+        { "q": "Das ist [ein|eine] Tisch.", "a": "ein" },
+        { "q": "Das ist [ein|eine] Lampe.", "a": "eine" },
+        { "q": "Das ist [ein|eine] Auto.", "a": "ein" },
+        { "q": "Das ist [ein|eine] Katze.", "a": "eine" },
+        { "q": "Das ist [ein|eine] Hund.", "a": "ein" },
+        { "q": "Das ist [ein|eine] Wohnung.", "a": "eine" },
+        { "q": "Das ist [ein|eine] Kind.", "a": "ein" },
+        { "q": "Das ist [ein|eine] Zeitung.", "a": "eine" },
+        { "q": "Das ist [ein|eine] Handy.", "a": "ein" },
+        { "q": "Das ist [ein|eine] Idee.", "a": "eine" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Con ein o con eine?",
+      "title_de": "Mit ein oder mit eine?",
+      "icon": "🗂️",
+      "es": "Clasifica los sustantivos. Escribe también der, die o das.",
+      "de": "Sortiere die Nomen.",
+      "cats": [
+        { "name": "ein (der)", "words": ["Tisch", "Stuhl", "Hund", "Apfel", "Kuli"] },
+        { "name": "ein (das)", "words": ["Buch", "Haus", "Bett", "Glas", "Fahrrad"] },
+        { "name": "eine (die)", "words": ["Tasse", "Uhr", "Lampe", "Katze", "Tasche"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une las parejas",
+      "title_de": "Verbinde",
+      "icon": "🔗",
+      "es": "Une el español con el alemán.",
+      "de": "Verbinde Spanisch und Deutsch.",
+      "pairs": [
+        ["un perro", "<der>ein Hund</der>"],
+        ["una casa", "<das>ein Haus</das>"],
+        ["una idea", "<die>eine Idee</die>"],
+        ["ningún problema", "<das>kein Problem</das>"],
+        ["ni idea", "keine Ahnung"],
+        ["perros", "<pl>Hunde</pl>"],
+        ["ningún niño", "<das>kein Kind</das>"],
+        ["soy profesor", "Ich bin Lehrer."]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa con la pista",
+      "title_de": "Ergänze",
+      "icon": "✏️",
+      "es": "Completa con ein, eine, kein o keine. La pista entre paréntesis te dice qué significado buscas. ¡Ojo con el género!",
+      "de": "Ergänze ein, eine, kein oder keine.",
+      "bank": ["ein", "eine", "kein", "keine"],
+      "items": [
+        { "q": "🐕 Das ist ___ Hund. (un)", "a": "ein" },
+        { "q": "💡 Das ist ___ Lampe. (una)", "a": "eine" },
+        { "q": "🏠 Das ist ___ Haus. (una)", "a": "ein" },
+        { "q": "🚗 Jonas hat ___ Auto. (ningún)", "a": "kein" },
+        { "q": "⏰ Ich habe ___ Zeit. (ninguna)", "a": "keine" },
+        { "q": "🍅 Das sind ___ Äpfel. (ningunas)", "a": "keine" },
+        { "q": "👶 Herr Weber hat ___ Kinder. (ningunos)", "a": "keine" },
+        { "q": "🎁 Das ist ___ Geschenk für dich. (un)", "a": "ein" },
+        { "q": "🙅 Das ist ___ Problem! (ningún)", "a": "kein" },
+        { "q": "📰 Hier ist ___ Zeitung. (un)", "a": "eine" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Con artículo o sin él?",
+      "title_de": "Mit oder ohne Artikel?",
+      "icon": "🫗",
+      "es": "Rodea la opción correcta. Ø = sin artículo.",
+      "de": "Mit oder ohne Artikel? Ø = ohne Artikel.",
+      "items": [
+        { "q": "Ich bin [ein|Ø] Lehrer.", "a": "Ø" },
+        { "q": "Das ist [ein|Ø] Kuli.", "a": "ein" },
+        { "q": "Sophie ist [eine|Ø] Studentin.", "a": "Ø" },
+        { "q": "Hier ist [eine|Ø] Katze.", "a": "eine" },
+        { "q": "Ich habe [eine|Ø] Zeit.", "a": "Ø" },
+        { "q": "Jonas hat [ein|Ø] Hunger.", "a": "Ø" },
+        { "q": "Das ist [eine|Ø] Wohnung.", "a": "eine" },
+        { "q": "Er ist [ein|Ø] Spanier.", "a": "Ø" },
+        { "q": "Lena hat [ein|Ø] Durst.", "a": "Ø" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa los huecos. En plural, «un/una» no lleva nada.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Español", "el, la", "un, una", "ningún, no"],
+      "rows": [
+        ["la mesa", "der Tisch", "?ein Tisch", "?kein Tisch"],
+        ["la lámpara", "?die Lampe", "eine Lampe", "?keine Lampe"],
+        ["el coche", "das Auto", "?ein Auto", "?kein Auto"],
+        ["el perro", "?der Hund", "ein Hund", "?kein Hund"],
+        ["la casa", "das Haus", "?ein Haus", "?kein Haus"],
+        ["la taza", "?die Tasse", "?eine Tasse", "keine Tasse"],
+        ["los niños", "die Kinder", "?Kinder", "?keine Kinder"],
+        ["las tazas", "?die Tassen", "Tassen", "?keine Tassen"]
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Dilo en negativo",
+      "title_de": "Sag es mit kein",
+      "icon": "🙅",
+      "es": "Niega la frase con kein o keine.",
+      "de": "Verneine mit kein oder keine.",
+      "items": [
+        { "q": "Das ist ein Hund.", "a": "Das ist kein Hund." },
+        { "q": "Das ist eine Katze.", "a": "Das ist keine Katze." },
+        { "q": "Das ist ein Auto.", "a": "Das ist kein Auto." },
+        { "q": "Das sind Äpfel.", "a": "Das sind keine Äpfel." },
+        { "q": "Ich habe Zeit.", "a": "Ich habe keine Zeit." },
+        { "q": "Jonas hat Geld.", "a": "Jonas hat kein Geld." },
+        { "q": "Hier ist eine Bäckerei.", "a": "Hier ist keine Bäckerei." },
+        { "q": "Wir haben Kinder.", "a": "Wir haben keine Kinder." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Masculino y neutro usan la misma forma: ein.", "a": true },
+        { "q": "«eine» va con los sustantivos de die.", "a": true },
+        { "q": "El plural de «ein Apfel» es «eine Äpfel».", "a": false, "why": "ein no tiene plural: Äpfel" },
+        { "q": "kein sí tiene plural: keine.", "a": true },
+        { "q": "«Soy profesor» se dice «Ich bin ein Lehrer».", "a": false, "why": "sin artículo: Ich bin Lehrer" },
+        { "q": "«Ich habe keine Zeit» significa «No tengo tiempo».", "a": true },
+        { "q": "Como «casa» es femenino, se dice «eine Haus».", "a": false, "why": "das Haus → ein Haus" },
+        { "q": "En el bar se puede decir «Ein Kaffee, bitte!».", "a": true }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras y escribe la frase.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "ist / Das / Hund / kein", "a": "Das ist kein Hund." },
+        { "q": "habe / Zeit / keine / Ich", "a": "Ich habe keine Zeit." },
+        { "q": "eine / Lena / Idee / hat", "a": "Lena hat eine Idee." },
+        { "q": "Geld / Jonas / kein / hat", "a": "Jonas hat kein Geld." },
+        { "q": "Studentin / ist / Sophie", "a": "Sophie ist Studentin." },
+        { "q": "ein / Das / Fahrrad / ist", "a": "Das ist ein Fahrrad." },
+        { "q": "keine / Das / Äpfel / sind", "a": "Das sind keine Äpfel." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler.",
+      "items": [
+        { "q": "Das ist eine Tisch.", "a": "Das ist ein Tisch." },
+        { "q": "Das ist ein Lampe.", "a": "Das ist eine Lampe." },
+        { "q": "Das ist eine Haus.", "a": "Das ist ein Haus." },
+        { "q": "Das sind eine Äpfel.", "a": "Das sind Äpfel." },
+        { "q": "Ich bin ein Lehrer.", "a": "Ich bin Lehrer." },
+        { "q": "Wir haben kein Kinder.", "a": "Wir haben keine Kinder." },
+        { "q": "Das ist keine Problem.", "a": "Das ist kein Problem." },
+        { "q": "Ich habe nicht Zeit.", "a": "Ich habe keine Zeit." }
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "¿Qué es?",
+      "title_de": "Was ist das?",
+      "icon": "🖼️",
+      "es": "Escribe ein o eine + el sustantivo.",
+      "de": "Schreib ein oder eine und das Nomen.",
+      "items": [
+        { "q": "🐕 un perro", "a": "ein Hund" },
+        { "q": "💡 una lámpara", "a": "eine Lampe" },
+        { "q": "🚗 un coche", "a": "ein Auto" },
+        { "q": "🐈 un gato", "a": "eine Katze" },
+        { "q": "📱 un móvil", "a": "ein Handy" },
+        { "q": "⌚ un reloj", "a": "eine Uhr" },
+        { "q": "🚲 una bici", "a": "ein Fahrrad" },
+        { "q": "🍽️ una mesa", "a": "ein Tisch" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Piensa: ¿ein, kein o nada?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Esto es una mesa.", "a": "Das ist ein Tisch." },
+        { "q": "No tengo tiempo.", "a": "Ich habe keine Zeit." },
+        { "q": "Soy profesor.", "a": "Ich bin Lehrer." },
+        { "q": "¡No hay problema!", "a": "Kein Problem!" },
+        { "q": "Esto no son manzanas.", "a": "Das sind keine Äpfel." },
+        { "q": "Jonas no tiene dinero.", "a": "Jonas hat kein Geld." },
+        { "q": "Un café, por favor.", "a": "Ein Kaffee, bitte. <i>(También: Einen Kaffee, bitte. → A1-21)</i>" },
+        { "q": "Lena tiene una idea.", "a": "Lena hat eine Idee." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje en voz alta. Después contesta y marca V o F.",
+      "de": "Lies die Nachricht und beantworte die Fragen.",
+      "text_title": "Mein erster Tag im Büro",
+      "text": [
+        "Hallo Sophie! Heute ist mein erster Tag im Büro. Mein Büro ist klein: Hier sind ein Tisch, ein Stuhl und eine Lampe. Aber hier ist kein Computer! 😱",
+        "Lena ist sehr nett. Sie ist Ingenieurin und sie hat immer eine Idee. Herr Weber ist der Chef. Er hat keine Zeit und er trinkt viel Kaffee.",
+        "Und das Problem? Hier ist kein Kaffee für mich! Kein Kaffee, kein Computer… Liebe Grüße!"
+      ],
+      "items": [
+        { "q": "¿Qué hay en la oficina? Escríbelo con ein o eine.", "a": "Ein Tisch, ein Stuhl und eine Lampe." },
+        { "q": "Hay un ordenador en la oficina.", "tf": true, "a": false, "why": "Hier ist kein Computer." },
+        { "q": "¿Qué profesión tiene Lena? ¿Lleva artículo?", "a": "Sie ist Ingenieurin, sin artículo." },
+        { "q": "El señor Weber tiene mucho tiempo.", "tf": true, "a": false, "why": "Er hat keine Zeit." },
+        { "q": "Busca en el texto dos frases con kein o keine.", "a": "Dos de estas: Hier ist kein Computer. · Er hat keine Zeit. · Hier ist kein Kaffee für mich." },
+        { "q": "El señor Weber toma mucho café.", "tf": true, "a": true }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de letras",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, di «Das ist ein/eine…» o «Das ist kein/keine…».",
+      "de": "Finde die 10 Wörter.",
+      "words": ["Hund", "Katze", "Lampe", "Tisch", "Auto", "Idee", "Problem", "Zeitung", "Fahrrad", "Uhr"],
+      "clues": ["ein Hund · un perro", "eine Katze · un gato", "eine Lampe · una lámpara", "ein Tisch · una mesa", "ein Auto · un coche", "eine Idee · una idea", "ein Problem · un problema", "eine Zeitung · un periódico", "ein Fahrrad · una bici", "eine Uhr · un reloj"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases sobre ti. Usa ein, eine, kein y keine.",
+      "de": "Schreib Sätze über dich.",
+      "items": [
+        { "q": "Mira a tu alrededor: escribe 3 cosas con «Hier ist ein/eine…».", "lines": 2, "a": "Ej.: Hier ist ein Tisch. Hier ist eine Lampe. Hier ist ein Handy." },
+        { "q": "Escribe 3 cosas que NO tienes o que NO hay en tu casa.", "lines": 2, "a": "Ej.: Ich habe kein Auto. Ich habe keine Katze. Hier ist kein Fernseher." },
+        { "q": "Di tu profesión y qué bebes por la mañana.", "lines": 2, "a": "Ej.: Ich bin Ingenieur. Ich trinke Kaffee." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé decir «un/una»: ein (der), eine (die), ein (das).", "de": "Ich kenne ein, eine, ein." },
+    { "es": "Sé que ein no tiene plural: Das sind <pl>Äpfel</pl>.", "de": "Im Plural sage ich kein ein." },
+    { "es": "Distingo algo nuevo (ein) de algo conocido (der).", "de": "Neu: ein. Bekannt: der." },
+    { "es": "Digo mi profesión sin artículo: Ich bin Lehrer.", "de": "Beruf ohne Artikel." },
+    { "es": "Niego con kein, keine: Ich habe keine Zeit.", "de": "Ich verneine mit kein." },
+    { "es": "Uso keine en plural: keine Kinder.", "de": "Plural: keine." }
+  ]
+}

@@ -1,0 +1,1588 @@
+{
+  "id": "A1-11",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "HALLO! <em>DU</em> o <em>SIE</em>",
+  "file_title": "Hallo du o Sie",
+  "subtitle": "Begrüßen und sich vorstellen · saludar, presentarte y elegir du o Sie",
+  "icon": "👋",
+  "map": {
+    "center": "Saluda según la hora, preséntate con <b>Ich heiße…</b> y elige bien: <b>du</b> (tú) o <b>Sie</b> (usted).",
+    "listen": "Wie geht's?",
+    "nodes": [
+      {
+        "title": "Hola y adiós",
+        "icon": "👋",
+        "color": "blue",
+        "rows": [
+          [
+            "Hallo!",
+            "<code>hálo</code> · ¡hola!"
+          ],
+          [
+            "Tschüss!",
+            "<code>chüs</code> · ¡adiós!"
+          ],
+          [
+            "Auf Wiedersehen!",
+            "adiós (formal)"
+          ]
+        ]
+      },
+      {
+        "title": "Según la hora",
+        "icon": "🕰️",
+        "color": "orange",
+        "rows": [
+          [
+            "Guten Morgen!",
+            "por la mañana"
+          ],
+          [
+            "Guten Tag!",
+            "durante el día"
+          ],
+          [
+            "Guten Abend!",
+            "desde las 18 h"
+          ]
+        ],
+        "after": "<b>Gute Nacht</b>: solo al irte a dormir 😴"
+      },
+      {
+        "title": "Preséntate",
+        "icon": "🙋",
+        "color": "green",
+        "items": [
+          "<b>Ich heiße</b> Ana. <i>(me llamo)</i>",
+          "<b>Ich komme aus</b> Spanien.",
+          "<b>Ich wohne in</b> Berlin."
+        ]
+      },
+      {
+        "title": "¿du o Sie?",
+        "icon": "🤝",
+        "color": "purple",
+        "rows": [
+          [
+            "du",
+            "amigos, WG, familia, startups"
+          ],
+          [
+            "Sie",
+            "jefe, Bürgeramt, desconocidos"
+          ]
+        ],
+        "after": "¿Dudas? <b>Sie</b>."
+      },
+      {
+        "title": "¿Qué tal?",
+        "icon": "😊",
+        "color": "teal",
+        "rows": [
+          [
+            "Wie geht's?",
+            "con du"
+          ],
+          [
+            "Wie geht es Ihnen?",
+            "con Sie"
+          ]
+        ],
+        "after": "Gut, danke! Und dir? / Und Ihnen?"
+      },
+      {
+        "title": "Palabras mágicas",
+        "icon": "✨",
+        "color": "pink",
+        "rows": [
+          [
+            "Danke!",
+            "¡gracias!"
+          ],
+          [
+            "Bitte!",
+            "por favor · de nada"
+          ],
+          [
+            "Entschuldigung!",
+            "¡perdón!"
+          ]
+        ],
+        "art": "🙏"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": [
+        "Hallo, Herr Weber! Wie geht's?"
+      ],
+      "good": [
+        "Guten Tag, Herr Weber! Wie geht es Ihnen?"
+      ],
+      "note": "Herr o Frau + apellido = siempre <b>Sie</b>. Al jefe no se le tutea (salvo que él te lo ofrezca)."
+    },
+    "mini": {
+      "es": "Completa:",
+      "de": "Ergänze.",
+      "items": [
+        {
+          "q": "🌅 Son las 8: Guten ___!",
+          "a": "Morgen"
+        },
+        {
+          "q": "🌆 Son las 20: Guten ___!",
+          "a": "Abend"
+        },
+        {
+          "q": "🛋️ A Jonas: Wie heißt ___?",
+          "a": "du"
+        },
+        {
+          "q": "👔 A Herr Weber: Wie heißen ___?",
+          "a": "Sie"
+        },
+        {
+          "q": "🙏 — Danke! — ___!",
+          "a": "Bitte"
+        }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Tus primeras frases",
+      "title_de": "Deine ersten Sätze",
+      "icon": "🔎",
+      "es": "Las primeras palabras que dirás en Alemania son estas: <b>saludar</b>, <b>despedirte</b> y <b>presentarte</b>. Y aquí aparece una decisión que en España casi no existe: hablar de <b>du</b> (tú) o de <b>Sie</b> (usted). <mark>En Alemania se usa Sie mucho más que nuestro «usted»</mark>: con el jefe, en la oficina, en el Bürgeramt (el ayuntamiento) y con cualquier adulto que no conoces. Hoy aprendes las frases como bloques enteros, igual que un actor aprende su papel.",
+      "de": "Heute lernst du: begrüßen, sich verabschieden, sich vorstellen und die Wahl zwischen du und Sie.",
+      "formula": [
+        "Hallo! + Ich heiße + *Ana*",
+        "amigos → *du* · jefe → *Sie*"
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Hola según la hora",
+      "title_de": "Grüßen je nach Uhrzeit",
+      "icon": "🕰️",
+      "es": "<b>Hallo!</b> vale para casi todo (amigos, compañeros, tiendas). Para quedar bien, usa el saludo de la hora: <b>Guten Morgen!</b> hasta las 10 u 11, <b>Guten Tag!</b> durante el día y <b>Guten Abend!</b> desde las 6 de la tarde. <em>Ojo:</em> <b>Gute Nacht!</b> <mark>no es un saludo</mark>: solo se dice al irte a dormir. Apréndelos como bloques fijos (¿por qué «guten» y no «gute»? Lo verás mucho más adelante).",
+      "de": "Hallo passt fast immer. Guten Morgen, Guten Tag und Guten Abend je nach Uhrzeit. Gute Nacht sagt man nur vor dem Schlafen.",
+      "formula": [
+        "☀️ mañana → *Guten Morgen!*",
+        "🌤️ día → *Guten Tag!*",
+        "🌆 tarde-noche → *Guten Abend!*"
+      ],
+      "examples": [
+        {
+          "de": "Hallo!",
+          "say": "hálo",
+          "es": "¡Hola!",
+          "icon": "👋"
+        },
+        {
+          "de": "Guten Morgen!",
+          "say": "gúutən mórgən",
+          "es": "¡Buenos días! (por la mañana)",
+          "icon": "🌅"
+        },
+        {
+          "de": "Guten Tag!",
+          "say": "gúutən taak",
+          "es": "¡Buenos días! / ¡Buenas tardes!",
+          "icon": "🌤️"
+        },
+        {
+          "de": "Guten Abend!",
+          "say": "gúutən áabənt",
+          "es": "¡Buenas tardes! / ¡Buenas noches! (saludo)",
+          "icon": "🌆"
+        },
+        {
+          "de": "Gute Nacht!",
+          "say": "gúutə najt",
+          "es": "¡Buenas noches! (al irte a dormir)",
+          "icon": "😴"
+        },
+        {
+          "de": "Morgen!",
+          "say": "mórgən",
+          "es": "¡Buenas! (por la mañana, entre compañeros)",
+          "icon": "☕"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Despedirse",
+      "title_de": "Sich verabschieden",
+      "icon": "🚪",
+      "es": "<b>Tschüss!</b> es el adiós informal de todos los días (amigos, compañeros, la cajera del súper). <b>Auf Wiedersehen!</b> es el formal: con el jefe, en el médico, en el Bürgeramt. Por teléfono se dice <b>Auf Wiederhören!</b> (literalmente «hasta volver a oírnos»). Y si os vais a ver pronto, usa <b>Bis…</b> (hasta): Bis später, Bis morgen, Bis bald.",
+      "de": "Tschüss ist informell, Auf Wiedersehen ist formell. Am Telefon: Auf Wiederhören. Bis später, bis morgen, bis bald.",
+      "formula": [
+        "informal → *Tschüss!*",
+        "formal → *Auf Wiedersehen!*",
+        "Bis + *morgen* / *später* / *bald*"
+      ],
+      "examples": [
+        {
+          "de": "Tschüss!",
+          "say": "chüs",
+          "es": "¡Adiós! / ¡Chao!",
+          "icon": "👋"
+        },
+        {
+          "de": "Auf Wiedersehen!",
+          "say": "auf víida<u>s</u>eeən",
+          "es": "¡Adiós! (formal)",
+          "icon": "🎩"
+        },
+        {
+          "de": "Auf Wiederhören!",
+          "say": "auf víidahöörən",
+          "es": "¡Adiós! (al teléfono)",
+          "icon": "📞"
+        },
+        {
+          "de": "Bis später!",
+          "say": "bis shpéeta",
+          "es": "¡Hasta luego!",
+          "icon": "⏳"
+        },
+        {
+          "de": "Bis morgen!",
+          "say": "bis mórgən",
+          "es": "¡Hasta mañana!",
+          "icon": "📅"
+        },
+        {
+          "de": "Schönen Tag noch!",
+          "say": "shöönən taak noj",
+          "es": "¡Que tengas un buen día!",
+          "icon": "🌞"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Preséntate",
+      "title_de": "Sich vorstellen",
+      "icon": "🙋",
+      "es": "Para decir tu nombre tienes tres opciones: <b>Ich heiße…</b> (me llamo), <b>Ich bin…</b> (soy) y <b>Mein Name ist…</b> (mi nombre es; más formal). La más natural entre jóvenes es «Ich bin Ana». Cuando te presentan a alguien, di <b>Freut mich!</b> (encantado/a). Ojo: <b>Herr</b> y <b>Frau</b> van con el apellido (Frau Schmidt), nunca con el nombre. <i>La ß de heiße suena como una s normal. Ich bin viene del verbo sein (ser): → A1-12.</i>",
+      "de": "Ich heiße …, Ich bin … oder Mein Name ist … Dann: Freut mich!",
+      "formula": [
+        "Ich + *heiße* + Ana",
+        "Ich + *bin* + Ana",
+        "Mein Name + *ist* + Ana"
+      ],
+      "examples": [
+        {
+          "de": "Ich heiße Ana.",
+          "say": "iç háisə áana",
+          "es": "Me llamo Ana.",
+          "icon": "🙋‍♀️"
+        },
+        {
+          "de": "Hallo, ich bin Jonas.",
+          "say": "hálo, iç bin yóonas",
+          "es": "Hola, soy Jonas.",
+          "icon": "🙋‍♂️"
+        },
+        {
+          "de": "Mein Name ist Weber.",
+          "say": "main náamə ist véeba",
+          "es": "Mi apellido es Weber. (formal)",
+          "icon": "👔"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · De dónde eres y dónde vives",
+      "title_de": "Herkunft und Wohnort",
+      "icon": "🌍",
+      "es": "El origen va con <b>aus</b>: <b>Ich komme aus</b> Spanien (vengo de España, soy de España). El sitio donde vives va con <b>in</b>: <b>Ich wohne in</b> Berlin. <mark>aus = de dónde vienes · in = dónde estás</mark>. No digas «von Spanien»: el «de» de origen es aus. <i>Truco: aus suena «aus», como si salieras de un sitio: ¡aus Madrid!</i>",
+      "de": "Herkunft: Ich komme aus … Wohnort: Ich wohne in …",
+      "formula": [
+        "Ich + *komme* + aus + Spanien",
+        "Ich + *wohne* + in + Berlin"
+      ],
+      "examples": [
+        {
+          "de": "Ich komme aus Spanien.",
+          "say": "iç kómə aus shpáaniən",
+          "es": "Soy de España.",
+          "icon": "🇪🇸"
+        },
+        {
+          "de": "Ich komme aus Madrid.",
+          "say": "iç kómə aus madrít",
+          "es": "Soy de Madrid.",
+          "icon": "🏙️"
+        },
+        {
+          "de": "Ich wohne in Berlin.",
+          "say": "iç vóonə in berlíin",
+          "es": "Vivo en Berlín.",
+          "icon": "🐻"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Preguntar a otro",
+      "title_de": "Fragen stellen",
+      "icon": "❓",
+      "es": "Las preguntas son las mismas frases dadas la vuelta: <b>Wie heißt du?</b> (¿cómo te llamas?), <b>Woher kommst du?</b> (¿de dónde eres?), <b>Wo wohnst du?</b> (¿dónde vives?). Fíjate: con <b>du</b>, el verbo acaba en <b>-st</b> (heißen solo lleva -t: du heißt). Y cuando te preguntan el nombre a ti, devuelve la pregunta con <b>Und du?</b> (¿y tú?). <i>Más preguntas en → A1-19, y por qué cambia el verbo en → A1-13.</i>",
+      "de": "Wie heißt du? Woher kommst du? Wo wohnst du? Mit du endet das Verb auf -st (aber: du heißt).",
+      "formula": [
+        "Wie + *heißt* + du?",
+        "Woher + *kommst* + du?",
+        "Wo + *wohnst* + du?"
+      ],
+      "examples": [
+        {
+          "de": "Wie heißt du?",
+          "say": "vii haist duu?",
+          "es": "¿Cómo te llamas?",
+          "icon": "🏷️"
+        },
+        {
+          "de": "Woher kommst du?",
+          "say": "vohéea komst duu?",
+          "es": "¿De dónde eres?",
+          "icon": "🧭"
+        },
+        {
+          "de": "Wo wohnst du?",
+          "say": "voo voonst duu?",
+          "es": "¿Dónde vives?",
+          "icon": "🏠"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · du y Sie",
+      "title_de": "du und Sie",
+      "icon": "🤝",
+      "es": "<b>du</b> es «tú». <b>Sie</b> es «usted» y también «ustedes»: <mark>siempre con S mayúscula</mark>. El truco de oro: con Sie, el verbo es <b>igual que el infinitivo</b> (la forma del diccionario): heißen → Wie heißen Sie?, kommen → Woher kommen Sie? Sin -st, sin líos. <i>Excepción: sein → Sie sind (→ A1-12). Con minúscula, sie significa «ella» o «ellos»: → A1-12.</i>",
+      "de": "du = informell, Sie = formell (immer groß geschrieben). Mit Sie ist das Verb wie der Infinitiv: Wie heißen Sie?",
+      "formula": [
+        "Wie + *heißt* + du?",
+        "Wie + *heißen* + Sie?"
+      ],
+      "examples": [
+        {
+          "de": "Wie heißen Sie?",
+          "say": "vii háisən <u>s</u>ii?",
+          "es": "¿Cómo se llama usted?",
+          "icon": "🎩"
+        },
+        {
+          "de": "Woher kommen Sie?",
+          "say": "vohéea kómən <u>s</u>ii?",
+          "es": "¿De dónde es usted?",
+          "icon": "🧭"
+        },
+        {
+          "de": "Wo wohnen Sie?",
+          "say": "voo vóonən <u>s</u>ii?",
+          "es": "¿Dónde vive usted?",
+          "icon": "🏛️"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · ¿Cuándo tuteo?",
+      "title_de": "Wann duze ich?",
+      "icon": "🍻",
+      "es": "<b>du</b>: amigos, familia, niños, la WG, compañeros de clase, el deporte, los bares de gente joven y muchas startups (¡en Berlín el jefe de una startup quizá diga «Hi, ich bin Tom»!). <b>Sie</b>: el jefe y la oficina tradicional, el Bürgeramt, el médico, los vecinos mayores, el revisor del tren. <mark>Sie es el modo por defecto entre adultos que no se conocen.</mark> El paso a du lo propone la persona mayor o de más rango: «Sag ruhig du!» (¡tutéame!).",
+      "de": "Du für Freunde, Familie, Kinder, WG und oft Start-ups. Sie im Büro, auf dem Amt, beim Arzt und mit Fremden. Das Du bietet die ältere Person an.",
+      "examples": [
+        {
+          "de": "Sag ruhig du!",
+          "say": "<u>s</u>aak rúuiç duu!",
+          "es": "¡Tutéame, tranquilo!",
+          "icon": "😊"
+        },
+        {
+          "de": "Wollen wir uns duzen?",
+          "say": "vólən viia uns dúutsən?",
+          "es": "¿Nos tuteamos?",
+          "icon": "🤝"
+        },
+        {
+          "de": "Ich bin Lena. Und du?",
+          "say": "iç bin léena. unt duu?",
+          "es": "Soy Lena. ¿Y tú?",
+          "icon": "👩"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · ¿Qué tal?",
+      "title_de": "Wie geht's?",
+      "icon": "😊",
+      "es": "Con du: <b>Wie geht's?</b> o <b>Wie geht es dir?</b> Con Sie: <b>Wie geht es Ihnen?</b> Respuestas: Gut, danke! / Sehr gut! / Es geht (regular) / Nicht so gut. Y devuelve la pregunta: <b>Und dir?</b> (con du) o <b>Und Ihnen?</b> (con Sie). <em>Ojo:</em> para un alemán «Wie geht's?» es una <mark>pregunta de verdad</mark>, no un «hola». No se la sueltes a la cajera; y si te la hacen, quizá te cuenten su semana.",
+      "de": "Wie geht's? / Wie geht es dir? (du) – Wie geht es Ihnen? (Sie). Antwort: Gut, danke. Und dir? / Und Ihnen?",
+      "formula": [
+        "du → Wie geht es *dir*? → Und *dir*?",
+        "Sie → Wie geht es *Ihnen*? → Und *Ihnen*?"
+      ],
+      "examples": [
+        {
+          "de": "Wie geht's?",
+          "say": "vii guéets?",
+          "es": "¿Qué tal?",
+          "icon": "🙂"
+        },
+        {
+          "de": "Wie geht es Ihnen?",
+          "say": "vii guéet es íinən?",
+          "es": "¿Cómo está usted?",
+          "icon": "🎩"
+        },
+        {
+          "de": "Gut, danke. Und dir?",
+          "say": "guut, dánkə. unt diia?",
+          "es": "Bien, gracias. ¿Y tú?",
+          "icon": "👍"
+        },
+        {
+          "de": "Danke, sehr gut. Und Ihnen?",
+          "say": "dánkə, <u>s</u>eea guut. unt íinən?",
+          "es": "Muy bien, gracias. ¿Y usted?",
+          "icon": "😄"
+        },
+        {
+          "de": "Es geht.",
+          "say": "es guéet",
+          "es": "Regular. / Tirando.",
+          "icon": "😐"
+        },
+        {
+          "de": "Nicht so gut.",
+          "say": "niçt <u>s</u>oo guut",
+          "es": "No muy bien.",
+          "icon": "😕"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 9,
+      "title": "9 · Palabras mágicas",
+      "title_de": "Zauberwörter",
+      "icon": "✨",
+      "es": "<b>Danke</b> (gracias), <b>Danke schön</b> o <b>Vielen Dank</b> (muchas gracias). <b>Bitte</b> es una navaja suiza: «por favor», «de nada», «aquí tiene» y, con interrogación, «¿perdón? ¿cómo?» (<b>Wie bitte?</b>). <b>Entschuldigung</b> sirve para pedir perdón y para llamar la atención («¡Perdone!»). Entre jóvenes también oirás <b>Sorry!</b>",
+      "de": "Danke, Danke schön, Vielen Dank. Bitte = por favor, de nada. Wie bitte? Entschuldigung!",
+      "examples": [
+        {
+          "de": "Danke schön!",
+          "say": "dánkə shöön!",
+          "es": "¡Muchas gracias!",
+          "icon": "🙏"
+        },
+        {
+          "de": "Vielen Dank!",
+          "say": "fíilən dank!",
+          "es": "¡Muchísimas gracias!",
+          "icon": "💐"
+        },
+        {
+          "de": "Bitte schön!",
+          "say": "bítə shöön!",
+          "es": "¡De nada! / ¡Aquí tiene!",
+          "icon": "🎁"
+        },
+        {
+          "de": "Gern geschehen!",
+          "say": "guern gəshéeən!",
+          "es": "¡No hay de qué!",
+          "icon": "😊"
+        },
+        {
+          "de": "Wie bitte?",
+          "say": "vii bítə?",
+          "es": "¿Perdón? ¿Cómo dice?",
+          "icon": "👂"
+        },
+        {
+          "de": "Entschuldigung!",
+          "say": "entshúldigung!",
+          "es": "¡Perdón! / ¡Disculpe!",
+          "icon": "🙇"
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "du y Sie, frase a frase",
+      "title_de": "du und Sie im Vergleich",
+      "icon": "🧭",
+      "head": [
+        "En español",
+        "🍻 con du",
+        "👔 con Sie"
+      ],
+      "rows": [
+        [
+          "saludar",
+          "Hallo! / Hi!",
+          "Guten Morgen! / Guten Tag! / Guten Abend!"
+        ],
+        [
+          "¿Cómo te llamas?",
+          "Wie heißt du?",
+          "Wie heißen Sie?"
+        ],
+        [
+          "¿De dónde eres?",
+          "Woher kommst du?",
+          "Woher kommen Sie?"
+        ],
+        [
+          "¿Dónde vives?",
+          "Wo wohnst du?",
+          "Wo wohnen Sie?"
+        ],
+        [
+          "¿Qué tal?",
+          "Wie geht's? / Wie geht es dir?",
+          "Wie geht es Ihnen?"
+        ],
+        [
+          "¿Y tú? (tras «qué tal»)",
+          "Und dir?",
+          "Und Ihnen?"
+        ],
+        [
+          "cómo llamarle",
+          "Lena, Jonas",
+          "Frau Schmidt, Herr Weber"
+        ],
+        [
+          "despedirse",
+          "Tschüss! / Bis morgen!",
+          "Auf Wiedersehen!"
+        ]
+      ],
+      "note": "Truco: con Sie el verbo es el infinitivo (heißen, kommen, wohnen). Y Sie, siempre con mayúscula.",
+      "note_de": "Mit Sie steht das Verb im Infinitiv: heißen Sie, kommen Sie, wohnen Sie."
+    },
+    {
+      "t": "vocab",
+      "title": "Países para decir de dónde eres",
+      "title_de": "Länder",
+      "icon": "🌍",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        {
+          "de": "Spanien",
+          "es": "España",
+          "icon": "🇪🇸",
+          "say": "shpáaniən"
+        },
+        {
+          "de": "Deutschland",
+          "es": "Alemania",
+          "icon": "🇩🇪",
+          "say": "dóichlant"
+        },
+        {
+          "de": "Österreich",
+          "es": "Austria",
+          "icon": "🇦🇹",
+          "say": "ööstəraiç"
+        },
+        {
+          "de": "die Schweiz <i>(aus der Schweiz)</i>",
+          "es": "Suiza",
+          "icon": "🇨🇭",
+          "say": "dii shvaits"
+        },
+        {
+          "de": "Italien",
+          "es": "Italia",
+          "icon": "🇮🇹",
+          "say": "itáaliən"
+        },
+        {
+          "de": "Frankreich",
+          "es": "Francia",
+          "icon": "🇫🇷",
+          "say": "fránkraiç"
+        },
+        {
+          "de": "Mexiko",
+          "es": "México",
+          "icon": "🇲🇽",
+          "say": "méksiko"
+        },
+        {
+          "de": "Argentinien",
+          "es": "Argentina",
+          "icon": "🇦🇷",
+          "say": "arguentíiniən"
+        },
+        {
+          "de": "Kolumbien",
+          "es": "Colombia",
+          "icon": "🇨🇴",
+          "say": "kolúmbiən"
+        },
+        {
+          "de": "Portugal",
+          "es": "Portugal",
+          "icon": "🇵🇹",
+          "say": "pórtugal"
+        },
+        {
+          "de": "Peru",
+          "es": "Perú",
+          "icon": "🇵🇪",
+          "say": "perúu"
+        },
+        {
+          "de": "die Türkei <i>(aus der Türkei)</i>",
+          "es": "Turquía",
+          "icon": "🇹🇷",
+          "say": "dii türkái"
+        }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Norte, sur, Austria y Suiza",
+      "title_de": "Grüße in Nord und Süd",
+      "icon": "🗺️",
+      "es": "Hallo y Tschüss valen en todas partes. Pero cada zona tiene su saludo estrella. Si lo usas allí, ¡te ganas a la gente!",
+      "de": "Hallo und Tschüss gehen überall. Aber jede Region hat ihren eigenen Gruß.",
+      "cols": [
+        {
+          "head": "🌊 Norte (Hamburgo)",
+          "color": "blue",
+          "items": [
+            "<b>Moin!</b> <code>moin</code>",
+            "= hola, ¡a cualquier hora!",
+            "Moin moin! (si eres hablador)"
+          ]
+        },
+        {
+          "head": "🥨 Sur (Baviera)",
+          "color": "green",
+          "items": [
+            "<b>Grüß Gott!</b> <code>grüüs got</code>",
+            "= buenos días (formal)",
+            "<b>Servus!</b> = hola y adiós"
+          ]
+        },
+        {
+          "head": "🏔️ Austria y Suiza",
+          "color": "red",
+          "items": [
+            "🇦🇹 Servus! · Grüß Gott!",
+            "🇨🇭 <b>Grüezi!</b> <code>grüətsi</code>",
+            "= buenos días"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {
+          "de": "Guten Morgen, Lena! — Morgen!",
+          "say": "gúutən mórgən, léena! mórgən!",
+          "es": "¡Buenos días, Lena! — ¡Buenas!",
+          "icon": "☕"
+        },
+        {
+          "de": "Guten Tag, Herr Weber. Wie geht es Ihnen?",
+          "say": "gúutən taak, her véeba. vii guéet es íinən?",
+          "es": "Buenos días, señor Weber. ¿Cómo está?",
+          "icon": "👔"
+        },
+        {
+          "de": "Hallo, ich bin Jonas. Und du?",
+          "say": "hálo, iç bin yóonas. unt duu?",
+          "es": "Hola, soy Jonas. ¿Y tú?",
+          "icon": "🛋️"
+        },
+        {
+          "de": "Ich heiße Ana und ich komme aus Madrid.",
+          "say": "iç háisə áana unt iç kómə aus madrít",
+          "es": "Me llamo Ana y soy de Madrid.",
+          "icon": "🇪🇸"
+        },
+        {
+          "de": "Ich wohne jetzt in Berlin.",
+          "say": "iç vóonə yetst in berlíin",
+          "es": "Ahora vivo en Berlín.",
+          "icon": "🐻"
+        },
+        {
+          "de": "Freut mich, Frau Schmidt!",
+          "say": "froit miç, frau shmit!",
+          "es": "¡Encantada, señora Schmidt!",
+          "icon": "🤝"
+        },
+        {
+          "de": "Entschuldigung, wo ist die Toilette?",
+          "say": "entshúldigung, voo ist dii toalétə?",
+          "es": "Perdone, ¿dónde está el baño?",
+          "icon": "🚻"
+        },
+        {
+          "de": "Zwei Döner, bitte! — Bitte schön!",
+          "say": "tsvai dööna, bítə! bítə shöön!",
+          "es": "¡Dos kebabs, por favor! — ¡Aquí tienes!",
+          "icon": "🥙"
+        },
+        {
+          "de": "Vielen Dank! — Gern geschehen!",
+          "say": "fíilən dank! guern gəshéeən!",
+          "es": "¡Muchas gracias! — ¡No hay de qué!",
+          "icon": "🙏"
+        },
+        {
+          "de": "Tschüss, Jonas! Bis später!",
+          "say": "chüs, yóonas! bis shpéeta!",
+          "es": "¡Adiós, Jonas! ¡Hasta luego!",
+          "icon": "👋"
+        },
+        {
+          "de": "Auf Wiedersehen, Herr Weber! Schönen Tag noch!",
+          "say": "auf víida<u>s</u>eeən, her véeba! shöönən taak noj!",
+          "es": "¡Adiós, señor Weber! ¡Que tenga un buen día!",
+          "icon": "🎩"
+        },
+        {
+          "de": "Gute Nacht, Jonas! Bis morgen!",
+          "say": "gúutə najt, yóonas! bis mórgən!",
+          "es": "¡Buenas noches, Jonas! ¡Hasta mañana!",
+          "icon": "😴"
+        }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        {
+          "bad": "Hallo, Herr Weber! Wie geht's?",
+          "good": "Guten Tag, Herr Weber! Wie geht es Ihnen?",
+          "why": "Herr + apellido = Sie. «Wie geht's?» es para amigos y colegas de du.",
+          "why_de": "Mit Herr und Frau sagt man Sie."
+        },
+        {
+          "bad": "Gute Nacht! (al entrar en un bar a las 22 h)",
+          "good": "Guten Abend!",
+          "why": "Gute Nacht no es un saludo: solo se dice al irte a dormir.",
+          "why_de": "Gute Nacht sagt man nur vor dem Schlafen."
+        },
+        {
+          "bad": "Ich komme von Spanien.",
+          "good": "Ich komme <b>aus</b> Spanien.",
+          "why": "El origen (de dónde eres) va con aus, no con von.",
+          "why_de": "Herkunft: kommen aus."
+        },
+        {
+          "bad": "Wie heißen sie? (a usted)",
+          "good": "Wie heißen <b>S</b>ie?",
+          "why": "Sie de usted, siempre con mayúscula. Con minúscula es «ella» o «ellos».",
+          "why_de": "Das höfliche Sie schreibt man groß."
+        },
+        {
+          "bad": "— Danke! — Nada!",
+          "good": "— Danke! — <b>Bitte!</b>",
+          "why": "«De nada» se dice Bitte o Gern geschehen. «Nada» en alemán es nichts… y suena a desprecio.",
+          "why_de": "Auf Danke antwortet man: Bitte! / Gern geschehen!"
+        },
+        {
+          "bad": "Frau Lena",
+          "good": "Lena · Frau Schmidt",
+          "why": "Herr y Frau van con el apellido, nunca con el nombre de pila.",
+          "why_de": "Herr und Frau nur mit dem Nachnamen."
+        },
+        {
+          "bad": "Ich heiße Ana. Und dir?",
+          "good": "Ich heiße Ana. Und <b>du</b>?",
+          "why": "Al presentarte, «¿y tú?» es Und du? «Und dir?» solo responde a «Wie geht es dir?».",
+          "why_de": "Und du? nach dem Namen, Und dir? nach Wie geht es dir?"
+        },
+        {
+          "bad": "Guten Tag, Fräulein Schmidt!",
+          "good": "Guten Tag, Frau Schmidt!",
+          "why": "Fräulein (señorita) está anticuado y hoy molesta. Siempre Frau.",
+          "why_de": "Fräulein sagt man nicht mehr."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Primer día en la oficina",
+      "title_de": "Der erste Tag im Büro",
+      "lines": [
+        {
+          "who": "Lena",
+          "de": "Hallo! Bist du neu hier? Ich bin Lena.",
+          "say": "hálo! bist duu noi hiia? iç bin léena",
+          "es": "¡Hola! ¿Eres nueva aquí? Soy Lena."
+        },
+        {
+          "who": "Tú",
+          "de": "Hallo, Lena! Ich heiße Ana. Freut mich!",
+          "say": "hálo, léena! iç háisə áana. froit miç!",
+          "es": "¡Hola, Lena! Me llamo Ana. ¡Encantada!"
+        },
+        {
+          "who": "Lena",
+          "de": "Woher kommst du, Ana?",
+          "say": "vohéea komst duu, áana?",
+          "es": "¿De dónde eres, Ana?"
+        },
+        {
+          "who": "Tú",
+          "de": "Ich komme aus Madrid. Und du?",
+          "say": "iç kómə aus madrít. unt duu?",
+          "es": "Soy de Madrid. ¿Y tú?"
+        },
+        {
+          "who": "Lena",
+          "de": "Aus Hamburg. Moin! 😄 Oh, da kommt der Chef.",
+          "say": "aus hámburk. moin! oo, daa komt deea shef",
+          "es": "De Hamburgo. ¡Moin! 😄 Uy, ahí viene el jefe."
+        },
+        {
+          "who": "Herr Weber",
+          "de": "Guten Morgen! Sie sind die neue Kollegin, richtig?",
+          "say": "gúutən mórgən! <u>s</u>ii <u>s</u>int dii nóiə koléeguin, ríçtiç?",
+          "es": "¡Buenos días! Usted es la nueva compañera, ¿verdad?"
+        },
+        {
+          "who": "Tú",
+          "de": "Ja! Guten Morgen, Herr Weber. Wie geht es Ihnen?",
+          "say": "yaa! gúutən mórgən, her véeba. vii guéet es íinən?",
+          "es": "¡Sí! Buenos días, señor Weber. ¿Cómo está?"
+        },
+        {
+          "who": "Herr Weber",
+          "de": "Sehr gut, danke. Willkommen im Team!",
+          "say": "<u>s</u>eea guut, dánkə. vilkómən im tiim!",
+          "es": "Muy bien, gracias. ¡Bienvenida al equipo!"
+        }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "¿du o Sie? Decide en 4 pasos",
+      "title_de": "Du oder Sie? In 4 Schritten",
+      "color": "purple",
+      "items": [
+        {
+          "es": "¿Te ha hablado ya? <b>Copia lo que use</b>: si te dice du, du; si te dice Sie, Sie.",
+          "de": "Mach es wie die andere Person."
+        },
+        {
+          "es": "¿Le llamas «Herr…» o «Frau…»? Entonces <b>Sie</b>, sin pensarlo.",
+          "de": "Herr oder Frau? Dann Sie."
+        },
+        {
+          "es": "¿Es de tu edad, en un ambiente relajado (WG, bar, clase, deporte)? Normalmente <b>du</b>.",
+          "de": "Gleiches Alter, lockere Situation: meistens du."
+        },
+        {
+          "es": "¿Sigues dudando? <mark>Sie</mark>. Nadie se ofende por ser educado; por demasiada confianza, sí.",
+          "de": "Im Zweifel: Sie."
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El truco del espejo",
+      "title_de": "Der Spiegel-Trick",
+      "es": "No tienes que adivinar: <b>haz de espejo</b> 🪞. Responde con el saludo y el trato que te dan. ¿Te dicen «Moin»? Moin. ¿«Guten Tag, wie geht es Ihnen»? Pues Guten Tag e Ihnen. Y si te cuesta recordar Sie, piensa en Herr Weber con corbata 👔: <b>S</b> mayúscula, como su <b>S</b>ombrero de copa 🎩.",
+      "de": "Mach es wie ein Spiegel: Antworte mit demselben Gruß und derselben Anrede."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿du o Sie?",
+      "title_de": "Du oder Sie?",
+      "icon": "🤝",
+      "es": "¿Cómo hablas a cada persona? Rodea du o Sie.",
+      "de": "Kreise du oder Sie ein.",
+      "items": [
+        {
+          "q": "🛋️ Jonas, tu compañero de piso → [du|Sie]",
+          "a": "du"
+        },
+        {
+          "q": "👔 Herr Weber, tu jefe → [du|Sie]",
+          "a": "Sie"
+        },
+        {
+          "q": "🏛️ La funcionaria del Bürgeramt → [du|Sie]",
+          "a": "Sie"
+        },
+        {
+          "q": "🗣️ Sophie, tu tándem de 25 años → [du|Sie]",
+          "a": "du"
+        },
+        {
+          "q": "🧒 Un niño de 8 años → [du|Sie]",
+          "a": "du"
+        },
+        {
+          "q": "🚆 Un señor mayor en el tren → [du|Sie]",
+          "a": "Sie"
+        },
+        {
+          "q": "🗑️ Frau Schmidt, la casera → [du|Sie]",
+          "a": "Sie"
+        },
+        {
+          "q": "🐶 Tu perro → [du|Sie]",
+          "a": "du"
+        },
+        {
+          "q": "🩺 La médica → [du|Sie]",
+          "a": "Sie"
+        },
+        {
+          "q": "👩 Lena, después de «Sag ruhig du!» → [du|Sie]",
+          "a": "du"
+        }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Hola o adiós?",
+      "title_de": "Begrüßung oder Abschied?",
+      "icon": "🗂️",
+      "es": "Escribe cada expresión en su columna.",
+      "de": "Sortiere die Ausdrücke.",
+      "cats": [
+        {
+          "name": "👋 Hola",
+          "words": [
+            "Hallo!",
+            "Guten Morgen!",
+            "Guten Tag!",
+            "Guten Abend!",
+            "Moin!",
+            "Grüß Gott!"
+          ]
+        },
+        {
+          "name": "🚪 Adiós",
+          "words": [
+            "Tschüss!",
+            "Auf Wiedersehen!",
+            "Bis morgen!",
+            "Bis später!",
+            "Gute Nacht!",
+            "Auf Wiederhören!"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "¿Qué dices?",
+      "title_de": "Was sagst du?",
+      "icon": "🔗",
+      "es": "Une cada situación con la frase adecuada.",
+      "de": "Verbinde die Situation mit dem passenden Satz.",
+      "pairs": [
+        [
+          "🥐 7:30, en la panadería",
+          "Guten Morgen!"
+        ],
+        [
+          "🏢 15:00, en la oficina",
+          "Guten Tag!"
+        ],
+        [
+          "🍽️ 21:00, entras en un restaurante",
+          "Guten Abend!"
+        ],
+        [
+          "🛏️ 23:30, te vas a la cama",
+          "Gute Nacht!"
+        ],
+        [
+          "🛋️ te despides de Jonas",
+          "Tschüss!"
+        ],
+        [
+          "👔 te despides de Herr Weber",
+          "Auf Wiedersehen!"
+        ],
+        [
+          "📞 cuelgas el teléfono (formal)",
+          "Auf Wiederhören!"
+        ],
+        [
+          "🙋 llamas al camarero",
+          "Entschuldigung!"
+        ]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Preséntate",
+      "title_de": "Stell dich vor",
+      "icon": "🙋",
+      "es": "Completa con las palabras del recuadro. La pista en español te ayuda.",
+      "de": "Ergänze mit den Wörtern aus dem Kasten.",
+      "bank": [
+        "heiße",
+        "heißt",
+        "komme",
+        "wohne",
+        "aus",
+        "in",
+        "Name",
+        "mich"
+      ],
+      "items": [
+        {
+          "q": "Ich ___ Ana. <i>(me llamo)</i>",
+          "a": "heiße"
+        },
+        {
+          "q": "Ich ___ aus Spanien. <i>(vengo, soy)</i>",
+          "a": "komme"
+        },
+        {
+          "q": "Ich ___ in Berlin. <i>(vivo)</i>",
+          "a": "wohne"
+        },
+        {
+          "q": "Ich komme ___ Madrid. <i>(de)</i>",
+          "a": "aus"
+        },
+        {
+          "q": "Ich wohne ___ München. <i>(en)</i>",
+          "a": "in"
+        },
+        {
+          "q": "Mein ___ ist Weber. <i>(nombre, apellido)</i>",
+          "a": "Name"
+        },
+        {
+          "q": "Freut ___! <i>(encantado)</i>",
+          "a": "mich"
+        },
+        {
+          "q": "Wie ___ du? <i>(te llamas)</i>",
+          "a": "heißt"
+        }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Qué contestas?",
+      "title_de": "Was antwortest du?",
+      "icon": "💬",
+      "es": "Rodea la respuesta correcta.",
+      "de": "Kreise die richtige Antwort ein.",
+      "items": [
+        {
+          "q": "— Danke schön! — [Bitte schön!|Guten Tag!|Tschüss!]",
+          "a": "Bitte schön!"
+        },
+        {
+          "q": "— Wie geht's? — [Gut, danke!|Ich heiße Jonas.|Aus Spanien.]",
+          "a": "Gut, danke!"
+        },
+        {
+          "q": "— Wie geht es Ihnen? — Gut, danke. [Und dir?|Und Ihnen?]",
+          "a": "Und Ihnen?"
+        },
+        {
+          "q": "— Ich bin Jonas. Und du? — [Ich bin Ana.|Und dir?|Gute Nacht!]",
+          "a": "Ich bin Ana."
+        },
+        {
+          "q": "— Woher kommst du? — [Aus Spanien.|In Berlin.|Bis morgen.]",
+          "a": "Aus Spanien."
+        },
+        {
+          "q": "— Wo wohnen Sie? — [In Köln.|Aus Köln.|Danke.]",
+          "a": "In Köln."
+        },
+        {
+          "q": "— Freut mich! — [Mich auch!|Bitte!|Wie bitte?]",
+          "a": "Mich auch!"
+        },
+        {
+          "q": "— Tschüss, bis morgen! — [Bis morgen!|Guten Morgen!|Wie geht's?]",
+          "a": "Bis morgen!"
+        }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "De du a Sie",
+      "title_de": "Von du zu Sie",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa la tabla: la misma pregunta con du y con Sie.",
+      "de": "Ergänze die Tabelle.",
+      "head": [
+        "En español",
+        "🍻 con du",
+        "👔 con Sie"
+      ],
+      "rows": [
+        [
+          "¿Cómo te llamas?",
+          "Wie heißt du?",
+          "?Wie heißen Sie?"
+        ],
+        [
+          "¿De dónde eres?",
+          "?Woher kommst du?",
+          "Woher kommen Sie?"
+        ],
+        [
+          "¿Dónde vives?",
+          "Wo wohnst du?",
+          "?Wo wohnen Sie?"
+        ],
+        [
+          "¿Vives en Berlín?",
+          "?Wohnst du in Berlin?",
+          "Wohnen Sie in Berlin?"
+        ],
+        [
+          "¿Qué tal?",
+          "Wie geht es dir?",
+          "?Wie geht es Ihnen?"
+        ],
+        [
+          "¿Y tú? (tras «qué tal»)",
+          "?Und dir?",
+          "Und Ihnen?"
+        ],
+        [
+          "Adiós.",
+          "Tschüss!",
+          "?Auf Wiedersehen!"
+        ],
+        [
+          "¿Eres de Madrid?",
+          "?Kommst du aus Madrid?",
+          "Kommen Sie aus Madrid?"
+        ]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {
+          "q": "«Gute Nacht» sirve para saludar al llegar a un bar por la noche.",
+          "a": false,
+          "why": "solo al irte a dormir; al llegar: Guten Abend"
+        },
+        {
+          "q": "Sie (usted) se escribe siempre con mayúscula.",
+          "a": true
+        },
+        {
+          "q": "En Alemania se tutea al jefe igual que en España.",
+          "a": false,
+          "why": "normalmente Sie; en algunas startups, du"
+        },
+        {
+          "q": "«Bitte» puede significar «por favor» y «de nada».",
+          "a": true
+        },
+        {
+          "q": "«Auf Wiedersehen» es más formal que «Tschüss».",
+          "a": true
+        },
+        {
+          "q": "Se dice «Frau Lena» para ser educado.",
+          "a": false,
+          "why": "Frau va con el apellido: Frau Schmidt"
+        },
+        {
+          "q": "«Moin» es un saludo típico del norte.",
+          "a": true
+        },
+        {
+          "q": "Con Sie el verbo es igual que el infinitivo: Wie heißen Sie?",
+          "a": true
+        }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Ahora, de Sie",
+      "title_de": "Jetzt mit Sie",
+      "icon": "🎩",
+      "es": "Vas a hablar con Herr Weber. Escribe cada frase de Sie.",
+      "de": "Schreib die Sätze mit Sie.",
+      "items": [
+        {
+          "q": "Wie heißt du?",
+          "a": "Wie heißen Sie?"
+        },
+        {
+          "q": "Woher kommst du?",
+          "a": "Woher kommen Sie?"
+        },
+        {
+          "q": "Wo wohnst du?",
+          "a": "Wo wohnen Sie?"
+        },
+        {
+          "q": "Wie geht es dir?",
+          "a": "Wie geht es Ihnen?"
+        },
+        {
+          "q": "Gut, danke. Und dir?",
+          "a": "Gut, danke. Und Ihnen?"
+        },
+        {
+          "q": "Kommst du aus Spanien?",
+          "a": "Kommen Sie aus Spanien?"
+        },
+        {
+          "q": "Wohnst du in Hamburg?",
+          "a": "Wohnen Sie in Hamburg?"
+        },
+        {
+          "q": "Tschüss!",
+          "a": "Auf Wiedersehen!"
+        }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La mayúscula te dice cuál va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        {
+          "q": "heiße / Ich / Ana",
+          "a": "Ich heiße Ana."
+        },
+        {
+          "q": "kommen / Woher / Sie / ?",
+          "a": "Woher kommen Sie?"
+        },
+        {
+          "q": "in / wohne / Ich / Berlin",
+          "a": "Ich wohne in Berlin."
+        },
+        {
+          "q": "es / Wie / Ihnen / geht / ?",
+          "a": "Wie geht es Ihnen?"
+        },
+        {
+          "q": "aus / komme / Spanien / Ich",
+          "a": "Ich komme aus Spanien."
+        },
+        {
+          "q": "du / Wie / heißt / ?",
+          "a": "Wie heißt du?"
+        },
+        {
+          "q": "Tag / noch / Schönen",
+          "a": "Schönen Tag noch!"
+        },
+        {
+          "q": "ist / Name / Mein / Weber",
+          "a": "Mein Name ist Weber."
+        }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        {
+          "q": "Ich komme von Spanien.",
+          "a": "Ich komme aus Spanien."
+        },
+        {
+          "q": "Wie heißen sie, Herr Weber?",
+          "a": "Wie heißen Sie, Herr Weber?"
+        },
+        {
+          "q": "Ich wohne aus Berlin.",
+          "a": "Ich wohne in Berlin."
+        },
+        {
+          "q": "Wie geht es dir, Herr Weber?",
+          "a": "Wie geht es Ihnen, Herr Weber?"
+        },
+        {
+          "q": "Ich heiße Ana. Und dir?",
+          "a": "Ich heiße Ana. Und du?"
+        },
+        {
+          "q": "Wie heißt Sie?",
+          "a": "Wie heißen Sie?"
+        },
+        {
+          "q": "Woher kommen du?",
+          "a": "Woher kommst du?"
+        },
+        {
+          "q": "Freut dich!",
+          "a": "Freut mich!"
+        }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿du o Sie?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        {
+          "q": "¡Buenos días, señora Schmidt! <i>(son las 8)</i>",
+          "a": "Guten Morgen, Frau Schmidt!"
+        },
+        {
+          "q": "¿Cómo se llama usted?",
+          "a": "Wie heißen Sie?"
+        },
+        {
+          "q": "Me llamo Ana y soy de España.",
+          "a": "Ich heiße Ana und (ich) komme aus Spanien."
+        },
+        {
+          "q": "Vivo en Múnich.",
+          "a": "Ich wohne in München."
+        },
+        {
+          "q": "¿Qué tal, Jonas?",
+          "a": "Wie geht's, Jonas? / Wie geht es dir, Jonas?"
+        },
+        {
+          "q": "Muy bien, gracias. ¿Y usted?",
+          "a": "Sehr gut, danke. Und Ihnen?"
+        },
+        {
+          "q": "Muchas gracias. — De nada.",
+          "a": "Vielen Dank. / Danke schön. — Bitte! / Gern geschehen!"
+        },
+        {
+          "q": "¡Adiós, hasta mañana! <i>(a Lena)</i>",
+          "a": "Tschüss, bis morgen!"
+        },
+        {
+          "q": "Perdone, ¿cómo dice?",
+          "a": "Entschuldigung, wie bitte?"
+        }
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "Escribe el país",
+      "title_de": "Schreib das Land",
+      "icon": "🗺️",
+      "es": "Escribe el país en alemán. ¡Ojo con las mayúsculas y los puntitos!",
+      "de": "Schreib das Land auf Deutsch.",
+      "items": [
+        {
+          "q": "🇪🇸 España",
+          "a": "Spanien"
+        },
+        {
+          "q": "🇩🇪 Alemania",
+          "a": "Deutschland"
+        },
+        {
+          "q": "🇦🇹 Austria",
+          "a": "Österreich"
+        },
+        {
+          "q": "🇨🇭 Suiza",
+          "a": "Schweiz"
+        },
+        {
+          "q": "🇮🇹 Italia",
+          "a": "Italien"
+        },
+        {
+          "q": "🇫🇷 Francia",
+          "a": "Frankreich"
+        },
+        {
+          "q": "🇲🇽 México",
+          "a": "Mexiko"
+        },
+        {
+          "q": "🇹🇷 Turquía",
+          "a": "Türkei"
+        }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Montag im Büro",
+      "text": [
+        "Es ist Montag, acht Uhr. Ana kommt ins Büro. „Guten Morgen, Herr Weber! Wie geht es Ihnen?“ – „Danke, gut. Und Ihnen?“",
+        "Dann kommt Lena. „Hallo, Ana! Ich bin Lena. Sag ruhig du!“ Lena kommt aus Hamburg, aber sie wohnt in Berlin.",
+        "Um sechs Uhr sagt Ana: „Tschüss, Lena! Bis morgen!“ Und dann: „Auf Wiedersehen, Herr Weber!“"
+      ],
+      "items": [
+        {
+          "q": "Ana saluda a Herr Weber con «Hallo».",
+          "tf": true,
+          "a": false,
+          "why": "le dice «Guten Morgen»"
+        },
+        {
+          "q": "Lena le propone a Ana tutearse.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "Lena vive en Hamburgo.",
+          "tf": true,
+          "a": false,
+          "why": "es de Hamburgo, pero vive en Berlín"
+        },
+        {
+          "q": "¿Por qué Ana habla de Sie con Herr Weber?",
+          "a": "Porque es su jefe (Herr + apellido): trato formal."
+        },
+        {
+          "q": "¿Cómo se despide Ana de Lena? ¿Y de Herr Weber?",
+          "a": "De Lena: «Tschüss, bis morgen!» · De Herr Weber: «Auf Wiedersehen!»"
+        },
+        {
+          "q": "Copia del texto la frase con la que Lena ofrece el du.",
+          "a": "Sag ruhig du!"
+        }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de saludos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, dila en voz alta.",
+      "de": "Finde die 10 Wörter und sag sie laut.",
+      "words": [
+        "Hallo",
+        "Tschüss",
+        "Morgen",
+        "Abend",
+        "Nacht",
+        "Danke",
+        "Bitte",
+        "Herr",
+        "Frau",
+        "Spanien"
+      ],
+      "clues": [
+        "Hallo · hola",
+        "Tschüss · adiós",
+        "Morgen · mañana",
+        "Abend · tarde-noche",
+        "Nacht · noche",
+        "Danke · gracias",
+        "Bitte · por favor",
+        "Herr · señor",
+        "Frau · señora",
+        "Spanien · España"
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe y después dilo en voz alta.",
+      "de": "Schreib und sag es dann laut.",
+      "items": [
+        {
+          "q": "Preséntate en 3 frases (nombre, origen, ciudad).",
+          "lines": 2,
+          "a": "Ej.: Hallo! Ich heiße Ana. Ich komme aus Spanien und wohne in Berlin."
+        },
+        {
+          "q": "Saluda a Herr Weber por la mañana y pregúntale qué tal.",
+          "lines": 2,
+          "a": "Ej.: Guten Morgen, Herr Weber! Wie geht es Ihnen?"
+        },
+        {
+          "q": "Pregunta a Sophie su nombre, de dónde es y dónde vive.",
+          "lines": 2,
+          "a": "Ej.: Wie heißt du? Woher kommst du? Wo wohnst du?"
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "es": "Saludo según la hora: Guten Morgen, Guten Tag, Guten Abend.",
+      "de": "Ich kann je nach Uhrzeit grüßen."
+    },
+    {
+      "es": "Me despido bien: Tschüss (informal), Auf Wiedersehen (formal), Bis morgen.",
+      "de": "Ich kann mich verabschieden."
+    },
+    {
+      "es": "Me presento: Ich heiße…, Ich komme aus…, Ich wohne in…",
+      "de": "Ich kann mich vorstellen."
+    },
+    {
+      "es": "Sé cuándo usar du y cuándo Sie.",
+      "de": "Ich weiß, wann ich du oder Sie sage."
+    },
+    {
+      "es": "Pregunto y contesto «¿qué tal?» con du y con Sie.",
+      "de": "Ich kann fragen: Wie geht's? / Wie geht es Ihnen?"
+    },
+    {
+      "es": "Uso Danke, Bitte y Entschuldigung.",
+      "de": "Ich sage Danke, Bitte und Entschuldigung."
+    }
+  ]
+}

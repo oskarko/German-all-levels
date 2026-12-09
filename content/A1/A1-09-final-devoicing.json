@@ -1,0 +1,1783 @@
+{
+  "id": "A1-09",
+  "level": "A1",
+  "kind": "sound",
+  "title": "B, D, G AL FINAL",
+  "file_title": "B D G al final",
+  "subtitle": "Auslautverhärtung · b, d, g al final suenan p, t, k",
+  "icon": "🐕",
+  "map": {
+    "center": "Al final de palabra, <b>b d g</b> se endurecen: suenan <code>p t k</code>. Tag = <code>taak</code>, Hund = <code>hunt</code>.",
+    "listen": "Tag",
+    "nodes": [
+      {
+        "title": "b d g → p t k",
+        "icon": "🔚",
+        "color": "red",
+        "rows": [
+          [
+            "Tag",
+            "<code>taak</code>"
+          ],
+          [
+            "Hund",
+            "<code>hunt</code>"
+          ],
+          [
+            "gelb",
+            "<code>guelp</code>"
+          ]
+        ],
+        "after": "al final de palabra o de sílaba"
+      },
+      {
+        "title": "¡Con vocal vuelven!",
+        "icon": "🔁",
+        "color": "green",
+        "rows": [
+          [
+            "Kind",
+            "<code>kint</code>"
+          ],
+          [
+            "Kinder",
+            "<code>kínda</code>"
+          ],
+          [
+            "Tage",
+            "<code>táagə</code>"
+          ]
+        ],
+        "after": "si sigue vocal, la letra suena como se escribe"
+      },
+      {
+        "title": "-ig = iç",
+        "icon": "🍯",
+        "color": "orange",
+        "rows": [
+          [
+            "zwanzig",
+            "<code>tsvántsiç</code>"
+          ],
+          [
+            "billig",
+            "<code>bíliç</code>"
+          ],
+          [
+            "Honig",
+            "<code>hóoniç</code>"
+          ]
+        ]
+      },
+      {
+        "title": "ng sin g · nk",
+        "icon": "🎵",
+        "color": "purple",
+        "rows": [
+          [
+            "lang",
+            "<code>lang</code>"
+          ],
+          [
+            "singen",
+            "<code><u>s</u>íng-ən</code>"
+          ],
+          [
+            "danke",
+            "<code>dánkə</code>"
+          ]
+        ],
+        "after": "la g de ng <b>no</b> se pronuncia"
+      },
+      {
+        "title": "b d g firmes · p t k con aire",
+        "icon": "🕯️",
+        "color": "blue",
+        "items": [
+          "entre vocales, <b>b d g</b> firmes: aber <code>áaba</code>",
+          "<b>p t k</b> con un soplo: Tee, Post",
+          "la vela tiembla con p, no con b"
+        ]
+      },
+      {
+        "title": "Receta rápida",
+        "icon": "⚡",
+        "color": "yellow",
+        "html": "Al final, la garganta <b>se duerme</b>: sin voz. Pon la mano en el cuello y di Hund: al final no vibra.",
+        "art": "😴"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": [
+        "Tag → <code>taag</code> (g suave)"
+      ],
+      "good": [
+        "<code>taak</code> 📅"
+      ],
+      "note": "La g del final no vibra: suena k, como en «tic-tac». Lo mismo con d (Hund = <code>hunt</code>) y b (ab = <code>ap</code>)."
+    },
+    "mini": {
+      "es": "Escribe cómo suena:",
+      "de": "Schreib, wie es klingt.",
+      "items": [
+        {
+          "q": "📅 Tag → ____",
+          "a": "taak"
+        },
+        {
+          "q": "🐕 Hund → ____",
+          "a": "hunt"
+        },
+        {
+          "q": "💛 gelb → ____",
+          "a": "guelp"
+        },
+        {
+          "q": "🙏 danke → ____",
+          "a": "dánkə"
+        },
+        {
+          "q": "📏 lang → ____",
+          "a": "lang"
+        }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué pasa al final?",
+      "title_de": "Was passiert am Wortende?",
+      "icon": "🔎",
+      "es": "En alemán, una <b>b</b>, <b>d</b> o <b>g</b> al final de palabra (o de sílaba) pierde la voz y suena <code>p</code>, <code>t</code>, <code>k</code>. Tiene nombre largo: <i>Auslautverhärtung</i> («endurecimiento final»). <mark>Se escribe Hund, pero se dice <code>hunt</code>.</mark> Cuando detrás viene una vocal, la letra vuelve a sonar normal: Hunde = <code>húndə</code>. Aquí verás también <b>-ig</b>, <b>ng</b>, <b>nk</b> y la diferencia entre b/p, d/t y g/k.",
+      "de": "Am Wort- und Silbenende spricht man b, d, g wie p, t, k. Das heißt Auslautverhärtung.",
+      "formula": [
+        "b → *p*",
+        "d → *t*",
+        "g → *k*",
+        "(solo al final)"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {
+          "part": "voice",
+          "es": "Pon la mano en la garganta. Con <b>b d g</b> vibra; con <b>p t k</b>, no. Al final de palabra alemana <b>no debe vibrar</b>.",
+          "de": "Hand an den Hals: Bei b, d, g vibriert er, bei p, t, k nicht."
+        },
+        {
+          "part": "lips",
+          "es": "La <b>b</b> alemana cierra los labios <b>del todo</b>, también entre vocales. En español, en «haba», los labios casi no se tocan.",
+          "de": "Bei b schließen die Lippen ganz, auch zwischen Vokalen."
+        },
+        {
+          "part": "tongue",
+          "es": "Para la <b>d</b>, la lengua toca <b>detrás de los dientes</b> y se queda pegada un instante. Y para <b>ng</b>, la parte de atrás de la lengua sube y el aire sale por la nariz.",
+          "de": "Bei d tippt die Zunge hinter die Zähne. Bei ng geht die Zunge hinten hoch."
+        },
+        {
+          "part": "air",
+          "es": "<b>p t k</b> llevan un <b>soplo</b> detrás: «p-h». Prueba con una vela o un papel delante de la boca: con Post se mueve.",
+          "de": "P, t, k sind behaucht: Eine Kerze flackert."
+        },
+        {
+          "part": "nose",
+          "es": "En <b>ng</b> el aire sale por la nariz, como en «tengo» sin el «go». Tápate la nariz y no te saldrá.",
+          "de": "Bei ng geht die Luft durch die Nase."
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · b, d, g al final: p, t, k",
+      "title_de": "Auslautverhärtung",
+      "icon": "🔚",
+      "es": "Al final de una palabra, la <b>b</b> suena <code>p</code>, la <b>d</b> suena <code>t</code> y la <b>g</b> suena <code>k</code>. También al final de una <b>sílaba</b> dentro de la palabra: Obst = <code>oopst</code>. <mark>La ortografía no cambia</mark>: se sigue escribiendo Hund con d.",
+      "de": "Am Ende von Wort oder Silbe klingt b wie p, d wie t und g wie k.",
+      "formula": [
+        "Ta + *g* → taa*k*",
+        "Hun + *d* → hun*t*",
+        "gel + *b* → guel*p*"
+      ],
+      "examples": [
+        {
+          "de": "der Tag",
+          "say": "deea taak",
+          "es": "el día",
+          "icon": "📅"
+        },
+        {
+          "de": "der Hund",
+          "say": "deea hunt",
+          "es": "el perro",
+          "icon": "🐕"
+        },
+        {
+          "de": "gelb",
+          "say": "guelp",
+          "es": "amarillo",
+          "icon": "💛"
+        },
+        {
+          "de": "ab",
+          "say": "ap",
+          "es": "desde, a partir de",
+          "icon": "➡️"
+        },
+        {
+          "de": "das Obst",
+          "say": "das oopst",
+          "es": "la fruta",
+          "icon": "🍇"
+        },
+        {
+          "de": "der Abend",
+          "say": "deea 'áabənt",
+          "es": "la tarde-noche",
+          "icon": "🌆"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Con vocal detrás, vuelven",
+      "title_de": "Vor Vokal bleiben b, d, g",
+      "icon": "🔁",
+      "es": "Si añades una terminación que empieza por vocal (el plural <b>-e</b>, <b>-er</b>, un verbo en <b>-en</b>), la letra ya no está al final y <b>recupera su voz</b>. Por eso el plural «suena distinto»: Tag = <code>taak</code>, Tage = <code>táagə</code>. <mark>Truco: si dudas cómo se escribe, piensa en el plural.</mark>",
+      "de": "Vor einem Vokal spricht man b, d, g normal: Tag – Tage, Kind – Kinder.",
+      "formula": [
+        "Tag + *e* → táa*g*ə",
+        "Kind + *er* → kín*d*a"
+      ],
+      "examples": [
+        {
+          "de": "der Tag, die Tage",
+          "say": "taak, táagə",
+          "es": "el día, los días",
+          "icon": "📅"
+        },
+        {
+          "de": "der Hund, die Hunde",
+          "say": "hunt, húndə",
+          "es": "el perro, los perros",
+          "icon": "🐕"
+        },
+        {
+          "de": "das Kind, die Kinder",
+          "say": "kint, kínda",
+          "es": "el niño, los niños",
+          "icon": "🧒"
+        },
+        {
+          "de": "das Bild, die Bilder",
+          "say": "bilt, bílda",
+          "es": "el cuadro, los cuadros",
+          "icon": "🖼️"
+        },
+        {
+          "de": "der Freund, die Freunde",
+          "say": "froint, fróində",
+          "es": "el amigo, los amigos",
+          "icon": "🤝"
+        },
+        {
+          "de": "sagen, er sagt",
+          "say": "<u>s</u>áagən, eea <u>s</u>aakt",
+          "es": "decir, él dice",
+          "icon": "💬"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · -ig al final: iç",
+      "title_de": "-ig am Wortende",
+      "icon": "🍯",
+      "es": "La terminación <b>-ig</b> es un caso especial: en el alemán estándar no suena «ik», sino <code>iç</code> (el soplido de gato de la ficha A1-06). Con vocal detrás, la g vuelve: Könige = <code>köönigə</code>. <i>En el sur de Alemania, Austria 🇦🇹 y Suiza 🇨🇭 se oye <code>ik</code>, y también es correcto.</i>",
+      "de": "-ig am Wortende spricht man wie -ich. Im Süden hört man auch -ik.",
+      "formula": [
+        "zwanz + *ig* → tsvánts*iç*",
+        "Kön + *ig* + e → köönigə"
+      ],
+      "examples": [
+        {
+          "de": "zwanzig",
+          "say": "tsvántsiç",
+          "es": "veinte",
+          "icon": "2️⃣"
+        },
+        {
+          "de": "richtig",
+          "say": "ríçtiç",
+          "es": "correcto",
+          "icon": "✅"
+        },
+        {
+          "de": "billig",
+          "say": "bíliç",
+          "es": "barato",
+          "icon": "🏷️"
+        },
+        {
+          "de": "der Honig",
+          "say": "deea hóoniç",
+          "es": "la miel",
+          "icon": "🍯"
+        },
+        {
+          "de": "wenig",
+          "say": "véeniç",
+          "es": "poco",
+          "icon": "🤏"
+        },
+        {
+          "de": "der König, die Könige",
+          "say": "kööniç, köönigə",
+          "es": "el rey, los reyes",
+          "icon": "👑"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · ng: la g no suena",
+      "title_de": "ng ohne g",
+      "icon": "🎵",
+      "es": "<b>ng</b> es un solo sonido: el de la n de «tengo» o «manga», pero <b>sin decir la g</b>. Lang = <code>lang</code>, nunca «lank» ni «lan-go». <mark>Ni siquiera entre vocales</mark>: singen = <code><u>s</u>íng-ən</code> (el guion avisa: no digas «sin-guen»). La terminación <b>-ung</b> es muy frecuente: Zeitung, Wohnung.",
+      "de": "Ng ist ein Laut /ŋ/. Man spricht kein g danach, auch nicht vor Vokal.",
+      "formula": [
+        "la + *ng* → la*ng* (sin g)",
+        "si + *ng* + en → <u>s</u>í*ng*-ən"
+      ],
+      "examples": [
+        {
+          "de": "lang",
+          "say": "lang",
+          "es": "largo",
+          "icon": "📏"
+        },
+        {
+          "de": "jung",
+          "say": "yung",
+          "es": "joven",
+          "icon": "🧒"
+        },
+        {
+          "de": "die Zeitung",
+          "say": "dii tsáitung",
+          "es": "el periódico",
+          "icon": "📰"
+        },
+        {
+          "de": "singen",
+          "say": "<u>s</u>íng-ən",
+          "es": "cantar",
+          "icon": "🎤"
+        },
+        {
+          "de": "der Hunger",
+          "say": "deea húng-a",
+          "es": "el hambre",
+          "icon": "🍽️"
+        },
+        {
+          "de": "der Finger",
+          "say": "deea fíng-a",
+          "es": "el dedo",
+          "icon": "☝️"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · nk: n de «tengo» + k",
+      "title_de": "nk",
+      "icon": "🏦",
+      "es": "En <b>nk</b> la n es la misma de ng (atrás, con el fondo de la lengua contra el paladar) y luego viene una <b>k</b> clara. Es fácil, porque en español «banco» o «cinco» ya se dicen así. Danke = <code>dánkə</code>.",
+      "de": "Nk spricht man /ŋk/, wie im spanischen „banco“.",
+      "formula": [
+        "da + *nk* + e → dá*nk*ə",
+        "tri + *nk* + en → trí*nk*ən"
+      ],
+      "examples": [
+        {
+          "de": "danke",
+          "say": "dánkə",
+          "es": "gracias",
+          "icon": "🙏"
+        },
+        {
+          "de": "trinken",
+          "say": "trínkən",
+          "es": "beber",
+          "icon": "🥤"
+        },
+        {
+          "de": "die Bank",
+          "say": "dii bank",
+          "es": "el banco",
+          "icon": "🏦"
+        },
+        {
+          "de": "krank",
+          "say": "krank",
+          "es": "enfermo",
+          "icon": "🤒"
+        },
+        {
+          "de": "links",
+          "say": "links",
+          "es": "a la izquierda",
+          "icon": "⬅️"
+        },
+        {
+          "de": "der Onkel",
+          "say": "deea 'ónkəl",
+          "es": "el tío",
+          "icon": "👨"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · b, d, g firmes entre vocales",
+      "title_de": "Feste b, d, g",
+      "icon": "🧱",
+      "es": "En español, entre vocales la b, la d y la g se ablandan: en «haba», «cada» o «lago» los labios o la lengua casi no se tocan. <b>En alemán no</b>: se cierran del todo. <mark>Aber suena con una b firme, como la de «ambos»</mark>, y oder con la d de «andar».",
+      "de": "Zwischen Vokalen bleiben b, d, g fest: Lippen und Zunge schließen ganz.",
+      "formula": [
+        "a + *b* + er → áa*b*a (b de «ambos»)",
+        "o + *d* + er → óo*d*a (d de «andar»)"
+      ],
+      "examples": [
+        {
+          "de": "aber",
+          "say": "áaba",
+          "es": "pero",
+          "icon": "🤔"
+        },
+        {
+          "de": "oder",
+          "say": "óoda",
+          "es": "o",
+          "icon": "🔀"
+        },
+        {
+          "de": "haben",
+          "say": "háabən",
+          "es": "tener",
+          "icon": "🤲"
+        },
+        {
+          "de": "die Gabel",
+          "say": "dii gáabəl",
+          "es": "el tenedor",
+          "icon": "🍴"
+        },
+        {
+          "de": "der Boden",
+          "say": "deea bóodən",
+          "es": "el suelo",
+          "icon": "🟫"
+        },
+        {
+          "de": "Guten Tag!",
+          "say": "gúutən taak",
+          "es": "¡Buenos días!",
+          "icon": "👋"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · p, t, k con soplo",
+      "title_de": "Behauchte p, t, k",
+      "icon": "🕯️",
+      "es": "Al principio de palabra, <b>p, t, k</b> llevan un <b>soplo</b> detrás (como un «p-h» pequeñito). En español no: por eso a un alemán nuestra «p» le suena a b. <mark>Prueba de la vela</mark>: di Post delante de una vela; la llama tiene que temblar.",
+      "de": "P, t, k am Wortanfang sind behaucht. Teste es mit einer Kerze.",
+      "formula": [
+        "*P* + aire → *p*ost",
+        "*T* + aire → *t*ee"
+      ],
+      "examples": [
+        {
+          "de": "die Post",
+          "say": "dii post",
+          "es": "correos",
+          "icon": "📮"
+        },
+        {
+          "de": "der Tee",
+          "say": "deea tee",
+          "es": "el té",
+          "icon": "🍵"
+        },
+        {
+          "de": "der Kaffee",
+          "say": "deea káfe",
+          "es": "el café",
+          "icon": "☕"
+        },
+        {
+          "de": "die Tasse",
+          "say": "dii tásə",
+          "es": "la taza",
+          "icon": "🫖"
+        },
+        {
+          "de": "die Pizza",
+          "say": "dii pítsa",
+          "es": "la pizza",
+          "icon": "🍕"
+        },
+        {
+          "de": "der Kuchen",
+          "say": "deea kúujən",
+          "es": "el pastel",
+          "icon": "🍰"
+        }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {
+          "de": "Tag",
+          "ipa": "taːk",
+          "say": "taak",
+          "es": "día",
+          "icon": "📅",
+          "anchor": "«tic-<b>tac</b>» con a larga",
+          "tip": "Termina como «tac», no como «tag». Guten Tag = <code>gúutən taak</code>."
+        },
+        {
+          "de": "Hund",
+          "ipa": "hʊnt",
+          "say": "hunt",
+          "es": "perro",
+          "icon": "🐕",
+          "anchor": "vaho + «<b>unt</b>ar»",
+          "tip": "H soplada y una t final clara: hunt. Nada de «jund»."
+        },
+        {
+          "de": "gelb",
+          "ipa": "ɡɛlp",
+          "say": "guelp",
+          "es": "amarillo",
+          "icon": "💛",
+          "anchor": "«Mi<b>guel</b>» + p",
+          "tip": "Gue de Miguel y cierra con una p seca: guelp."
+        },
+        {
+          "de": "ab",
+          "ipa": "ap",
+          "say": "ap",
+          "es": "desde",
+          "icon": "➡️",
+          "anchor": "«<b>ap</b>» de «apto»",
+          "tip": "Se escribe con b, se dice con p. Ab Montag = desde el lunes."
+        },
+        {
+          "de": "Kind",
+          "ipa": "kɪnt",
+          "say": "kint",
+          "es": "niño",
+          "icon": "🧒",
+          "anchor": "«<b>quint</b>o» sin la o",
+          "tip": "Quinto, sin la o final: kint. La d final es t."
+        },
+        {
+          "de": "Kinder",
+          "ipa": "ˈkɪndɐ",
+          "say": "kínda",
+          "es": "niños",
+          "icon": "🍫",
+          "anchor": "los huevos <b>Kinder</b> 🥚",
+          "tip": "Aquí la d vuelve (sigue vocal), pero el final -er es una a: kínda."
+        },
+        {
+          "de": "lang",
+          "ipa": "laŋ",
+          "say": "lang",
+          "es": "largo",
+          "icon": "📏",
+          "anchor": "«<b>lang</b>osta» sin «-osta»",
+          "tip": "Para en la ng, sin g: lang. Como la n de «tengo» sin el «go»."
+        },
+        {
+          "de": "Zeitung",
+          "ipa": "ˈtsaɪ̯tʊŋ",
+          "say": "tsáitung",
+          "es": "periódico",
+          "icon": "📰",
+          "anchor": "«<b>tsai</b>» + «t<b>ung</b>»",
+          "tip": "La z es ts y el final -ung no lleva g: tsáitung."
+        },
+        {
+          "de": "danke",
+          "ipa": "ˈdaŋkə",
+          "say": "dánkə",
+          "es": "gracias",
+          "icon": "🙏",
+          "anchor": "«<b>banque</b>ta» con d",
+          "tip": "Como «banco»: la n se va atrás sola. Termina en ə, no en «e» clara."
+        },
+        {
+          "de": "trinken",
+          "ipa": "ˈtʁɪŋkn̩",
+          "say": "trínkən",
+          "es": "beber",
+          "icon": "🥤",
+          "anchor": "«<b>trinc</b>ar»",
+          "tip": "¡Trincar es beber! Una sola r suave de garganta."
+        },
+        {
+          "de": "Bank",
+          "ipa": "baŋk",
+          "say": "bank",
+          "es": "banco",
+          "icon": "🏦",
+          "anchor": "«<b>banc</b>o» sin la o",
+          "tip": "Para el dinero y para sentarte en el parque: die Bank."
+        },
+        {
+          "de": "aber",
+          "ipa": "ˈaːbɐ",
+          "say": "áaba",
+          "es": "pero",
+          "icon": "🤔",
+          "anchor": "«<b>haba</b>» sin h y con b firme",
+          "tip": "Cierra bien los labios en la b: áaba, no «aβa» blandita."
+        },
+        {
+          "de": "oder",
+          "ipa": "ˈoːdɐ",
+          "say": "óoda",
+          "es": "o",
+          "icon": "🔀",
+          "anchor": "«<b>oda</b>» con o larga",
+          "tip": "La d es firme, como en «andar», no como en «cada»."
+        },
+        {
+          "de": "Post",
+          "ipa": "pɔst",
+          "say": "post",
+          "es": "correos",
+          "icon": "📮",
+          "anchor": "«<b>post</b>re»",
+          "tip": "Sopla en la p: que tiemble una vela delante de la boca."
+        }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        {
+          "q": "Tag",
+          "es": "día"
+        },
+        {
+          "q": "Hund",
+          "es": "perro"
+        },
+        {
+          "q": "Kind",
+          "es": "niño"
+        },
+        {
+          "q": "lang",
+          "es": "largo"
+        },
+        {
+          "q": "danke",
+          "es": "gracias"
+        },
+        {
+          "q": "Zeitung",
+          "es": "periódico"
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "¿Dónde está la letra?",
+      "title_de": "Wo steht der Buchstabe?",
+      "icon": "🧭",
+      "head": [
+        "Se escribe",
+        "Al final (o de sílaba)",
+        "Con vocal detrás",
+        "Ejemplos"
+      ],
+      "rows": [
+        [
+          "b",
+          "<code>p</code>",
+          "<code>b</code> firme",
+          "gelb <code>guelp</code> · gelbe <code>guélbə</code>"
+        ],
+        [
+          "d",
+          "<code>t</code>",
+          "<code>d</code> firme",
+          "Kind <code>kint</code> · Kinder <code>kínda</code>"
+        ],
+        [
+          "g",
+          "<code>k</code>",
+          "<code>g</code> firme",
+          "Tag <code>taak</code> · Tage <code>táagə</code>"
+        ],
+        [
+          "-ig",
+          "<code>iç</code>",
+          "<code>ig</code>",
+          "König <code>kööniç</code> · Könige <code>köönigə</code>"
+        ],
+        [
+          "ng",
+          "<code>ng</code> (sin g)",
+          "<code>ng-</code> (sin g)",
+          "lang <code>lang</code> · singen <code><u>s</u>íng-ən</code>"
+        ],
+        [
+          "nk",
+          "<code>nk</code>",
+          "<code>nk</code>",
+          "krank <code>krank</code> · danke <code>dánkə</code>"
+        ]
+      ],
+      "note": "La ortografía nunca cambia: se escribe Hund aunque se diga <code>hunt</code>.",
+      "note_de": "Die Schreibung bleibt gleich."
+    },
+    {
+      "t": "pairs",
+      "title": "Se oyen igual… o casi",
+      "title_de": "Gleich oder fast gleich",
+      "icon": "👯",
+      "items": [
+        {
+          "a": {
+            "de": "Rad",
+            "ipa": "ʁaːt",
+            "say": "raat",
+            "es": "rueda, bici",
+            "icon": "🚲"
+          },
+          "b": {
+            "de": "Rat",
+            "ipa": "ʁaːt",
+            "say": "raat",
+            "es": "consejo",
+            "icon": "💡"
+          },
+          "tip": "¡Suenan igual! Solo el plural los separa: Räder / Ratschläge."
+        },
+        {
+          "a": {
+            "de": "seid",
+            "ipa": "zaɪ̯t",
+            "say": "<u>s</u>ait",
+            "es": "(vosotros) sois",
+            "icon": "👫"
+          },
+          "b": {
+            "de": "seit",
+            "ipa": "zaɪ̯t",
+            "say": "<u>s</u>ait",
+            "es": "desde (hace)",
+            "icon": "⏳"
+          },
+          "tip": "Idénticos al oído. Al escribir, ihr seid con d."
+        },
+        {
+          "a": {
+            "de": "Lied",
+            "ipa": "liːt",
+            "say": "liit",
+            "es": "canción",
+            "icon": "🎵"
+          },
+          "b": {
+            "de": "Lid",
+            "ipa": "liːt",
+            "say": "liit",
+            "es": "párpado",
+            "icon": "👁️"
+          },
+          "tip": "Mismo sonido; el contexto decide."
+        },
+        {
+          "a": {
+            "de": "Paar",
+            "ipa": "paːɐ̯",
+            "say": "paa",
+            "es": "pareja",
+            "icon": "💑"
+          },
+          "b": {
+            "de": "Bar",
+            "ipa": "baːɐ̯",
+            "say": "baa",
+            "es": "bar",
+            "icon": "🍸"
+          },
+          "tip": "Al principio sí se distinguen: p con soplo, b sin soplo."
+        },
+        {
+          "a": {
+            "de": "Tier",
+            "ipa": "tiːɐ̯",
+            "say": "tiia",
+            "es": "animal",
+            "icon": "🐾"
+          },
+          "b": {
+            "de": "dir",
+            "ipa": "diːɐ̯",
+            "say": "diia",
+            "es": "a ti",
+            "icon": "🫵"
+          },
+          "tip": "Sopla en la t de Tier; la d de dir no lleva aire."
+        },
+        {
+          "a": {
+            "de": "Kasse",
+            "ipa": "ˈkasə",
+            "say": "kásə",
+            "es": "caja (de pagar)",
+            "icon": "🧾"
+          },
+          "b": {
+            "de": "Gasse",
+            "ipa": "ˈɡasə",
+            "say": "gásə",
+            "es": "callejón",
+            "icon": "🏘️"
+          },
+          "tip": "k con soplo, g sin soplo y con voz."
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {
+          "de": "Guten Tag!",
+          "say": "gúutən taak",
+          "es": "¡Buenos días!",
+          "icon": "👋"
+        },
+        {
+          "de": "Der Hund ist lieb.",
+          "say": "deea hunt ist liip",
+          "es": "El perro es bueno.",
+          "icon": "🐕"
+        },
+        {
+          "de": "Das Kind ist krank.",
+          "say": "das kint ist krank",
+          "es": "El niño está enfermo.",
+          "icon": "🤒"
+        },
+        {
+          "de": "Die Kinder sind hier.",
+          "say": "dii kínda <u>s</u>int hiia",
+          "es": "Los niños están aquí.",
+          "icon": "🧒"
+        },
+        {
+          "de": "Ich trinke Tee.",
+          "say": "iç trínkə tee",
+          "es": "Bebo té.",
+          "icon": "🍵"
+        },
+        {
+          "de": "Die Zeitung ist alt.",
+          "say": "dii tsáitung ist alt",
+          "es": "El periódico es viejo.",
+          "icon": "📰"
+        },
+        {
+          "de": "Wir singen ein Lied.",
+          "say": "viia <u>s</u>íng-ən ain liit",
+          "es": "Cantamos una canción.",
+          "icon": "🎤"
+        },
+        {
+          "de": "Das ist zu lang.",
+          "say": "das ist tsu lang",
+          "es": "Es demasiado largo.",
+          "icon": "📏"
+        },
+        {
+          "de": "Es ist halb acht.",
+          "say": "es ist halp ajt",
+          "es": "Son las siete y media.",
+          "icon": "🕢"
+        },
+        {
+          "de": "Zwanzig Euro? Das ist billig!",
+          "say": "tsvántsiç óiro? das ist bíliç",
+          "es": "¿Veinte euros? ¡Es barato!",
+          "icon": "🏷️"
+        },
+        {
+          "de": "Und was sagt Lena?",
+          "say": "unt vas <u>s</u>aakt léena?",
+          "es": "¿Y qué dice Lena?",
+          "icon": "💬"
+        },
+        {
+          "de": "Ab Montag habe ich Urlaub.",
+          "say": "ap móontaak háabə iç 'úualaup",
+          "es": "A partir del lunes tengo vacaciones.",
+          "icon": "🏖️"
+        }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        {
+          "bad": "Tag → <code>taag</code>",
+          "good": "<code>taak</code>",
+          "why": "Al final, la g suena k. La garganta no vibra.",
+          "why_de": "Am Wortende klingt g wie k."
+        },
+        {
+          "bad": "Hund → <code>hun</code>",
+          "good": "<code>hunt</code>",
+          "why": "En español nos comemos la d final («Madrí»). En alemán se oye una t clara.",
+          "why_de": "Das d am Ende spricht man als klares t."
+        },
+        {
+          "bad": "Tage → <code>táakə</code>",
+          "good": "<code>táagə</code>",
+          "why": "Con vocal detrás, la g vuelve a ser g.",
+          "why_de": "Vor Vokal bleibt das g."
+        },
+        {
+          "bad": "Kinder → <code>kíndeer</code>",
+          "good": "<code>kínda</code>",
+          "why": "El final -er es una a corta, sin r ni e.",
+          "why_de": "-er am Ende klingt wie ein kurzes a."
+        },
+        {
+          "bad": "lang → <code>lank</code>",
+          "good": "<code>lang</code>",
+          "why": "La ng no se endurece: es un solo sonido nasal, sin g ni k.",
+          "why_de": "Ng ist ein Laut, ohne g und ohne k."
+        },
+        {
+          "bad": "singen → <code><u>s</u>ínguən</code>",
+          "good": "<code><u>s</u>íng-ən</code>",
+          "why": "Ni siquiera entre vocales se oye la g de ng.",
+          "why_de": "Auch vor Vokal hört man kein g."
+        },
+        {
+          "bad": "aber → b blandita (como en «haba»)",
+          "good": "<code>áaba</code> con b firme",
+          "why": "Entre vocales, el alemán cierra los labios del todo.",
+          "why_de": "Zwischen Vokalen schließen die Lippen ganz."
+        },
+        {
+          "bad": "Tee → t sin aire",
+          "good": "<code>tee</code> con soplo",
+          "why": "Sin soplo, al alemán le suena casi a d.",
+          "why_de": "T am Anfang ist behaucht."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Lena está enferma",
+      "title_de": "Lena ist krank",
+      "lines": [
+        {
+          "who": "Lena",
+          "de": "Hallo! Ich bin heute krank.",
+          "say": "hálo! iç bin hóitə krank",
+          "es": "¡Hola! Hoy estoy enferma."
+        },
+        {
+          "who": "Tú",
+          "de": "Oh nein! Was hast du?",
+          "say": "oo nain! vas hast du?",
+          "es": "¡Oh, no! ¿Qué te pasa?"
+        },
+        {
+          "who": "Lena",
+          "de": "Ich habe Halsweh und Kopfweh.",
+          "say": "iç háabə hálsvee unt kópfvee",
+          "es": "Me duele la garganta y la cabeza."
+        },
+        {
+          "who": "Tú",
+          "de": "Trink viel Tee mit Honig!",
+          "say": "trink fiil tee mit hóoniç!",
+          "es": "¡Bebe mucho té con miel!"
+        },
+        {
+          "who": "Lena",
+          "de": "Danke, das ist lieb.",
+          "say": "dánkə, das ist liip",
+          "es": "Gracias, qué amable."
+        },
+        {
+          "who": "Tú",
+          "de": "Bleib im Bett. Bis Montag!",
+          "say": "blaip im bet. bis móontaak!",
+          "es": "Quédate en la cama. ¡Hasta el lunes!"
+        },
+        {
+          "who": "Lena",
+          "de": "Ja. Sag bitte Herrn Weber Bescheid.",
+          "say": "yaa. <u>s</u>aak bítə hern véeba bəsháit",
+          "es": "Sí. Avisa al señor Weber, por favor."
+        },
+        {
+          "who": "Tú",
+          "de": "Klar. Gute Besserung!",
+          "say": "klaa. gúutə bésərung!",
+          "es": "Claro. ¡Que te mejores!"
+        }
+      ]
+    },
+    {
+      "t": "twister",
+      "items": [
+        {
+          "de": "Blaukraut bleibt Blaukraut und Brautkleid bleibt Brautkleid.",
+          "say": "bláukraut blaipt bláukraut unt bráutklait blaipt bráutklait",
+          "es": "La lombarda sigue siendo lombarda y el vestido de novia sigue siendo vestido de novia."
+        },
+        {
+          "de": "Der Hund und das Kind sind gesund.",
+          "say": "deea hunt unt das kint <u>s</u>int gə<u>s</u>únt",
+          "es": "El perro y el niño están sanos."
+        },
+        {
+          "de": "Der junge König singt lange Lieder.",
+          "say": "deea yúng-ə kööniç <u>s</u>ingt láng-ə líida",
+          "es": "El joven rey canta canciones largas."
+        },
+        {
+          "de": "Peter packt Tee und Kuchen in die Tasche.",
+          "say": "péeta pakt tee unt kúujən in dii táshə",
+          "es": "Peter mete té y pastel en el bolso."
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La garganta se duerme",
+      "title_de": "Der Hals schläft ein",
+      "es": "Imagina que tu garganta <b>se queda dormida</b> 😴 al final de cada palabra: ya no vibra, así que b, d, g salen como <code>p t k</code>. En cuanto llega una vocal, <b>se despierta</b> y vuelven b, d, g. Hund 😴 → Hunde ⏰.",
+      "de": "Am Wortende schläft der Hals: b, d, g klingen wie p, t, k. Vor einem Vokal wacht er auf."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Dormida o despierta?",
+      "title_de": "Hart oder weich?",
+      "icon": "🔍",
+      "es": "Fíjate en la letra en cuestión: ¿suena como se escribe o se endurece? Rodea el sonido.",
+      "de": "Wie klingt der Buchstabe? Kreise ein.",
+      "items": [
+        {
+          "q": "Tag, la g → [g|k]",
+          "a": "k"
+        },
+        {
+          "q": "Tage, la g → [g|k]",
+          "a": "g"
+        },
+        {
+          "q": "Hund, la d → [d|t]",
+          "a": "t"
+        },
+        {
+          "q": "Hunde, la d → [d|t]",
+          "a": "d"
+        },
+        {
+          "q": "gelb, la b → [b|p]",
+          "a": "p"
+        },
+        {
+          "q": "ab, la b → [b|p]",
+          "a": "p"
+        },
+        {
+          "q": "Kinder, la d → [d|t]",
+          "a": "d"
+        },
+        {
+          "q": "Abend, la d → [d|t]",
+          "a": "t"
+        },
+        {
+          "q": "sagt, la g → [g|k]",
+          "a": "k"
+        },
+        {
+          "q": "aber, la b → [b|p]",
+          "a": "b"
+        }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Se endurece?",
+      "title_de": "Hart oder nicht?",
+      "icon": "🗂️",
+      "es": "Di cada palabra en voz alta. ¿La b, d o g del final de la raíz suena p, t, k o se queda como está?",
+      "de": "Sag jedes Wort laut und ordne es zu.",
+      "cats": [
+        {
+          "name": "😴 suena p, t, k",
+          "words": [
+            "Tag",
+            "Hund",
+            "gelb",
+            "Kind",
+            "Bild",
+            "Weg",
+            "lieb",
+            "Freund"
+          ]
+        },
+        {
+          "name": "⏰ suena b, d, g",
+          "words": [
+            "Tage",
+            "Hunde",
+            "gelbe",
+            "Kinder",
+            "Bilder",
+            "Wege",
+            "lieben",
+            "Freunde"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une cada palabra con su sonido",
+      "title_de": "Verbinde Wort und Klang",
+      "icon": "🔗",
+      "es": "Une la palabra con su pronunciación figurada.",
+      "de": "Verbinde jedes Wort mit seiner Aussprache.",
+      "pairs": [
+        [
+          "Tag",
+          "<code>taak</code>"
+        ],
+        [
+          "Tage",
+          "<code>táagə</code>"
+        ],
+        [
+          "Kind",
+          "<code>kint</code>"
+        ],
+        [
+          "Kinder",
+          "<code>kínda</code>"
+        ],
+        [
+          "lang",
+          "<code>lang</code>"
+        ],
+        [
+          "danke",
+          "<code>dánkə</code>"
+        ],
+        [
+          "Zeitung",
+          "<code>tsáitung</code>"
+        ],
+        [
+          "billig",
+          "<code>bíliç</code>"
+        ]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Escribe cómo suena",
+      "title_de": "Schreib, wie es klingt",
+      "icon": "✍️",
+      "es": "Escribe la pronunciación figurada. Recuerda: b, d, g al final → p, t, k.",
+      "de": "Schreib die Aussprache auf.",
+      "items": [
+        {
+          "q": "🐕 Hund → ____",
+          "a": "hunt"
+        },
+        {
+          "q": "💛 gelb → ____",
+          "a": "guelp"
+        },
+        {
+          "q": "🖼️ Bild → ____",
+          "a": "bilt"
+        },
+        {
+          "q": "🎵 Lied → ____",
+          "a": "liit"
+        },
+        {
+          "q": "🛣️ Weg → ____",
+          "a": "veek"
+        },
+        {
+          "q": "🚆 Zug → ____",
+          "a": "tsuuk"
+        },
+        {
+          "q": "🕢 halb → ____",
+          "a": "halp"
+        },
+        {
+          "q": "🧒 jung → ____",
+          "a": "yung"
+        },
+        {
+          "q": "🥤 trinken → ____",
+          "a": "trínkən"
+        },
+        {
+          "q": "👑 König → ____",
+          "a": "kööniç"
+        }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Se oye una g?",
+      "title_de": "Hört man ein g?",
+      "icon": "👂",
+      "es": "¿Se pronuncia una <b>g</b> de verdad en la palabra? Rodea sí o no.",
+      "de": "Hört man ein g? Kreise ein.",
+      "items": [
+        {
+          "q": "lang → [sí|no]",
+          "a": "no"
+        },
+        {
+          "q": "Tage → [sí|no]",
+          "a": "sí"
+        },
+        {
+          "q": "singen → [sí|no]",
+          "a": "no"
+        },
+        {
+          "q": "Zeitung → [sí|no]",
+          "a": "no"
+        },
+        {
+          "q": "sagen → [sí|no]",
+          "a": "sí"
+        },
+        {
+          "q": "Finger → [sí|no]",
+          "a": "no"
+        },
+        {
+          "q": "gut → [sí|no]",
+          "a": "sí"
+        },
+        {
+          "q": "Hunger → [sí|no]",
+          "a": "no"
+        }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Singular y plural",
+      "title_de": "Singular und Plural",
+      "icon": "📋",
+      "es": "Completa los huecos. Fíjate cómo cambia el sonido del singular al plural.",
+      "de": "Ergänze die Lücken.",
+      "head": [
+        "Singular",
+        "Suena",
+        "Plural",
+        "Suena"
+      ],
+      "rows": [
+        [
+          "der Tag",
+          "taak",
+          "die Tage",
+          "?táagə"
+        ],
+        [
+          "der Hund",
+          "?hunt",
+          "die Hunde",
+          "húndə"
+        ],
+        [
+          "das Kind",
+          "kint",
+          "?die Kinder",
+          "kínda"
+        ],
+        [
+          "das Bild",
+          "?bilt",
+          "die Bilder",
+          "?bílda"
+        ],
+        [
+          "das Lied",
+          "liit",
+          "die Lieder",
+          "?líida"
+        ],
+        [
+          "der Weg",
+          "?veek",
+          "die Wege",
+          "véegə"
+        ],
+        [
+          "der Freund",
+          "?froint",
+          "?die Freunde",
+          "fróində"
+        ],
+        [
+          "der Zug",
+          "tsuuk",
+          "die Züge",
+          "?tsüügə"
+        ]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {
+          "q": "En «Hund» la d final suena t.",
+          "a": true
+        },
+        {
+          "q": "Como «Hund» suena <code>hunt</code>, se escribe «Hunt».",
+          "a": false,
+          "why": "la ortografía no cambia: Hund"
+        },
+        {
+          "q": "En «Tage» la g suena k.",
+          "a": false,
+          "why": "con vocal detrás vuelve la g: <code>táagə</code>"
+        },
+        {
+          "q": "«Rad» (rueda) y «Rat» (consejo) suenan igual.",
+          "a": true
+        },
+        {
+          "q": "En «lang» se pronuncia una g al final.",
+          "a": false,
+          "why": "ng es un solo sonido: <code>lang</code>"
+        },
+        {
+          "q": "En el alemán estándar, «zwanzig» termina en <code>iç</code>.",
+          "a": true
+        },
+        {
+          "q": "En «aber» la b se dice blandita, como en «haba».",
+          "a": false,
+          "why": "es firme, labios cerrados: <code>áaba</code>"
+        },
+        {
+          "q": "Las p, t, k del principio llevan un soplo de aire.",
+          "a": true
+        }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Del plural al singular",
+      "title_de": "Vom Plural zum Singular",
+      "icon": "🔁",
+      "es": "Escribe el singular con su artículo y cómo suena. ¡Al quitar la vocal, la letra se endurece!",
+      "de": "Schreib den Singular und die Aussprache.",
+      "items": [
+        {
+          "q": "die Hunde (perros)",
+          "a": "der Hund · <code>hunt</code>"
+        },
+        {
+          "q": "die Tage (días)",
+          "a": "der Tag · <code>taak</code>"
+        },
+        {
+          "q": "die Kinder (niños)",
+          "a": "das Kind · <code>kint</code>"
+        },
+        {
+          "q": "die Wege (caminos)",
+          "a": "der Weg · <code>veek</code>"
+        },
+        {
+          "q": "die Lieder (canciones)",
+          "a": "das Lied · <code>liit</code>"
+        },
+        {
+          "q": "die Räder (ruedas, bicis)",
+          "a": "das Rad · <code>raat</code>"
+        },
+        {
+          "q": "die Bilder (cuadros)",
+          "a": "das Bild · <code>bilt</code>"
+        },
+        {
+          "q": "die Abende (tardes-noches)",
+          "a": "der Abend · <code>áabənt</code>"
+        }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la pronunciación",
+      "title_de": "Korrigiere die Aussprache",
+      "icon": "🩹",
+      "es": "Cada pronunciación figurada tiene un fallo. Escríbela bien.",
+      "de": "Jede Aussprache hat einen Fehler. Korrigiere sie.",
+      "items": [
+        {
+          "q": "Tag → <code>taag</code>",
+          "a": "taak"
+        },
+        {
+          "q": "Kind → <code>kin</code>",
+          "a": "kint"
+        },
+        {
+          "q": "Hunde → <code>húntə</code>",
+          "a": "húndə"
+        },
+        {
+          "q": "gelb → <code>guelb</code>",
+          "a": "guelp"
+        },
+        {
+          "q": "lang → <code>lank</code>",
+          "a": "lang"
+        },
+        {
+          "q": "Zeitung → <code>tsáitunk</code>",
+          "a": "tsáitung"
+        },
+        {
+          "q": "billig → <code>bílik</code> (en Alemania)",
+          "a": "bíliç"
+        },
+        {
+          "q": "Kinder → <code>kíndeer</code>",
+          "a": "kínda"
+        }
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "Escribe la palabra",
+      "title_de": "Schreib das Wort",
+      "icon": "🔤",
+      "es": "Escribe la palabra alemana. ¡Ojo! Suena con p, t, k, pero ¿se escribe con b, d, g? Piensa en el plural.",
+      "de": "Schreib das deutsche Wort.",
+      "items": [
+        {
+          "q": "🐕 perro",
+          "a": "Hund"
+        },
+        {
+          "q": "🧒 niño",
+          "a": "Kind"
+        },
+        {
+          "q": "📅 día",
+          "a": "Tag"
+        },
+        {
+          "q": "🖼️ cuadro",
+          "a": "Bild"
+        },
+        {
+          "q": "🎵 canción",
+          "a": "Lied"
+        },
+        {
+          "q": "🍞 pan",
+          "a": "Brot"
+        },
+        {
+          "q": "💛 amarillo",
+          "a": "gelb"
+        },
+        {
+          "q": "💶 dinero",
+          "a": "Geld"
+        },
+        {
+          "q": "✋ mano",
+          "a": "Hand"
+        },
+        {
+          "q": "🚆 tren",
+          "a": "Zug"
+        }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez.",
+      "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        {
+          "q": "Guten Tag!",
+          "say": "gúutən taak"
+        },
+        {
+          "q": "Danke, das ist lieb.",
+          "say": "dánkə, das ist liip"
+        },
+        {
+          "q": "Der Hund ist gelb.",
+          "say": "deea hunt ist guelp"
+        },
+        {
+          "q": "Die Kinder singen.",
+          "say": "dii kínda <u>s</u>íng-ən"
+        },
+        {
+          "q": "Das ist zu lang.",
+          "say": "das ist tsu lang"
+        },
+        {
+          "q": "Ich trinke Tee.",
+          "say": "iç trínkə tee"
+        },
+        {
+          "q": "Zwanzig Euro? Billig!",
+          "say": "tsvántsiç óiro? bíliç"
+        },
+        {
+          "q": "Gute Besserung!",
+          "say": "gúutə bésərung"
+        }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán (los sustantivos, con su artículo). Después dilo en voz alta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        {
+          "q": "el día",
+          "a": "der Tag (<code>deea taak</code>)"
+        },
+        {
+          "q": "el perro",
+          "a": "der Hund (<code>deea hunt</code>)"
+        },
+        {
+          "q": "el niño",
+          "a": "das Kind (<code>das kint</code>)"
+        },
+        {
+          "q": "los niños",
+          "a": "die Kinder (<code>dii kínda</code>)"
+        },
+        {
+          "q": "amarillo",
+          "a": "gelb (<code>guelp</code>)"
+        },
+        {
+          "q": "gracias",
+          "a": "danke (<code>dánkə</code>)"
+        },
+        {
+          "q": "el periódico",
+          "a": "die Zeitung (<code>dii tsáitung</code>)"
+        },
+        {
+          "q": "largo",
+          "a": "lang (<code>lang</code>)"
+        },
+        {
+          "q": "beber",
+          "a": "trinken (<code>trínkən</code>)"
+        },
+        {
+          "q": "barato",
+          "a": "billig (<code>bíliç</code>)"
+        }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de finales duros",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 palabras. Dila en voz alta cada vez que encuentres una: ¿cómo suena el final?",
+      "de": "Finde 10 Wörter.",
+      "words": [
+        "Hund",
+        "Kind",
+        "Tag",
+        "gelb",
+        "Bild",
+        "Lied",
+        "lang",
+        "Bank",
+        "danke",
+        "Zeitung"
+      ],
+      "clues": [
+        "Hund · perro",
+        "Kind · niño",
+        "Tag · día",
+        "gelb · amarillo",
+        "Bild · cuadro",
+        "Lied · canción",
+        "lang · largo",
+        "Bank · banco",
+        "danke · gracias",
+        "Zeitung · periódico"
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y escucha los finales",
+      "title_de": "Lies und hör die Endungen",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Sophie und Bodo",
+      "text": [
+        "Sophie wohnt in München und hat einen Hund. Er heißt Bodo und ist gelb und braun. Jeden Tag gehen Sophie und Bodo in den Wald.",
+        "Am Abend trinkt Sophie Tee mit Honig und liest die Zeitung. Bodo ist müde und schläft lange."
+      ],
+      "items": [
+        {
+          "q": "¿Cómo se llama el perro?",
+          "a": "Bodo (<code>bóodo</code>)."
+        },
+        {
+          "q": "¿Qué bebe Sophie por la noche?",
+          "a": "Té con miel: Tee mit Honig (<code>tee mit hóoniç</code>)."
+        },
+        {
+          "q": "Escribe 3 palabras del texto con una d final que suena <code>t</code>.",
+          "a": "und, Hund, Wald, Abend (tres cualesquiera)."
+        },
+        {
+          "q": "Escribe 2 palabras del texto con ng.",
+          "a": "Zeitung, lange."
+        },
+        {
+          "q": "En «Bodo» la d suena t.",
+          "tf": true,
+          "a": false,
+          "why": "va entre vocales: d firme, <code>bóodo</code>"
+        },
+        {
+          "q": "En «Tag» la g suena k.",
+          "tf": true,
+          "a": true
+        }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe 3 frases tuyas con palabras de esta ficha. Léelas en voz alta y grábate.",
+      "de": "Schreib drei Sätze und nimm dich auf.",
+      "items": [
+        {
+          "q": "Una frase con Hund, Kind o Tag.",
+          "lines": 2,
+          "a": "Ej.: Mein Hund ist lieb."
+        },
+        {
+          "q": "Una frase con un plural: Hunde, Kinder, Tage…",
+          "lines": 2,
+          "a": "Ej.: Die Kinder sind hier."
+        },
+        {
+          "q": "Una frase con danke, lang o Zeitung.",
+          "lines": 2,
+          "a": "Ej.: Danke, die Zeitung ist gut."
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "es": "Digo <b>b d g</b> finales como <code>p t k</code>: <code>taak</code>, <code>hunt</code>, <code>guelp</code>.",
+      "de": "Am Wortende spreche ich p, t, k."
+    },
+    {
+      "es": "Sé que con vocal detrás vuelven: Tage <code>táagə</code>, Kinder <code>kínda</code>.",
+      "de": "Vor Vokal bleiben b, d, g."
+    },
+    {
+      "es": "Digo <b>-ig</b> como <code>iç</code>: zwanzig, billig, Honig.",
+      "de": "-ig spreche ich wie -ich."
+    },
+    {
+      "es": "No pronuncio la g de <b>ng</b>: lang, singen, Zeitung.",
+      "de": "Bei ng spreche ich kein g."
+    },
+    {
+      "es": "Hago <b>b d g</b> firmes entre vocales (aber, oder) y <b>p t k</b> con soplo (Post, Tee).",
+      "de": "B, d, g sind fest, p, t, k sind behaucht."
+    },
+    {
+      "es": "Sé que Rad y Rat suenan igual: <code>raat</code>.",
+      "de": "Rad und Rat klingen gleich."
+    }
+  ]
+}

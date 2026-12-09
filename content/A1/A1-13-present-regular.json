@@ -1,0 +1,557 @@
+{
+  "id": "A1-13",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "EL PRESENTE <em>(REGULARES)</em>",
+  "file_title": "El presente regulares",
+  "subtitle": "Das Präsens · raíz + terminación: ich wohne, du wohnst, er wohnt",
+  "icon": "⏰",
+  "map": {
+    "center": "Quita <b>-en</b> y añade la terminación de cada persona: ich wohn<b>e</b>, du wohn<b>st</b>, er wohn<b>t</b>…",
+    "listen": "Ich lerne Deutsch.",
+    "nodes": [
+      { "title": "Raíz + final", "icon": "🧩", "color": "blue", "rows": [["wohn | en", "raíz: wohn-"], ["lern | en", "raíz: lern-"]], "after": "La raíz no cambia: solo cambia el final." },
+      { "title": "Singular", "icon": "👤", "color": "orange", "rows": [["ich -e", "ich wohne"], ["du -st", "du wohnst"], ["er/sie/es -t", "er wohnt"]] },
+      { "title": "Plural", "icon": "👥", "color": "green", "rows": [["wir -en", "wir wohnen"], ["ihr -t", "ihr wohnt"], ["sie/Sie -en", "sie wohnen"]] },
+      { "title": "Raíz en -t / -d", "icon": "🧱", "color": "red", "items": ["du arbeit<b>e</b>st", "er find<b>e</b>t"], "after": "Una <b>e</b> extra para poder pronunciarlo." },
+      { "title": "Raíz en -s / -ß / -z", "icon": "🐍", "color": "purple", "items": ["du heiß<b>t</b>", "du tanz<b>t</b>"], "after": "Con du, solo <b>-t</b>." },
+      { "title": "Ahora y mañana", "icon": "📅", "color": "teal", "rows": [["Ich lerne Deutsch.", "aprendo / estoy aprendiendo"], ["Ich komme morgen.", "vengo mañana"]] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Du arbeitst viel.", "Ich bin lernen Deutsch."],
+      "good": ["Du arbeitest viel.", "Ich lerne Deutsch."],
+      "note": "Raíz en -t: añade e. Y el «estoy -ando» es el presente normal."
+    },
+    "mini": {
+      "es": "Completa la terminación:",
+      "de": "Ergänze die Endung.",
+      "items": [
+        { "q": "🏠 Ich wohn___ in Berlin.", "a": "e" },
+        { "q": "📚 Du lern___ Deutsch.", "a": "st" },
+        { "q": "💼 Er arbeit___ viel.", "a": "et" },
+        { "q": "🍝 Wir koch___ Pasta.", "a": "en" },
+        { "q": "💃 Du tanz___ gut!", "a": "t" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Como en español, pero más fácil",
+      "title_de": "Wie im Spanischen, nur leichter",
+      "icon": "🔎",
+      "es": "En español conjugas cambiando el final: habl-o, habl-as, habl-a. En alemán es <b>igual</b>, y además más fácil: solo hay <mark>seis terminaciones</mark> y casi todos los verbos las usan. Quitas <b>-en</b> al infinitivo y te queda la <b>raíz</b>; luego pegas la terminación de cada persona. Hoy aprendes los verbos <b>regulares</b>, los que nunca hacen trampas.",
+      "de": "Heute lernst du das Präsens der regelmäßigen Verben: Stamm + Endung.",
+      "formula": ["*wohn*en → *wohn* + e", "raíz + terminación"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · El infinitivo y la raíz",
+      "title_de": "Infinitiv und Stamm",
+      "icon": "🧩",
+      "es": "El infinitivo (la forma del diccionario) acaba casi siempre en <b>-en</b>: wohn<b>en</b> (vivir), lern<b>en</b> (aprender), mach<b>en</b> (hacer). Unos pocos acaban solo en <b>-n</b>: wander<b>n</b> (hacer senderismo). Quita ese final y tienes la <mark>raíz</mark>, que no cambia nunca en los verbos regulares: wohn-, lern-, mach-, wander-.",
+      "de": "Infinitiv auf -en oder -n. Ohne Endung bleibt der Stamm: wohn-, lern-, mach-.",
+      "formula": ["wohnen − en = *wohn-*", "wandern − n = *wander-*"],
+      "examples": [
+        { "de": "wohnen → Ich wohne hier.", "say": "vóonən. iç vóonə hiia", "es": "vivir → Vivo aquí.", "icon": "🏠" },
+        { "de": "lernen → Ich lerne Deutsch.", "say": "lérnən. iç lérnə doich", "es": "aprender → Aprendo alemán.", "icon": "📚" },
+        { "de": "wandern → Wir wandern gern.", "say": "vándan. viia vándan guern", "es": "hacer senderismo → Nos gusta hacer senderismo.", "icon": "🥾" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · ich -e, du -st, er -t",
+      "title_de": "Die Endungen im Singular",
+      "icon": "👤",
+      "es": "En singular: <b>ich</b> + <b>-e</b>, <b>du</b> + <b>-st</b>, <b>er / sie / es</b> + <b>-t</b>. Mira cómo suena: ich wohne «vóonə», du wohnst «voonst», er wohnt «voont». La <b>-e</b> de ich es suave, una schwa, nunca una e española fuerte. Y recuerda: el sujeto siempre delante (→ A1-12).",
+      "de": "ich -e, du -st, er/sie/es -t.",
+      "formula": ["ich wohn*e*", "du wohn*st*", "er / sie / es wohn*t*"],
+      "examples": [
+        { "de": "Ich koche gern.", "say": "iç kójə guern", "es": "Me gusta cocinar.", "icon": "🍳" },
+        { "de": "Du spielst Gitarre.", "say": "duu shpiilst guitárə", "es": "Tocas la guitarra.", "icon": "🎸" },
+        { "de": "Lena trinkt Tee.", "say": "léena trinkt tee", "es": "Lena bebe té.", "icon": "🍵" },
+        { "de": "Ich kaufe Brot.", "say": "iç káufə broot", "es": "Compro pan.", "icon": "🥖" },
+        { "de": "Was machst du?", "say": "vas majst duu?", "es": "¿Qué haces?", "icon": "🤔" },
+        { "de": "Jonas hört Musik.", "say": "yóonas höört mu<u>s</u>íik", "es": "Jonas escucha música.", "icon": "🎧" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · wir -en, ihr -t, sie -en",
+      "title_de": "Die Endungen im Plural",
+      "icon": "👥",
+      "es": "En plural: <b>wir</b> + <b>-en</b>, <b>ihr</b> + <b>-t</b>, <b>sie / Sie</b> + <b>-en</b>. Dos regalos: <mark>wir, sie y Sie son iguales que el infinitivo</mark> (wir wohnen, sie wohnen, Sie wohnen), y ihr suena igual que er (er wohnt, ihr wohnt). En la práctica solo tienes que aprender cuatro formas distintas.",
+      "de": "wir -en, ihr -t, sie/Sie -en. wir, sie und Sie = Infinitiv.",
+      "formula": ["wir / sie / Sie wohn*en*", "ihr wohn*t*"],
+      "examples": [
+        { "de": "Wir lernen Deutsch.", "say": "viia lérnən doich", "es": "Aprendemos alemán.", "icon": "📚" },
+        { "de": "Ihr spielt Fußball.", "say": "iia shpiilt fúusbal", "es": "Jugáis al fútbol.", "icon": "⚽" },
+        { "de": "Wo wohnen Sie?", "say": "voo vóonən <u>s</u>ii?", "es": "¿Dónde vive usted?", "icon": "🏛️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Raíz en -t o -d: una e extra",
+      "title_de": "Stamm auf -t oder -d",
+      "icon": "🧱",
+      "es": "Intenta decir «arbeitst»: imposible, ¿verdad? Por eso, si la raíz acaba en <b>-t</b> o <b>-d</b>, se mete una <b>e</b> antes de -st y -t: du arbeit<b>e</b>st, er arbeit<b>e</b>t, ihr arbeit<b>e</b>t; du find<b>e</b>st, er find<b>e</b>t. <mark>Solo con du, er/sie/es e ihr</mark>: ich arbeite y wir arbeiten no cambian. Igual: warten (esperar), antworten (responder).",
+      "de": "Stamm auf -t/-d: du arbeitest, er arbeitet, ihr arbeitet; du findest, er findet.",
+      "formula": ["du arbeit*e*st · er arbeit*e*t", "du find*e*st · er find*e*t"],
+      "examples": [
+        { "de": "Du arbeitest viel.", "say": "duu árbaitəst fiil", "es": "Trabajas mucho.", "icon": "💼" },
+        { "de": "Lena arbeitet heute.", "say": "léena árbaitət hóitə", "es": "Lena trabaja hoy.", "icon": "👩‍💻" },
+        { "de": "Ihr arbeitet zu viel!", "say": "iia árbaitət tsuu fiil!", "es": "¡Trabajáis demasiado!", "icon": "😩" },
+        { "de": "Er findet Berlin toll.", "say": "eea fíndət berlíin tol", "es": "A él Berlín le parece genial.", "icon": "🐻" },
+        { "de": "Wartest du hier?", "say": "vártəst duu hiia?", "es": "¿Esperas aquí?", "icon": "⏳" },
+        { "de": "Sophie antwortet nicht.", "say": "<u>s</u>ofíi ántvortət niçt", "es": "Sophie no contesta.", "icon": "📵" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Raíz en -s, -ß o -z",
+      "title_de": "Stamm auf -s, -ß oder -z",
+      "icon": "🐍",
+      "es": "Si la raíz ya acaba en sonido de <b>s</b> (-s, -ß, -z), con <b>du</b> la s de -st sobra: du heiß<b>t</b> (no heißst), du tanz<b>t</b>, du reis<b>t</b>. <mark>Resultado: du y er quedan iguales</mark>: du tanzt, er tanzt. El resto de personas, normal.",
+      "de": "Stamm auf -s/-ß/-z: du heißt, du tanzt, du reist (nur -t).",
+      "formula": ["du heiß*t* · er heiß*t*", "du tanz*t* · er tanz*t*"],
+      "examples": [
+        { "de": "Wie heißt du?", "say": "vii haist duu?", "es": "¿Cómo te llamas?", "icon": "🏷️" },
+        { "de": "Du tanzt super!", "say": "duu tantst súupa!", "es": "¡Bailas genial!", "icon": "💃" },
+        { "de": "Reist du gern?", "say": "raist duu guern?", "es": "¿Te gusta viajar?", "icon": "🧳" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · «Hago» y «estoy haciendo»",
+      "title_de": "Präsens = jetzt",
+      "icon": "🎬",
+      "es": "El alemán <mark>no tiene «estar + -ando»</mark>. El presente vale para las dos cosas: Ich lerne Deutsch = aprendo alemán / estoy aprendiendo alemán. <s>Ich bin lernen</s> no existe. Si quieres subrayar «justo ahora», añade <b>gerade</b> (ahora mismo) o <b>jetzt</b> (ahora).",
+      "de": "Es gibt keine Verlaufsform: Ich lerne gerade Deutsch.",
+      "formula": ["estoy cocinando → Ich *koche* (gerade).", "✗ Ich bin kochen."],
+      "examples": [
+        { "de": "Was machst du? — Ich koche.", "say": "vas majst duu? iç kójə", "es": "¿Qué haces? — Estoy cocinando.", "icon": "🍳" },
+        { "de": "Ich lerne gerade Deutsch.", "say": "iç lérnə gəráadə doich", "es": "Ahora mismo estoy aprendiendo alemán.", "icon": "📖" },
+        { "de": "Jonas arbeitet jetzt.", "say": "yóonas árbaitət yetst", "es": "Jonas está trabajando ahora.", "icon": "🍺" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · El presente para mañana",
+      "title_de": "Präsens für die Zukunft",
+      "icon": "📅",
+      "es": "Para planes y cosas que van a pasar, el alemán usa casi siempre el <b>presente + una palabra de tiempo</b>: morgen (mañana), am Samstag (el sábado), im Sommer (en verano). Ich komme morgen = vengo mañana / vendré mañana. <mark>No necesitas un futuro especial</mark>: igual que en español «mañana voy».",
+      "de": "Präsens + Zeitangabe für die Zukunft: Ich komme morgen.",
+      "formula": ["presente + *morgen*", "Ich komme *morgen*."],
+      "examples": [
+        { "de": "Ich komme morgen.", "say": "iç kómə mórgən", "es": "Vengo mañana.", "icon": "📅" },
+        { "de": "Wir spielen am Samstag Fußball.", "say": "viia shpíilən am <u>s</u>ámstaak fúusbal", "es": "El sábado jugamos al fútbol.", "icon": "⚽" },
+        { "de": "Ich reise im Sommer nach Spanien.", "say": "iç rái<u>s</u>ə im <u>s</u>óma naaj shpáaniən", "es": "En verano viajo a España.", "icon": "☀️" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡Ojo! No todos son regulares",
+      "es": "Algunos verbos hacen trampas: <b>sein</b> (→ A1-12) y <b>haben</b> (→ A1-14) son irregulares, y otros cambian la vocal con du y er: fahren → du f<b>ä</b>hrst, sprechen → du spr<b>i</b>chst (→ A1-22). Pero las terminaciones -e, -st, -t… <mark>son las mismas para todos</mark>.",
+      "de": "sein und haben sind unregelmäßig. Manche Verben ändern den Vokal: → A1-22."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las terminaciones del presente",
+      "title_de": "Die Präsens-Endungen",
+      "icon": "🧾",
+      "head": ["Persona", "Final", "wohnen", "arbeiten (-t)", "heißen (-ß)"],
+      "rows": [
+        ["ich", "-e", "wohne", "arbeite", "heiße"],
+        ["du", "-st", "wohnst", "arbeit<b>e</b>st", "heiß<b>t</b>"],
+        ["er · sie · es", "-t", "wohnt", "arbeit<b>e</b>t", "heißt"],
+        ["wir", "-en", "wohnen", "arbeiten", "heißen"],
+        ["ihr", "-t", "wohnt", "arbeit<b>e</b>t", "heißt"],
+        ["sie · Sie", "-en", "wohnen", "arbeiten", "heißen"]
+      ],
+      "note": "En negrita, lo especial: la e extra (raíz en -t/-d) y el du sin s (raíz en -s/-ß/-z).",
+      "note_de": "Stamm auf -t/-d: + e. Stamm auf -s/-ß/-z: du + t."
+    },
+    {
+      "t": "vocab",
+      "title": "12 verbos para todos los días",
+      "title_de": "12 Verben für jeden Tag",
+      "icon": "🧰",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "wohnen", "es": "vivir", "icon": "🏠", "say": "vóonən" },
+        { "de": "arbeiten", "es": "trabajar", "icon": "💼", "say": "árbaitən" },
+        { "de": "lernen", "es": "aprender, estudiar", "icon": "📚", "say": "lérnən" },
+        { "de": "machen", "es": "hacer", "icon": "🛠️", "say": "májən" },
+        { "de": "kommen", "es": "venir", "icon": "🚶", "say": "kómən" },
+        { "de": "spielen", "es": "jugar, tocar (música)", "icon": "🎸", "say": "shpíilən" },
+        { "de": "trinken", "es": "beber", "icon": "🥤", "say": "trínkən" },
+        { "de": "kaufen", "es": "comprar", "icon": "🛒", "say": "káufən" },
+        { "de": "kochen", "es": "cocinar", "icon": "🍳", "say": "kójən" },
+        { "de": "hören", "es": "oír, escuchar", "icon": "🎧", "say": "höörən" },
+        { "de": "tanzen", "es": "bailar", "icon": "💃", "say": "tántsən" },
+        { "de": "finden", "es": "encontrar; opinar", "icon": "🔍", "say": "fíndən" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Tres familias de verbos",
+      "title_de": "Drei Verbgruppen",
+      "icon": "👪",
+      "es": "Mira solo du y er: ahí está toda la diferencia.",
+      "de": "Der Unterschied ist bei du und er.",
+      "cols": [
+        { "head": "😊 Normales", "color": "green", "items": ["wohnen, lernen, kommen", "du wohn<b>st</b>", "er wohn<b>t</b>"] },
+        { "head": "🧱 Raíz en -t / -d", "color": "red", "items": ["arbeiten, finden, warten", "du arbeit<b>est</b>", "er arbeit<b>et</b>"] },
+        { "head": "🐍 Raíz en -s / -ß / -z", "color": "purple", "items": ["heißen, tanzen, reisen", "du tanz<b>t</b>", "er tanz<b>t</b>"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich wohne in Berlin und arbeite im Büro.", "say": "iç vóonə in berlíin unt árbaitə im büróo", "es": "Vivo en Berlín y trabajo en una oficina.", "icon": "🏢" },
+        { "de": "Was machst du heute?", "say": "vas majst duu hóitə?", "es": "¿Qué haces hoy?", "icon": "🤔" },
+        { "de": "Jonas kocht und Lena kauft Wein.", "say": "yóonas kojt unt léena kauft vain", "es": "Jonas cocina y Lena compra vino.", "icon": "🍷" },
+        { "de": "Wir lernen jeden Tag Deutsch.", "say": "viia lérnən yéedən taak doich", "es": "Aprendemos alemán todos los días.", "icon": "📚" },
+        { "de": "Ihr tanzt super!", "say": "iia tantst súupa!", "es": "¡Bailáis genial!", "icon": "💃" },
+        { "de": "Du arbeitest zu viel.", "say": "duu árbaitəst tsuu fiil", "es": "Trabajas demasiado.", "icon": "😩" },
+        { "de": "Lena findet Berlin toll.", "say": "léena fíndət berlíin tol", "es": "A Lena Berlín le parece genial.", "icon": "🐻" },
+        { "de": "Mehmet spielt Gitarre.", "say": "méemet shpiilt guitárə", "es": "Mehmet toca la guitarra.", "icon": "🎸" },
+        { "de": "Ich komme morgen.", "say": "iç kómə mórgən", "es": "Vengo mañana.", "icon": "📅" },
+        { "de": "Sophie und Ana trinken Kaffee.", "say": "<u>s</u>ofíi unt áana trínkən káfe", "es": "Sophie y Ana toman café.", "icon": "☕" },
+        { "de": "Herr Weber, wo wohnen Sie?", "say": "her véeba, voo vóonən <u>s</u>ii?", "es": "Señor Weber, ¿dónde vive usted?", "icon": "👔" },
+        { "de": "Wir reisen im Sommer nach Spanien.", "say": "viia rái<u>s</u>ən im <u>s</u>óma naaj shpáaniən", "es": "En verano viajamos a España.", "icon": "✈️" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        { "bad": "Du arbeitst viel.", "good": "Du arbeit<b>e</b>st viel.", "why": "Raíz en -t: hay que meter una e.", "why_de": "Stamm auf -t: du arbeitest." },
+        { "bad": "Er findt Berlin toll.", "good": "Er find<b>e</b>t Berlin toll.", "why": "Raíz en -d: también lleva e.", "why_de": "Stamm auf -d: er findet." },
+        { "bad": "Du heißst Jonas.", "good": "Du heiß<b>t</b> Jonas.", "why": "La raíz ya acaba en ß: con du, solo -t.", "why_de": "Stamm auf -ß: du heißt." },
+        { "bad": "Ich wohnen in Berlin.", "good": "Ich wohn<b>e</b> in Berlin.", "why": "El infinitivo no se usa con ich: ich + -e.", "why_de": "ich wohne." },
+        { "bad": "Wir lernt Deutsch.", "good": "Wir lern<b>en</b> Deutsch.", "why": "wir va con -en, como el infinitivo.", "why_de": "wir lernen." },
+        { "bad": "Ich bin lernen Deutsch.", "good": "Ich <b>lerne</b> Deutsch.", "why": "No hay «estar + -ando»: usa el presente.", "why_de": "Keine Verlaufsform." },
+        { "bad": "Lena kommen aus Hamburg.", "good": "Lena komm<b>t</b> aus Hamburg.", "why": "Lena = sie (ella): -t.", "why_de": "sie kommt." },
+        { "bad": "Ihr kommen aus Madrid?", "good": "Ihr komm<b>t</b> aus Madrid?", "why": "ihr va con -t, no con -en.", "why_de": "ihr kommt." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Conjuga cualquier verbo en 4 pasos",
+      "title_de": "Konjugieren in 4 Schritten",
+      "color": "blue",
+      "items": [
+        { "es": "Quita <b>-en</b> (o -n) al infinitivo: lernen → <b>lern-</b>.", "de": "Infinitiv minus -en." },
+        { "es": "¿Quién? Elige la terminación: ich -e, du -st, er -t, wir -en, ihr -t, sie -en.", "de": "Wähle die Endung." },
+        { "es": "¿La raíz acaba en -t o -d? Mete una <b>e</b>: du arbeit<b>e</b>st, er find<b>e</b>t.", "de": "Stamm auf -t/-d: + e." },
+        { "es": "¿Acaba en -s, -ß o -z? Con du, solo <b>-t</b>: du tanzt.", "de": "Stamm auf -s/-ß/-z: du + t." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Tándem en el café",
+      "title_de": "Tandem im Café",
+      "lines": [
+        { "who": "Sophie", "de": "Hallo, Ana! Was machst du am Wochenende?", "say": "hálo, áana! vas majst duu am vójən'endə?", "es": "¡Hola, Ana! ¿Qué haces el fin de semana?" },
+        { "who": "Tú", "de": "Ich tanze Salsa. Tanzt du auch?", "say": "iç tántsə <u>s</u>álsa. tantst duu auj?", "es": "Bailo salsa. ¿Tú también bailas?" },
+        { "who": "Sophie", "de": "Nein, aber ich koche gern.", "say": "nain, áaba iç kójə guern", "es": "No, pero me gusta cocinar." },
+        { "who": "Tú", "de": "Super! Jonas und ich kochen am Sonntag Paella. Kommst du?", "say": "súupa! yóonas unt iç kójən am <u>s</u>óntaak paélya. komst duu?", "es": "¡Genial! Jonas y yo hacemos paella el domingo. ¿Vienes?" },
+        { "who": "Sophie", "de": "Ja, gern! Wo wohnt ihr?", "say": "yaa, guern! voo voont iia?", "es": "¡Sí, encantada! ¿Dónde vivís?" },
+        { "who": "Tú", "de": "Wir wohnen in Kreuzberg. Arbeitest du am Sonntag?", "say": "viia vóonən in króitsberk. árbaitəst duu am <u>s</u>óntaak?", "es": "Vivimos en Kreuzberg. ¿Trabajas el domingo?" },
+        { "who": "Sophie", "de": "Nein, ich arbeite am Sonntag nie. Ich kaufe Wein!", "say": "nain, iç árbaitə am <u>s</u>óntaak nii. iç káufə vain!", "es": "No, los domingos no trabajo nunca. ¡Yo compro el vino!" },
+        { "who": "Tú", "de": "Perfekt! Bis Sonntag!", "say": "perfékt! bis <u>s</u>óntaak!", "es": "¡Perfecto! ¡Hasta el domingo!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La canción del presente",
+      "title_de": "Das Präsens-Lied",
+      "es": "Las terminaciones caben en una cancioncilla 🎵: <b>e – st – t – en – t – en</b>. Cántala con el ritmo de «tengo una muñeca vestida de azul» mientras conjugas: wohn-<b>e</b>, wohn-<b>st</b>, wohn-<b>t</b>, wohn-<b>en</b>, wohn-<b>t</b>, wohn-<b>en</b>. Después cambia de verbo: lernen, kochen, spielen… En una semana te sale sola.",
+      "de": "Sing die Endungen: e – st – t – en – t – en."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "fill",
+      "title": "Pon la terminación",
+      "title_de": "Ergänze die Endung",
+      "icon": "🧩",
+      "es": "Escribe solo la terminación.",
+      "de": "Schreib nur die Endung.",
+      "bank": ["e", "st", "est", "t", "et", "en"],
+      "items": [
+        { "q": "Ich wohn___ in Berlin.", "a": "e" },
+        { "q": "Du lern___ Deutsch.", "a": "st" },
+        { "q": "Lena koch___ Pasta.", "a": "t" },
+        { "q": "Wir spiel___ Fußball.", "a": "en" },
+        { "q": "Ihr trink___ Kaffee.", "a": "t" },
+        { "q": "Jonas und Mehmet kauf___ Brot.", "a": "en" },
+        { "q": "Du arbeit___ viel.", "a": "est" },
+        { "q": "Er find___ Berlin super.", "a": "et" },
+        { "q": "Du tanz___ gut!", "a": "t" },
+        { "q": "Herr Weber, woher komm___ Sie?", "a": "en" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Cuál es la buena?",
+      "title_de": "Was ist richtig?",
+      "icon": "✅",
+      "es": "Rodea la forma correcta.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Du [arbeitst|arbeitest] heute.", "a": "arbeitest" },
+        { "q": "Lena [findt|findet] Berlin toll.", "a": "findet" },
+        { "q": "Du [heißt|heißst] Jonas, richtig?", "a": "heißt" },
+        { "q": "Wir [lernen|lernt] Deutsch.", "a": "lernen" },
+        { "q": "Ihr [spielt|spielen] gut.", "a": "spielt" },
+        { "q": "Ich [koche|kochen] gern.", "a": "koche" },
+        { "q": "Mehmet [wartt|wartet] hier.", "a": "wartet" },
+        { "q": "Sophie und Lena [tanzen|tanzt] Salsa.", "a": "tanzen" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Conjuga los tres verbos.",
+      "de": "Konjugiere die drei Verben.",
+      "head": ["Persona", "lernen", "arbeiten", "tanzen"],
+      "rows": [
+        ["ich", "lerne", "?arbeite", "tanze"],
+        ["du", "?lernst", "?arbeitest", "?tanzt"],
+        ["er · sie · es", "lernt", "?arbeitet", "?tanzt"],
+        ["wir", "?lernen", "arbeiten", "?tanzen"],
+        ["ihr", "?lernt", "?arbeitet", "tanzt"],
+        ["sie · Sie", "lernen", "?arbeiten", "tanzen"]
+      ]
+    },
+    {
+      "t": "match",
+      "title": "¿Qué significa?",
+      "title_de": "Was bedeutet das?",
+      "icon": "🔗",
+      "es": "Une cada verbo con su traducción.",
+      "de": "Verbinde.",
+      "pairs": [
+        ["wohnen", "vivir"],
+        ["arbeiten", "trabajar"],
+        ["lernen", "aprender"],
+        ["machen", "hacer"],
+        ["kaufen", "comprar"],
+        ["trinken", "beber"],
+        ["kochen", "cocinar"],
+        ["tanzen", "bailar"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Conjuga el verbo",
+      "title_de": "Konjugiere das Verb",
+      "icon": "✏️",
+      "es": "Escribe el verbo entre paréntesis en la forma correcta.",
+      "de": "Ergänze das Verb in der richtigen Form.",
+      "items": [
+        { "q": "Wir ___ Deutsch. <i>(lernen)</i>", "a": "lernen" },
+        { "q": "Du ___ in Madrid. <i>(wohnen)</i>", "a": "wohnst" },
+        { "q": "Er ___ Kaffee. <i>(trinken)</i>", "a": "trinkt" },
+        { "q": "Ich ___ Brot. <i>(kaufen)</i>", "a": "kaufe" },
+        { "q": "Ihr ___ Fußball. <i>(spielen)</i>", "a": "spielt" },
+        { "q": "Lena ___ heute bis acht. <i>(arbeiten)</i>", "a": "arbeitet" },
+        { "q": "Was ___ du? <i>(machen)</i>", "a": "machst" },
+        { "q": "Du ___ sehr gut! <i>(tanzen)</i>", "a": "tanzt" },
+        { "q": "Sophie und Jonas ___ morgen. <i>(kommen)</i>", "a": "kommen" },
+        { "q": "___ du Musik? <i>(hören)</i>", "a": "Hörst" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cambia la persona",
+      "title_de": "Ändere die Person",
+      "icon": "🔄",
+      "es": "Escribe la frase con el sujeto entre paréntesis.",
+      "de": "Schreib den Satz mit dem neuen Subjekt.",
+      "items": [
+        { "q": "Ich wohne in Köln. <i>(er)</i>", "a": "Er wohnt in Köln." },
+        { "q": "Du lernst Deutsch. <i>(wir)</i>", "a": "Wir lernen Deutsch." },
+        { "q": "Er arbeitet viel. <i>(du)</i>", "a": "Du arbeitest viel." },
+        { "q": "Wir kaufen Brot. <i>(ich)</i>", "a": "Ich kaufe Brot." },
+        { "q": "Ich tanze gern. <i>(du)</i>", "a": "Du tanzt gern." },
+        { "q": "Lena findet Berlin toll. <i>(ihr)</i>", "a": "Ihr findet Berlin toll." },
+        { "q": "Ihr spielt Tennis. <i>(Lena)</i>", "a": "Lena spielt Tennis." },
+        { "q": "Kommst du morgen? <i>(usted)</i>", "a": "Kommen Sie morgen?" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler.",
+      "items": [
+        { "q": "Du arbeitst in Berlin.", "a": "Du arbeitest in Berlin." },
+        { "q": "Lena findt Berlin toll.", "a": "Lena findet Berlin toll." },
+        { "q": "Du heißst Jonas.", "a": "Du heißt Jonas." },
+        { "q": "Ich spielen Gitarre.", "a": "Ich spiele Gitarre." },
+        { "q": "Wir macht Pasta.", "a": "Wir machen Pasta." },
+        { "q": "Ihr kommen aus Madrid.", "a": "Ihr kommt aus Madrid." },
+        { "q": "Jonas tanzen Salsa.", "a": "Jonas tanzt Salsa." },
+        { "q": "Ich bin trinken Kaffee.", "a": "Ich trinke Kaffee." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "La raíz de «lernen» es «lern-».", "a": true },
+        { "q": "Con ich, el verbo regular acaba en -e.", "a": true },
+        { "q": "«du arbeitst» es correcto.", "a": false, "why": "du arbeitest (raíz en -t)" },
+        { "q": "Con wir, sie y Sie el verbo es igual que el infinitivo.", "a": true },
+        { "q": "Con du, heißen da «du heißst».", "a": false, "why": "du heißt" },
+        { "q": "«Ich lerne Deutsch» puede significar «estoy aprendiendo alemán».", "a": true },
+        { "q": "Para hablar de mañana siempre necesitas un tiempo de futuro.", "a": false, "why": "basta el presente + morgen" },
+        { "q": "er e ihr tienen la misma terminación: -t.", "a": true }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La palabra con mayúscula que no es un sustantivo va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "wohne / Ich / Berlin / in", "a": "Ich wohne in Berlin." },
+        { "q": "du / Was / machst / ?", "a": "Was machst du?" },
+        { "q": "Deutsch / lernen / Wir", "a": "Wir lernen Deutsch." },
+        { "q": "arbeitest / Du / viel", "a": "Du arbeitest viel." },
+        { "q": "morgen / komme / Ich", "a": "Ich komme morgen." },
+        { "q": "ihr / Tanzt / gern / ?", "a": "Tanzt ihr gern?" },
+        { "q": "Kaffee / trinkt / Er", "a": "Er trinkt Kaffee." },
+        { "q": "Sie / Wo / wohnen / ?", "a": "Wo wohnen Sie?" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Ojo con du / ihr / Sie.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Vivo en Berlín.", "a": "Ich wohne in Berlin." },
+        { "q": "¿Trabajas hoy?", "a": "Arbeitest du heute?" },
+        { "q": "Estamos aprendiendo alemán.", "a": "Wir lernen (gerade) Deutsch." },
+        { "q": "A Lena Berlín le parece genial.", "a": "Lena findet Berlin toll / super." },
+        { "q": "¿Qué hacéis?", "a": "Was macht ihr?" },
+        { "q": "Vengo mañana.", "a": "Ich komme morgen." },
+        { "q": "¿Toca usted la guitarra?", "a": "Spielen Sie Gitarre?" },
+        { "q": "Ellos bailan salsa.", "a": "Sie tanzen Salsa." }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Cómo es con du?",
+      "title_de": "Welche Endung bei du?",
+      "icon": "🗂️",
+      "es": "Piensa en la forma de du y escribe cada verbo en su columna.",
+      "de": "Sortiere die Verben nach der du-Form.",
+      "cats": [
+        { "name": "du …st", "words": ["wohnen", "lernen", "machen", "kommen"] },
+        { "name": "du …est", "words": ["arbeiten", "finden", "warten", "antworten"] },
+        { "name": "du …t", "words": ["heißen", "tanzen", "reisen", "sitzen"] }
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "La forma de du",
+      "title_de": "Die du-Form",
+      "icon": "👉",
+      "es": "Escribe la forma de du.",
+      "de": "Schreib die du-Form.",
+      "items": [
+        { "q": "arbeiten → du", "a": "arbeitest" },
+        { "q": "finden → du", "a": "findest" },
+        { "q": "warten → du", "a": "wartest" },
+        { "q": "heißen → du", "a": "heißt" },
+        { "q": "tanzen → du", "a": "tanzt" },
+        { "q": "wohnen → du", "a": "wohnst" },
+        { "q": "machen → du", "a": "machst" },
+        { "q": "reisen → du", "a": "reist" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Jonas und Ana",
+      "text": [
+        "Jonas wohnt in Berlin. Er ist Kellner und arbeitet am Abend, von sechs bis zwölf.",
+        "Er lernt am Morgen Spanisch. Er reist im Sommer nach Madrid und besucht Freunde.",
+        "Ana und Jonas kochen oft zusammen. Ana kocht Paella und Jonas macht Salat. Sie trinken Wein und hören Musik."
+      ],
+      "items": [
+        { "q": "Jonas trabaja por la mañana.", "tf": true, "a": false, "why": "trabaja por la tarde-noche, de seis a doce" },
+        { "q": "Jonas aprende español.", "tf": true, "a": true },
+        { "q": "Jonas viaja a Madrid en invierno.", "tf": true, "a": false, "why": "en verano (im Sommer)" },
+        { "q": "¿Qué cocina Ana?", "a": "Paella." },
+        { "q": "¿Qué beben y qué escuchan?", "a": "Beben vino y escuchan música." },
+        { "q": "Copia del texto un verbo con la e extra (raíz en -t).", "a": "arbeitet" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de verbos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 10 verbos. Cuando encuentres uno, conjúgalo en voz alta con ich.",
+      "de": "Finde die 10 Verben.",
+      "words": ["wohnen", "lernen", "machen", "kommen", "spielen", "trinken", "kaufen", "tanzen", "finden", "kochen"],
+      "clues": ["wohnen · vivir", "lernen · aprender", "machen · hacer", "kommen · venir", "spielen · jugar", "trinken · beber", "kaufen · comprar", "tanzen · bailar", "finden · encontrar", "kochen · cocinar"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe y después dilo en voz alta.",
+      "de": "Schreib und sag es dann laut.",
+      "items": [
+        { "q": "¿Qué haces un día normal? (3 verbos)", "lines": 2, "a": "Ej.: Ich arbeite im Büro, ich lerne Deutsch und ich koche am Abend." },
+        { "q": "¿Qué haces mañana o el sábado?", "lines": 2, "a": "Ej.: Ich spiele am Samstag Tennis." },
+        { "q": "Pregunta a Sophie tres cosas con du.", "lines": 2, "a": "Ej.: Wo wohnst du? Was machst du gern? Tanzt du Salsa?" }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Saco la raíz: lernen → lern-.", "de": "Ich finde den Stamm." },
+    { "es": "Me sé las terminaciones: e – st – t – en – t – en.", "de": "Ich kenne die Endungen." },
+    { "es": "Con raíz en -t/-d meto una e: du arbeitest, er findet.", "de": "Stamm auf -t/-d: du arbeitest." },
+    { "es": "Con raíz en -s/-ß/-z: du heißt, du tanzt.", "de": "Stamm auf -s/-ß/-z: du tanzt." },
+    { "es": "Uso el presente para «estoy -ando»: Ich lerne Deutsch.", "de": "Ich benutze das Präsens für jetzt." },
+    { "es": "Uso el presente para planes: Ich komme morgen.", "de": "Ich benutze das Präsens für die Zukunft." }
+  ]
+}

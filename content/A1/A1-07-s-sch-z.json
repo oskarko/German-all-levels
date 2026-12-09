@@ -1,0 +1,889 @@
+{
+  "id": "A1-07",
+  "level": "A1",
+  "kind": "sound",
+  "title": "S, SCH, Z <em>y</em> ẞ",
+  "file_title": "S SCH Z y ß",
+  "subtitle": "S, Sch, Z und ß · los silbidos del alemán",
+  "icon": "🐝",
+  "map": {
+    "center": "Cuatro silbidos: la <b>s</b> que zumba 🐝, la que sisea 🐍, la <b>sch</b> de ¡shh! 🤫 y la <b>z</b>, que suena <code>ts</code> ⚡.",
+    "listen": "Straße",
+    "nodes": [
+      {
+        "title": "s + vocal = zumba",
+        "icon": "🐝",
+        "color": "green",
+        "rows": [
+          ["Sonne", "<code><u>s</u>ónə</code>"],
+          ["lesen", "<code>lée<u>s</u>ən</code>"]
+        ],
+        "after": "como una abeja: zzz"
+      },
+      {
+        "title": "s sorda, ss y ß",
+        "icon": "🐍",
+        "color": "blue",
+        "rows": [
+          ["das", "<code>das</code>"],
+          ["Wasser", "<code>vása</code>"],
+          ["Fuß", "<code>fuus</code>"]
+        ],
+        "after": "como una serpiente: sss"
+      },
+      {
+        "title": "sch = sh · tsch = ch",
+        "icon": "🤫",
+        "color": "purple",
+        "rows": [
+          ["Schule", "<code>shúulə</code>"],
+          ["Deutsch", "<code>doich</code>"]
+        ]
+      },
+      {
+        "title": "st- y sp- al principio",
+        "icon": "🚉",
+        "color": "orange",
+        "rows": [
+          ["Stadt", "<code>shtat</code>"],
+          ["sprechen", "<code>shpréçən</code>"]
+        ],
+        "after": "en medio, no: Fenster <code>fénsta</code>"
+      },
+      {
+        "title": "z, tz, -tion = ts",
+        "icon": "⚡",
+        "color": "pink",
+        "rows": [
+          ["Zeit", "<code>tsait</code>"],
+          ["Katze", "<code>kátsə</code>"]
+        ],
+        "after": "-tion = <code>tsióon</code>"
+      },
+      {
+        "title": "¿ß o ss?",
+        "icon": "🧮",
+        "color": "yellow",
+        "html": "Vocal <b>larga</b> + ß: Straße, Fuß.<br>Vocal <b>corta</b> + ss: Wasser, muss.",
+        "art": "🇩🇪"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Zeit con la z de «zapato»", "Straße → «estrase»"],
+      "good": ["<code>tsait</code>", "<code>shtráasə</code>"],
+      "note": "La z alemana nunca es la de «zapato»: es <code>ts</code>. Y nada de «e» delante de st- ni sp-."
+    },
+    "mini": {
+      "es": "Escribe cómo suena:",
+      "de": "Schreib, wie es klingt.",
+      "items": [
+        { "q": "☀️ Sonne → ____", "a": "<u>s</u>ónə" },
+        { "q": "⏰ Zeit → ____", "a": "tsait" },
+        { "q": "🛣️ Straße → ____", "a": "shtráasə" },
+        { "q": "🇩🇪 Deutsch → ____", "a": "doich" },
+        { "q": "💧 Wasser → ____", "a": "vása" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Los silbidos del alemán",
+      "title_de": "Die Zischlaute im Deutschen",
+      "icon": "🔎",
+      "es": "¿Por qué Straße empieza por «sh» y Zeit no tiene nada de «zapato»? El alemán tiene una familia de <b>silbidos</b>: la <b>s</b> que zumba (Sonne), la que sisea (das), la <b>sch</b> de mandar callar, la <b>z</b> que suena <code>ts</code> y la letra más famosa del alemán, la <b>ß</b>. <mark>Casi todo se decide mirando la letra de al lado.</mark> Aquí tienes las reglas, los trucos y las trampas típicas de un español.",
+      "de": "Das deutsche s klingt vor Vokalen stimmhaft (Sonne), sonst stimmlos (das). sch ist /ʃ/, z ist /ts/, und ß steht nach langen Vokalen.",
+      "formula": [
+        "s + *vocal* → zumba 🐝 (Sonne)",
+        "*z* → ts ⚡ (Zeit)",
+        "*st-* · *sp-* → sht · shp (Straße)"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {
+          "part": "tongue",
+          "es": "Para la <b>s</b>, la punta de la lengua va <b>detrás de los dientes de abajo</b> y el aire sale por el centro: un silbido fino. Para la <b>ts</b>, la lengua toca un instante detrás de los dientes de arriba (una t) y suelta el aire en s.",
+          "de": "Bei s ist die Zungenspitze unten hinter den Zähnen. Bei ts macht die Zunge zuerst ein t."
+        },
+        {
+          "part": "voice",
+          "es": "La diferencia entre las dos s es la <b>voz</b>. Pon la mano en el cuello: en la s de <b>Sonne</b> la garganta <b>vibra</b> (zzz, una abeja 🐝); en la de <b>das</b>, no vibra (sss, una serpiente 🐍).",
+          "de": "Das s in Sonne ist stimmhaft (die Kehle vibriert), das s in das ist stimmlos."
+        },
+        {
+          "part": "lips",
+          "es": "Para la <b>sh</b>, labios <b>redondos y hacia fuera</b>, como cuando mandas callar: «¡shhh!». Para la s, labios relajados, sin morritos.",
+          "de": "Bei sch sind die Lippen rund und nach vorne."
+        },
+        {
+          "part": "teeth",
+          "es": "En todos estos sonidos los dientes están <b>casi juntos</b>: el aire pasa por una rendija muy estrecha. Por eso silban.",
+          "de": "Die Zähne sind fast zusammen."
+        },
+        {
+          "part": "air",
+          "es": "La <b>sh</b> echa un aire más ancho y más grave; la <b>s</b>, un hilo fino y agudo. Prueba: «sss… shhh… sss…» y nota cómo los labios se adelantan.",
+          "de": "sch klingt tiefer und breiter, s klingt hoch und dünn."
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · s + vocal = zumba",
+      "title_de": "s vor Vokal ist stimmhaft",
+      "icon": "🐝",
+      "es": "Cuando una <b>s sola</b> va delante de una vocal (al principio o entre vocales), <mark>zumba como una abeja</mark>: la garganta vibra. En la figurada la verás subrayada: <code><u>s</u></code>. Ojo: Sie (usted) no se dice como el «si» español. <i>En el sur de Alemania, Austria 🇦🇹 y Suiza 🇨🇭 esta s suele ser sorda: también es correcto.</i>",
+      "de": "Ein einzelnes s vor einem Vokal ist stimmhaft: Sonne, Sie, lesen.",
+      "formula": [
+        "*s* + o → <u>s</u>ónə (Sonne)",
+        "le + *s* + en → lée<u>s</u>ən (lesen)"
+      ],
+      "examples": [
+        { "de": "die Sonne", "say": "dii <u>s</u>ónə", "es": "el sol", "icon": "☀️" },
+        { "de": "Sie", "say": "<u>s</u>ii", "es": "usted", "icon": "🫵" },
+        { "de": "sieben", "say": "<u>s</u>íibən", "es": "siete", "icon": "7️⃣" },
+        { "de": "lesen", "say": "lée<u>s</u>ən", "es": "leer", "icon": "📖" },
+        { "de": "die Musik", "say": "dii mu<u>s</u>íik", "es": "la música", "icon": "🎵" },
+        { "de": "der Saft", "say": "deea <u>s</u>aft", "es": "el zumo", "icon": "🧃" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · s sorda: al final y ante consonante",
+      "title_de": "Stimmloses s",
+      "icon": "🐍",
+      "es": "Al <b>final</b> de palabra y delante de <b>consonante</b>, la s es sorda, como la española: sisea como una serpiente. <mark>ss y ß siempre sisean.</mark> Truco: si en el plural le sigue una vocal, la s vuelve a zumbar: Haus <code>haus</code> → Häuser <code>hói<u>s</u>a</code>. <i>Lo mismo pasa con b, d y g al final (→ A1-09).</i>",
+      "de": "Am Wortende und vor Konsonanten ist s stimmlos. ss und ß sind immer stimmlos.",
+      "formula": [
+        "Hau + *s* → haus (sisea)",
+        "Häu + *s* + er → hói<u>s</u>a (zumba)"
+      ],
+      "examples": [
+        { "de": "das", "say": "das", "es": "el, la, lo, esto", "icon": "👉" },
+        { "de": "das Haus", "say": "das haus", "es": "la casa", "icon": "🏠" },
+        { "de": "das Glas", "say": "das glaas", "es": "el vaso", "icon": "🥛" },
+        { "de": "ist", "say": "ist", "es": "es, está", "icon": "✅" },
+        { "de": "das Wasser", "say": "das vása", "es": "el agua", "icon": "💧" },
+        { "de": "die Tasse", "say": "dii tásə", "es": "la taza", "icon": "☕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · sch = sh · tsch = ch",
+      "title_de": "sch ist /ʃ/, tsch ist /tʃ/",
+      "icon": "🤫",
+      "es": "Las tres letras <b>sch</b> son un solo sonido: <code>sh</code>, el «¡shhh!» de pedir silencio, con labios redondos. Y si delante hay una t, <b>tsch</b> = <code>ch</code>, la ch de «chocolate»: Deutsch, tschüss. <i>Excepción: en Häuschen (casita) la s y el diminutivo -chen van por separado: <code>hóisçən</code> (→ A1-06).</i>",
+      "de": "sch spricht man /ʃ/, tsch spricht man /tʃ/ wie im spanischen „chocolate“.",
+      "formula": [
+        "*sch* + ule → shúulə (Schule)",
+        "Deu + *tsch* → doich (Deutsch)"
+      ],
+      "examples": [
+        { "de": "die Schule", "say": "dii shúulə", "es": "la escuela", "icon": "🏫" },
+        { "de": "der Tisch", "say": "deea tish", "es": "la mesa", "icon": "🍽️" },
+        { "de": "die Tasche", "say": "dii táshə", "es": "el bolso", "icon": "👜" },
+        { "de": "Deutsch", "say": "doich", "es": "alemán (idioma)", "icon": "🇩🇪" },
+        { "de": "Tschüss!", "say": "chüs!", "es": "¡Adiós!", "icon": "👋" },
+        { "de": "Quatsch!", "say": "kvach!", "es": "¡Tonterías!", "icon": "🙄" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · st- y sp- al principio = sht, shp",
+      "title_de": "st- und sp- am Anfang",
+      "icon": "🚉",
+      "es": "Al <b>principio</b> de una palabra, st- y sp- se dicen <code>sht</code> y <code>shp</code>: Straße, Sport. También cuando empiezan una <b>pieza</b> dentro de la palabra: ver|stehen, Haupt|stadt. <mark>En medio de una pieza, st y sp normales</mark>: Fenster, Wespe, ist. <i>Y nunca pongas una «e» delante: no es «estrase» ni «esport».</i>",
+      "de": "Am Wort- oder Silbenanfang spricht man st- und sp- als /ʃt/ und /ʃp/. In der Mitte normal: Fenster.",
+      "formula": [
+        "*st* + adt → shtat (Stadt)",
+        "Fen + *st* + er → fénsta (¡normal!)"
+      ],
+      "examples": [
+        { "de": "die Stadt", "say": "dii shtat", "es": "la ciudad", "icon": "🏙️" },
+        { "de": "sprechen", "say": "shpréçən", "es": "hablar", "icon": "🗣️" },
+        { "de": "spät", "say": "shpeet", "es": "tarde", "icon": "🕙" },
+        { "de": "verstehen", "say": "feashtéeən", "es": "entender", "icon": "💡" },
+        { "de": "das Fenster", "say": "das fénsta", "es": "la ventana", "icon": "🪟" },
+        { "de": "die Wespe", "say": "dii véspə", "es": "la avispa", "icon": "🐝" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · z, tz y -tion = ts",
+      "title_de": "z, tz und -tion: /ts/",
+      "icon": "⚡",
+      "es": "La <b>z</b> alemana <mark>nunca</mark> es la de «zapato»: suena <code>ts</code>, como el «tsss» de abrir una lata 🥤. Igual la <b>tz</b> (Katze) y la terminación <b>-tion</b>, que se dice <code>tsióon</code>, con la o larga y acentuada. <i>Las palabras en -tion son siempre <die>die</die> (→ A1-15).</i>",
+      "de": "z und tz spricht man /ts/. Die Endung -tion spricht man /tsi̯oːn/.",
+      "formula": [
+        "*z* + eit → tsait (Zeit)",
+        "Informa + *tion* → informatsióon"
+      ],
+      "examples": [
+        { "de": "die Zeit", "say": "dii tsait", "es": "el tiempo", "icon": "⏰" },
+        { "de": "zehn", "say": "tseen", "es": "diez", "icon": "🔟" },
+        { "de": "der Zug", "say": "deea tsuuk", "es": "el tren", "icon": "🚆" },
+        { "de": "die Katze", "say": "dii kátsə", "es": "el gato", "icon": "🐈" },
+        { "de": "jetzt", "say": "yetst", "es": "ahora", "icon": "⏱️" },
+        { "de": "die Information", "say": "dii informatsióon", "es": "la información", "icon": "ℹ️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · ß o ss: mira la vocal",
+      "title_de": "ß oder ss?",
+      "icon": "🧮",
+      "es": "La <b>ß</b> (se llama <i>Eszett</i>) y la <b>ss</b> suenan igual: s sorda. La diferencia está en la vocal de delante: <mark>vocal larga o diptongo → ß; vocal corta → ss</mark>. Fuß <code>fuus</code>, Fluss <code>flus</code>. En mayúsculas: STRASSE (o, desde 2017, STRAẞE). <i>En Suiza 🇨🇭 no usan ß: siempre ss. Y verás textos antiguos con muß o daß: hoy es muss y dass.</i>",
+      "de": "Nach langem Vokal oder Diphthong schreibt man ß, nach kurzem Vokal ss.",
+      "formula": [
+        "Stra (larga) + *ß* + e → shtráasə",
+        "Wa (corta) + *ss* + er → vása"
+      ],
+      "examples": [
+        { "de": "die Straße", "say": "dii shtráasə", "es": "la calle", "icon": "🛣️" },
+        { "de": "der Fuß", "say": "deea fuus", "es": "el pie", "icon": "🦶" },
+        { "de": "heißen", "say": "háisən", "es": "llamarse", "icon": "📛" },
+        { "de": "der Fluss", "say": "deea flus", "es": "el río", "icon": "🏞️" },
+        { "de": "ich muss", "say": "iç mus", "es": "tengo que, debo", "icon": "☝️" },
+        { "de": "der Kuss", "say": "deea kus", "es": "el beso", "icon": "💋" }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {
+          "de": "Sonne",
+          "ipa": "ˈzɔnə",
+          "say": "<u>s</u>ónə",
+          "es": "sol",
+          "icon": "☀️",
+          "anchor": "la s de mi<b>s</b>mo 🐝",
+          "tip": "Casi: en «mismo» tu s ya zumba un poco. Empieza Sonne con ese zumbido, más fuerte: zzz-ónə."
+        },
+        {
+          "de": "Sie",
+          "ipa": "ziː",
+          "say": "<u>s</u>ii",
+          "es": "usted",
+          "icon": "🫵",
+          "anchor": "«<b>sí</b>» con zumbido 🐝",
+          "tip": "Di «sí» alargando la i y con la garganta vibrando: zzii. Herr Weber te lo agradecerá."
+        },
+        {
+          "de": "das",
+          "ipa": "das",
+          "say": "das",
+          "es": "el, la, lo, esto",
+          "icon": "👉",
+          "anchor": "tú <b>das</b> 🎁",
+          "tip": "Exactamente como «tú das»: s seca de serpiente. Al final de palabra, la s nunca zumba."
+        },
+        {
+          "de": "ist",
+          "ipa": "ɪst",
+          "say": "ist",
+          "es": "es, está",
+          "icon": "✅",
+          "anchor": "<b>ist</b>mo 🗺️",
+          "tip": "El «ist» de «istmo». La st va al final, así que s normal: nada de «isht»."
+        },
+        {
+          "de": "Schule",
+          "ipa": "ˈʃuːlə",
+          "say": "shúulə",
+          "es": "escuela",
+          "icon": "🏫",
+          "anchor": "¡<b>shh</b>! 🤫 + «úle»",
+          "tip": "Manda callar con labios redondos y añade «úulə»: SHÚU-lə."
+        },
+        {
+          "de": "Straße",
+          "ipa": "ˈʃtʁaːsə",
+          "say": "shtráasə",
+          "es": "calle",
+          "icon": "🛣️",
+          "anchor": "<s>estrase</s> → <b>shtráasə</b>",
+          "tip": "Ancla de aviso: sin e delante y con sh. Empieza directamente: ¡shh! + traa + sə."
+        },
+        {
+          "de": "sprechen",
+          "ipa": "ˈʃpʁɛçn̩",
+          "say": "shpréçən",
+          "es": "hablar",
+          "icon": "🗣️",
+          "anchor": "¡<b>sh</b>! + <b>pre</b>mio 🏆",
+          "tip": "«¡Sh!» pegado a «pre», y luego la ç de ich (→ A1-06): SHPRÉ-çən."
+        },
+        {
+          "de": "Sport",
+          "ipa": "ʃpɔʁt",
+          "say": "shport",
+          "es": "deporte",
+          "icon": "⚽",
+          "anchor": "<s>esport</s> → <b>shport</b>",
+          "tip": "Ancla de aviso: ni e delante ni s seca. Sport empieza por ¡sh!"
+        },
+        {
+          "de": "Zeit",
+          "ipa": "tsaɪ̯t",
+          "say": "tsait",
+          "es": "tiempo",
+          "icon": "⏰",
+          "anchor": "el <b>ts</b> de abrir una lata 🥤 + «ait»",
+          "tip": "Abre una lata: «tss». Pégale «ait»: tsait. Nunca la z de «zapato»."
+        },
+        {
+          "de": "Zug",
+          "ipa": "tsuːk",
+          "say": "tsuuk",
+          "es": "tren",
+          "icon": "🚆",
+          "anchor": "<b>tsu</b>nami 🌊",
+          "tip": "«Tsu» de tsunami con la u larga y una k al final (la g final suena k, → A1-09)."
+        },
+        {
+          "de": "zehn",
+          "ipa": "tseːn",
+          "say": "tseen",
+          "es": "diez",
+          "icon": "🔟",
+          "anchor": "mosca <b>tse</b>tsé 🪰",
+          "tip": "La «tse» de tsetsé, alargada: tseen. La h no suena: solo alarga la e."
+        },
+        {
+          "de": "Katze",
+          "ipa": "ˈkatsə",
+          "say": "kátsə",
+          "es": "gato",
+          "icon": "🐈",
+          "anchor": "pi<b>zz</b>a 🍕",
+          "tip": "La tz suena como la zz de «pizza» dicha a la italiana: KÁ-tsə."
+        },
+        {
+          "de": "Deutsch",
+          "ipa": "dɔʏ̯tʃ",
+          "say": "doich",
+          "es": "alemán",
+          "icon": "🇩🇪",
+          "anchor": "<b>doy</b> + <b>ch</b>ocolate 🍫",
+          "tip": "«Doy» + la ch de «chocolate»: doich. El eu suena oi (→ A1-04)."
+        },
+        {
+          "de": "tschüss",
+          "ipa": "tʃʏs",
+          "say": "chüs",
+          "es": "adiós",
+          "icon": "👋",
+          "anchor": "<b>chus</b>co 🍞",
+          "tip": "Casi: «chus» de «chusco», pero con lengua de i y morritos de u (→ A1-03). La s, seca."
+        },
+        {
+          "de": "Information",
+          "ipa": "ɪnfɔʁmaˈtsi̯oːn",
+          "say": "informatsióon",
+          "es": "información",
+          "icon": "ℹ️",
+          "anchor": "<s>informasión</s> → informa<b>tsióon</b>",
+          "tip": "Ancla de aviso: -tion = tsióon, con t y la o larga y acentuada."
+        }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        { "q": "Sonne", "es": "sol" },
+        { "q": "Straße", "es": "calle" },
+        { "q": "sprechen", "es": "hablar" },
+        { "q": "Zeit", "es": "tiempo" },
+        { "q": "Deutsch", "es": "alemán" },
+        { "q": "tschüss", "es": "adiós" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Todos los silbidos de un vistazo",
+      "title_de": "Alle Zischlaute auf einen Blick",
+      "icon": "🧭",
+      "head": ["Se escribe", "Dónde", "Suena", "Figurada", "Ejemplos"],
+      "rows": [
+        ["s", "delante de vocal", "zumba /z/ 🐝", "<code><u>s</u></code>", "Sonne, Sie, lesen, Häuser"],
+        ["s", "al final o ante consonante", "sisea /s/ 🐍", "<code>s</code>", "das, Haus, ist, Fenster"],
+        ["ss", "tras vocal corta", "sisea /s/", "<code>s</code>", "Wasser, muss, Tasse"],
+        ["ß", "tras vocal larga o diptongo", "sisea /s/", "<code>s</code>", "Straße, Fuß, heißen"],
+        ["sch", "siempre", "/ʃ/ 🤫", "<code>sh</code>", "Schule, Tisch, Tasche"],
+        ["st-, sp-", "al principio de palabra o de pieza", "/ʃt/, /ʃp/", "<code>sht</code>, <code>shp</code>", "Stadt, Sport, verstehen"],
+        ["st, sp", "en medio o al final de la pieza", "/st/, /sp/", "<code>st</code>, <code>sp</code>", "Fenster, Wespe, ist"],
+        ["z, tz", "siempre", "/ts/ ⚡", "<code>ts</code>", "Zeit, zehn, Katze, jetzt"],
+        ["-tion", "al final", "/tsi̯oːn/", "<code>tsióon</code>", "Information, Station"],
+        ["tsch", "siempre", "/tʃ/ 🍫", "<code>ch</code>", "Deutsch, tschüss, Quatsch"],
+        ["chs", "→ A1-06", "/ks/", "<code>ks</code>", "sechs, Fuchs"]
+      ],
+      "note": "Resumen en una frase: <b>una s sola delante de vocal zumba</b>; todas las demás sisean. La sch manda callar, y la z es una lata que se abre.",
+      "note_de": "s vor Vokal: stimmhaft. Sonst: stimmlos. sch = /ʃ/, z = /ts/."
+    },
+    {
+      "t": "pairs",
+      "title": "Parejas que cambian el sentido",
+      "title_de": "Minimalpaare",
+      "icon": "👯",
+      "items": [
+        {
+          "a": { "de": "so", "ipa": "zoː", "say": "<u>s</u>oo", "es": "así", "icon": "🤷" },
+          "b": { "de": "Zoo", "ipa": "tsoː", "say": "tsoo", "es": "zoo", "icon": "🦁" },
+          "tip": "Abeja frente a lata: zzz-oo / ts-oo."
+        },
+        {
+          "a": { "de": "seit", "ipa": "zaɪ̯t", "say": "<u>s</u>ait", "es": "desde (hace)", "icon": "⏳" },
+          "b": { "de": "Zeit", "ipa": "tsaɪ̯t", "say": "tsait", "es": "tiempo", "icon": "⏰" },
+          "tip": "Una t delante lo cambia todo."
+        },
+        {
+          "a": { "de": "reisen", "ipa": "ˈʁaɪ̯zn̩", "say": "rái<u>s</u>ən", "es": "viajar", "icon": "✈️" },
+          "b": { "de": "reißen", "ipa": "ˈʁaɪ̯sn̩", "say": "ráisən", "es": "romper, arrancar", "icon": "💥" },
+          "tip": "Una s sola entre vocales zumba; la ß sisea."
+        },
+        {
+          "a": { "de": "heißen", "ipa": "ˈhaɪ̯sn̩", "say": "háisən", "es": "llamarse", "icon": "📛" },
+          "b": { "de": "heizen", "ipa": "ˈhaɪ̯tsn̩", "say": "háitsən", "es": "poner la calefacción", "icon": "🔥" },
+          "tip": "«Wie heißen Sie?» con s; si dices ts, preguntas por la calefacción."
+        },
+        {
+          "a": { "de": "Haus", "ipa": "haʊ̯s", "say": "haus", "es": "casa", "icon": "🏠" },
+          "b": { "de": "Häuser", "ipa": "ˈhɔʏ̯zɐ", "say": "hói<u>s</u>a", "es": "casas", "icon": "🏘️" },
+          "tip": "Al final sisea; con vocal detrás, zumba."
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Sprechen Sie Spanisch?", "say": "shpréçən <u>s</u>ii shpáanish?", "es": "¿Habla usted español?", "icon": "🇪🇸" },
+        { "de": "Wie heißen Sie?", "say": "vii háisən <u>s</u>ii?", "es": "¿Cómo se llama usted?", "icon": "📛" },
+        { "de": "Sie sind sehr nett.", "say": "<u>s</u>ii <u>s</u>int <u>s</u>eea net", "es": "Usted es muy amable.", "icon": "😊" },
+        { "de": "Die Straße ist sehr lang.", "say": "dii shtráasə ist <u>s</u>eea lang", "es": "La calle es muy larga.", "icon": "🛣️" },
+        { "de": "Der Zug hat zehn Minuten Verspätung.", "say": "deea tsuuk hat tseen minúutən feashpéetung", "es": "El tren lleva diez minutos de retraso.", "icon": "🚆" },
+        { "de": "Jetzt habe ich keine Zeit.", "say": "yetst háabə iç káinə tsait", "es": "Ahora no tengo tiempo.", "icon": "⏰" },
+        { "de": "Ich verstehe das nicht.", "say": "iç feashtéeə das niçt", "es": "No lo entiendo.", "icon": "🤔" },
+        { "de": "Wie spät ist es?", "say": "vii shpeet ist es?", "es": "¿Qué hora es?", "icon": "🕙" },
+        { "de": "Die Katze sitzt auf dem Tisch.", "say": "dii kátsə <u>s</u>itst auf deem tish", "es": "El gato está sentado en la mesa.", "icon": "🐈" },
+        { "de": "Ein Wasser, bitte.", "say": "ain vása, bítə", "es": "Un agua, por favor.", "icon": "💧" },
+        { "de": "Das Haus ist groß.", "say": "das haus ist groos", "es": "La casa es grande.", "icon": "🏠" },
+        { "de": "Ich brauche eine Information.", "say": "iç bráujə áinə informatsióon", "es": "Necesito una información.", "icon": "ℹ️" },
+        { "de": "Viel Spaß in der Stadt!", "say": "fiil shpaas in deea shtat!", "es": "¡Que te diviertas en la ciudad!", "icon": "🎉" },
+        { "de": "Tschüss, bis Sonntag!", "say": "chüs, bis <u>s</u>óntaak!", "es": "¡Adiós, hasta el domingo!", "icon": "👋" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        {
+          "bad": "Zeit con la z de «zapato»",
+          "good": "<code>tsait</code>",
+          "why": "La z alemana es siempre ts, como al abrir una lata. La z española no existe en alemán.",
+          "why_de": "Das deutsche z ist immer /ts/."
+        },
+        {
+          "bad": "Straße → <code>estráasə</code>",
+          "good": "<code>shtráasə</code>",
+          "why": "El español mete una e delante de s + consonante (España, escuela). En alemán, no. Y st- inicial = sht.",
+          "why_de": "Kein e am Anfang, und st- spricht man /ʃt/."
+        },
+        {
+          "bad": "Sport → <code>esport</code>",
+          "good": "<code>shport</code>",
+          "why": "Lo mismo: ni e delante ni s seca. sp- inicial = shp.",
+          "why_de": "sp- am Anfang spricht man /ʃp/."
+        },
+        {
+          "bad": "Fenster → <code>fénshta</code>",
+          "good": "<code>fénsta</code>",
+          "why": "La st va en medio de la pieza: s normal. El «sh» es solo para el principio.",
+          "why_de": "In der Wortmitte ist st normal."
+        },
+        {
+          "bad": "Information → <code>informasión</code>",
+          "good": "<code>informatsióon</code>",
+          "why": "-tion se dice con t: tsióon. Y la o es larga.",
+          "why_de": "-tion spricht man /tsi̯oːn/."
+        },
+        {
+          "bad": "Deutsch → <code>déuch</code>",
+          "good": "<code>doich</code>",
+          "why": "eu suena oi (→ A1-04) y tsch es la ch de «chocolate».",
+          "why_de": "eu ist /ɔʏ̯/, tsch ist /tʃ/."
+        },
+        {
+          "bad": "Sonne → <code>sónə</code> (s seca)",
+          "good": "<code><u>s</u>ónə</code>",
+          "why": "En el alemán estándar de Alemania, s + vocal zumba. (En el sur y en Austria se oye seca.)",
+          "why_de": "s vor Vokal ist stimmhaft."
+        },
+        {
+          "bad": "ich muß, daß",
+          "good": "ich muss, dass",
+          "why": "Ortografía antigua. Tras vocal corta se escribe ss.",
+          "why_de": "Nach kurzem Vokal schreibt man ss."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "En la estación",
+      "title_de": "Am Bahnhof",
+      "lines": [
+        { "who": "Tú", "de": "Entschuldigung, wo ist der Zug nach Stuttgart?", "say": "entshúldigung, voo ist deea tsuuk naaj shtútgart?", "es": "Perdona, ¿dónde está el tren a Stuttgart?" },
+        { "who": "Sophie", "de": "Gleis sieben. Aber er hat zehn Minuten Verspätung.", "say": "glais <u>s</u>íibən. áaba eea hat tseen minúutən feashpéetung", "es": "Vía siete. Pero lleva diez minutos de retraso." },
+        { "who": "Tú", "de": "Schon wieder? So ein Quatsch!", "say": "shoon víida? <u>s</u>oo ain kvach!", "es": "¿Otra vez? ¡Vaya tontería!" },
+        { "who": "Sophie", "de": "Willkommen in Deutschland! Trinken wir einen Kaffee?", "say": "vilkómən in dóichlant! trínkən viia áinən káfe?", "es": "¡Bienvenido a Alemania! ¿Nos tomamos un café?" },
+        { "who": "Tú", "de": "Gute Idee! Ich zahle.", "say": "gúutə idée! iç tsáalə", "es": "¡Buena idea! Pago yo." },
+        { "who": "Sophie", "de": "Super, danke! Oh, schau: Der Zug ist jetzt da!", "say": "<u>s</u>úupa, dánkə! oo, shau: deea tsuuk ist yetst daa!", "es": "¡Genial, gracias! Oh, mira: ¡el tren ya está aquí!" },
+        { "who": "Tú", "de": "Was? Schnell! Tschüss, Sophie!", "say": "vas? shnel! chüs, <u>s</u>ofíi!", "es": "¿Qué? ¡Rápido! ¡Adiós, Sophie!" },
+        { "who": "Sophie", "de": "Tschüss! Viel Spaß in Stuttgart!", "say": "chüs! fiil shpaas in shtútgart!", "es": "¡Adiós! ¡Que lo pases bien en Stuttgart!" }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas",
+      "title_de": "Zungenbrecher",
+      "items": [
+        {
+          "de": "Zehn zahme Ziegen zogen zehn Zentner Zucker zum Zoo.",
+          "say": "tseen tsáamə tsíigən tsóogən tseen tséntna tsúka tsum tsoo",
+          "es": "Diez cabras mansas llevaron diez quintales de azúcar al zoo."
+        },
+        {
+          "de": "Fischers Fritz fischt frische Fische.",
+          "say": "físhas frits fisht fríshə físhə",
+          "es": "Fritz, el del pescador, pesca peces frescos."
+        },
+        {
+          "de": "Sophie spricht sehr schnell Spanisch.",
+          "say": "<u>s</u>ofíi shpriçt <u>s</u>eea shnel shpáanish",
+          "es": "Sophie habla español muy rápido."
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La abeja, la serpiente y la lata",
+      "title_de": "Biene, Schlange und Dose",
+      "es": "Antes de leer una s, pregúntate: ¿hay una <b>vocal</b> justo detrás? Entonces es la <b>abeja</b> 🐝 (zzz). ¿Está al final, junto a otra consonante, o es ss/ß? Es la <b>serpiente</b> 🐍 (sss). ¿Empieza la palabra con st- o sp-? Manda callar 🤫. ¿Ves una z? Abre la lata 🥤: <code>ts</code>.",
+      "de": "s vor Vokal summt wie eine Biene. Sonst zischt es wie eine Schlange. Und z macht ts wie eine Dose."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Abeja o serpiente?",
+      "title_de": "Summt oder zischt es?",
+      "icon": "🔍",
+      "es": "Mira la letra de detrás de la s y rodea: ¿<b>zumba</b> 🐝 o <b>sisea</b> 🐍?",
+      "de": "Kreise ein: stimmhaft oder stimmlos?",
+      "items": [
+        { "q": "Sonne → [zumba|sisea]", "a": "zumba" },
+        { "q": "das → [zumba|sisea]", "a": "sisea" },
+        { "q": "lesen → [zumba|sisea]", "a": "zumba" },
+        { "q": "Haus → [zumba|sisea]", "a": "sisea" },
+        { "q": "Häuser → [zumba|sisea]", "a": "zumba" },
+        { "q": "Wasser → [zumba|sisea]", "a": "sisea" },
+        { "q": "sieben → [zumba|sisea]", "a": "zumba" },
+        { "q": "Fuß → [zumba|sisea]", "a": "sisea" },
+        { "q": "Reise <i>(viaje)</i> → [zumba|sisea]", "a": "zumba" },
+        { "q": "ist → [zumba|sisea]", "a": "sisea" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Clasifica los silbidos",
+      "title_de": "Ordne die Zischlaute zu",
+      "icon": "🗂️",
+      "es": "Cada palabra tiene un solo silbido. Dila en voz alta y escríbela en su columna.",
+      "de": "Sag jedes Wort laut und schreib es in die richtige Spalte.",
+      "cats": [
+        { "name": "🐝 s que zumba", "words": ["Sonne", "Sie", "lesen", "sieben", "Musik", "Häuser"] },
+        { "name": "🐍 s que sisea", "words": ["das", "Haus", "Wasser", "Fuß", "Fenster", "Eis"] },
+        { "name": "🤫 sh", "words": ["Schule", "Tisch", "Stadt", "sprechen", "Sport", "schön"] },
+        { "name": "⚡ ts", "words": ["Zeit", "Katze", "zehn", "Zug", "jetzt", "Pizza"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une cada palabra con su sonido",
+      "title_de": "Verbinde Wort und Klang",
+      "icon": "🔗",
+      "es": "Une la palabra con su pronunciación figurada.",
+      "de": "Verbinde jedes Wort mit seiner Aussprache.",
+      "pairs": [
+        ["Sie", "<code><u>s</u>ii</code>"],
+        ["Zug", "<code>tsuuk</code>"],
+        ["Sport", "<code>shport</code>"],
+        ["Tisch", "<code>tish</code>"],
+        ["groß", "<code>groos</code>"],
+        ["Pizza", "<code>pítsa</code>"],
+        ["Deutschland", "<code>dóichlant</code>"],
+        ["Musik", "<code>mu<u>s</u>íik</code>"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Escribe cómo suena",
+      "title_de": "Schreib, wie es klingt",
+      "icon": "✍️",
+      "es": "Escribe la figurada: <b>sh</b> para sch, st-, sp-; <b>ts</b> para z y tz; <b>ch</b> para tsch; s subrayada si zumba. Vocal larga = doble.",
+      "de": "Schreib die Aussprache auf.",
+      "items": [
+        { "q": "🏙️ Stadt → ____", "a": "shtat" },
+        { "q": "🏫 Schule → ____", "a": "shúulə" },
+        { "q": "🔟 zehn → ____", "a": "tseen" },
+        { "q": "🐈 Katze → ____", "a": "kátsə" },
+        { "q": "🗣️ sprechen → ____", "a": "shpréçən" },
+        { "q": "🦶 Fuß → ____", "a": "fuus" },
+        { "q": "📖 lesen → ____", "a": "lée<u>s</u>ən" },
+        { "q": "👋 tschüss → ____", "a": "chüs" },
+        { "q": "🪟 Fenster → ____", "a": "fénsta" },
+        { "q": "ℹ️ Information → ____", "a": "informatsióon" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿ß o ss?",
+      "title_de": "ß oder ss?",
+      "icon": "🧮",
+      "es": "Mira la vocal de delante: larga o diptongo → ß; corta → ss. Rodea la que falta (ortografía de Alemania).",
+      "de": "Kreise ein: ß oder ss?",
+      "items": [
+        { "q": "Stra…e <i>(calle)</i> → [ß|ss]", "a": "ß" },
+        { "q": "Wa…er <i>(agua)</i> → [ß|ss]", "a": "ss" },
+        { "q": "Fu… <i>(pie)</i> → [ß|ss]", "a": "ß" },
+        { "q": "ich mu… <i>(debo)</i> → [ß|ss]", "a": "ss" },
+        { "q": "hei…en <i>(llamarse)</i> → [ß|ss]", "a": "ß" },
+        { "q": "Ta…e <i>(taza)</i> → [ß|ss]", "a": "ss" },
+        { "q": "gro… <i>(grande)</i> → [ß|ss]", "a": "ß" },
+        { "q": "Ku… <i>(beso)</i> → [ß|ss]", "a": "ss" },
+        { "q": "Spa… <i>(diversión)</i> → [ß|ss]", "a": "ß" },
+        { "q": "e…en <i>(comer)</i> → [ß|ss]", "a": "ss" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Completa los huecos. En la última columna escribe zumba, sisea, sh o ts.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Alemán", "Español", "Suena", "Silbido"],
+      "rows": [
+        ["Sonne", "?sol", "<u>s</u>ónə", "?zumba"],
+        ["Stadt", "ciudad", "?shtat", "?sh"],
+        ["?Zug", "tren", "tsuuk", "?ts"],
+        ["Haus", "?casa", "?haus", "sisea"],
+        ["sieben", "?siete", "?<u>s</u>íibən", "zumba"],
+        ["?Tasche", "bolso", "táshə", "?sh"],
+        ["jetzt", "?ahora", "?yetst", "ts"],
+        ["Wasser", "agua", "?vása", "?sisea"]
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte. Pista: -tion y muchas palabras extranjeras llevan el acento al final; ver- y ent- nunca.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        { "syl": ["In", "for", "ma", "tion"], "s": 3, "es": "información" },
+        { "syl": ["Stra", "ße"], "s": 0, "es": "calle" },
+        { "syl": ["Ent", "schul", "di", "gung"], "s": 1, "es": "perdón" },
+        { "syl": ["ver", "ste", "hen"], "s": 1, "es": "entender" },
+        { "syl": ["Mu", "sik"], "s": 1, "es": "música" },
+        { "syl": ["Sta", "tion"], "s": 1, "es": "estación, parada" },
+        { "syl": ["Po", "li", "zei"], "s": 2, "es": "policía" },
+        { "syl": ["Stu", "dent"], "s": 1, "es": "estudiante" },
+        { "syl": ["Spa", "ni", "en"], "s": 0, "es": "España" },
+        { "syl": ["Fens", "ter"], "s": 0, "es": "ventana" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Una s sola delante de vocal zumba como una abeja.", "a": true },
+        { "q": "En «das» la s zumba.", "a": false, "why": "al final de palabra, la s siempre sisea" },
+        { "q": "La z alemana suena como la z de «zapato».", "a": false, "why": "suena <code>ts</code>: Zeit = <code>tsait</code>" },
+        { "q": "«Straße» empieza con el sonido sht.", "a": true },
+        { "q": "En «Fenster» la st suena sht.", "a": false, "why": "en medio de la pieza, st normal: <code>fénsta</code>" },
+        { "q": "Tras vocal larga se escribe ß; tras vocal corta, ss.", "a": true },
+        { "q": "«Deutsch» termina con la ch de «chocolate».", "a": true },
+        { "q": "-tion se pronuncia igual que el español «-ción».", "a": false, "why": "es <code>tsióon</code>, con t" },
+        { "q": "«das» y «dass» suenan igual.", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Del singular al plural",
+      "title_de": "Vom Singular zum Plural",
+      "icon": "🔁",
+      "es": "Escribe el plural y cómo suena. Fíjate: una <b>s sola</b> entre vocales empieza a zumbar; <b>ss</b> y <b>ß</b> siguen siseando.",
+      "de": "Schreib den Plural und die Aussprache.",
+      "items": [
+        { "q": "das Haus (casa)", "a": "die Häuser · <code>hói<u>s</u>a</code>" },
+        { "q": "das Glas (vaso)", "a": "die Gläser · <code>glée<u>s</u>a</code>" },
+        { "q": "die Maus (ratón)", "a": "die Mäuse · <code>mói<u>s</u>ə</code>" },
+        { "q": "der Preis (precio)", "a": "die Preise · <code>prái<u>s</u>ə</code>" },
+        { "q": "der Bus (autobús)", "a": "die Busse · <code>búsə</code>" },
+        { "q": "der Fuß (pie)", "a": "die Füße · <code>füüsə</code>" },
+        { "q": "der Kuss (beso)", "a": "die Küsse · <code>küsə</code>" },
+        { "q": "der Gruß (saludo)", "a": "die Grüße · <code>grüüsə</code>" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in die richtige Reihenfolge",
+      "icon": "🧱",
+      "es": "Ordena las fichas y escribe la frase. Después léela en voz alta: ¡cuidado con los silbidos!",
+      "de": "Ordne die Wörter und lies den Satz laut.",
+      "items": [
+        { "q": "Sie / Spanisch / Sprechen / ?", "a": "Sprechen Sie Spanisch?" },
+        { "q": "ist / Straße / lang / Die", "a": "Die Straße ist lang." },
+        { "q": "hat / Zug / Der / Verspätung", "a": "Der Zug hat Verspätung." },
+        { "q": "heißen / Wie / Sie / ?", "a": "Wie heißen Sie?" },
+        { "q": "sitzt / Die / Tisch / auf / Katze / dem", "a": "Die Katze sitzt auf dem Tisch." },
+        { "q": "spät / ist / Wie / es / ?", "a": "Wie spät ist es?" },
+        { "q": "ist / Das / super / Essen", "a": "Das Essen ist super." },
+        { "q": "groß / Haus / ist / Das", "a": "Das Haus ist groß." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la pronunciación",
+      "title_de": "Korrigiere die Aussprache",
+      "icon": "🩹",
+      "es": "Cada pronunciación tiene un fallo. Escribe bien la figurada.",
+      "de": "Jede Aussprache hat einen Fehler. Korrigiere sie.",
+      "items": [
+        { "q": "Zeit → «zait», con la z de «zapato»", "a": "tsait" },
+        { "q": "Straße → <code>estráasə</code>", "a": "shtráasə" },
+        { "q": "Sport → <code>esport</code>", "a": "shport" },
+        { "q": "Fenster → <code>fénshta</code>", "a": "fénsta" },
+        { "q": "Deutsch → <code>déuch</code>", "a": "doich" },
+        { "q": "Information → <code>informasión</code>", "a": "informatsióon" },
+        { "q": "Katze → <code>kásə</code>", "a": "kátsə" },
+        { "q": "Schule → <code>súulə</code>", "a": "shúulə" },
+        { "q": "Fuß → <code>fus</code> (vocal corta)", "a": "fuus" }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez.",
+      "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        { "q": "so, Zoo", "say": "<u>s</u>oo, tsoo" },
+        { "q": "reisen, reißen", "say": "rái<u>s</u>ən, ráisən" },
+        { "q": "Sprechen Sie Spanisch?", "say": "shpréçən <u>s</u>ii shpáanish?" },
+        { "q": "Zehn Minuten zu spät!", "say": "tseen minúutən tsu shpeet!" },
+        { "q": "Die Straße ist schön.", "say": "dii shtráasə ist shöön" },
+        { "q": "Ein Wasser, bitte.", "say": "ain vása, bítə" },
+        { "q": "Die Katze sitzt im Zimmer.", "say": "dii kátsə <u>s</u>itst im tsíma" },
+        { "q": "Viel Spaß in Deutschland!", "say": "fiil shpaas in dóichlant!" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán (los sustantivos, con su artículo). Después dilo en voz alta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        { "q": "el sol", "a": "die Sonne (<code>dii <u>s</u>ónə</code>)" },
+        { "q": "la calle", "a": "die Straße (<code>dii shtráasə</code>)" },
+        { "q": "el tren", "a": "der Zug (<code>deea tsuuk</code>)" },
+        { "q": "el gato", "a": "die Katze (<code>dii kátsə</code>)" },
+        { "q": "diez", "a": "zehn (<code>tseen</code>)" },
+        { "q": "hablar", "a": "sprechen (<code>shpréçən</code>)" },
+        { "q": "la escuela", "a": "die Schule (<code>dii shúulə</code>)" },
+        { "q": "el agua", "a": "das Wasser (<code>das vása</code>)" },
+        { "q": "alemán (el idioma)", "a": "Deutsch (<code>doich</code>)" },
+        { "q": "¡Adiós!", "a": "Tschüss! (<code>chüs</code>)" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y caza los silbidos",
+      "title_de": "Lies und finde die Zischlaute",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Sophie im Zug",
+      "text": [
+        "Sophie fährt mit dem Zug nach Stuttgart. Der Zug ist schon zehn Minuten zu spät. Sophie sitzt am Fenster und liest eine Zeitung.",
+        "Neben Sophie sitzt eine Katze in einer Tasche. Die Katze heißt Susi. Sophie lacht: „Tschüss, Stress! Ich habe Zeit.“"
+      ],
+      "items": [
+        { "q": "¿Adónde va Sophie?", "a": "A Stuttgart (<code>shtútgart</code>)." },
+        { "q": "¿Cuánto retraso lleva el tren?", "a": "Diez minutos (zehn: <code>tseen</code>)." },
+        { "q": "¿Cómo se llama la gata?", "a": "Susi (<code><u>s</u>úu<u>s</u>i</code>)." },
+        { "q": "Escribe 3 palabras del texto con <code>ts</code>.", "a": "Zug, zehn, zu, sitzt, Zeitung, Katze, Zeit (tres cualesquiera)." },
+        { "q": "Escribe 2 palabras del texto que empiecen por <code>sht</code> o <code>shp</code>.", "a": "Stuttgart, spät, Stress (dos cualesquiera)." },
+        { "q": "En «Fenster» la st suena <code>sht</code>.", "tf": true, "a": false, "why": "va en medio: <code>fénsta</code>" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de silbidos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 palabras. Cuando encuentres una, dila en voz alta: ¿abeja, serpiente, sh o ts?",
+      "de": "Finde 10 Wörter.",
+      "words": ["Sonne", "Schule", "Stadt", "Sport", "Zeit", "Katze", "Deutsch", "Tasche", "Wasser", "Pizza"],
+      "clues": ["Sonne · sol", "Schule · escuela", "Stadt · ciudad", "Sport · deporte", "Zeit · tiempo", "Katze · gato", "Deutsch · alemán", "Tasche · bolso", "Wasser · agua", "Pizza · pizza"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe 3 frases tuyas con palabras de esta ficha. Léelas en voz alta y grábate.",
+      "de": "Schreib drei Sätze und nimm dich auf.",
+      "items": [
+        { "q": "Pregúntale al señor Weber (Herr Weber) si habla español.", "lines": 2, "a": "Ej.: Sprechen Sie Spanisch?" },
+        { "q": "Una frase sobre el tren o la estación (Zug, Verspätung, zehn Minuten…).", "lines": 2, "a": "Ej.: Der Zug hat zehn Minuten Verspätung." },
+        { "q": "Una frase con una palabra con ß y otra con ss.", "lines": 2, "a": "Ej.: Die Straße ist groß und das Wasser ist kalt." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Hago zumbar la s delante de vocal: <code><u>s</u>ónə</code>, <code><u>s</u>ii</code>.", "de": "Ich spreche s vor Vokal stimmhaft." },
+    { "es": "Sé que al final y en ss y ß la s sisea: das, Wasser, Fuß.", "de": "Am Ende und bei ss und ß ist s stimmlos." },
+    { "es": "Digo st- y sp- con sh al principio, sin «e» delante: <code>shtráasə</code>, <code>shport</code>.", "de": "Ich sage st- und sp- richtig." },
+    { "es": "Pronuncio la z como <code>ts</code>: <code>tsait</code>, <code>kátsə</code>, <code>informatsióon</code>.", "de": "Ich spreche z wie ts." },
+    { "es": "Digo sch = <code>sh</code> y tsch = <code>ch</code>: Schule, Deutsch.", "de": "Ich kann sch und tsch sagen." },
+    { "es": "Sé cuándo se escribe ß y cuándo ss.", "de": "Ich weiß, wann man ß oder ss schreibt." }
+  ]
+}

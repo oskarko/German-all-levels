@@ -1,0 +1,545 @@
+{
+  "id": "A2-18",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "DÜRFEN, SOLLEN, MÖGEN",
+  "file_title": "dürfen sollen mögen",
+  "subtitle": "Modalverben 2 · permiso, órdenes y gustos",
+  "icon": "🚦",
+  "map": {
+    "center": "Tres modales más: <b>dürfen</b> (permiso), <b>sollen</b> (lo que otro quiere) y <b>mögen</b> (gustar). Ojo: <mark>nicht dürfen ≠ nicht müssen</mark>.",
+    "listen": "Hier darf man nicht rauchen.",
+    "nodes": [
+      { "title": "dürfen = permiso", "icon": "🟢", "color": "green", "rows": [["Darf ich …?", "¿puedo…?"], ["Hier darf man parken.", "está permitido"]], "after": "ich darf · du darfst · er darf" },
+      { "title": "nicht dürfen = prohibido", "icon": "⛔", "color": "red", "items": ["Hier darf man nicht rauchen.", "Du darfst das nicht sagen!", "= no puedes, está prohibido"] },
+      { "title": "nicht müssen = no hace falta", "icon": "😌", "color": "blue", "items": ["Du musst nicht kommen.", "= no tienes que, no es necesario", "¡No es una prohibición!"] },
+      { "title": "sollen = lo que otro quiere", "icon": "📣", "color": "orange", "rows": [["Ich soll viel schlafen.", "el médico lo dice"], ["Soll ich helfen?", "¿quieres que…?"]], "after": "ich soll · du sollst · er soll" },
+      { "title": "mögen = gustar", "icon": "❤️", "color": "pink", "rows": [["Ich mag Kaffee.", "me gusta"], ["Magst du Jonas?", "¿te cae bien?"]], "after": "Para pedir: möchte (→ A1-24)." },
+      { "title": "Sin infinitivo", "icon": "🎒", "color": "purple", "items": ["Ich kann Deutsch.", "Ich muss nach Hause.", "Darf ich?"], "art": "🦉" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Er darft hier parken.", "Sonntag: Du darfst nicht arbeiten."],
+      "good": ["Er darf hier parken.", "Sonntag: Du musst nicht arbeiten."],
+      "note": "ich y er sin -t: darf, soll, mag. Y «no hace falta» es nicht müssen."
+    },
+    "mini": {
+      "es": "Completa con el modal entre paréntesis:",
+      "de": "Ergänze das Modalverb.",
+      "items": [
+        { "q": "🚭 Hier ___ man nicht rauchen. (dürfen)", "a": "darf" },
+        { "q": "☕ Ich ___ Kaffee sehr. (mögen)", "a": "mag" },
+        { "q": "💊 Ich ___ viel schlafen. (sollen)", "a": "soll" },
+        { "q": "🍫 ___ du Schokolade? (mögen)", "a": "Magst" },
+        { "q": "🍪 ___ ich einen Keks nehmen? (dürfen)", "a": "Darf" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Tres modales más",
+      "title_de": "Drei neue Modalverben",
+      "icon": "🚦",
+      "es": "En → A1-24 aprendiste können, müssen, wollen y möchte. Hoy llegan tres más: <b>dürfen</b> (tener permiso), <b>sollen</b> (lo que otra persona quiere que hagas) y <b>mögen</b> (gustar). Las reglas son las de siempre: el modal en la posición 2 y el infinitivo <mark>al final</mark>, como un bocadillo. Y la gran trampa para hispanohablantes: <b>nicht dürfen</b> es «está prohibido», no «no hace falta».",
+      "de": "dürfen = Erlaubnis, sollen = ein anderer will es, mögen = gern haben. Das Modalverb steht auf Position 2, der Infinitiv am Ende.",
+      "formula": ["Hier + *darf* + man + nicht + *rauchen*", "Ich + *soll* + viel Wasser + *trinken*"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · dürfen: tener permiso",
+      "title_de": "dürfen: Erlaubnis",
+      "icon": "🟢",
+      "color": "green",
+      "es": "<b>dürfen</b> = <mark>poder porque te dejan</mark>: hay permiso, una ley o una norma. <b>können</b> es poder porque sabes o es posible. Para pedir permiso: <b>Darf ich…?</b> Para normas generales: <b>man darf</b> («se puede»). En singular cambia la vocal: ich <b>darf</b>, du <b>darfst</b>, er <b>darf</b>. Y como todo modal, ich y er sin -t.",
+      "de": "Darf ich …? fragt nach Erlaubnis. Man darf … = es ist erlaubt.",
+      "formula": ["*Darf* + ich + hier + *sitzen* + ?", "Hier + *darf* + man + *parken*"],
+      "examples": [
+        { "de": "Entschuldigung, darf ich hier sitzen?", "say": "entshúldigung, darf iç hiia <u>s</u>ítsən?", "es": "Perdone, ¿puedo sentarme aquí?", "icon": "🪑" },
+        { "de": "Darf ich das Fenster aufmachen?", "say": "darf iç das fénsta áufmajən?", "es": "¿Puedo abrir la ventana?", "icon": "🪟" },
+        { "de": "Hier darf man parken.", "say": "hiia darf man párkən", "es": "Aquí se puede aparcar.", "icon": "🅿️" },
+        { "de": "Du darfst mein Fahrrad nehmen.", "say": "du darfst main fáaraat néemən", "es": "Puedes coger mi bici.", "icon": "🚲" },
+        { "de": "Mit 16 darf man in Deutschland Bier trinken.", "say": "mit séçtseen darf man in dóichlant biia trínkən", "es": "Con 16 años en Alemania se puede beber cerveza.", "icon": "🍺" },
+        { "de": "Ihr dürft heute früher gehen.", "say": "iia dürft hóitə früüa guéeən", "es": "Hoy podéis iros antes.", "icon": "🏃" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · nicht dürfen: prohibido",
+      "title_de": "nicht dürfen: Verbot",
+      "icon": "⛔",
+      "color": "red",
+      "es": "Con <b>nicht</b> o <b>kein</b>, dürfen es una <mark>prohibición</mark>: no tienes permiso. Es lo que dicen los carteles, las normas de la casa y los padres. <b>Hier darf man nicht rauchen</b> = aquí está prohibido fumar. Con un sustantivo se usa kein: <b>Hier darf man keine Fotos machen.</b>",
+      "de": "nicht dürfen = es ist verboten.",
+      "formula": ["*darf* + nicht → ⛔ verboten"],
+      "examples": [
+        { "de": "Hier darf man nicht rauchen.", "say": "hiia darf man niçt ráujən", "es": "Aquí no se puede fumar.", "icon": "🚭" },
+        { "de": "Im Museum darf man keine Fotos machen.", "say": "im mu<u>s</u>éeum darf man káinə fóotos májən", "es": "En el museo no se pueden hacer fotos.", "icon": "📷" },
+        { "de": "Das darfst du nicht sagen! Das ist ein Geheimnis.", "say": "das darfst du niçt <u>s</u>áaguən! das ist ain gəháimnis", "es": "¡Eso no lo puedes decir! Es un secreto.", "icon": "🤫" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · nicht müssen: no hace falta",
+      "title_de": "nicht müssen: nicht nötig",
+      "icon": "😌",
+      "color": "blue",
+      "es": "Aquí viene la trampa. Muchos traducen «no debes venir» (prohibición) como <b>Du musst nicht kommen</b>, pero en alemán eso solo significa <mark>no hace falta</mark>: puedes venir si quieres. Para prohibir, dürfen. Otra forma de decir «no hace falta»: <b>nicht brauchen + zu</b>: Du brauchst nicht zu kommen.",
+      "de": "nicht müssen = es ist nicht nötig. Auch: nicht brauchen zu.",
+      "formula": ["*musst* + nicht → 😌 nicht nötig", "*brauchst* + nicht + zu + kommen"],
+      "examples": [
+        { "de": "Morgen ist Sonntag. Ich muss nicht arbeiten.", "say": "mórgən ist <u>s</u>óntaak. iç mus niçt árbaitən", "es": "Mañana es domingo. No tengo que trabajar.", "icon": "😴" },
+        { "de": "Der Kaffee ist gratis. Sie müssen nicht bezahlen.", "say": "deea káfe ist gráatis. <u>s</u>ii müsən niçt bətsáalən", "es": "El café es gratis. No tiene que pagar.", "icon": "☕" },
+        { "de": "Du brauchst nicht zu kochen. Wir bestellen Pizza.", "say": "du bráujst niçt tsuu kójən. viia bəshtélən pítsa", "es": "No hace falta que cocines. Pedimos pizza.", "icon": "🍕" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "La gran trampa: nicht dürfen o nicht müssen",
+      "title_de": "nicht dürfen oder nicht müssen?",
+      "es": "«No debes» (prohibido) y «no tienes que» (no hace falta) se confunden fácilmente al traducir. Pregúntate: ¿está prohibido o simplemente no es necesario?",
+      "de": "Verboten oder nicht nötig?",
+      "cols": [
+        { "head": "⛔ nicht dürfen: prohibido", "color": "red", "items": ["Du darfst nicht rauchen.", "= no fumes, está prohibido", "Ihr dürft nicht laut sein.", "= silencio, es una norma"] },
+        { "head": "😌 nicht müssen: no hace falta", "color": "blue", "items": ["Du musst nicht kommen.", "= puedes venir, pero no es obligatorio", "Ihr müsst nicht leise sein.", "= podéis hacer ruido, no pasa nada"] }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · sollen: lo que otro quiere",
+      "title_de": "sollen: ein anderer will es",
+      "icon": "📣",
+      "color": "orange",
+      "es": "<b>sollen</b> = <mark>tener que porque otra persona lo dice</mark>: el médico, el jefe, la casera, tu madre. müssen es más fuerte, una obligación o necesidad. Con sollen cuentas una orden o un consejo: «Der Arzt sagt, ich <b>soll</b> mehr schlafen.» En pregunta, <b>Soll ich…?</b> = «¿quieres que…?». sollen no cambia la vocal: ich <b>soll</b>, du <b>sollst</b>, er <b>soll</b>. (Para dar un consejo suave, sollte: → A2-19.)",
+      "de": "sollen: Jemand anderes will es: der Arzt, der Chef, die Vermieterin. Soll ich …? = Willst du, dass ich …?",
+      "formula": ["Ich + *soll* + mehr + *schlafen*", "*Soll* + ich + dir + *helfen* + ?"],
+      "examples": [
+        { "de": "Der Arzt sagt, ich soll viel Wasser trinken.", "say": "deea aatst <u>s</u>aakt, iç <u>s</u>ol fiil vása trínkən", "es": "El médico dice que beba mucha agua.", "icon": "👨‍⚕️" },
+        { "de": "Herr Weber sagt, Lena soll den Bericht schreiben.", "say": "her véeba <u>s</u>aakt, léena <u>s</u>ol deen bəríçt shráibən", "es": "El señor Weber dice que Lena escriba el informe.", "icon": "📝" },
+        { "de": "Wir sollen den Müll trennen.", "say": "viia <u>s</u>ólən deen mül trénən", "es": "Tenemos que separar la basura (lo dice la casera).", "icon": "🗑️" },
+        { "de": "Soll ich das Fenster aufmachen?", "say": "<u>s</u>ol iç das fénsta áufmajən?", "es": "¿Abro la ventana? / ¿Quieres que abra la ventana?", "icon": "🪟" },
+        { "de": "Was soll ich mitbringen?", "say": "vas <u>s</u>ol iç mítbring-ən?", "es": "¿Qué llevo? / ¿Qué quieres que lleve?", "icon": "🎁" },
+        { "de": "Sie sollen dreimal am Tag eine Tablette nehmen.", "say": "<u>s</u>ii <u>s</u>ólən dráimaal am taak áinə tablétə néemən", "es": "Tiene que tomar una pastilla tres veces al día.", "icon": "💊" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · mögen: gustar",
+      "title_de": "mögen: gern haben",
+      "icon": "❤️",
+      "color": "pink",
+      "es": "<b>mögen</b> = <mark>gustar</mark>, casi siempre con un <b>sustantivo</b> en acusativo y sin infinitivo: Ich mag Kaffee, Ich mag keinen Fisch. Con personas: Ich mag dich = me caes bien. Pero ¡atención! Para <b>pedir</b> algo no se usa mag, sino <b>möchte</b> (→ A1-24): Ich möchte einen Kaffee. Y para actividades, mejor <b>gern</b>: Ich tanze gern. Cambia la vocal: ich <b>mag</b>, du <b>magst</b>, er <b>mag</b>.",
+      "de": "Ich mag Kaffee = Kaffee schmeckt mir. Bestellen: Ich möchte einen Kaffee.",
+      "formula": ["Ich + *mag* + Kaffee", "Ich + *möchte* + einen Kaffee (pedir)"],
+      "examples": [
+        { "de": "Ich mag Schokolade.", "say": "iç maak shokoláadə", "es": "Me gusta el chocolate.", "icon": "🍫" },
+        { "de": "Magst du Jazz?", "say": "maakst du dyes?", "es": "¿Te gusta el jazz?", "icon": "🎷" },
+        { "de": "Jonas mag keinen Spinat.", "say": "yóonas maak káinən shpináat", "es": "A Jonas no le gustan las espinacas.", "icon": "🥬" },
+        { "de": "Wir mögen unsere Nachbarn.", "say": "viia mööguən ún<u>s</u>ərə nájbaan", "es": "Nos caen bien nuestros vecinos.", "icon": "🏘️" },
+        { "de": "Ich mag dich.", "say": "iç maak diç", "es": "Me caes bien. / Me gustas.", "icon": "😊" },
+        { "de": "Mögt ihr Pizza?", "say": "möökt iia pítsa?", "es": "¿Os gusta la pizza?", "icon": "🍕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Modal sin infinitivo",
+      "title_de": "Modalverb ohne Infinitiv",
+      "icon": "🎒",
+      "color": "purple",
+      "es": "Si está claro qué verbo falta, los alemanes <mark>se lo comen</mark>. Pasa mucho con ir (gehen, fahren) y con hablar un idioma: <b>Ich muss nach Hause</b> (gehen), <b>Ich kann Deutsch</b> (sprechen). También en respuestas cortas: <b>Darf ich? — Ja, klar!</b> No es un error: es alemán normal de todos los días.",
+      "de": "Ich muss nach Hause. Ich kann Deutsch. Das darfst du nicht! Der Infinitiv ist klar, also fehlt er.",
+      "formula": ["Ich + *muss* + nach Hause (+ gehen)", "Ich + *kann* + Deutsch (+ sprechen)"],
+      "examples": [
+        { "de": "Es ist spät. Ich muss nach Hause.", "say": "es ist shpeet. iç mus naaj háu<u>s</u>ə", "es": "Es tarde. Me tengo que ir a casa.", "icon": "🏠" },
+        { "de": "Sophie kann sehr gut Deutsch.", "say": "<u>s</u>ofíi kan <u>s</u>eea guut doich", "es": "Sophie habla muy bien alemán.", "icon": "🇩🇪" },
+        { "de": "Das darfst du nicht!", "say": "das darfst du niçt!", "es": "¡Eso no lo puedes hacer!", "icon": "🙅" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Conjugación: dürfen, sollen, mögen",
+      "title_de": "Konjugation: dürfen, sollen, mögen",
+      "icon": "📋",
+      "head": ["Persona", "dürfen (permiso)", "sollen (otro lo quiere)", "mögen (gustar)", "müssen (recuerda)"],
+      "rows": [
+        ["ich", "<mark>darf</mark>", "soll", "<mark>mag</mark>", "<mark>muss</mark>"],
+        ["du", "<mark>darf</mark>st", "sollst", "<mark>mag</mark>st", "<mark>muss</mark>t"],
+        ["er / sie / es / man", "<mark>darf</mark>", "soll", "<mark>mag</mark>", "<mark>muss</mark>"],
+        ["wir", "dürfen", "sollen", "mögen", "müssen"],
+        ["ihr", "dürft", "sollt", "mögt", "müsst"],
+        ["sie / Sie", "dürfen", "sollen", "mögen", "müssen"]
+      ],
+      "note": "Como todos los modales: ich = er, sin -t. En singular, dürfen, mögen y müssen cambian la vocal (ü → a, ö → a, ü → u). sollen no cambia nada.",
+      "note_de": "ich darf = er darf. Kein -t bei ich und er/sie/es."
+    },
+    {
+      "t": "note",
+      "title": "mag, möchte, gern: ¿cuál uso?",
+      "es": "<b>Ich mag Kaffee</b>: me gusta el café en general. <b>Ich möchte einen Kaffee</b>: lo quiero ahora, lo pido (→ A1-24). <b>Ich trinke gern Kaffee</b>: me gusta hacerlo, con un verbo de acción. En el bar, nunca «Ich mag einen Kaffee»: suena a «me gusta un café».",
+      "de": "Ich mag Kaffee. Ich möchte einen Kaffee, bitte. Ich trinke gern Kaffee."
+    },
+    {
+      "t": "vocab",
+      "title": "Normas y carteles",
+      "title_de": "Regeln und Schilder",
+      "icon": "🪧",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "rauchen", "es": "fumar", "icon": "🚬", "say": "ráujən" },
+        { "de": "parken", "es": "aparcar", "icon": "🅿️", "say": "párkən" },
+        { "de": "fotografieren", "es": "hacer fotos", "icon": "📷", "say": "fotografíirən" },
+        { "de": "telefonieren", "es": "hablar por teléfono", "icon": "📱", "say": "telefoníirən" },
+        { "de": "leise sein", "es": "no hacer ruido", "icon": "🤫", "say": "lái<u>s</u>ə <u>s</u>ain" },
+        { "de": "den Müll trennen", "es": "separar la basura", "icon": "♻️", "say": "deen mül trénən" },
+        { "de": "die Schuhe ausziehen", "es": "quitarse los zapatos", "icon": "👟", "say": "dii shúuə áustsiiən" },
+        { "de": "mitbringen", "es": "traer, llevar", "icon": "🎁", "say": "mítbring-ən" },
+        { "de": "erlaubt", "es": "permitido", "icon": "✅", "say": "ealáupt" },
+        { "de": "verboten", "es": "prohibido", "icon": "⛔", "say": "feabóotən" },
+        { "de": "<die>die Regel</die>, -n", "es": "la norma", "icon": "📜", "say": "dii réeguəl" },
+        { "de": "<die>die Hausordnung</die>", "es": "las normas de la comunidad", "icon": "🏢", "say": "dii háus'ordnung" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Frau Schmidt sagt, wir dürfen keine Partys machen.", "say": "frau shmit <u>s</u>aakt, viia dürfən káinə páatis májən", "es": "La señora Schmidt dice que no podemos hacer fiestas.", "icon": "🎉" },
+        { "de": "Im Büro darf man nicht essen.", "say": "im büróo darf man niçt ésən", "es": "En la oficina no se puede comer.", "icon": "🏢" },
+        { "de": "Lena, Sie müssen heute nicht kommen. Das Meeting ist morgen.", "say": "léena, <u>s</u>ii müsən hóitə niçt kómən. das míiting ist mórgən", "es": "Lena, hoy no tiene que venir. La reunión es mañana.", "icon": "📅" },
+        { "de": "Mehmet mag seinen Späti.", "say": "méhmet maak <u>s</u>áinən shpéeti", "es": "A Mehmet le gusta su Späti.", "icon": "🏪" },
+        { "de": "Soll ich dir helfen?", "say": "<u>s</u>ol iç diia hélfən?", "es": "¿Te ayudo?", "icon": "🤝" },
+        { "de": "Jonas soll endlich sein Zimmer aufräumen.", "say": "yóonas <u>s</u>ol 'éntliç <u>s</u>ain tsíma áufroimən", "es": "Jonas tiene que ordenar de una vez su habitación (se lo han dicho).", "icon": "🧹" },
+        { "de": "Darf ich kurz telefonieren?", "say": "darf iç kurts telefoníirən?", "es": "¿Puedo hacer una llamada rápida?", "icon": "📞" },
+        { "de": "Sophie mag München, aber sie mag kein Bier.", "say": "<u>s</u>ofíi maak münçən, áaba <u>s</u>ii maak kain biia", "es": "A Sophie le gusta Múnich, pero no le gusta la cerveza.", "icon": "🏔️" },
+        { "de": "In der Wohnung sollen wir die Schuhe ausziehen.", "say": "in deea vóonung <u>s</u>ólən viia dii shúuə áustsiiən", "es": "En el piso tenemos que quitarnos los zapatos.", "icon": "👟" },
+        { "de": "Du musst nicht alles verstehen. Hör einfach zu!", "say": "du must niçt áləs feashtéeən. höör áinfaj tsuu!", "es": "No hace falta que lo entiendas todo. ¡Tú escucha!", "icon": "👂" },
+        { "de": "Ich mag keine Horrorfilme.", "say": "iç maak káinə hóroofilmə", "es": "No me gustan las pelis de miedo.", "icon": "👻" },
+        { "de": "Hunde dürfen hier nicht rein.", "say": "húndə dürfən hiia niçt rain", "es": "Aquí no pueden entrar perros.", "icon": "🐕" },
+        { "de": "Was sollen wir jetzt machen?", "say": "vas <u>s</u>ólən viia yetst májən?", "es": "¿Y ahora qué hacemos?", "icon": "🤷" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "Sonntag: Ich darf nicht arbeiten. (= no hace falta)", "good": "Sonntag: Ich muss nicht arbeiten.", "why": "«No hace falta» es nicht müssen. nicht dürfen es prohibición.", "why_de": "nicht nötig = nicht müssen." },
+        { "bad": "Ich mag einen Kaffee, bitte.", "good": "Ich möchte einen Kaffee, bitte.", "why": "Para pedir se usa möchte. mag es gustar en general.", "why_de": "Bestellen: Ich möchte …" },
+        { "bad": "Er darft hier parken.", "good": "Er darf hier parken.", "why": "En los modales, er = ich, sin -t.", "why_de": "Kein -t bei er/sie/es." },
+        { "bad": "Du dürfst das nicht.", "good": "Du darfst das nicht.", "why": "En singular la ü se vuelve a: darf, darfst.", "why_de": "du darfst, nicht dürfst." },
+        { "bad": "Ich mögen keinen Fisch.", "good": "Ich mag keinen Fisch.", "why": "ich mag, du magst, er mag: la ö desaparece en singular.", "why_de": "ich mag" },
+        { "bad": "Ich soll trinken viel Wasser.", "good": "Ich soll viel Wasser trinken.", "why": "El infinitivo va al final de la frase, nunca justo detrás del modal.", "why_de": "Infinitiv am Ende." },
+        { "bad": "Hier darf man keine rauchen.", "good": "Hier darf man nicht rauchen.", "why": "kein va con sustantivos (keine Fotos); con un verbo, nicht.", "why_de": "Verb: nicht. Nomen: kein." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "¿Qué modal uso? 4 preguntas",
+      "title_de": "Welches Modalverb? Vier Fragen",
+      "color": "orange",
+      "items": [
+        { "es": "¿Hay <b>permiso</b> o una norma que lo permite? → <b>dürfen</b>. ¿Está prohibido? → <b>nicht dürfen</b>.", "de": "Erlaubt: dürfen. Verboten: nicht dürfen." },
+        { "es": "¿Es necesario? → <b>müssen</b>. ¿No es necesario? → <b>nicht müssen</b> (o nicht brauchen zu).", "de": "Nötig: müssen. Nicht nötig: nicht müssen." },
+        { "es": "¿Lo quiere <b>otra persona</b> (médico, jefe, casera)? → <b>sollen</b>. ¿Ofreces algo? → <b>Soll ich…?</b>", "de": "Ein anderer will es: sollen." },
+        { "es": "¿Te <b>gusta</b> algo en general? → <b>mögen</b>. ¿Lo pides ahora? → <b>möchte</b>.", "de": "Gern haben: mögen. Bestellen: möchte." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Las normas de Frau Schmidt",
+      "title_de": "Die Regeln von Frau Schmidt",
+      "lines": [
+        { "who": "Frau Schmidt", "de": "So, das ist Ihre Wohnung. Aber hier gibt es Regeln!", "say": "<u>s</u>o, das ist íirə vóonung. áaba hiia guipt es réeguəln!", "es": "Bueno, este es su piso. ¡Pero aquí hay normas!" },
+        { "who": "Tú", "de": "Natürlich. Darf ich auf dem Balkon rauchen?", "say": "natüüaliç. darf iç auf deem balkóon ráujən?", "es": "Claro. ¿Puedo fumar en el balcón?" },
+        { "who": "Frau Schmidt", "de": "Nein! Im ganzen Haus darf man nicht rauchen.", "say": "nain! im gántsən haus darf man niçt ráujən", "es": "¡No! En toda la casa está prohibido fumar." },
+        { "who": "Tú", "de": "Okay. Und den Müll soll ich trennen, oder?", "say": "okéi. unt deen mül <u>s</u>ol iç trénən, óoda?", "es": "Vale. Y la basura tengo que separarla, ¿no?" },
+        { "who": "Frau Schmidt", "de": "Genau! Papier, Plastik, Bio. Und nach 22 Uhr dürfen Sie keine laute Musik hören.", "say": "gənáu! papíia, plástik, bíio. unt naaj tsváiuntsvántsiç uua dürfən <u>s</u>ii káinə láutə mu<u>s</u>íik höörən", "es": "¡Exacto! Papel, plástico, orgánico. Y después de las 22 h no puede poner música alta." },
+        { "who": "Tú", "de": "Kein Problem, ich mag keine laute Musik. Muss ich die Treppe putzen?", "say": "kain problém, iç maak káinə láutə mu<u>s</u>íik. mus iç dii trépə pútsən?", "es": "No hay problema, no me gusta la música alta. ¿Tengo que limpiar la escalera?" },
+        { "who": "Frau Schmidt", "de": "Nein, das müssen Sie nicht. Das macht der Hausmeister.", "say": "nain, das müsən <u>s</u>ii niçt. das majt deea háusmaista", "es": "No, no hace falta. Eso lo hace el conserje." },
+        { "who": "Tú", "de": "Super. Und … mögen Sie Katzen? 🐱", "say": "<u>s</u>úupa. unt … mööguən <u>s</u>ii kátsən?", "es": "Genial. Y… ¿le gustan los gatos?" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El semáforo de los modales",
+      "title_de": "Die Modalverb-Ampel",
+      "es": "Piensa en un semáforo 🚦. 🟢 <b>darf</b>: vía libre, tienes permiso. 🔴 <b>darf nicht</b>: alto, prohibido. 🟡 <b>muss nicht</b>: tú decides, nadie te obliga. Y <b>sollen</b> es el guardia de tráfico 👮: no es tu idea, es lo que otro te manda. <mark>¿Rojo o ámbar? ¿Prohibido o no hace falta?</mark> Esa pregunta te salva de la trampa.",
+      "de": "Grün: darf. Rot: darf nicht. Gelb: muss nicht. Und sollen: Ein anderer sagt es."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "tablefill",
+      "title": "Conjuga los tres modales",
+      "title_de": "Konjugiere die Modalverben",
+      "icon": "📋",
+      "es": "Completa la tabla. Recuerda: ich = er, sin -t.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Persona", "dürfen", "sollen", "mögen"],
+      "rows": [
+        ["ich", "?darf", "soll", "?mag"],
+        ["du", "?darfst", "?sollst", "magst"],
+        ["er / sie / es", "darf", "?soll", "?mag"],
+        ["wir", "?dürfen", "sollen", "?mögen"],
+        ["ihr", "?dürft", "?sollt", "?mögt"],
+        ["sie / Sie", "dürfen", "?sollen", "mögen"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Permiso, orden o gusto?",
+      "title_de": "Erlaubnis, Auftrag oder Geschmack?",
+      "icon": "⭕",
+      "es": "Rodea el modal que encaja con el sentido de la frase.",
+      "de": "Kreise das richtige Modalverb ein.",
+      "items": [
+        { "q": "Ich [darf|mag] Pizza sehr.", "a": "mag" },
+        { "q": "Hier [darf|mag] man nicht parken.", "a": "darf" },
+        { "q": "Der Arzt sagt, ich [soll|mag] weniger Kaffee trinken.", "a": "soll" },
+        { "q": "[Darf|Mag] ich das Fenster aufmachen? Es ist so warm.", "a": "Darf" },
+        { "q": "Lena [soll|mag] keine Katzen. Sie liebt Hunde.", "a": "mag" },
+        { "q": "Frau Schmidt sagt, wir [dürfen|sollen] den Müll trennen.", "a": "sollen" },
+        { "q": "Kinder [dürfen|mögen] hier nicht spielen. Das ist verboten.", "a": "dürfen" },
+        { "q": "[Magst|Sollst] du Schokolade?", "a": "Magst" },
+        { "q": "Mein Chef sagt, ich [soll|darf] morgen um acht kommen. Er braucht mich.", "a": "soll" },
+        { "q": "Mit 16 [darf|soll] man in Deutschland Bier trinken.", "a": "darf" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Prohibido o no hace falta?",
+      "title_de": "Verboten oder nicht nötig?",
+      "icon": "🚦",
+      "es": "Rodea la forma correcta. Pregúntate: ¿rojo (prohibido) o ámbar (no hace falta)?",
+      "de": "dürfen oder müssen? Kreise ein.",
+      "items": [
+        { "q": "Morgen ist Sonntag. Du [darfst|musst] nicht arbeiten.", "a": "musst" },
+        { "q": "Das ist ein Geheimnis. Du [darfst|musst] es nicht sagen!", "a": "darfst" },
+        { "q": "Im Kino [darf|muss] man nicht telefonieren.", "a": "darf" },
+        { "q": "Es ist warm. Du [darfst|musst] keine Jacke anziehen.", "a": "musst" },
+        { "q": "Der Kaffee ist gratis. Sie [dürfen|müssen] nicht bezahlen.", "a": "müssen" },
+        { "q": "Rauchen verboten! Hier [darf|muss] man nicht rauchen.", "a": "darf" },
+        { "q": "Wir haben genug Brot. Du [darfst|musst] keins kaufen.", "a": "musst" },
+        { "q": "Nach 22 Uhr [dürfen|müssen] wir keine laute Musik machen.", "a": "dürfen" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Conjuga el modal",
+      "title_de": "Ergänze das Modalverb",
+      "icon": "✏️",
+      "es": "Escribe el modal entre paréntesis en la forma correcta.",
+      "de": "Ergänze die richtige Form.",
+      "items": [
+        { "q": "___ ich hier parken? (dürfen)", "a": "Darf" },
+        { "q": "Du ___ mehr Gemüse essen, sagt der Arzt. (sollen)", "a": "sollst" },
+        { "q": "Wir ___ keinen Fisch. (mögen)", "a": "mögen" },
+        { "q": "Ihr ___ hier nicht spielen! (dürfen)", "a": "dürft" },
+        { "q": "Was ___ ich mitbringen? (sollen)", "a": "soll" },
+        { "q": "___ du Jazz? (mögen)", "a": "Magst" },
+        { "q": "Kinder ___ das nicht. (dürfen)", "a": "dürfen" },
+        { "q": "Herr Weber ___ seinen Kaffee schwarz. (mögen)", "a": "mag" },
+        { "q": "Sie ___ dreimal am Tag eine Tablette nehmen. (sollen)", "a": "sollen" },
+        { "q": "___ ihr Pizza? (mögen)", "a": "Mögt" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Carteles",
+      "title_de": "Schilder",
+      "icon": "🪧",
+      "es": "Une cada cartel con la frase que lo explica.",
+      "de": "Was bedeutet das Schild?",
+      "pairs": [
+        ["🚭 Rauchen verboten!", "Hier darf man nicht rauchen."],
+        ["🅿️ Parken erlaubt", "Hier darf man parken."],
+        ["📵 Handy aus!", "Hier darf man nicht telefonieren."],
+        ["🐕 Hunde willkommen", "Hunde dürfen mitkommen."],
+        ["📷 Fotografieren verboten", "Hier darf man keine Fotos machen."],
+        ["🍔 Essen verboten", "Hier darf man nicht essen."],
+        ["🤫 Bitte leise!", "Hier soll man leise sein."]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Cuatro significados",
+      "title_de": "Vier Bedeutungen",
+      "icon": "🧩",
+      "es": "¿Qué expresa cada frase? Escríbela en su columna.",
+      "de": "Was bedeutet der Satz? Sortiere.",
+      "cats": [
+        { "name": "🟢 permiso", "words": ["Du darfst mein Fahrrad nehmen.", "Hier darf man parken.", "Ihr dürft heute früher gehen."] },
+        { "name": "🔴 prohibido", "words": ["Hier darf man nicht rauchen.", "Du darfst das nicht sagen!", "Kinder dürfen hier nicht spielen."] },
+        { "name": "🟡 no hace falta", "words": ["Du musst nicht kommen.", "Sie müssen nicht bezahlen.", "Du brauchst nicht zu kochen."] },
+        { "name": "👮 otro lo quiere", "words": ["Ich soll viel Wasser trinken.", "Wir sollen den Müll trennen.", "Lena soll den Bericht schreiben."] }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "«Du darfst nicht rauchen» significa «no hace falta que fumes».", "a": false, "why": "es una prohibición: no puedes fumar" },
+        { "q": "«Du musst nicht kommen» significa «no hace falta que vengas».", "a": true },
+        { "q": "En singular, dürfen cambia la vocal: ich darf.", "a": true },
+        { "q": "sollen también cambia la vocal en singular.", "a": false, "why": "sollen no cambia: ich soll" },
+        { "q": "«Ich mag Kaffee» significa «me gusta el café».", "a": true },
+        { "q": "En un bar se pide así: «Ich mag einen Kaffee, bitte».", "a": false, "why": "para pedir: Ich möchte einen Kaffee, bitte" },
+        { "q": "«Er darft» es correcto.", "a": false, "why": "con modales, er = ich, sin -t: er darf" },
+        { "q": "«Ich muss nach Hause» es correcto, aunque no tiene infinitivo.", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cuéntalo con sollen",
+      "title_de": "Erzähl es mit sollen",
+      "icon": "🔁",
+      "es": "Alguien da una orden. Cuéntala con sollen, como en el ejemplo: Der Arzt zu mir: „Schlafen Sie mehr!“ → Ich soll mehr schlafen.",
+      "de": "Schreib den Satz mit sollen.",
+      "items": [
+        { "q": "Der Arzt zu mir: „Trinken Sie viel Wasser!“", "a": "Ich soll viel Wasser trinken." },
+        { "q": "Frau Schmidt zu uns: „Trennt den Müll!“", "a": "Wir sollen den Müll trennen." },
+        { "q": "Herr Weber zu Lena: „Schreiben Sie den Bericht!“", "a": "Lena soll den Bericht schreiben." },
+        { "q": "Mama zu mir: „Ruf mich an!“", "a": "Ich soll Mama anrufen." },
+        { "q": "Die Lehrerin zu uns: „Lest den Text!“", "a": "Wir sollen den Text lesen." },
+        { "q": "Sophie zu Jonas: „Komm pünktlich!“", "a": "Jonas soll pünktlich kommen." },
+        { "q": "Der Arzt zu Herrn Weber: „Rauchen Sie nicht mehr!“", "a": "Herr Weber soll nicht mehr rauchen." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. La primera palabra lleva mayúscula.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "man / Hier / rauchen / darf / nicht", "a": "Hier darf man nicht rauchen." },
+        { "q": "ich / Darf / Fenster / aufmachen / das / ?", "a": "Darf ich das Fenster aufmachen?" },
+        { "q": "viel / soll / Ich / schlafen", "a": "Ich soll viel schlafen." },
+        { "q": "Kaffee / Lena / keinen / mag", "a": "Lena mag keinen Kaffee." },
+        { "q": "nicht / Du / kommen / musst / heute", "a": "Du musst heute nicht kommen." },
+        { "q": "ich / Soll / mitbringen / etwas / ?", "a": "Soll ich etwas mitbringen?" },
+        { "q": "Deutsch / kann / Sophie / gut", "a": "Sophie kann gut Deutsch." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error (de forma o de significado). Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Er darft hier parken.", "a": "Er darf hier parken." },
+        { "q": "Ich mag einen Kaffee, bitte.", "a": "Ich möchte einen Kaffee, bitte." },
+        { "q": "Du sollst mehr Sport machst.", "a": "Du sollst mehr Sport machen." },
+        { "q": "Hier man darf nicht rauchen.", "a": "Hier darf man nicht rauchen." },
+        { "q": "Wir mögt keinen Fisch.", "a": "Wir mögen keinen Fisch." },
+        { "q": "Darfst ich hier sitzen?", "a": "Darf ich hier sitzen?" },
+        { "q": "Heute ist Sonntag: Du darfst nicht arbeiten. 😴 (= no hace falta)", "a": "Heute ist Sonntag: Du musst nicht arbeiten." },
+        { "q": "Lena soll den Bericht schreibt.", "a": "Lena soll den Bericht schreiben." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿permiso, prohibición, no hace falta, otro lo quiere o gusto?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "¿Puedo abrir la ventana? <i>(pides permiso)</i>", "a": "Darf ich das Fenster aufmachen?" },
+        { "q": "Aquí no se puede aparcar.", "a": "Hier darf man nicht parken." },
+        { "q": "No hace falta que vengas. <i>(con müssen)</i>", "a": "Du musst nicht kommen." },
+        { "q": "El médico dice que duerma más.", "a": "Der Arzt sagt, ich soll mehr schlafen." },
+        { "q": "¿Te gusta el chocolate?", "a": "Magst du Schokolade?" },
+        { "q": "No me gusta el pescado.", "a": "Ich mag keinen Fisch." },
+        { "q": "¿Llevo algo? <i>(a una fiesta)</i>", "a": "Soll ich etwas mitbringen?" },
+        { "q": "Tengo que irme a casa. <i>(sin infinitivo)</i>", "a": "Ich muss nach Hause." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el cartel de la escalera en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die Hausordnung laut und beantworte die Fragen.",
+      "text_title": "Hausordnung · Frau Schmidt",
+      "text": [
+        "Liebe Mieter! In unserem Haus gibt es Regeln. Im Treppenhaus darf man nicht rauchen. Fahrräder dürfen nicht im Flur stehen, sie sollen in den Keller.",
+        "Von 22 bis 7 Uhr ist Ruhezeit. Dann darf man keine laute Musik hören. Partys? Nur am Wochenende, und Sie sollen die Nachbarn vorher informieren.",
+        "Den Müll sollen Sie bitte trennen! Haustiere? Katzen sind okay, Hunde nicht. Den Hof müssen Sie nicht putzen, das macht der Hausmeister. Ihre Frau Schmidt"
+      ],
+      "items": [
+        { "q": "En la escalera se puede fumar.", "tf": true, "a": false, "why": "Im Treppenhaus darf man nicht rauchen." },
+        { "q": "Las bicis tienen que ir al sótano.", "tf": true, "a": true },
+        { "q": "Los inquilinos tienen que limpiar el patio.", "tf": true, "a": false, "why": "Den Hof müssen Sie nicht putzen." },
+        { "q": "¿Se puede tener un gato?", "a": "Sí: Katzen sind okay." },
+        { "q": "¿Qué hay que hacer antes de una fiesta?", "a": "Informar a los vecinos: Sie sollen die Nachbarn vorher informieren." },
+        { "q": "Copia una frase que significa «no hace falta».", "a": "Den Hof müssen Sie nicht putzen." }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿mag o möchte?",
+      "title_de": "mag oder möchte?",
+      "icon": "☕",
+      "es": "¿Te gusta en general (mag) o lo pides ahora (möchte)? Rodea la forma correcta.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich [mag|möchte] einen Tee, bitte.", "a": "möchte" },
+        { "q": "Ich [mag|möchte] Tee. Ich trinke jeden Tag drei Tassen.", "a": "mag" },
+        { "q": "Jonas [mag|möchte] Lena. Sie ist sehr nett.", "a": "mag" },
+        { "q": "Guten Tag! Ich [mag|möchte] ein Zimmer für zwei Nächte.", "a": "möchte" },
+        { "q": "Sophie [mag|möchte] Hunde. Hunde sind toll!", "a": "mag" },
+        { "q": "Wir [mögen|möchten] bitte zahlen.", "a": "möchten" },
+        { "q": "[Magst|Möchtest] du Rockmusik? — Nein, ich höre lieber Jazz.", "a": "Magst" },
+        { "q": "Herr Weber [mag|möchte] morgen einen Termin um neun.", "a": "möchte" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de normas",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 9 palabras. Cuando encuentres una, di una frase con ella.",
+      "de": "Finde die 9 Wörter.",
+      "words": ["darf", "sollen", "mag", "erlaubt", "verboten", "parken", "rauchen", "Regel", "Arzt"],
+      "clues": ["darf · puede (permiso)", "sollen · tener que (otro lo quiere)", "mag · le gusta", "erlaubt · permitido", "verboten · prohibido", "parken · aparcar", "rauchen · fumar", "die Regel · la norma", "der Arzt · el médico"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases con dürfen, sollen y mögen.",
+      "de": "Schreib Sätze mit dürfen, sollen und mögen.",
+      "items": [
+        { "q": "2 normas de tu casa o de tu trabajo: una permitida y una prohibida.", "lines": 2, "a": "Ej.: Im Büro darf man Kaffee trinken. Aber man darf nicht rauchen." },
+        { "q": "¿Qué te dice el médico (o tu madre)? Usa sollen.", "lines": 2, "a": "Ej.: Der Arzt sagt, ich soll mehr Sport machen und weniger Kaffee trinken." },
+        { "q": "2 cosas que te gustan y 1 que no, con mag.", "lines": 2, "a": "Ej.: Ich mag Berlin und ich mag Döner. Aber ich mag keinen Winter." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Pido permiso con «Darf ich…?» y explico normas con «man darf».", "de": "Darf ich …? Hier darf man …" },
+    { "es": "Distingo nicht dürfen (prohibido) de nicht müssen (no hace falta).", "de": "nicht dürfen ≠ nicht müssen" },
+    { "es": "Cuento lo que otros me mandan con sollen: Ich soll mehr schlafen.", "de": "Der Arzt sagt, ich soll …" },
+    { "es": "Ofrezco ayuda con «Soll ich…?».", "de": "Soll ich dir helfen?" },
+    { "es": "Digo lo que me gusta con mag y pido con möchte.", "de": "Ich mag Kaffee. Ich möchte einen Kaffee." },
+    { "es": "Conjugo darf, soll y mag sin -t en ich y er.", "de": "ich darf, er darf" }
+  ]
+}

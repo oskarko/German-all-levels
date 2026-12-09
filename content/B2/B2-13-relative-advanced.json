@@ -1,0 +1,554 @@
+{
+  "id": "B2-13",
+  "level": "B2",
+  "kind": "grammar",
+  "title": "WAS, WO, WER, WORÜBER",
+  "file_title": "Relativos avanzados was wo wer",
+  "subtitle": "Mehr Relativsätze · cuando no hay sustantivo",
+  "icon": "🧭",
+  "map": {
+    "center": "Si delante no hay un sustantivo «de verdad», el relativo cambia: <b>was</b>, <b>wo</b>, <b>wer</b>, <b>worüber</b>… y <b>dessen</b> = cuyo.",
+    "listen": "alles, was",
+    "nodes": [
+      { "title": "was tras «palabras-todo»", "icon": "📦", "color": "blue", "rows": [["alles, <b>was</b>…", "todo lo que…"], ["nichts, <b>was</b>…", "nada que…"], ["das Beste, <b>was</b>…", "lo mejor que…"]] },
+      { "title": "was = lo cual", "icon": "🔁", "color": "purple", "html": "Jonas kocht, <b>was</b> selten passiert.", "after": "<b>was</b> recoge <mark>toda la frase</mark> anterior." },
+      { "title": "wo = donde", "icon": "📍", "color": "green", "rows": [["die Stadt, <b>wo</b> ich wohne", "= in der"], ["in Berlin, <b>wo</b>…", "ciudades: siempre wo"]] },
+      { "title": "wer …, (der)", "icon": "🙋", "color": "orange", "html": "<b>Wer</b> zu spät kommt, zahlt die Runde.", "after": "Quien… = el que (cualquiera)" },
+      { "title": "wo(r) + preposición", "icon": "🧷", "color": "red", "rows": [["alles, <b>worüber</b> wir reden", "über"], ["…, <b>wofür</b> ich dankbar bin", "für"]], "after": "Tras alles, nichts… o una frase. Nunca con personas." },
+      { "title": "dessen / deren a fondo", "icon": "🐕", "color": "teal", "items": ["mira al <b>dueño</b>, no a la cosa", "<der>der Nachbar</der>, <b>dessen</b> neues Auto…", "mit <b>deren</b> neuem Chef…"], "art": "🔑" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["alles, <s>das</s> ich weiß"],
+      "good": ["alles, <b>was</b> ich weiß"],
+      "note": "Tras alles, nichts, vieles, das Beste o una frase entera, el relativo es <b>was</b>, no das."
+    },
+    "mini": {
+      "es": "Escribe el relativo:",
+      "de": "Schreib das Relativpronomen.",
+      "items": [
+        { "q": "📚 Das ist alles, ___ ich weiß.", "a": "was" },
+        { "q": "🏙️ Köln ist die Stadt, ___ ich wohne.", "a": "wo" },
+        { "q": "⏰ ___ zu spät kommt, zahlt.", "a": "Wer" },
+        { "q": "🤔 alles, ___ ich nachdenke (über)", "a": "worüber" },
+        { "q": "🐕 der Nachbar, ___ Hund bellt", "a": "dessen" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué añadimos en B2?",
+      "title_de": "Was ist neu?",
+      "icon": "🔎",
+      "es": "En → B1-09 aprendiste que el relativo (el «que» de «el compañero <b>que</b> vive en Berlín») copia el género del <b>antecedente</b>, el sustantivo de delante. Pero ¿qué pasa si delante no hay sustantivo? Por ejemplo, «todo <b>lo que</b> sé», «quien llega tarde» o «llegó tarde, <b>lo cual</b> me molestó». Ahí el alemán saca otros relativos: <mark>was, wo, wer y wo- + preposición</mark>. Y de remate, <b>dessen/deren</b> (cuyo) a fondo.",
+      "de": "Ohne richtiges Nomen davor braucht man was, wo, wer oder wo(r) + Präposition. Dazu: dessen und deren genauer.",
+      "formula": ["alles, *was* ich weiß", "die Stadt, *wo* ich wohne", "*Wer* zu spät kommt, zahlt.", "alles, *worüber* wir reden"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · was tras las «palabras-todo»",
+      "title_de": "was nach alles, nichts, etwas…",
+      "icon": "📦",
+      "es": "Hay palabras que no son sustantivos, sino <b>pronombres indefinidos</b>: hablan de cosas sin decir cuáles. Son <b>alles</b> (todo), <b>nichts</b> (nada), <b>etwas</b> (algo), <b>vieles</b> (muchas cosas), <b>einiges</b> (unas cuantas cosas) y <b>manches</b> (algunas cosas). Detrás de ellas el relativo es <mark>was</mark>, nunca das. Piensa en el español «todo <b>lo</b> que»: ese «lo» neutro y sin forma es was. <i>Con etwas oirás a veces das (etwas, das…), pero was es lo más normal.</i>",
+      "de": "Nach alles, nichts, etwas, vieles, einiges und manches steht das Relativpronomen was.",
+      "formula": ["alles + *was* + ich weiß", "nichts + *was* + mich stört"],
+      "examples": [
+        { "de": "Das ist alles, <b>was</b> ich weiß.", "es": "Eso es todo lo que sé.", "icon": "🤷" },
+        { "de": "Es gibt nichts, <b>was</b> mich mehr nervt als die Bahn.", "es": "No hay nada que me saque más de quicio que la Deutsche Bahn.", "icon": "🚆" },
+        { "de": "Vieles, <b>was</b> er sagt, stimmt nicht.", "es": "Mucho de lo que dice no es verdad.", "icon": "🤥" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · was tras «lo mejor», «lo único»…",
+      "title_de": "was nach das Beste, das Einzige…",
+      "icon": "🏆",
+      "es": "Un adjetivo convertido en sustantivo neutro (<b>das Beste</b>, lo mejor; <b>das Einzige</b>, lo único; <b>das Erste</b>, lo primero; <b>das Letzte</b>, lo último; <b>das Schönste</b>, lo más bonito) tampoco es una cosa concreta: es un «lo…». Por eso pide <mark>was</mark>. ¡Ojo a la trampa! Si detrás del adjetivo hay un sustantivo de verdad, vuelves al relativo normal: das beste <b>Buch</b>, <b>das</b> ich kenne. La pregunta clave: ¿hay un sustantivo con mayúscula que no sea un adjetivo disfrazado?",
+      "de": "Nach einem neutralen substantivierten Adjektiv (das Beste, das Einzige) steht was. Mit einem echten Nomen: das, der, die.",
+      "formula": ["das Beste + *was* → lo mejor que", "das beste Buch + *das* → el mejor libro que"],
+      "examples": [
+        { "de": "Das ist das Beste, <b>was</b> mir je passiert ist.", "es": "Es lo mejor que me ha pasado nunca.", "icon": "🥳" },
+        { "de": "Das Einzige, <b>was</b> fehlt, ist der Kaffee.", "es": "Lo único que falta es el café.", "icon": "☕" },
+        { "de": "Das ist der beste Döner, <b>den</b> ich kenne.", "es": "Es el mejor kebab que conozco. <i>(Döner es un sustantivo: den)</i>", "icon": "🥙" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · was = «lo cual» (toda la frase)",
+      "title_de": "was bezieht sich auf den ganzen Satz",
+      "icon": "🔁",
+      "es": "A veces el relativo no comenta una palabra, sino <mark>todo lo que acabas de decir</mark>. En español es «lo cual» o «lo que»: «Jonas ha fregado los platos, lo cual es un milagro». En alemán ese comodín es <b>was</b>, con coma delante y el verbo al final. Truco: si puedes poner «y eso» (und das), es was. <i>No es dass: dass no se refiere a nada de antes, solo presenta una frase (Ich glaube, dass…).</i>",
+      "de": "Wenn sich der Relativsatz auf den ganzen Satz bezieht, steht was: Er kommt zu spät, was mich ärgert.",
+      "formula": ["Satz + , + *was* + … + Verb", "Lena hat gekündigt, *was* niemand erwartet hat."],
+      "examples": [
+        { "de": "Lena hat gekündigt, <b>was</b> niemand erwartet hat.", "es": "Lena ha dejado el trabajo, lo cual nadie se esperaba.", "icon": "📦" },
+        { "de": "Der Zug hatte zwei Stunden Verspätung, <b>was</b> mich nicht überrascht hat.", "es": "El tren llevaba dos horas de retraso, cosa que no me sorprendió.", "icon": "🚆" },
+        { "de": "Jonas hat den Müll rausgebracht, <b>was</b> sehr selten vorkommt.", "es": "Jonas ha sacado la basura, lo cual pasa muy pocas veces.", "icon": "🗑️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · wo(r) + preposición",
+      "title_de": "wo(r) + Präposition",
+      "icon": "🧷",
+      "es": "¿Y si el verbo de la relativa lleva preposición (sprechen <b>über</b>, sich freuen <b>auf</b>, danken <b>für</b>) y delante hay alles, nichts, etwas o una frase entera? Entonces no se dice «über was» en un texto cuidado, sino que se pega <mark>wo- + preposición</mark>: <b>worüber, worauf, wofür, womit, wovon</b>. Si la preposición empieza por vocal, se mete una <b>r</b> de pegamento: wo + r + über = <b>worüber</b> <code>vorüüba</code>, wo + r + an = <b>woran</b> <code>vorán</code>. <em>Con personas, nunca</em>: der Kollege, <b>mit dem</b> ich arbeite.",
+      "de": "Nach was-Wörtern oder einem ganzen Satz: wo(r) + Präposition (worüber, wofür). Bei Personen: Präposition + der/die/das.",
+      "formula": ["wo + *für* → wofür", "wo + *r* + *über* → worüber"],
+      "examples": [
+        { "de": "Das ist alles, <b>worüber</b> wir gesprochen haben.", "say": "vorüüba", "es": "Eso es todo de lo que hemos hablado.", "icon": "💬" },
+        { "de": "Es gibt nichts, <b>worauf</b> ich mich mehr freue als auf den Urlaub.", "say": "voráuf", "es": "No hay nada que me haga más ilusión que las vacaciones.", "icon": "🏖️" },
+        { "de": "Sophie hat mir beim Umzug geholfen, <b>wofür</b> ich ihr sehr dankbar bin.", "say": "vofüüa", "es": "Sophie me ayudó con la mudanza, cosa que le agradezco mucho.", "icon": "📦" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · wo para lugares",
+      "title_de": "wo für Orte",
+      "icon": "📍",
+      "es": "Para lugares tienes dos opciones igual de buenas: preposición + relativo (die Stadt, <b>in der</b> ich wohne) o el cómodo <mark>wo</mark> (die Stadt, <b>wo</b> ich wohne), igual que «donde». Con <b>nombres de ciudades y países</b>, que no llevan artículo, solo vale wo: in Berlin, wo… Si hay movimiento, usa <b>wohin</b> (adonde) y <b>woher</b> (de donde). <i>En el habla oirás wo también para el tiempo (in dem Moment, wo…). En un texto formal, mejor als o an dem.</i>",
+      "de": "Bei Orten: wo oder Präposition + Relativpronomen. Nach Städten und Ländern nur wo, wohin, woher.",
+      "formula": ["die Stadt, *in der* ich wohne", "= die Stadt, *wo* ich wohne", "nach Hamburg, *woher*…"],
+      "examples": [
+        { "de": "Das ist das Café, <b>wo</b> wir uns kennengelernt haben.", "es": "Esta es la cafetería donde nos conocimos.", "icon": "☕" },
+        { "de": "Ich fahre nach München, <b>wo</b> Sophie wohnt.", "es": "Voy a Múnich, donde vive Sophie.", "icon": "🥨" },
+        { "de": "Sie zieht nach Hamburg, <b>woher</b> ihr Mann kommt.", "say": "vohéea", "es": "Se muda a Hamburgo, de donde es su marido.", "icon": "⚓" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · wer y was sin nada delante",
+      "title_de": "wer … (der) · was … (das)",
+      "icon": "🙋",
+      "es": "«<b>Quien</b> llega tarde paga la ronda». No hay antecedente: hablamos de <b>cualquier persona</b>. En alemán es <mark>wer</mark>, y la frase principal puede repetir <b>der</b> (el que). Regla: si wer y der tienen el <b>mismo caso</b> (los dos sujeto), el der se puede quitar. Si no, es obligatorio y va en su caso: <b>Wem</b> das nicht passt, <b>der</b> kann gehen. Wer cambia como der: <b>wer</b> (nominativo), <b>wen</b> (acusativo), <b>wem</b> (dativo). Lo mismo con cosas: <b>was</b> … (<b>das</b>) = lo que… Y aparece en muchos refranes.",
+      "de": "Wer … (der) für Personen, was … (das) für Sachen. Bei verschiedenem Kasus muss der/dem/den stehen.",
+      "formula": ["*Wer* zu spät kommt, (*der*) zahlt.", "*Wem* es nicht passt, *der* kann gehen.", "*Was* du sagst, (*das*) stimmt."],
+      "examples": [
+        { "de": "<b>Wer</b> A sagt, muss auch B sagen.", "es": "Quien dice A tiene que decir B. <i>(Lo empezado hay que acabarlo.)</i>", "icon": "🔤" },
+        { "de": "<b>Wer</b> mitkommen will, <b>dem</b> schicke ich den Link.", "es": "A quien quiera venir le mando el enlace.", "icon": "🔗" },
+        { "de": "<b>Was</b> du heute kannst besorgen, <b>das</b> verschiebe nicht auf morgen.", "es": "No dejes para mañana lo que puedas hacer hoy. <i>(refrán, con orden antiguo)</i>", "icon": "📅" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · dessen y deren a fondo",
+      "title_de": "dessen und deren genau",
+      "icon": "🐕",
+      "es": "Ya sabes que dessen/deren = «cuyo» (→ B1-09). Ahora, los tres detalles que separan un B1 de un B2. <b>Uno</b>: miran al <mark>dueño</mark>, no a la cosa. «Cuyo» concuerda con lo poseído (cuya madre); dessen/deren, con el dueño: der Mann, <b>dessen</b> Mutter… <b>Dos</b>: el sustantivo de detrás va sin artículo y su adjetivo toma la terminación <b>fuerte</b>, la que lleva cuando no hay artículo (→ B1-08): dessen neu<b>es</b> Auto, deren klein<b>er</b> Sohn. <b>Tres</b>: dessen/deren <b>no</b> cambian nunca. Lo que cambia es lo de detrás.",
+      "de": "dessen (der, das) und deren (die, Plural) richten sich nach dem Besitzer. Das Adjektiv danach hat die starke Endung.",
+      "formula": ["der Nachbar → *dessen* neues Auto", "die Kollegin → *deren* kleiner Sohn"],
+      "examples": [
+        { "de": "Herr Weber, <b>dessen</b> Sekretärin krank ist, ist total gestresst.", "say": "désən", "es": "El señor Weber, cuya secretaria está de baja, está estresadísimo.", "icon": "😵" },
+        { "de": "Mein Nachbar, <b>dessen</b> neues Auto vor der Tür steht, ist sehr stolz.", "es": "Mi vecino, cuyo coche nuevo está delante de la puerta, está muy orgulloso.", "icon": "🚗" },
+        { "de": "Frau Schmidt, <b>deren</b> Regeln jeder im Haus kennt, ist streng.", "say": "déerən", "es": "La señora Schmidt, cuyas normas conoce todo el edificio, es estricta.", "icon": "🗑️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Preposición + dessen/deren",
+      "title_de": "Präposition + dessen/deren",
+      "icon": "🧩",
+      "es": "Es la relativa con genitivo más típica del alemán escrito: una preposición delante y luego dessen/deren + sustantivo. Hay <mark>dos casos a la vez</mark>, y cada uno manda en lo suyo. dessen/deren no cambia: va en genitivo y solo dice «del dueño». El sustantivo de detrás va en el caso que pide la preposición: mit + dativo → mit dessen neu<b>em</b> Laptop. Es como «la empresa <b>con cuyo</b> jefe hablé». Suena formal: en el habla se prefiere «die Firma, mit deren Chef…» en informes y «… und mit dem Chef habe ich gesprochen» en el bar.",
+      "de": "Präposition + dessen/deren + Nomen: Das Nomen steht im Kasus der Präposition (mit dessen neuem Laptop).",
+      "formula": ["mit + *dessen* + neuem Laptop", "bei + *deren* + Kunden"],
+      "examples": [
+        { "de": "Das ist die Firma, bei <b>deren</b> Gründung ich dabei war.", "es": "Es la empresa en cuya fundación estuve presente.", "icon": "🏢" },
+        { "de": "Herr Weber, von <b>dessen</b> Entscheidung alles abhängt, ist im Urlaub.", "es": "El señor Weber, de cuya decisión depende todo, está de vacaciones.", "icon": "🏝️" },
+        { "de": "Jonas, mit <b>dessen</b> altem Fahrrad ich fahre, will es zurück.", "es": "Jonas, con cuya bici vieja voy, la quiere de vuelta.", "icon": "🚲" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "¿Qué relativo uso?",
+      "title_de": "Welches Relativpronomen?",
+      "icon": "🧭",
+      "head": ["Delante hay…", "Relativo", "Con preposición", "Ejemplo"],
+      "rows": [
+        ["un sustantivo (persona o cosa)", "der, die, das, den, dem, denen", "mit dem, für die…", "der Kollege, <b>mit dem</b> ich arbeite"],
+        ["alles, nichts, etwas, vieles, einiges, manches", "<b>was</b>", "<b>wo(r)</b> + prep.", "alles, <b>was</b> / <b>worüber</b> wir reden"],
+        ["das Beste, das Einzige, das Erste…", "<b>was</b>", "<b>wo(r)</b> + prep.", "das Einzige, <b>was</b> fehlt"],
+        ["una frase entera", "<b>was</b> (lo cual)", "<b>wo(r)</b> + prep.", "…, <b>wofür</b> ich dankbar bin"],
+        ["un lugar", "<b>wo</b> o in dem / in der", "wohin, woher", "die Stadt, <b>wo</b> ich wohne"],
+        ["una ciudad o un país", "solo <b>wo</b>", "wohin, woher", "in Berlin, <b>wo</b>…"],
+        ["nada (= quien, cualquiera)", "<b>wer</b>, wen, wem", "+ (der, den, dem)", "<b>Wer</b> zu spät kommt, zahlt."],
+        ["nada (= lo que)", "<b>was</b>", "+ (das)", "<b>Was</b> du sagst, stimmt."],
+        ["un dueño masculino o neutro", "<b>dessen</b> + sustantivo", "mit dessen…", "der Nachbar, <b>dessen</b> Hund…"],
+        ["un dueño femenino o plural", "<b>deren</b> + sustantivo", "bei deren…", "die Firma, <b>deren</b> Chef…"]
+      ],
+      "note": "Pregunta mágica: ¿hay delante un sustantivo de verdad? Sí → der/die/das. No → was, wo, wer.",
+      "note_de": "Gibt es ein echtes Nomen davor? Ja → der/die/das. Nein → was, wo, wer."
+    },
+    {
+      "t": "compare",
+      "title": "das o was",
+      "title_de": "das oder was?",
+      "es": "Mira solo lo que hay justo delante de la coma.",
+      "de": "Schau, was direkt vor dem Komma steht.",
+      "cols": [
+        { "head": "Sustantivo de verdad → das", "color": "green", "items": ["<das>das Buch</das>, <b>das</b> ich lese", "das beste <b>Buch</b>, <b>das</b> ich kenne", "<das>das Problem</das>, <b>das</b> wir haben", "das einzige <b>Kind</b>, <b>das</b> kommt"] },
+        { "head": "Palabra-todo o frase → was", "color": "blue", "items": ["alles, <b>was</b> ich lese", "das Beste, <b>was</b> ich kenne", "nichts, <b>was</b> wir haben", "Er kommt, <b>was</b> mich freut."] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Las piezas del puzle",
+      "title_de": "Die Bausteine",
+      "icon": "🧰",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "alles, was", "es": "todo lo que", "icon": "📦" },
+        { "de": "nichts, was", "es": "nada que", "icon": "🚫" },
+        { "de": "vieles, was", "es": "mucho de lo que", "icon": "📚" },
+        { "de": "das Einzige, was", "es": "lo único que", "icon": "☝️", "say": "das 'áintsigə" },
+        { "de": "worüber (über)", "es": "de lo que, sobre lo que", "icon": "💬", "say": "vorüüba" },
+        { "de": "woran (an)", "es": "en lo que", "icon": "🤔", "say": "vorán" },
+        { "de": "worauf (auf)", "es": "lo que (esperar, alegrarse)", "icon": "⏳", "say": "voráuf" },
+        { "de": "wofür (für)", "es": "por lo que, para lo que", "icon": "🙏", "say": "vofüüa" },
+        { "de": "womit (mit)", "es": "con lo que", "icon": "🔧", "say": "vomít" },
+        { "de": "wovon (von)", "es": "de lo que", "icon": "💭", "say": "vofón" },
+        { "de": "wohin / woher", "es": "adonde / de donde", "icon": "🧭", "say": "vohín / vohéea" },
+        { "de": "dessen / deren", "es": "cuyo, cuya, cuyos, cuyas", "icon": "🔑", "say": "désən / déerən" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Hast du etwas gefunden, was dir gefällt?", "es": "¿Has encontrado algo que te guste?", "icon": "🛍️" },
+        { "de": "Das Erste, was ich morgens brauche, ist Kaffee.", "es": "Lo primero que necesito por las mañanas es café.", "icon": "☕" },
+        { "de": "Mehmet hat mir einen Tee spendiert, was echt nett war.", "es": "Mehmet me invitó a un té, cosa que fue todo un detalle.", "icon": "🫖" },
+        { "de": "Das ist etwas, woran ich mich erst gewöhnen muss.", "es": "Es algo a lo que todavía tengo que acostumbrarme.", "icon": "🔔" },
+        { "de": "Ich habe den Job bekommen, womit niemand gerechnet hat.", "es": "Me dieron el trabajo, con lo que no contaba nadie.", "icon": "🎉" },
+        { "de": "In Berlin, wo ich seit drei Jahren wohne, ist immer etwas los.", "es": "En Berlín, donde vivo desde hace tres años, siempre pasa algo.", "icon": "🐻" },
+        { "de": "Wer die Regeln nicht kennt, fragt am besten Frau Schmidt.", "es": "Quien no conozca las normas, mejor que pregunte a la señora Schmidt.", "icon": "🗑️" },
+        { "de": "Wem das nicht gefällt, der kann sich gern beschweren.", "es": "A quien no le guste, que se queje si quiere.", "icon": "😤" },
+        { "de": "Das ist die Kollegin, deren Präsentation alle begeistert hat.", "es": "Es la compañera cuya presentación entusiasmó a todo el mundo.", "icon": "📊" },
+        { "de": "Die Nachbarn, deren Kinder nachts Schlagzeug spielen, sind trotzdem nett.", "es": "Los vecinos, cuyos hijos tocan la batería por la noche, son majos igualmente.", "icon": "🥁" },
+        { "de": "Was mich an Deutschland überrascht hat, ist die Pünktlichkeit… außer bei der Bahn.", "es": "Lo que me sorprendió de Alemania es la puntualidad… menos en la Deutsche Bahn.", "icon": "⏱️" },
+        { "de": "Das ist das Schönste, was du je zu mir gesagt hast.", "es": "Es lo más bonito que me has dicho nunca.", "icon": "💕" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        { "bad": "alles, das ich weiß", "good": "alles, <b>was</b> ich weiß", "why": "Tras alles, nichts, vieles… el relativo es was.", "why_de": "Nach alles steht was." },
+        { "bad": "das beste Bier, was ich kenne", "good": "das beste Bier, <b>das</b> ich kenne", "why": "Aquí hay un sustantivo de verdad (Bier): relativo normal.", "why_de": "Mit echtem Nomen: das." },
+        { "bad": "Er hat gekündigt, das niemand versteht.", "good": "Er hat gekündigt, <b>was</b> niemand versteht.", "why": "Se refiere a toda la frase: was (lo cual).", "why_de": "Bezug auf den ganzen Satz: was." },
+        { "bad": "der Kollege, womit ich arbeite", "good": "der Kollege, <b>mit dem</b> ich arbeite", "why": "wo- + preposición nunca va con personas ni, en buen alemán, tras un sustantivo.", "why_de": "Bei Personen: Präposition + Relativpronomen." },
+        { "bad": "Herr Weber, deren Sekretärin krank ist", "good": "Herr Weber, <b>dessen</b> Sekretärin krank ist", "why": "Manda el dueño (Herr Weber, masculino), no la secretaria.", "why_de": "dessen richtet sich nach dem Besitzer." },
+        { "bad": "mein Nachbar, dessen der Hund bellt", "good": "mein Nachbar, <b>dessen Hund</b> bellt", "why": "Tras dessen/deren, el sustantivo va sin artículo.", "why_de": "Nach dessen/deren kein Artikel." },
+        { "bad": "Wer mitkommen will, der schicke ich den Link.", "good": "Wer mitkommen will, <b>dem</b> schicke ich den Link.", "why": "schicken pide dativo (a quién): dem. Casos distintos → el der es obligatorio y cambia.", "why_de": "Anderer Kasus: dem." },
+        { "bad": "in Berlin, in dem ich wohne", "good": "in Berlin, <b>wo</b> ich wohne", "why": "Con ciudades y países (sin artículo) solo vale wo.", "why_de": "Nach Städten und Ländern: wo." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "El árbol de decisión",
+      "title_de": "Der Entscheidungsbaum",
+      "color": "orange",
+      "items": [
+        { "es": "Mira justo delante de la coma. ¿Es un <b>sustantivo de verdad</b>? → der/die/das en su caso (→ B1-09).", "de": "Echtes Nomen? → der, die, das." },
+        { "es": "¿Es <b>alles, nichts, etwas, vieles</b> o <b>das Beste</b> y compañía? → <b>was</b>.", "de": "alles, nichts, das Beste → was." },
+        { "es": "¿Comentas <b>toda la frase</b> anterior (lo cual)? → <b>was</b>.", "de": "Ganzer Satz → was." },
+        { "es": "¿Es un <b>lugar</b>? → <b>wo</b> (con ciudades y países, obligatorio).", "de": "Ort → wo." },
+        { "es": "¿El verbo lleva <b>preposición</b> y delante hay was o una frase? → <b>wo(r) + preposición</b>.", "de": "Präposition nach was → wo(r) + Präposition." },
+        { "es": "¿«Cuyo»? → busca al <b>dueño</b>: dessen (der/das) o deren (die/plural).", "de": "Besitz → dessen oder deren." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Cotilleo en la cocina de la oficina",
+      "title_de": "Klatsch in der Büroküche",
+      "lines": [
+        { "who": "Lena", "de": "Hast du schon gehört? Tobias hat gekündigt, was keiner verstanden hat.", "es": "¿Te has enterado? Tobias se ha despedido, cosa que nadie ha entendido." },
+        { "who": "Tú", "de": "Echt? Tobias, dessen Projekt gerade so gut läuft?", "es": "¿En serio? ¿Tobias, cuyo proyecto va tan bien ahora?" },
+        { "who": "Lena", "de": "Genau der. Er zieht nach Lissabon, wo seine Freundin lebt.", "es": "Ese mismo. Se muda a Lisboa, donde vive su novia." },
+        { "who": "Tú", "de": "Das ist das Romantischste, was ich diese Woche gehört habe.", "es": "Es lo más romántico que he oído esta semana." },
+        { "who": "Lena", "de": "Und das Einzige, worüber Herr Weber redet, ist sein Nachfolger.", "es": "Y lo único de lo que habla el señor Weber es de su sucesor." },
+        { "who": "Tú", "de": "Wer das Projekt übernimmt, der hat viel Arbeit.", "es": "Quien se quede con el proyecto va a tener mucho trabajo." },
+        { "who": "Lena", "de": "Tja… Weber sucht jemanden, dessen Deutsch richtig gut ist.", "es": "Pues… Weber busca a alguien cuyo alemán sea muy bueno." },
+        { "who": "Tú", "de": "Moment mal. Warum schaust du mich so an? 😅", "es": "Un momento. ¿Por qué me miras así?" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El portero de discoteca",
+      "title_de": "Der Türsteher",
+      "es": "Imagina que la coma es la puerta de una discoteca y el relativo, el portero 🕶️. Primero mira <b>quién llega</b>. ¿Un sustantivo de verdad, con nombre y apellido (<der>der Kollege</der>)? Entra con el pase de siempre: der, die, das. ¿Alguien sin cara, como alles, nichts, das Beste o una frase entera? Pase especial: <mark>was</mark>. ¿Un sitio? <mark>wo</mark>. ¿Cualquiera que pase por ahí? <mark>wer</mark>. ¿Y si viene con su perro? El portero pregunta de <b>quién</b> es: <b>dessen</b> o <b>deren</b>.",
+      "de": "Der Türsteher fragt: Echtes Nomen? → der/die/das. Kein Nomen? → was, wo, wer."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿das o was?",
+      "title_de": "das oder was?",
+      "icon": "⭕",
+      "es": "Rodea el relativo correcto. Pregúntate: ¿hay delante un sustantivo de verdad?",
+      "de": "Kreise das richtige Relativpronomen ein.",
+      "items": [
+        { "q": "Das ist alles, [das|was] ich weiß.", "a": "was" },
+        { "q": "Das Buch, [das|was] du mir geliehen hast, ist super.", "a": "das" },
+        { "q": "Nichts, [das|was] er sagt, ist wahr.", "a": "was" },
+        { "q": "Das Auto, [das|was] vor der Tür steht, gehört Herrn Weber.", "a": "das" },
+        { "q": "Das ist das Beste, [das|was] ich je gegessen habe.", "a": "was" },
+        { "q": "Das ist der beste Döner, [den|was] ich je gegessen habe.", "a": "den" },
+        { "q": "Er hat die Prüfung bestanden, [das|was] uns alle freut.", "a": "was" },
+        { "q": "Vieles, [das|was] in der Zeitung steht, stimmt nicht.", "a": "was" },
+        { "q": "Das Einzige, [das|was] mich stört, ist der Lärm.", "a": "was" },
+        { "q": "Das Haus, [das|was] wir gekauft haben, ist alt.", "a": "das" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿dessen o deren?",
+      "title_de": "dessen oder deren?",
+      "icon": "🔑",
+      "es": "¿Qué «cuyo» pide cada dueño? Escribe cada palabra en su columna.",
+      "de": "Welches Relativpronomen passt zum Besitzer?",
+      "cats": [
+        { "name": "dessen (der, das)", "words": ["der Nachbar", "das Kind", "der Chef", "das Unternehmen", "der Mitbewohner", "das Land"] },
+        { "name": "deren (die, plural)", "words": ["die Firma", "die Kollegin", "die Eltern", "die Stadt", "die Kunden", "die Vermieterin"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Verbo y wo-palabra",
+      "title_de": "Verb und wo-Wort",
+      "icon": "🔗",
+      "es": "Une cada verbo con su preposición y la wo-palabra que le toca.",
+      "de": "Verbinde das Verb mit dem passenden wo-Wort.",
+      "pairs": [
+        ["denken an", "woran"],
+        ["warten auf", "worauf"],
+        ["sich ärgern über", "worüber"],
+        ["träumen von", "wovon"],
+        ["sich bedanken für", "wofür"],
+        ["rechnen mit", "womit"],
+        ["beitragen zu", "wozu"],
+        ["bestehen aus", "woraus"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El relativo que falta",
+      "title_de": "Welches Wort fehlt?",
+      "icon": "✏️",
+      "es": "Completa con was, wo, wer, dessen o deren.",
+      "de": "Ergänze mit was, wo, wer, dessen oder deren.",
+      "bank": ["was", "wo", "wer", "dessen", "deren"],
+      "items": [
+        { "q": "Ich wohne in Köln, ___ es viel regnet.", "a": "wo" },
+        { "q": "Das ist alles, ___ ich dazu sagen kann.", "a": "was" },
+        { "q": "___ Hunger hat, kann sich in der Küche etwas nehmen.", "a": "Wer" },
+        { "q": "Herr Weber, ___ Büro im dritten Stock ist, hat heute Geburtstag.", "a": "dessen" },
+        { "q": "Lena, ___ Bruder in Wien lebt, fährt oft nach Österreich.", "a": "deren" },
+        { "q": "Mein Laptop ist schon wieder kaputt, ___ mich wirklich ärgert.", "a": "was" },
+        { "q": "Wir fahren nach Hamburg, ___ Jonas' Eltern wohnen.", "a": "wo" },
+        { "q": "Die Nachbarn, ___ Kinder immer laut sind, sind trotzdem nett.", "a": "deren" },
+        { "q": "___ nicht kommen kann, sagt bitte vorher Bescheid.", "a": "Wer" },
+        { "q": "Das Kind, ___ Fahrrad im Hof steht, heißt Leo.", "a": "dessen" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "wo(r) + preposición",
+      "title_de": "wo(r) + Präposition",
+      "icon": "🧷",
+      "es": "Mira la pista del verbo y escribe la wo-palabra.",
+      "de": "Schau auf das Verb und schreib das wo-Wort.",
+      "items": [
+        { "q": "Das ist alles, ___ ich mich interessiere.", "hint": "sich interessieren für", "a": "wofür" },
+        { "q": "Es gibt nichts, ___ ich mich mehr freue als auf Weihnachten.", "hint": "sich freuen auf", "a": "worauf" },
+        { "q": "Sie hat mir geholfen, ___ ich ihr sehr dankbar bin.", "hint": "dankbar sein für", "a": "wofür" },
+        { "q": "Das ist etwas, ___ ich mich nie gewöhnen werde.", "hint": "sich gewöhnen an", "a": "woran" },
+        { "q": "Er hat den Termin vergessen, ___ sich Herr Weber sehr geärgert hat.", "hint": "sich ärgern über", "a": "worüber" },
+        { "q": "Ein Haus am See ist das Einzige, ___ ich träume.", "hint": "träumen von", "a": "wovon" },
+        { "q": "Es gibt vieles, ___ wir noch sprechen müssen.", "hint": "sprechen über", "a": "worüber" },
+        { "q": "Das ist etwas, ___ niemand gerechnet hat.", "hint": "rechnen mit", "a": "womit" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "wer, wem, wen… y der, dem, den",
+      "title_de": "wer, wem, wen – der, dem, den",
+      "icon": "🙋",
+      "es": "Rodea la forma correcta. Mira qué caso pide cada verbo.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "[Wer|Wem|Wen] zu spät kommt, zahlt die Runde.", "a": "Wer" },
+        { "q": "[Wer|Wem|Wen] das nicht gefällt, der kann gehen.", "a": "Wem" },
+        { "q": "[Wer|Wem|Wen] ich einlade, der muss pünktlich sein.", "a": "Wen" },
+        { "q": "Wer mitkommen will, [der|dem|den] schicke ich den Link.", "a": "dem" },
+        { "q": "Wer viel arbeitet, [der|dem|den] braucht Urlaub.", "a": "der" },
+        { "q": "Wem ich helfe, [der|dem|den] muss mir auch helfen.", "a": "der" },
+        { "q": "Wer lügt, [der|dem|den] glaubt man nicht.", "a": "dem" },
+        { "q": "Wer schläft, [der|dem|den] stört man nicht.", "a": "den" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "dessen/deren + adjetivo",
+      "title_de": "dessen/deren + Adjektiv",
+      "icon": "📋",
+      "wide": true,
+      "es": "Elige dessen o deren y pon la terminación fuerte al adjetivo.",
+      "de": "dessen oder deren? Und die starke Adjektivendung.",
+      "head": ["Dueño", "dessen o deren", "Adjetivo + sustantivo (caso)", "Forma correcta"],
+      "rows": [
+        ["der Nachbar", "?dessen", "neu + Auto (nominativo)", "?neues Auto"],
+        ["die Kollegin", "?deren", "klein + Sohn (nominativo)", "?kleiner Sohn"],
+        ["das Kind", "?dessen", "alt + Fahrrad (acusativo)", "?altes Fahrrad"],
+        ["die Eltern", "?deren", "groß + Garten (acusativo)", "?großen Garten"],
+        ["der Chef", "?dessen", "mit + neu + Assistentin (dativo)", "?mit dessen neuer Assistentin"],
+        ["die Firma", "?deren", "wichtig + Kunden (plural, nominativo)", "?wichtige Kunden"],
+        ["das Hotel", "?dessen", "auf + schön + Terrasse (dativo)", "?auf dessen schöner Terrasse"],
+        ["die Mitbewohner", "?deren", "laut + Musik (acusativo)", "?laute Musik"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Tras alles, nichts y vieles el relativo es was.", "a": true },
+        { "q": "«das beste Buch, was ich kenne» es la forma correcta.", "a": false, "why": "Buch es un sustantivo de verdad: das beste Buch, das ich kenne." },
+        { "q": "was puede referirse a toda la frase anterior.", "a": true },
+        { "q": "Con personas puedes decir «der Kollege, womit ich arbeite».", "a": false, "why": "Con personas: mit dem." },
+        { "q": "Tras el nombre de una ciudad se usa wo: «in Berlin, wo…».", "a": true },
+        { "q": "dessen concuerda con lo poseído, como «cuyo».", "a": false, "why": "Mira al dueño: der Mann, dessen Mutter…" },
+        { "q": "Tras dessen el sustantivo lleva artículo: «dessen der Hund».", "a": false, "why": "Sin artículo: dessen Hund." },
+        { "q": "En «Wer zu spät kommt, zahlt» se puede quitar der porque los dos son nominativo.", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Une las dos frases",
+      "title_de": "Verbinde die Sätze",
+      "icon": "🔁",
+      "es": "Une las dos frases con was, wo o wo(r) + preposición. Ojo al verbo: va al final.",
+      "de": "Verbinde die Sätze mit was, wo oder wo(r) + Präposition.",
+      "items": [
+        { "q": "Jonas hat gekocht. Das hat alle überrascht.", "a": "Jonas hat gekocht, was alle überrascht hat." },
+        { "q": "Der Zug hatte Verspätung. Darüber hat sich Lena geärgert.", "a": "Der Zug hatte Verspätung, worüber sich Lena geärgert hat." },
+        { "q": "Sophie hat mir eine Karte geschrieben. Darüber habe ich mich gefreut.", "a": "Sophie hat mir eine Karte geschrieben, worüber ich mich gefreut habe." },
+        { "q": "Mehmet hat uns Tee gegeben. Dafür sind wir ihm dankbar.", "a": "Mehmet hat uns Tee gegeben, wofür wir ihm dankbar sind." },
+        { "q": "Ich habe den Job bekommen. Damit hat niemand gerechnet.", "a": "Ich habe den Job bekommen, womit niemand gerechnet hat." },
+        { "q": "Frau Schmidt hat die Regeln geändert. Das finde ich unnötig.", "a": "Frau Schmidt hat die Regeln geändert, was ich unnötig finde." },
+        { "q": "Ich wohne in Berlin. Dort ist immer etwas los.", "a": "Ich wohne in Berlin, wo immer etwas los ist." },
+        { "q": "Sophie studiert in Wien. Von dort kommt auch ihr Freund.", "a": "Sophie studiert in Wien, woher auch ihr Freund kommt." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. No olvides las comas.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "alles / was / Das / ist / weiß / ich", "a": "Das ist alles, was ich weiß." },
+        { "q": "kommt / zahlt / zu / Wer / spät", "a": "Wer zu spät kommt, zahlt." },
+        { "q": "wo / Das / Café / ist / das / wir / uns / kennengelernt / haben", "a": "Das ist das Café, wo wir uns kennengelernt haben." },
+        { "q": "fehlt / Das / was / Einzige / ist / Kaffee / der", "a": "Das Einzige, was fehlt, ist der Kaffee." },
+        { "q": "Er / was / gekündigt / niemand / hat / versteht", "a": "Er hat gekündigt, was niemand versteht." },
+        { "q": "Hund / dessen / bellt / Nachbar / Der / laut / nett / ist", "a": "Der Nachbar, dessen Hund laut bellt, ist nett." },
+        { "q": "nichts / worauf / Es / gibt / ich / freue / mich", "a": "Es gibt nichts, worauf ich mich freue." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Das ist alles, das ich weiß.", "a": "Das ist alles, was ich weiß." },
+        { "q": "Das ist das beste Bier, was ich kenne.", "a": "Das ist das beste Bier, das ich kenne." },
+        { "q": "Der Kollege, womit ich arbeite, ist nett.", "a": "Der Kollege, mit dem ich arbeite, ist nett." },
+        { "q": "Herr Weber, deren Sekretärin krank ist, ist gestresst.", "a": "Herr Weber, dessen Sekretärin krank ist, ist gestresst." },
+        { "q": "Die Nachbarin, dessen Hund bellt, ist sehr nett.", "a": "Die Nachbarin, deren Hund bellt, ist sehr nett." },
+        { "q": "Mein Nachbar, dessen der Hund bellt, ist nett.", "a": "Mein Nachbar, dessen Hund bellt, ist nett." },
+        { "q": "Wer mitkommen will, der schicke ich den Link.", "a": "Wer mitkommen will, dem schicke ich den Link." },
+        { "q": "Er hat gekündigt, das niemand verstanden hat.", "a": "Er hat gekündigt, was niemand verstanden hat." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, aplica el árbol de decisión.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Eso es todo lo que necesito.", "a": "Das ist alles, was ich brauche." },
+        { "q": "Lo único que me molesta es el ruido.", "a": "Das Einzige, was mich stört, ist der Lärm." },
+        { "q": "Quien no tenga tiempo puede irse a casa.", "a": "Wer keine Zeit hat, kann nach Hause gehen." },
+        { "q": "Llegó tarde, lo cual no sorprendió a nadie.", "a": "Er ist zu spät gekommen, was niemanden überrascht hat." },
+        { "q": "Vivo en Hamburgo, donde llueve mucho.", "a": "Ich wohne in Hamburg, wo es viel regnet." },
+        { "q": "La señora Schmidt, cuyas normas conoce todo el mundo, es la casera.", "a": "Frau Schmidt, deren Regeln jeder kennt, ist die Vermieterin." },
+        { "q": "Es algo con lo que nadie contaba.", "a": "Das ist etwas, womit niemand gerechnet hat." },
+        { "q": "Mi vecino, cuyo coche nuevo está delante de la puerta, es muy simpático.", "a": "Mein Nachbar, dessen neues Auto vor der Tür steht, ist sehr nett." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el correo de Lena a su equipo. Después marca V o F y contesta.",
+      "de": "Lies die E-Mail und beantworte die Fragen.",
+      "text_title": "Mein letzter Tag",
+      "text": [
+        "Liebes Team, heute ist mein letzter Tag hier, was mir ehrlich gesagt nicht leichtfällt. Alles, was ich in den letzten vier Jahren gelernt habe, habe ich euch zu verdanken.",
+        "Ich ziehe nach Leipzig, wo meine Schwester wohnt und wo ich ein neues Start-up gründe. Das ist etwas, wovon ich schon lange träume.",
+        "Besonders danke ich Herrn Weber, dessen Geduld wirklich legendär ist, und Mehmet, ohne dessen Döner ich die Deadlines nie geschafft hätte. Wer mich besuchen will, ist herzlich willkommen! Eure Lena"
+      ],
+      "items": [
+        { "q": "A Lena le resulta fácil irse.", "tf": true, "a": false, "why": "…was mir ehrlich gesagt nicht leichtfällt." },
+        { "q": "La hermana de Lena vive en Leipzig.", "tf": true, "a": true },
+        { "q": "¿A qué se refiere «was» en la primera frase?", "a": "A toda la frase: que hoy es su último día." },
+        { "q": "¿Por qué pone «wovon» y no «von dem»?", "a": "Porque delante hay etwas (no un sustantivo) y el verbo es träumen von." },
+        { "q": "En «Herrn Weber, dessen Geduld…», ¿por qué dessen y no deren, si Geduld es femenino?", "a": "Porque dessen mira al dueño, Herr Weber (masculino), no a Geduld." },
+        { "q": "Traduce: «Wer mich besuchen will, ist herzlich willkommen!»", "a": "¡Quien quiera visitarme será muy bienvenido!" }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases sobre tu vida en Alemania (o tus planes).",
+      "de": "Schreib über dein Leben.",
+      "items": [
+        { "q": "Escribe 2 frases con «Das Beste / Das Einzige, was…».", "lines": 2, "a": "Ej.: Das Beste, was ich in Berlin gefunden habe, ist mein Späti. Das Einzige, was mir fehlt, ist die Sonne." },
+        { "q": "Cuenta algo que te pasó y coméntalo con «, was…» o «, worüber…».", "lines": 2, "a": "Ej.: Mein Zug war pünktlich, was fast nie passiert. Ich habe den Kurs bestanden, worüber ich mich sehr gefreut habe." },
+        { "q": "Inventa un refrán para tu WG con «Wer…, (der)…».", "lines": 2, "a": "Ej.: Wer den letzten Kaffee nimmt, der kocht neuen." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Uso was tras alles, nichts, vieles y das Beste: alles, <b>was</b> ich weiß.", "de": "Ich benutze was nach alles, nichts und das Beste." },
+    { "es": "Comento una frase entera con was (lo cual).", "de": "Ich beziehe mich mit was auf einen ganzen Satz." },
+    { "es": "Formo wo(r) + preposición: worüber, wofür, woran.", "de": "Ich bilde wo(r) + Präposition." },
+    { "es": "Uso wo para lugares y siempre tras ciudades y países.", "de": "Ich benutze wo für Orte." },
+    { "es": "Digo refranes y normas con wer …, (der): Wer zu spät kommt, zahlt.", "de": "Ich kann Sätze mit wer … der bilden." },
+    { "es": "Uso dessen/deren mirando al dueño y con el adjetivo en terminación fuerte.", "de": "Ich benutze dessen und deren richtig." }
+  ]
+}

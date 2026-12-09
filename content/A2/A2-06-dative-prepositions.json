@@ -1,0 +1,606 @@
+{
+  "id": "A2-06",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "AUS, BEI, MIT, NACH…",
+  "file_title": "Preposiciones con dativo",
+  "subtitle": "Präpositionen mit Dativ · aus, bei, mit, nach, seit, von, zu",
+  "icon": "🧭",
+  "map": {
+    "center": "Tras <b>aus, bei, mit, nach, seit, von, zu</b> (y gegenüber) va <mark>siempre el dativo</mark>: mit <der>dem Bus</der>.",
+    "listen": "mit dem Bus",
+    "nodes": [
+      {
+        "title": "Las siete fijas",
+        "icon": "🧲",
+        "color": "blue",
+        "chips": ["aus", "bei", "mit", "nach", "seit", "von", "zu"],
+        "after": "+ <b>gegenüber</b> (enfrente de)"
+      },
+      {
+        "title": "Contracciones",
+        "icon": "🔗",
+        "color": "red",
+        "rows": [
+          ["zu + dem", "<b>zum</b> Arzt"],
+          ["zu + der", "<b>zur</b> Arbeit"],
+          ["bei + dem", "<b>beim</b> Bäcker"],
+          ["von + dem", "<b>vom</b> Bahnhof"]
+        ]
+      },
+      {
+        "title": "¿nach o zu?",
+        "icon": "🧭",
+        "color": "orange",
+        "items": [
+          "ciudades y países: <b>nach</b> Berlin",
+          "personas y sitios: <b>zum</b> Arzt, <b>zu</b> Lena"
+        ],
+        "after": "<b>nach</b> Hause (ir) · <b>zu</b> Hause (estar)"
+      },
+      {
+        "title": "seit + presente",
+        "icon": "⏳",
+        "color": "purple",
+        "html": "«Desde hace» = <b>seit</b> + dativo, con el verbo en presente: Ich wohne <b>seit</b> zwei Jahre<b>n</b> hier."
+      },
+      {
+        "title": "¿Woher? ¿Wo? ¿Wohin?",
+        "icon": "📍",
+        "color": "green",
+        "rows": [
+          ["Woher?", "<b>aus</b> Berlin · <b>vom</b> Arzt"],
+          ["Wo?", "<b>in</b> Berlin · <b>beim</b> Arzt"],
+          ["Wohin?", "<b>nach</b> Berlin · <b>zum</b> Arzt"]
+        ]
+      },
+      {
+        "title": "El vals",
+        "icon": "🎵",
+        "color": "teal",
+        "html": "Cántalo como una sola palabra: <b>aus-bei-mit-nach-seit-von-zu</b>.",
+        "art": "🎻"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich gehe zu Hause."],
+      "good": ["Ich gehe <b>nach</b> Hause."],
+      "note": "Ir a casa = nach Hause. Estar en casa = zu Hause."
+    },
+    "mini": {
+      "es": "Completa:",
+      "de": "Ergänze.",
+      "items": [
+        { "q": "🚌 Ich fahre mit ___ Bus. (der)", "a": "dem" },
+        { "q": "🩺 Ich gehe ___ Arzt. (zu + dem)", "a": "zum" },
+        { "q": "🇪🇸 Ich komme ___ Spanien.", "a": "aus" },
+        { "q": "🏠 Ich gehe jetzt ___ Hause.", "a": "nach" },
+        { "q": "⏳ Ich wohne ___ 2020 hier.", "a": "seit" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es una preposición con dativo?",
+      "title_de": "Was sind Präpositionen mit Dativ?",
+      "icon": "🔎",
+      "es": "Las <b>preposiciones</b> son palabritas como «con, de, desde, a, en casa de» que van delante de un sustantivo: «<em>con</em> el autobús». En alemán, cada preposición <b>manda un caso</b>. Estas siete (más gegenüber) mandan <mark>siempre el dativo</mark> (→ A2-05): dem, der, dem, den … -n. Da igual si hay movimiento o no: tras ellas, dativo y punto.",
+      "de": "Nach aus, bei, mit, nach, seit, von, zu und gegenüber steht immer der Dativ.",
+      "formula": ["mit + *dem* + Bus", "zu + *der* + Arbeit → zur Arbeit"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Las siete fijas",
+      "title_de": "Die sieben Dativ-Präpositionen",
+      "icon": "🧲",
+      "color": "blue",
+      "es": "Apréndetelas en este orden: <b>aus</b> (de, desde dentro), <b>bei</b> (en casa de, en), <b>mit</b> (con), <b>nach</b> (a una ciudad o país; después de), <b>seit</b> (desde, desde hace), <b>von</b> (de, desde), <b>zu</b> (a una persona o un sitio). Y una más, larga y suelta: <b>gegenüber</b> (enfrente de). Ojo: casi ninguna se traduce siempre igual. Por eso hay que verlas en frases.",
+      "de": "aus, bei, mit, nach, seit, von, zu und gegenüber: immer Dativ.",
+      "formula": ["aus · bei · mit · nach · seit · von · zu", "+ *gegenüber*"],
+      "examples": [
+        { "de": "Ich komme aus Spanien.", "say": "iç kómə aus shpáaniən", "es": "Soy de España.", "icon": "🇪🇸" },
+        { "de": "Wir essen mit den Kollegen.", "say": "viia ésən mit deen koléeguən", "es": "Comemos con los compañeros.", "icon": "🍽️" },
+        { "de": "Nach dem Essen trinken wir Kaffee.", "say": "naaj deem ésən trínkən viia káfe", "es": "Después de comer tomamos café.", "icon": "☕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Siempre dativo, sin excepción",
+      "title_de": "Immer Dativ",
+      "icon": "🔒",
+      "color": "red",
+      "es": "Tras estas preposiciones, el artículo va en dativo: <der>dem</der> (masculino), <die>der</die> (femenino), <das>dem</das> (neutro), <pl>den … -n</pl> (plural). Y lo mismo einem, einer, meinem, meiner… No cambian nunca, <mark>ni siquiera con movimiento</mark>: Ich fahre <b>zur</b> Arbeit (dativo, aunque me muevo). Las que cambian según «dónde / adónde» son otras: → A2-08.",
+      "de": "Auch bei Bewegung bleibt es Dativ: Ich fahre zur Arbeit.",
+      "formula": ["mit + *dem* Fahrrad + zu*r* Arbeit", "von + *meiner* Mutter", "bei + *seinen* Eltern"],
+      "examples": [
+        { "de": "Ich fahre mit dem Fahrrad zur Arbeit.", "say": "iç fáarə mit deem fáaraat tsuua árbait", "es": "Voy al trabajo en bici.", "icon": "🚲" },
+        { "de": "Das Geschenk ist von meiner Mutter.", "say": "das gəshénk ist fon máina múta", "es": "El regalo es de mi madre.", "icon": "🎁" },
+        { "de": "Jonas wohnt noch bei seinen Eltern.", "say": "yóonas voont noj bai <u>s</u>áinən éltan", "es": "Jonas todavía vive con sus padres.", "icon": "🏡" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · zum, zur, beim, vom",
+      "title_de": "Zusammengezogen: zum, zur, beim, vom",
+      "icon": "🔗",
+      "color": "orange",
+      "es": "Al hablar, cuatro parejas se pegan como «a + el = al» en español: <b>zu + dem = zum</b>, <b>zu + der = zur</b>, <b>bei + dem = beim</b>, <b>von + dem = vom</b>. Es lo normal, casi obligatorio: Ich gehe <b>zum</b> Arzt (no «zu dem Arzt»). Con «ein» no se pegan: zu einem Arzt. Truco: zu<b>m</b> lleva la m de de<b>m</b>, zu<b>r</b> lleva la r de de<b>r</b>.",
+      "de": "zu + dem = zum, zu + der = zur, bei + dem = beim, von + dem = vom.",
+      "formula": ["zu + dem → *zum*", "zu + der → *zur*", "bei + dem → *beim* · von + dem → *vom*"],
+      "examples": [
+        { "de": "Ich gehe zum Bäcker.", "say": "iç guéeə tsum béka", "es": "Voy a la panadería.", "icon": "🥨" },
+        { "de": "Lena fährt zur Arbeit.", "say": "léena feeat tsuua árbait", "es": "Lena va al trabajo.", "icon": "🚗" },
+        { "de": "Ich komme gerade vom Arzt.", "say": "iç kómə gəráadə fom aatst", "es": "Vengo ahora mismo del médico.", "icon": "🩺" },
+        { "de": "Jonas ist beim Friseur.", "say": "yóonas ist baim fri<u>s</u>ööa", "es": "Jonas está en la peluquería.", "icon": "💇" },
+        { "de": "Wir gehen zur Post.", "say": "viia guéeən tsuua post", "es": "Vamos a Correos.", "icon": "📮" },
+        { "de": "Herr Weber kommt vom Flughafen.", "say": "her véeba komt fom flúukhaafən", "es": "El señor Weber viene del aeropuerto.", "icon": "✈️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Ir a: ¿nach o zu?",
+      "title_de": "nach oder zu?",
+      "icon": "🧭",
+      "color": "yellow",
+      "es": "El español dice «a» para todo; el alemán, no. <b>nach</b> + <mark>ciudades, países y continentes</mark> (sin artículo): nach Berlin, nach Spanien, nach Asien. <b>zu</b> + <mark>personas, tiendas, médicos, edificios y eventos</mark>: zu Lena, zum Arzt, zur Party. Los pocos países con artículo (die Schweiz, die Türkei, die USA) usan <b>in</b> + acusativo: in die Schweiz → A2-08.",
+      "de": "nach + Stadt / Land. zu + Person / Ort / Geschäft.",
+      "formula": ["*nach* + Hamburg / Spanien", "*zu* + Mehmet · *zum* Arzt · *zur* Party"],
+      "examples": [
+        { "de": "Am Freitag fahre ich nach Hamburg.", "say": "am fráitaak fáarə iç naaj hámburk", "es": "El viernes voy a Hamburgo.", "icon": "🚆" },
+        { "de": "Ich gehe heute Abend zu Mehmet.", "say": "iç guéeə hóitə áabənt tsu méhmet", "es": "Esta noche voy a casa de Mehmet.", "icon": "🥙" },
+        { "de": "Gehst du auch zur Party?", "say": "gueest du auj tsuua páati?", "es": "¿Tú también vas a la fiesta?", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · nach Hause y zu Hause",
+      "title_de": "nach Hause und zu Hause",
+      "icon": "🏠",
+      "color": "green",
+      "es": "Dos expresiones fijas que hay que aprender de memoria: <b>nach Hause</b> = <mark>a casa</mark> (voy, vuelvo, me voy) y <b>zu Hause</b> = <mark>en casa</mark> (estoy, me quedo). Es el error número uno de los españoles: «zu Hause» parece «a casa», pero significa «en casa». La -e de Hause es un dativo antiguo que sobrevive en estas expresiones fijas.",
+      "de": "nach Hause = Richtung (wohin?). zu Hause = Ort (wo?).",
+      "formula": ["¿adónde? + → + *nach* Hause", "¿dónde? + → + *zu* Hause"],
+      "examples": [
+        { "de": "Ich gehe jetzt nach Hause.", "say": "iç guéeə yetst naaj háu<u>s</u>ə", "es": "Me voy a casa ya.", "icon": "🏃" },
+        { "de": "Sophie ist heute zu Hause.", "say": "<u>s</u>ofíi ist hóitə tsu háu<u>s</u>ə", "es": "Sophie está hoy en casa.", "icon": "🛋️" },
+        { "de": "Bleibst du am Sonntag zu Hause?", "say": "blaipst du am <u>s</u>óntaak tsu háu<u>s</u>ə?", "es": "¿Te quedas en casa el domingo?", "icon": "📺" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · aus, von, bei",
+      "title_de": "aus, von, bei",
+      "icon": "📍",
+      "color": "pink",
+      "es": "<b>aus</b> = el origen (Ich komme aus Madrid), salir <i>de dentro</i> de algo (aus dem Büro) y el material (aus Holz). <b>von</b> = desde un punto o una persona (vom Arzt, von Lena) y «de parte de» (ein Brief von Sophie); también «de» en el sentido de «que pertenece a»: das Fahrrad von Jonas (→ B1-07). <b>bei</b> = <mark>en casa de</mark> alguien, en una empresa o junto a algo. ¡Ojo! bei Lena = «en casa de Lena», no «con Lena» (eso es mit Lena).",
+      "de": "aus = Herkunft, Material. von = Ausgangspunkt, Person. bei = Ort bei einer Person oder Firma.",
+      "formula": ["*aus* + Madrid · aus Holz", "*von* + Sophie · vom Arzt", "*bei* + meiner Tante · bei einer Bank"],
+      "examples": [
+        { "de": "Ich komme aus Madrid.", "say": "iç kómə aus madrít", "es": "Soy de Madrid.", "icon": "🏙️" },
+        { "de": "Lena kommt gerade aus dem Büro.", "say": "léena komt gəráadə aus deem büróo", "es": "Lena sale ahora mismo de la oficina.", "icon": "🏢" },
+        { "de": "Der Tisch ist aus Holz.", "say": "deea tish ist aus holts", "es": "La mesa es de madera.", "icon": "🪵" },
+        { "de": "Die Nachricht ist von Sophie.", "say": "dii náajriçt ist fon <u>s</u>ofíi", "es": "El mensaje es de Sophie.", "icon": "💬" },
+        { "de": "Lena arbeitet bei einer Bank.", "say": "léena árbaitət bai áina bank", "es": "Lena trabaja en un banco.", "icon": "🏦" },
+        { "de": "Heute schlafe ich bei meiner Tante.", "say": "hóitə shláafə iç bai máina tántə", "es": "Hoy duermo en casa de mi tía.", "icon": "🛏️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · seit + presente",
+      "title_de": "seit + Präsens",
+      "icon": "⏳",
+      "color": "purple",
+      "es": "«Desde» y «desde hace» se dicen <b>seit</b> + dativo: seit Montag, seit 2020, seit einem Jahr, seit zwei Jahre<b>n</b> (plural: -n). <mark>Trampa española</mark>: si la acción sigue hoy, el verbo va en <b>presente</b>. «Llevo dos años viviendo aquí» = Ich <b>wohne</b> seit zwei Jahren hier, no «habe gewohnt». Para una duración prevista se usa für (→ A2-07).",
+      "de": "seit + Dativ, Verb im Präsens: Ich wohne seit zwei Jahren hier.",
+      "formula": ["Ich + *wohne* + *seit* zwei Jahren + hier", "seit + einem Jahr · einer Woche · zwei Jahre*n*"],
+      "examples": [
+        { "de": "Ich lerne seit einem Jahr Deutsch.", "say": "iç lérnə <u>s</u>ait áinəm yaar doich", "es": "Llevo un año aprendiendo alemán.", "icon": "📚" },
+        { "de": "Lena arbeitet seit Montag hier.", "say": "léena árbaitət <u>s</u>ait móontaak hiia", "es": "Lena trabaja aquí desde el lunes.", "icon": "💼" },
+        { "de": "Wir warten seit zwanzig Minuten auf den Zug.", "say": "viia vártən <u>s</u>ait tsvántsiç minúutən auf deen tsuuk", "es": "Llevamos veinte minutos esperando el tren.", "icon": "⏳" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · mit y gegenüber",
+      "title_de": "mit und gegenüber",
+      "icon": "🚌",
+      "color": "teal",
+      "es": "<b>mit</b> = «con», y también el medio de transporte, que en español va con «en»: <mark>mit dem Bus, mit dem Zug, mit dem Auto</mark>. Pero a pie es <b>zu Fuß</b>. <b>gegenüber</b> = «enfrente de»; con sustantivos puede ir delante o detrás: gegenüber dem Bahnhof = dem Bahnhof gegenüber. Al hablar oirás mucho «gegenüber vom Bahnhof».",
+      "de": "mit dem Bus / Zug / Auto, aber zu Fuß. gegenüber dem Bahnhof = dem Bahnhof gegenüber.",
+      "formula": ["*mit* + dem Bus = en autobús", "*gegenüber* + dem Bahnhof"],
+      "examples": [
+        { "de": "Ich fahre mit dem Zug nach München.", "say": "iç fáarə mit deem tsuuk naaj münçən", "es": "Voy a Múnich en tren.", "icon": "🚆" },
+        { "de": "Heute gehe ich zu Fuß.", "say": "hóitə guéeə iç tsu fuus", "es": "Hoy voy a pie.", "icon": "🚶" },
+        { "de": "Der Späti ist gegenüber dem Bahnhof.", "say": "deea shpéeti ist gueeguən'üüba deem báanhoof", "es": "El Späti está enfrente de la estación.", "icon": "🏪" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "Rincón de casos raros",
+      "es": "• <b>bis</b> (hasta) va con acusativo → A2-07. <b>ab</b> (a partir de: ab Montag) → A1-27.<br>• <b>nach</b> también es «después de»: nach dem Essen, nach der Arbeit.<br>• «de» de posesión: das Auto <b>von</b> Jonas. Más formal es el genitivo → B1-07.<br>• Algunos masculinos llevan -n en dativo: mit dem Kollege<b>n</b>, mit Herr<b>n</b> Weber → B1-15.",
+      "de": "bis + Akkusativ (→ A2-07). nach = auch „después de“. von + Dativ statt Genitiv (→ B1-07)."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las ocho de un vistazo",
+      "title_de": "Die acht auf einen Blick",
+      "icon": "🗺️",
+      "head": ["Preposición", "Significado", "Ejemplo", "Ojo"],
+      "rows": [
+        ["<b>aus</b>", "de (origen), de dentro de, de (material)", "Ich komme aus Spanien.", "¿Woher?"],
+        ["<b>bei</b>", "en casa de, en (empresa), junto a", "Ich wohne bei Lena.", "no es «con»"],
+        ["<b>mit</b>", "con · en (transporte)", "mit dem Bus", "pero: zu Fuß"],
+        ["<b>nach</b>", "a (ciudad, país) · después de", "nach Berlin · nach dem Essen", "nach Hause = a casa"],
+        ["<b>seit</b>", "desde, desde hace", "seit zwei Jahren", "verbo en presente"],
+        ["<b>von</b>", "de, desde · de parte de", "vom Arzt · von Lena", "vom = von dem"],
+        ["<b>zu</b>", "a (persona, sitio, evento)", "zum Arzt · zu Lena", "zu Hause = en casa"],
+        ["<b>gegenüber</b>", "enfrente de", "gegenüber dem Bahnhof", "puede ir detrás"]
+      ],
+      "note": "Contracciones: zum (zu dem), zur (zu der), beim (bei dem), vom (von dem).",
+      "note_de": "zum = zu dem, zur = zu der, beim = bei dem, vom = von dem."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "¿De dónde? ¿Dónde? ¿Adónde?",
+      "title_de": "Woher? Wo? Wohin?",
+      "icon": "📍",
+      "head": ["Pregunta", "personas, tiendas, médicos", "ciudades y países", "casa"],
+      "rows": [
+        ["<b>Woher?</b> ¿de dónde?", "<b>von</b>: vom Arzt, von Lena", "<b>aus</b>: aus Berlin, aus Spanien", "von zu Hause"],
+        ["<b>Wo?</b> ¿dónde?", "<b>bei</b>: beim Arzt, bei Lena", "<b>in</b>: in Berlin, in Spanien", "zu Hause"],
+        ["<b>Wohin?</b> ¿adónde?", "<b>zu</b>: zum Arzt, zu Lena", "<b>nach</b>: nach Berlin, nach Spanien", "nach Hause"]
+      ],
+      "note": "Lee cada columna de arriba abajo: von → bei → zu; aus → in → nach.",
+      "note_de": "von – bei – zu; aus – in – nach."
+    },
+    {
+      "t": "examples",
+      "title": "Un día en Berlín",
+      "title_de": "Ein Tag in Berlin",
+      "items": [
+        { "de": "Morgens fahre ich mit der U-Bahn zur Arbeit.", "say": "mórguəns fáarə iç mit deea úubaan tsuua árbait", "es": "Por la mañana voy al trabajo en metro.", "icon": "🚇" },
+        { "de": "Lena kommt aus Hamburg.", "say": "léena komt aus hámburk", "es": "Lena es de Hamburgo.", "icon": "⚓" },
+        { "de": "Mittags essen wir beim Italiener.", "say": "mítaaks ésən viia baim italiéena", "es": "A mediodía comemos en el italiano.", "icon": "🍝" },
+        { "de": "Nach der Arbeit gehe ich zum Supermarkt.", "say": "naaj deea árbait guéeə iç tsum <u>s</u>úupamarkt", "es": "Después del trabajo voy al súper.", "icon": "🛒" },
+        { "de": "Mehmets Späti ist gegenüber der Apotheke.", "say": "méhmets shpéeti ist gueeguən'üüba deea apotéekə", "es": "El Späti de Mehmet está enfrente de la farmacia.", "icon": "💊" },
+        { "de": "Ich wohne seit drei Monaten in Berlin.", "say": "iç vóonə <u>s</u>ait drai móonatən in berlíin", "es": "Vivo en Berlín desde hace tres meses.", "icon": "🏙️" },
+        { "de": "Das ist ein Brief vom Bürgeramt.", "say": "das ist ain briif fom bürga'amt", "es": "Es una carta del Ayuntamiento.", "icon": "📨" },
+        { "de": "Jonas fährt mit dem Fahrrad zu seiner Freundin.", "say": "yóonas feeat mit deem fáaraat tsu <u>s</u>áina fróindin", "es": "Jonas va en bici a casa de su novia.", "icon": "🚲" },
+        { "de": "Am Wochenende fahren wir nach Potsdam.", "say": "am vójən'endə fáarən viia naaj pótsdam", "es": "El fin de semana vamos a Potsdam.", "icon": "🏰" },
+        { "de": "Sophie ruft aus München an.", "say": "<u>s</u>ofíi ruuft aus münçən an", "es": "Sophie llama desde Múnich.", "icon": "📞" },
+        { "de": "Ich gehe heute nicht zum Sport.", "say": "iç guéeə hóitə niçt tsum shport", "es": "Hoy no voy a hacer deporte.", "icon": "🏋️" },
+        { "de": "Um zehn bin ich endlich zu Hause.", "say": "um tseen bin iç éntliç tsu háu<u>s</u>ə", "es": "A las diez por fin estoy en casa.", "icon": "😴" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        { "bad": "Ich gehe zu Hause.", "good": "Ich gehe <b>nach</b> Hause.", "why": "Ir a casa = nach Hause. zu Hause = en casa.", "why_de": "Wohin? nach Hause." },
+        { "bad": "Ich fahre zu Berlin.", "good": "Ich fahre <b>nach</b> Berlin.", "why": "Con ciudades y países: nach.", "why_de": "Städte und Länder: nach." },
+        { "bad": "Ich fahre mit den Bus.", "good": "Ich fahre mit <b>dem</b> Bus.", "why": "mit pide dativo: der Bus → dem Bus.", "why_de": "mit + Dativ." },
+        { "bad": "Ich gehe nach dem Arzt.", "good": "Ich gehe <b>zum</b> Arzt.", "why": "A personas, médicos y tiendas: zu (zum, zur).", "why_de": "Personen und Orte: zu." },
+        { "bad": "Ich lerne seit zwei Jahre Deutsch.", "good": "Ich lerne seit zwei Jahre<b>n</b> Deutsch.", "why": "seit pide dativo y el plural lleva -n.", "why_de": "Dativ Plural: Jahren." },
+        { "bad": "Ich habe seit 2020 hier gewohnt.", "good": "Ich <b>wohne</b> seit 2020 hier.", "why": "Sigues viviendo aquí: si sigue siendo verdad hoy, seit va con presente («vivo aquí desde 2020»). El Perfekt solo vale si ya no vives aquí.", "why_de": "Es gilt noch heute: seit + Präsens." },
+        { "bad": "Ich komme von Spanien.", "good": "Ich komme <b>aus</b> Spanien.", "why": "El origen (país, ciudad) se dice con aus.", "why_de": "Herkunft: aus." },
+        { "bad": "Wir gehen zu die Party.", "good": "Wir gehen <b>zur</b> Party.", "why": "zu pide dativo: zu + der = zur.", "why_de": "zu + der = zur." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo acertar en 5 pasos",
+      "title_de": "In 5 Schritten zum richtigen Satz",
+      "color": "orange",
+      "items": [
+        { "es": "¿Ves aus, bei, mit, nach, seit, von, zu o gegenüber? → <b>dativo</b>, sin pensar más.", "de": "Dativ-Präposition? Dann Dativ." },
+        { "es": "Mira el género: <b>dem</b> (m, n), <b>der</b> (f), <b>den … -n</b> (pl).", "de": "dem, der, dem, den … -n." },
+        { "es": "¿zu, bei o von + dem/der? Pégalos: <b>zum, zur, beim, vom</b>.", "de": "zum, zur, beim, vom." },
+        { "es": "¿Adónde? Ciudad o país → <b>nach</b>. Persona o sitio → <b>zu</b>. A casa → <b>nach Hause</b>.", "de": "Stadt/Land: nach. Person/Ort: zu." },
+        { "es": "¿Desde hace…? <b>seit</b> + dativo y el verbo <mark>en presente</mark>.", "de": "seit + Präsens." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "¿Dónde estás?",
+      "title_de": "Wo bist du gerade?",
+      "lines": [
+        { "who": "Sophie", "de": "Hallo! Wo bist du gerade?", "say": "haló! voo bist du gəráadə?", "es": "¡Hola! ¿Dónde estás ahora?" },
+        { "who": "Tú", "de": "Ich komme gerade vom Arzt und fahre jetzt nach Hause.", "say": "iç kómə gəráadə fom aatst unt fáarə yetst naaj háu<u>s</u>ə", "es": "Vengo del médico y ahora me voy a casa." },
+        { "who": "Sophie", "de": "Mit dem Bus?", "say": "mit deem bus?", "es": "¿En autobús?" },
+        { "who": "Tú", "de": "Nein, mit dem Fahrrad. Und du? Bist du noch bei der Arbeit?", "say": "nain, mit deem fáaraat. unt du? bist du noj bai deea árbait?", "es": "No, en bici. ¿Y tú? ¿Sigues en el trabajo?" },
+        { "who": "Sophie", "de": "Nein, ich bin schon seit einer Stunde zu Hause.", "say": "nain, iç bin shoon <u>s</u>ait áina shtúndə tsu háu<u>s</u>ə", "es": "No, ya llevo una hora en casa." },
+        { "who": "Tú", "de": "Gehen wir heute Abend zu Mehmet?", "say": "guéeən viia hóitə áabənt tsu méhmet?", "es": "¿Vamos esta noche a ver a Mehmet?" },
+        { "who": "Sophie", "de": "Gute Idee! Sein Späti ist ja gegenüber dem Bahnhof.", "say": "gúutə idée! <u>s</u>ain shpéeti ist ya gueeguən'üüba deem báanhoof", "es": "¡Buena idea! Su Späti está justo enfrente de la estación." },
+        { "who": "Tú", "de": "Perfekt. Bis später!", "say": "perfékt. bis shpéeta!", "es": "Perfecto. ¡Hasta luego!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El vals del dativo",
+      "title_de": "Der Dativ-Walzer",
+      "es": "Canta las siete con la melodía de <b>«El Danubio azul»</b> 🎻, el vals más famoso del mundo: <mark>aus-bei-mit · nach-seit-von-zu</mark> (pam-pam-pam · pam-pam-pam-paam). Así lo aprenden muchos estudiantes de alemán en todo el mundo. Y gegenüber, que es largo y no cabe en el vals, se queda <i>enfrente</i>, mirando 😄.",
+      "de": "Sing die sieben Präpositionen zur Melodie von „An der schönen blauen Donau“: aus, bei, mit, nach, seit, von, zu."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Qué preposición?",
+      "title_de": "Welche Präposition?",
+      "icon": "⭕",
+      "es": "Rodea la preposición correcta.",
+      "de": "Kreise die richtige Präposition ein.",
+      "items": [
+        { "q": "Ich komme [aus|von] Spanien.", "a": "aus" },
+        { "q": "Wir fahren am Freitag [nach|zu] Hamburg.", "a": "nach" },
+        { "q": "Ich gehe heute [zum|nach] Arzt.", "a": "zum" },
+        { "q": "Jonas wohnt [bei|mit] seinen Eltern.", "a": "bei" },
+        { "q": "Ich fahre [mit|bei] dem Bus.", "a": "mit" },
+        { "q": "Ich lerne [seit|von] zwei Jahren Deutsch.", "a": "seit" },
+        { "q": "Das Paket ist [von|aus] Sophie.", "a": "von" },
+        { "q": "Ich gehe jetzt [nach|zu] Hause.", "a": "nach" },
+        { "q": "Sophie ist heute [nach|zu] Hause.", "a": "zu" },
+        { "q": "Der Späti ist [gegenüber|mit] dem Bahnhof.", "a": "gegenüber" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿nach o zu?",
+      "title_de": "nach oder zu?",
+      "icon": "🗂️",
+      "es": "¿Adónde vas? Escribe cada destino en su columna.",
+      "de": "Wohin gehst du? Sortiere.",
+      "cats": [
+        { "name": "nach …", "words": ["Berlin", "Spanien", "Hause", "Italien", "Mexiko"] },
+        { "name": "zu / zum / zur …", "words": ["Lena", "Arzt", "Party", "Bäcker", "Mehmet"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une las parejas",
+      "title_de": "Verbinde",
+      "icon": "🔗",
+      "es": "Une cada forma con su contracción o su significado.",
+      "de": "Verbinde.",
+      "pairs": [
+        ["zu + dem", "zum"],
+        ["zu + der", "zur"],
+        ["bei + dem", "beim"],
+        ["von + dem", "vom"],
+        ["mit", "con"],
+        ["seit", "desde hace"],
+        ["gegenüber", "enfrente de"],
+        ["bei Lena", "en casa de Lena"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El artículo en dativo",
+      "title_de": "Der Artikel im Dativ",
+      "icon": "✏️",
+      "es": "Escribe el artículo en dativo. Entre paréntesis tienes el nominativo.",
+      "de": "Schreib den Artikel im Dativ.",
+      "items": [
+        { "q": "Ich fahre mit ___ Zug. <i>(der)</i>", "a": "dem" },
+        { "q": "Lena kommt aus ___ Küche. <i>(die)</i>", "a": "der" },
+        { "q": "Das ist ein Geschenk von ___ Chefin. <i>(die)</i>", "a": "der" },
+        { "q": "Wir essen bei ___ Großeltern. <i>(die, pl.)</i>", "a": "den" },
+        { "q": "Nach ___ Kurs gehen wir ins Café. <i>(der)</i>", "a": "dem" },
+        { "q": "Ich telefoniere mit ___ Kindern. <i>(die, pl.)</i>", "a": "den" },
+        { "q": "Jonas wohnt gegenüber ___ Park. <i>(der)</i>", "a": "dem" },
+        { "q": "Seit ___ Woche regnet es. <i>(eine)</i>", "a": "einer" },
+        { "q": "Ich spreche mit ___ Vermieterin. <i>(die)</i>", "a": "der" },
+        { "q": "Sophie fährt mit ___ Auto. <i>(das)</i>", "a": "dem" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "zum, zur, beim, vom",
+      "title_de": "zum, zur, beim, vom",
+      "icon": "🔗",
+      "es": "Escribe la contracción: zum, zur, beim o vom. Entre paréntesis tienes la preposición.",
+      "de": "Schreib zum, zur, beim oder vom.",
+      "items": [
+        { "q": "Ich gehe ____ Bäcker. <i>(zu · der Bäcker)</i>", "a": "zum" },
+        { "q": "Lena fährt ____ Arbeit. <i>(zu · die Arbeit)</i>", "a": "zur" },
+        { "q": "Jonas ist gerade ____ Friseur. <i>(bei · der Friseur)</i>", "a": "beim" },
+        { "q": "Ich komme gerade ____ Arzt. <i>(von · der Arzt)</i>", "a": "vom" },
+        { "q": "Wir gehen ____ Post. <i>(zu · die Post)</i>", "a": "zur" },
+        { "q": "____ Frühstück lese ich Nachrichten. <i>(bei · das Frühstück)</i>", "a": "Beim" },
+        { "q": "Herr Weber kommt ____ Flughafen. <i>(von · der Flughafen)</i>", "a": "vom" },
+        { "q": "Wie komme ich ____ Bahnhof? <i>(zu · der Bahnhof)</i>", "a": "zum" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "¿Woher? ¿Wo? ¿Wohin?",
+      "title_de": "Woher? Wo? Wohin?",
+      "icon": "📍",
+      "wide": true,
+      "es": "Completa la tabla con von/vom, bei/beim, zu/zum, aus, in o nach.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["", "Woher? (¿de dónde?)", "Wo? (¿dónde?)", "Wohin? (¿adónde?)"],
+      "rows": [
+        ["der Arzt", "?vom Arzt", "?beim Arzt", "?zum Arzt"],
+        ["Lena", "?von Lena", "?bei Lena", "?zu Lena"],
+        ["Berlin", "?aus Berlin", "in Berlin", "?nach Berlin"],
+        ["Spanien", "aus Spanien", "?in Spanien", "?nach Spanien"],
+        ["der Bäcker", "?vom Bäcker", "?beim Bäcker", "?zum Bäcker"],
+        ["casa", "?von zu Hause", "?zu Hause", "?nach Hause"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Desde hace…: seit",
+      "title_de": "seit + Dativ",
+      "icon": "⏳",
+      "es": "Escribe seit + las palabras entre paréntesis en dativo.",
+      "de": "Schreib seit + Dativ.",
+      "items": [
+        { "q": "Ich wohne _____ hier. <i>(zwei Jahre)</i>", "a": "seit zwei Jahren" },
+        { "q": "Lena arbeitet _____ bei uns. <i>(ein Monat)</i>", "a": "seit einem Monat" },
+        { "q": "Wir warten schon _____ . <i>(eine Stunde)</i>", "a": "seit einer Stunde" },
+        { "q": "Jonas ist _____ krank. <i>(drei Tage)</i>", "a": "seit drei Tagen" },
+        { "q": "Ich kenne Sophie _____ . <i>(die Schule)</i>", "a": "seit der Schule" },
+        { "q": "Es regnet _____ . <i>(eine Woche)</i>", "a": "seit einer Woche" },
+        { "q": "Herr Weber ist _____ im Urlaub. <i>(das Wochenende)</i>", "a": "seit dem Wochenende" },
+        { "q": "Wir sind _____ verheiratet. <i>(fünf Jahre)</i>", "a": "seit fünf Jahren" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De ¿dónde? a ¿adónde?",
+      "title_de": "Von Wo? zu Wohin?",
+      "icon": "➡️",
+      "es": "Estás en un sitio; ahora di que vas allí. Usa el verbo entre paréntesis.",
+      "de": "Schreib den Satz mit Wohin?",
+      "items": [
+        { "q": "Ich bin beim Arzt. <i>(gehen)</i>", "a": "Ich gehe zum Arzt." },
+        { "q": "Ich bin bei Lena. <i>(gehen)</i>", "a": "Ich gehe zu Lena." },
+        { "q": "Ich bin in Berlin. <i>(fahren)</i>", "a": "Ich fahre nach Berlin." },
+        { "q": "Ich bin zu Hause. <i>(gehen)</i>", "a": "Ich gehe nach Hause." },
+        { "q": "Ich bin bei der Arbeit. <i>(fahren)</i>", "a": "Ich fahre zur Arbeit." },
+        { "q": "Ich bin beim Bäcker. <i>(gehen)</i>", "a": "Ich gehe zum Bäcker." },
+        { "q": "Ich bin in Spanien. <i>(fliegen)</i>", "a": "Ich fliege nach Spanien." },
+        { "q": "Ich bin bei meinen Eltern. <i>(fahren)</i>", "a": "Ich fahre zu meinen Eltern." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. Empieza por la ficha con mayúscula. Primero cuándo, luego cómo, al final adónde o dónde.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "mit dem Zug / fahre / Ich / nach München", "a": "Ich fahre mit dem Zug nach München." },
+        { "q": "komme / aus Spanien / Ich", "a": "Ich komme aus Spanien." },
+        { "q": "seit drei Jahren / wohnt / Lena / in Berlin", "a": "Lena wohnt seit drei Jahren in Berlin." },
+        { "q": "zum Arzt / Gehst / heute / du / ?", "a": "Gehst du heute zum Arzt?" },
+        { "q": "nach Hause / jetzt / gehe / Ich", "a": "Ich gehe jetzt nach Hause." },
+        { "q": "bei seinen Eltern / Jonas / wohnt / noch", "a": "Jonas wohnt noch bei seinen Eltern." },
+        { "q": "ist / gegenüber dem Bahnhof / Der Späti", "a": "Der Späti ist gegenüber dem Bahnhof." },
+        { "q": "kommt / Woher / Sophie / ?", "a": "Woher kommt Sophie?" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich gehe zu Hause.", "a": "Ich gehe nach Hause." },
+        { "q": "Wir fahren zu Berlin.", "a": "Wir fahren nach Berlin." },
+        { "q": "Ich fahre mit den Bus.", "a": "Ich fahre mit dem Bus." },
+        { "q": "Lena geht nach dem Arzt.", "a": "Lena geht zum Arzt." },
+        { "q": "Ich lerne seit zwei Jahre Deutsch.", "a": "Ich lerne seit zwei Jahren Deutsch." },
+        { "q": "Ich komme von Spanien.", "a": "Ich komme aus Spanien." },
+        { "q": "Wir gehen zu die Party.", "a": "Wir gehen zur Party." },
+        { "q": "Sophie bleibt heute nach Hause.", "a": "Sophie bleibt heute zu Hause." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Detrás de mit va siempre dativo.", "a": true },
+        { "q": "Con nombres de ciudades se usa zu: zu Berlin.", "a": false, "why": "con ciudades y países: nach Berlin" },
+        { "q": "zum = zu + dem.", "a": true },
+        { "q": "zur = zu + der.", "a": true },
+        { "q": "Si la acción sigue hoy, seit va con presente: Ich wohne seit 2020 hier.", "a": true },
+        { "q": "«Estoy en casa» = Ich bin nach Hause.", "a": false, "why": "en casa = zu Hause" },
+        { "q": "bei Lena significa «con Lena» (en su compañía).", "a": false, "why": "bei Lena = en casa de Lena; «con Lena» = mit Lena" },
+        { "q": "aus indica el origen: Ich komme aus Spanien.", "a": true }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, pregúntate: ¿de dónde, dónde o adónde?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Voy al médico.", "a": "Ich gehe zum Arzt." },
+        { "q": "Soy de España.", "a": "Ich komme aus Spanien." },
+        { "q": "Vivo en Berlín desde hace dos años.", "a": "Ich wohne seit zwei Jahren in Berlin." },
+        { "q": "Vamos a Hamburgo en tren.", "a": "Wir fahren mit dem Zug nach Hamburg." },
+        { "q": "Esta noche duermo en casa de Lena.", "a": "Heute Nacht schlafe ich bei Lena." },
+        { "q": "Me voy a casa.", "a": "Ich gehe nach Hause." },
+        { "q": "El regalo es de mi madre.", "a": "Das Geschenk ist von meiner Mutter." },
+        { "q": "La farmacia está enfrente de la estación.", "a": "Die Apotheke ist gegenüber dem Bahnhof. (o: … dem Bahnhof gegenüber.)" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto de Mehmet en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Mein Tag in Berlin",
+      "text": [
+        "Ich heiße Mehmet und komme aus Izmir. Seit zehn Jahren wohne ich in Berlin. Mein Späti ist gegenüber dem Bahnhof.",
+        "Morgens fahre ich mit dem Fahrrad zur Arbeit. Mittags esse ich beim Italiener, oft mit Lena und Jonas.",
+        "Nach der Arbeit gehe ich zu meiner Familie. Am Wochenende fahren wir oft nach Hamburg, zu meinem Bruder."
+      ],
+      "items": [
+        { "q": "Mehmet es de Berlín.", "tf": true, "a": false, "why": "Er kommt aus Izmir." },
+        { "q": "Mehmet vive en Berlín desde hace diez años.", "tf": true, "a": true },
+        { "q": "Mehmet va al trabajo en autobús.", "tf": true, "a": false, "why": "Er fährt mit dem Fahrrad." },
+        { "q": "¿Dónde está el Späti?", "a": "Gegenüber dem Bahnhof." },
+        { "q": "Copia las dos contracciones del texto.", "a": "zur (Arbeit), beim (Italiener)" },
+        { "q": "¿Por qué «nach Hamburg» pero «zu meinem Bruder»?", "a": "nach va con ciudades; zu, con personas." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de destinos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, di la expresión completa en voz alta.",
+      "de": "Finde die 10 Wörter und sag den ganzen Ausdruck.",
+      "words": ["bahnhof", "arzt", "fahrrad", "hause", "arbeit", "gegenüber", "bäcker", "post", "zug", "seit"],
+      "clues": ["zum ___ · a la estación", "zum ___ · al médico", "mit dem ___ · en bici", "nach ___ · a casa", "zur ___ · al trabajo", "___ dem Bahnhof · enfrente de", "zum ___ · a la panadería", "zur ___ · a Correos", "mit dem ___ · en tren", "___ zwei Jahren · desde hace"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases con preposiciones de dativo.",
+      "de": "Schreib Sätze mit Dativ-Präpositionen.",
+      "items": [
+        { "q": "¿Cómo vas al trabajo o a clase?", "lines": 2, "a": "Ej.: Ich fahre mit dem Bus zur Arbeit. Manchmal gehe ich zu Fuß." },
+        { "q": "¿De dónde eres y desde cuándo vives donde vives?", "lines": 2, "a": "Ej.: Ich komme aus Valencia. Ich wohne seit fünf Jahren in Madrid." },
+        { "q": "Tu plan para el sábado: ¿adónde vas?", "lines": 2, "a": "Ej.: Am Samstag gehe ich zum Friseur und dann zu meiner Freundin. Am Abend fahre ich nach Hause." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Me sé las siete fijas con dativo: aus, bei, mit, nach, seit, von, zu (y gegenüber).", "de": "Ich kenne die Präpositionen mit Dativ." },
+    { "es": "Uso zum, zur, beim y vom.", "de": "Ich benutze zum, zur, beim, vom." },
+    { "es": "Distingo nach (ciudades y países) y zu (personas y sitios).", "de": "nach Berlin, aber zum Arzt." },
+    { "es": "No confundo nach Hause (a casa) con zu Hause (en casa).", "de": "nach Hause ≠ zu Hause." },
+    { "es": "Digo «desde hace» con seit + dativo y el verbo en presente.", "de": "seit + Dativ + Präsens." },
+    { "es": "Pregunto y contesto ¿Woher? ¿Wo? ¿Wohin?: von/bei/zu, aus/in/nach.", "de": "Woher? Wo? Wohin?" }
+  ]
+}

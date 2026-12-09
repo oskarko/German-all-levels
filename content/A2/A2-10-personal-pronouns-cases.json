@@ -1,0 +1,581 @@
+{
+  "id": "A2-10",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "¿MICH <em>o</em> MIR?",
+  "file_title": "mich o mir",
+  "subtitle": "Personalpronomen im Akkusativ und Dativ · los pronombres y sus casos",
+  "icon": "🙋",
+  "map": {
+    "center": "El pronombre cambia según su papel: <b>ich</b> hace, <b>mich</b> recibe la acción y <b>mir</b> es «a mí».",
+    "listen": "Wie geht es dir?",
+    "nodes": [
+      { "title": "ich, du, wir, ihr", "icon": "👥", "color": "blue", "rows": [["ich", "mich · mir"], ["du", "dich · dir"], ["wir", "uns · uns"], ["ihr", "euch · euch"]], "after": "orden: sujeto · acusativo · dativo" },
+      { "title": "er, sie, es, Sie", "icon": "🧑‍🤝‍🧑", "color": "purple", "rows": [["er", "ihn · ihm"], ["sie (ella)", "sie · ihr"], ["es", "es · ihm"], ["sie / Sie", "sie · ihnen / Ihnen"]] },
+      { "title": "¿Wen? → acusativo", "icon": "👀", "color": "green", "items": ["recibe la acción: «<b>te</b> veo»", "Ich sehe <b>dich</b>.", "Ich frage <b>ihn</b>."] },
+      { "title": "¿Wem? → dativo", "icon": "🤲", "color": "orange", "items": ["«a quién»: «<b>te</b> ayudo», «<b>me</b> gusta»", "Ich helfe <b>dir</b>.", "Das gefällt <b>mir</b>."] },
+      { "title": "Dos pronombres", "icon": "🔄", "color": "pink", "html": "Primero el acusativo, después el dativo: Ich gebe <b>es dir</b>. ¡Al revés que «te lo doy»!", "art": "🎁" },
+      { "title": "Frases de cada día", "icon": "💬", "color": "teal", "rows": [["Wie geht es dir?", "¿Qué tal?"], ["Mir ist kalt.", "Tengo frío."], ["Es tut mir leid.", "Lo siento."]] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich helfe dich. (porque es «te ayudo»)"],
+      "good": ["Ich helfe <b>dir</b>. 🤝"],
+      "note": "helfen pide dativo. El español no te chiva el caso: mira el verbo alemán."
+    },
+    "mini": {
+      "es": "Escribe el pronombre:",
+      "de": "Schreib das Pronomen.",
+      "items": [
+        { "q": "🤝 Kannst du ___ helfen? (yo)", "a": "mir" },
+        { "q": "👀 Ich sehe ___. (tú)", "a": "dich" },
+        { "q": "🎁 Ich gebe ___ das Buch. (él)", "a": "ihm" },
+        { "q": "❤️ Ich liebe ___. (ella)", "a": "sie" },
+        { "q": "🙂 Wie geht es ___? (usted)", "a": "Ihnen" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Por qué cambian los pronombres?",
+      "title_de": "Warum ändern sich die Pronomen?",
+      "icon": "🔎",
+      "es": "Un <b>pronombre</b> es la palabra que sustituye a un nombre: yo, tú, él… En español ya cambian según su papel: «<b>yo</b> veo», «Lena <b>me</b> ve», «<b>a mí</b> me gusta». El alemán hace lo mismo, con tres formas: <mark>ich</mark> (el que hace), <mark>mich</mark> (el que recibe la acción) y <mark>mir</mark> (a quien va algo). Esos papeles se llaman <b>casos</b>: nominativo, acusativo y dativo. Aquí aprenderás a elegir siempre bien.",
+      "de": "Personalpronomen ändern ihre Form: Nominativ (ich), Akkusativ (mich) und Dativ (mir).",
+      "formula": ["*Ich* sehe Lena. → sujeto", "Lena sieht *mich*. → acusativo", "Lena hilft *mir*. → dativo"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Nominativo: el que hace",
+      "title_de": "Nominativ: Wer?",
+      "icon": "🙋",
+      "es": "El <b>sujeto</b> es quien hace la acción o de quien se habla: en «<b>Lena</b> trabaja», Lena. Su pregunta es <b>Wer?</b> (¿quién?). Ya conoces sus pronombres (→ A1-12): ich, du, er, sie, es, wir, ihr, sie, Sie. Recuerda: en alemán el sujeto <mark>no se omite</mark> como en español. <s>Bin müde</s> → Ich bin müde.",
+      "de": "Das Subjekt steht im Nominativ. Frage: Wer? Das Subjekt fällt normalerweise nicht weg.",
+      "formula": ["*Ich* + arbeite heute", "*Wir* + sind müde"],
+      "examples": [
+        { "de": "Ich arbeite heute.", "say": "iç árbaitə hóitə", "es": "Hoy trabajo.", "icon": "💼" },
+        { "de": "Er kommt aus Spanien.", "say": "eea komt aus shpáaniən", "es": "Él es de España.", "icon": "🇪🇸" },
+        { "de": "Wir sind müde.", "say": "viia <u>s</u>int müüdə", "es": "Estamos cansados.", "icon": "😴" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Acusativo: ¿Wen?",
+      "title_de": "Akkusativ: Wen?",
+      "icon": "👀",
+      "color": "green",
+      "es": "El <b>complemento directo</b> es la persona o cosa que recibe la acción directamente: «Veo <b>a Lena</b>» → «<b>la</b> veo». En alemán va en <b>acusativo</b> y su pregunta es <b>Wen?</b> (¿a quién?). Lo viste en → A1-21. Las formas: <b>mich, dich, ihn, sie, es, uns, euch, sie, Sie</b>. Buena noticia: en 3.ª persona <mark>solo cambia er → ihn</mark>; sie, es y Sie se quedan igual.",
+      "de": "Das direkte Objekt steht im Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie. Frage: Wen?",
+      "formula": ["Ich liebe + *dich*", "Lena ruft + *mich* + an"],
+      "examples": [
+        { "de": "Ich liebe dich.", "say": "iç líibə diç", "es": "Te quiero.", "icon": "❤️" },
+        { "de": "Siehst du ihn?", "say": "<u>s</u>iist du iin?", "es": "¿Lo ves?", "icon": "👀" },
+        { "de": "Herr Weber sucht Sie.", "say": "her véeba <u>s</u>uujt <u>s</u>ii", "es": "El señor Weber lo busca (a usted).", "icon": "👔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Dativo: ¿Wem?",
+      "title_de": "Dativ: Wem?",
+      "icon": "🤲",
+      "color": "orange",
+      "es": "El <b>complemento indirecto</b> es la persona <b>a quien</b> (o para quien) va algo: «Doy un libro <b>a Lena</b>» → «<b>le</b> doy un libro». En alemán va en <b>dativo</b> y su pregunta es <b>Wem?</b> (¿a quién?). Suele ser alguien que recibe, se beneficia o siente algo. Las formas: <b>mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen</b>. Los artículos en dativo (dem, der…) están en → A2-05.",
+      "de": "Das indirekte Objekt steht im Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen. Frage: Wem?",
+      "formula": ["Ich gebe + *dir* + mein Handy", "Das Auto + gehört + *ihm*"],
+      "examples": [
+        { "de": "Kannst du mir helfen?", "say": "kanst du miia hélfən?", "es": "¿Me puedes ayudar?", "icon": "🙏" },
+        { "de": "Ich schenke ihr Blumen.", "say": "iç shénkə iia blúumən", "es": "Le regalo flores (a ella).", "icon": "💐" },
+        { "de": "Das Handy gehört ihm.", "say": "das héndi gəhööat iim", "es": "El móvil es suyo (de él).", "icon": "📱" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Trampas: ihn, ihm, ihr, uns, euch",
+      "title_de": "Vorsicht: ihn, ihm, ihr",
+      "icon": "🪤",
+      "color": "red",
+      "es": "<b>ihn</b> (acusativo: «lo») e <b>ihm</b> (dativo: «le») solo se distinguen por la última letra: <mark>n de «no le», m de «mano»</mark> que recibe 🤲. <b>ihr</b> tiene tres vidas: vosotros (ihr seid), a ella (ich helfe ihr) y su (ihr Auto, → A1-25). Y un regalo: <b>uns</b> y <b>euch</b> son iguales en acusativo y en dativo, como «nos» y «os» en español.",
+      "de": "ihn = Akkusativ, ihm = Dativ. uns und euch sind im Akkusativ und Dativ gleich.",
+      "formula": ["Ich sehe *ihn* → lo veo", "Ich helfe *ihm* → le ayudo"],
+      "examples": [
+        { "de": "Ich sehe ihn.", "say": "iç <u>s</u>éeə iin", "es": "Lo veo (a él).", "icon": "👀" },
+        { "de": "Ich helfe ihm.", "say": "iç hélfə iim", "es": "Lo ayudo (a él).", "icon": "🤝" },
+        { "de": "Ich helfe ihr.", "say": "iç hélfə iia", "es": "La ayudo (a ella).", "icon": "🤝" },
+        { "de": "Lena besucht uns.", "say": "léena bə<u>s</u>úujt uns", "es": "Lena nos visita.", "icon": "🏠" },
+        { "de": "Lena hilft uns.", "say": "léena hilft uns", "es": "Lena nos ayuda.", "icon": "🙌" },
+        { "de": "Ich sehe euch morgen!", "say": "iç <u>s</u>éeə oiç mórgən!", "es": "¡Os veo mañana!", "icon": "👋" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Manda el verbo, no el español",
+      "title_de": "Das Verb bestimmt den Kasus",
+      "icon": "🎯",
+      "color": "purple",
+      "es": "Casi todos los verbos piden acusativo. Pero un grupo pide <b>dativo</b>: <b>helfen</b> (ayudar), <b>danken</b> (dar las gracias), <b>gefallen</b> (gustar), <b>gehören</b> (ser de), <b>antworten</b> (contestar), <b>schmecken</b> (saber bien), <b>passen</b> (quedar bien), <b>gratulieren</b> (felicitar). <em>¡El español engaña!</em> Decimos «<b>la</b> ayudo», pero ich helfe <b>ihr</b>; y «<b>le</b> pregunto», pero ich frage <b>sie</b>. La lista completa, en → A2-05.",
+      "de": "Einige Verben haben einen Dativ: helfen, danken, gefallen, gehören, antworten, schmecken, passen. fragen hat einen Akkusativ.",
+      "formula": ["helfen · danken · antworten + *Dativ*", "fragen · besuchen · anrufen + *Akkusativ*"],
+      "examples": [
+        { "de": "Ich danke Ihnen.", "say": "iç dánkə íinən", "es": "Le doy las gracias (a usted).", "icon": "🙏" },
+        { "de": "Antworte mir bitte!", "say": "ántvortə miia bítə!", "es": "¡Contéstame, por favor!", "icon": "📩" },
+        { "de": "Die Jacke passt dir super.", "say": "dii yákə past diia <u>s</u>úupa", "es": "La chaqueta te queda genial.", "icon": "🧥" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Mir ist kalt, das gefällt mir",
+      "title_de": "Mir ist kalt. Das gefällt mir.",
+      "icon": "🥶",
+      "color": "blue",
+      "es": "Cuando hablas de lo que <b>sientes</b>, tú vas en dativo, como en «<b>me</b> gusta» o «<b>me</b> duele». <mark>Mir ist kalt</mark> = tengo frío (literalmente «a mí es frío»). ¡Nunca <s>Ich bin kalt</s>: significa «soy una persona fría»! 🧊 Con <b>gefallen</b> pasa igual que en español: lo que gusta es el sujeto y la persona va en dativo. Das gefällt mir = eso me gusta.",
+      "de": "Gefühle mit Dativ: Mir ist kalt. Mir ist schlecht. Das gefällt mir. Es tut mir leid.",
+      "formula": ["*Mir* + ist + kalt", "Berlin + gefällt + *mir*"],
+      "examples": [
+        { "de": "Mir ist kalt.", "say": "miia ist kalt", "es": "Tengo frío.", "icon": "🥶" },
+        { "de": "Mir ist schlecht.", "say": "miia ist shleçt", "es": "Me encuentro mal (mareado).", "icon": "🤢" },
+        { "de": "Berlin gefällt mir sehr.", "say": "berlíin gəfélt miia <u>s</u>eea", "es": "Berlín me gusta mucho.", "icon": "🐻" },
+        { "de": "Das ist mir egal.", "say": "das ist miia egáal", "es": "Me da igual.", "icon": "🤷" },
+        { "de": "Es tut mir leid.", "say": "es tuut miia lait", "es": "Lo siento.", "icon": "😔" },
+        { "de": "Der Kopf tut mir weh.", "say": "deea kopf tuut miia vee", "es": "Me duele la cabeza.", "icon": "🤕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Wie geht es dir?",
+      "title_de": "Wie geht es dir? Wie geht es Ihnen?",
+      "icon": "🙂",
+      "color": "teal",
+      "es": "Para preguntar qué tal, el alemán dice literalmente «¿Cómo <b>te</b> va?»: <b>Wie geht es dir?</b> (tú) o <b>Wie geht es Ihnen?</b> (usted). La respuesta también lleva dativo: <mark>Mir geht es gut</mark>. Para devolver la pregunta, basta con <b>Und dir?</b> o <b>Und Ihnen?</b> Entre amigos, más corto: Wie geht's?",
+      "de": "Wie geht es dir / Ihnen? — Mir geht es gut, danke. Und dir / Ihnen?",
+      "formula": ["Wie geht es + *dir / Ihnen* + ?", "*Mir* + geht es + gut"],
+      "examples": [
+        { "de": "Wie geht es Ihnen, Herr Weber?", "say": "vii guéet es íinən, her véeba?", "es": "¿Qué tal está, señor Weber?", "icon": "👔" },
+        { "de": "Danke, mir geht es gut. Und dir?", "say": "dánkə, miia guéet es guut. unt diia?", "es": "Gracias, estoy bien. ¿Y tú?", "icon": "😊" },
+        { "de": "Uns geht es super!", "say": "uns guéet es <u>s</u>úupa!", "es": "¡Estamos genial!", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Dos pronombres: es dir",
+      "title_de": "Zwei Pronomen: erst Akkusativ, dann Dativ",
+      "icon": "🔄",
+      "color": "pink",
+      "es": "Con dos pronombres, el orden es <em>al revés</em> que en español: «<b>te lo</b> doy» → Ich gebe <b>es dir</b> (literalmente «lo te»). Regla: <mark>acusativo antes que dativo</mark>. Y si solo uno es pronombre, el pronombre va delante del sustantivo: Ich gebe <b>dir</b> das Buch. El orden completo del centro de la frase está en → A2-20.",
+      "de": "Zwei Pronomen: erst Akkusativ, dann Dativ. Ich gebe es dir.",
+      "formula": ["Ich gebe + *dir* + das Buch", "Ich gebe + *es* + *dir*"],
+      "examples": [
+        { "de": "Ich gebe es dir morgen.", "say": "iç guéebə es diia mórgən", "es": "Te lo doy mañana.", "icon": "🎁" },
+        { "de": "Kannst du es mir zeigen?", "say": "kanst du es miia tsáigən?", "es": "¿Me lo puedes enseñar?", "icon": "👀" },
+        { "de": "Die E-Mail? Ich schicke sie Ihnen heute.", "say": "dii íimeel? iç shíkə <u>s</u>ii íinən hóitə", "es": "¿El correo? Se lo envío hoy.", "icon": "📧" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 9,
+      "title": "9 · Tras preposición: manda ella",
+      "title_de": "Nach Präpositionen",
+      "icon": "🧲",
+      "color": "yellow",
+      "es": "Detrás de una preposición, el caso lo decide la preposición. <b>mit, bei, von, zu, aus, nach…</b> → dativo: <b>mit mir</b> = conmigo (→ A2-06). <b>für, ohne, gegen, durch, um</b> → acusativo: <b>für dich</b> = para ti (→ A2-07). Fíjate: en español «conmigo, contigo» son una sola palabra; en alemán, dos.",
+      "de": "Die Präposition bestimmt den Kasus: mit mir (Dativ), für dich (Akkusativ).",
+      "formula": ["mit + *mir* → conmigo", "für + *dich* → para ti"],
+      "examples": [
+        { "de": "Kommst du mit mir?", "say": "komst du mit miia?", "es": "¿Vienes conmigo?", "icon": "🚶" },
+        { "de": "Das ist für dich.", "say": "das ist füüa diç", "es": "Esto es para ti.", "icon": "🎁" },
+        { "de": "Ohne euch ist es langweilig.", "say": "óonə oiç ist es lángvailiç", "es": "Sin vosotros es aburrido.", "icon": "🥱" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Todos los pronombres personales",
+      "title_de": "Personalpronomen auf einen Blick",
+      "icon": "🧭",
+      "head": ["Nominativ · Wer?", "Akkusativ · Wen?", "Dativ · Wem?", "En español"],
+      "rows": [
+        ["ich", "<b>mich</b>", "<b>mir</b>", "yo · me · (a) mí"],
+        ["du", "<b>dich</b>", "<b>dir</b>", "tú · te · (a) ti"],
+        ["er", "<b>ihn</b>", "<b>ihm</b>", "él · lo · le"],
+        ["sie", "sie", "<b>ihr</b>", "ella · la · le"],
+        ["es", "es", "<b>ihm</b>", "ello (cosa neutra) · lo · le"],
+        ["wir", "<b>uns</b>", "<b>uns</b>", "nosotros · nos · nos"],
+        ["ihr", "<b>euch</b>", "<b>euch</b>", "vosotros · os · os"],
+        ["sie", "sie", "<b>ihnen</b>", "ellos, ellas · los, las · les"],
+        ["Sie", "Sie", "<b>Ihnen</b>", "usted(es) · lo, la, los · le, les"]
+      ],
+      "note": "En azul, lo que cambia. Las cosas también son er, sie, es según su artículo (→ A1-15): der Schlüssel → ihn / ihm. <i>Sie (usted) siempre con mayúscula, también Ihnen.</i>",
+      "note_de": "Für Dinge gilt das Genus: der Schlüssel → ihn, die Tasche → sie, das Buch → es."
+    },
+    {
+      "t": "compare",
+      "title": "¿Wen o Wem? Depende del verbo",
+      "title_de": "Akkusativ- oder Dativverb?",
+      "icon": "⚖️",
+      "es": "⚠️ = el español te engaña: «<b>la</b> ayudo» pero ich helfe <b>ihr</b>; «<b>le</b> pregunto» pero ich frage <b>sie</b>.",
+      "de": "Lerne die Verben mit ihrem Kasus.",
+      "cols": [
+        { "head": "👀 + acusativo (mich, dich, ihn)", "color": "green", "items": ["sehen · ver", "fragen · preguntar ⚠️", "besuchen · visitar", "anrufen · llamar", "lieben · querer", "verstehen · entender"] },
+        { "head": "🤲 + dativo (mir, dir, ihm)", "color": "orange", "items": ["helfen · ayudar ⚠️", "danken · dar las gracias", "gefallen · gustar", "gehören · ser de", "antworten · contestar", "schmecken · saber (bien)"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Lena, kannst du mir kurz helfen?", "say": "léena, kanst du miia kurts hélfən?", "es": "Lena, ¿me ayudas un momento?", "icon": "🙋" },
+        { "de": "Klar, ich helfe dir gern.", "say": "klaa, iç hélfə diia guern", "es": "Claro, te ayudo con gusto.", "icon": "🤝" },
+        { "de": "Herr Weber, ich rufe Sie morgen an.", "say": "her véeba, iç rúufə <u>s</u>ii mórgən an", "es": "Señor Weber, lo llamo mañana.", "icon": "📞" },
+        { "de": "Sophie schreibt mir jeden Tag.", "say": "<u>s</u>ofíi shraipt miia yéedən taak", "es": "Sophie me escribe todos los días.", "icon": "✉️" },
+        { "de": "Frau Schmidt sieht uns immer!", "say": "frau shmit <u>s</u>iit uns íma!", "es": "¡La señora Schmidt siempre nos ve!", "icon": "🗑️" },
+        { "de": "Mehmet, der Döner schmeckt mir super!", "say": "méhmet, deea dööna shmekt miia <u>s</u>úupa!", "es": "¡Mehmet, el döner me encanta!", "icon": "🥙" },
+        { "de": "Gehört das Fahrrad dir?", "say": "gəhööat das fáaraat diia?", "es": "¿La bici es tuya?", "icon": "🚲" },
+        { "de": "Nein, es gehört ihr.", "say": "nain, es gəhööat iia", "es": "No, es suya (de ella).", "icon": "🙅" },
+        { "de": "Entschuldigung, ich verstehe Sie nicht.", "say": "entshúldigung, iç feashtéeə <u>s</u>ii niçt", "es": "Perdone, no lo entiendo.", "icon": "🤔" },
+        { "de": "Wir gratulieren dir zum Geburtstag!", "say": "viia gratulíirən diia tsum gəbúuatstaak!", "es": "¡Te felicitamos por tu cumpleaños!", "icon": "🎂" },
+        { "de": "Das Wetter ist schrecklich. Mir ist so kalt!", "say": "das véta ist shrékliç. miia ist <u>s</u>oo kalt!", "es": "El tiempo es horrible. ¡Tengo un frío…!", "icon": "❄️" },
+        { "de": "Wo ist mein Schlüssel? Ich finde ihn nicht!", "say": "voo ist main shlüsəl? iç fíndə iin niçt!", "es": "¿Dónde está mi llave? ¡No la encuentro!", "icon": "🔑" },
+        { "de": "Die Rechnung? Ich schicke sie Ihnen sofort.", "say": "dii réçnung? iç shíkə <u>s</u>ii íinən <u>s</u>ofórt", "es": "¿La factura? Se la envío enseguida.", "icon": "🧾" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        { "bad": "Ich helfe dich.", "good": "Ich helfe <b>dir</b>.", "why": "helfen pide dativo, aunque en español digas «te ayudo» o «la ayudo».", "why_de": "helfen + Dativ." },
+        { "bad": "Ich frage dir.", "good": "Ich frage <b>dich</b>.", "why": "fragen pide acusativo, aunque en español sea «le pregunto».", "why_de": "fragen + Akkusativ." },
+        { "bad": "Ich bin kalt.", "good": "<b>Mir</b> ist kalt.", "why": "«Ich bin kalt» = soy una persona fría. La sensación va en dativo.", "why_de": "Gefühle: Mir ist kalt." },
+        { "bad": "Wie geht es du?", "good": "Wie geht es <b>dir</b>?", "why": "«Wie geht es…» va con dativo: dir, Ihnen.", "why_de": "Wie geht es + Dativ." },
+        { "bad": "Das gefällt mich.", "good": "Das gefällt <b>mir</b>.", "why": "gefallen pide dativo, como «me gusta» en español.", "why_de": "gefallen + Dativ." },
+        { "bad": "Ich gebe dir es.", "good": "Ich gebe <b>es dir</b>.", "why": "Con dos pronombres, primero el acusativo (es) y luego el dativo (dir).", "why_de": "Erst Akkusativ, dann Dativ." },
+        { "bad": "Kommst du mit mich?", "good": "Kommst du mit <b>mir</b>?", "why": "mit pide siempre dativo (→ A2-06).", "why_de": "mit + Dativ." },
+        { "bad": "Ich sehe ihm.", "good": "Ich sehe <b>ihn</b>.", "why": "sehen pide acusativo: ihn («lo»). ihm es dativo («le»).", "why_de": "sehen + Akkusativ: ihn." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "¿Mich o mir? En 5 pasos",
+      "title_de": "Mich oder mir? In 5 Schritten",
+      "color": "orange",
+      "items": [
+        { "es": "Busca quién hace la acción: ese va en <b>nominativo</b> (ich, du, er…).", "de": "Wer macht etwas? Das ist der Nominativ." },
+        { "es": "¿Hay una <b>preposición</b> delante? Ella manda: mit → mir, für → mich.", "de": "Gibt es eine Präposition? Sie bestimmt den Kasus." },
+        { "es": "Si no, mira el <b>verbo</b>: ¿es de la lista del dativo (helfen, danken, gefallen…)? → mir, dir, ihm…", "de": "Ist es ein Dativverb? Dann Dativ." },
+        { "es": "¿El verbo lleva <b>persona y cosa</b> (geben, schenken, zeigen)? La persona va en dativo y la cosa en acusativo: Ich gebe <b>dir</b> das Buch.", "de": "Person im Dativ, Sache im Akkusativ." },
+        { "es": "En todos los demás casos, <mark>acusativo</mark>: mich, dich, ihn. ¡Es el más frecuente!", "de": "Sonst: Akkusativ." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Un lunes con frío",
+      "title_de": "Ein kalter Montag im Büro",
+      "lines": [
+        { "who": "Lena", "de": "Hey! Wie geht es dir?", "say": "hei! vii guéet es diia?", "es": "¡Ey! ¿Qué tal?" },
+        { "who": "Tú", "de": "Mir geht es nicht so gut. Mir ist kalt.", "say": "miia guéet es niçt <u>s</u>oo guut. miia ist kalt", "es": "No muy bien. Tengo frío." },
+        { "who": "Lena", "de": "Oh! Brauchst du einen Tee? Ich mache dir einen.", "say": "oo! braujst du áinən tee? iç májə diia áinən", "es": "¡Oh! ¿Quieres un té? Te preparo uno." },
+        { "who": "Tú", "de": "Danke, das ist nett von dir!", "say": "dánkə, das ist net fon diia!", "es": "¡Gracias, qué maja!" },
+        { "who": "Herr Weber", "de": "Guten Morgen! Sie sind krank? Gehen Sie nach Hause!", "say": "gúutən mórgən! <u>s</u>ii <u>s</u>int krank? guéeən <u>s</u>ii naaj háu<u>s</u>ə!", "es": "¡Buenos días! ¿Está enfermo? ¡Váyase a casa!" },
+        { "who": "Tú", "de": "Danke. Ich schicke Ihnen den Bericht von zu Hause.", "say": "dánkə. iç shíkə íinən deen bəríçt fon tsu háu<u>s</u>ə", "es": "Gracias. Le envío el informe desde casa." },
+        { "who": "Herr Weber", "de": "Gut. Schicken Sie ihn mir bis morgen.", "say": "guut. shíkən <u>s</u>ii iin miia bis mórgən", "es": "Bien. Envíemelo para mañana." },
+        { "who": "Lena", "de": "Gute Besserung! Ich rufe dich heute Abend an.", "say": "gúutə bésərung! iç rúufə diç hóitə áabənt an", "es": "¡Que te mejores! Te llamo esta noche." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "M, R, N: el dativo deja huella",
+      "title_de": "Dativ-Spuren: m, r, n",
+      "es": "Los pronombres de dativo terminan como los artículos de dativo: ih<b>m</b> como de<b>m</b>, ih<b>r</b> como de<b>r</b>, ihne<b>n</b> como de<b>n</b>. Y mi<b>r</b>, di<b>r</b> llevan la misma -r. Truco extra: imagina el dativo como una persona con las <mark>manos abiertas</mark> 🤲. Recibe regalos, le ayudan, le gustan cosas, le duele algo. Si alguien tiene las manos abiertas, es <b>mir</b>, no mich.",
+      "de": "ihm wie dem, ihr wie der, ihnen wie den. Der Dativ hat offene Hände: er bekommt etwas."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Mich o mir?",
+      "title_de": "Mich oder mir?",
+      "icon": "⭕",
+      "es": "Rodea el pronombre correcto. Piensa: ¿verbo de dativo? ¿Preposición?",
+      "de": "Kreise das richtige Pronomen ein.",
+      "items": [
+        { "q": "Kannst du [mich|mir] helfen?", "a": "mir" },
+        { "q": "Lena ruft [mich|mir] morgen an.", "a": "mich" },
+        { "q": "Das Essen schmeckt [mich|mir].", "a": "mir" },
+        { "q": "Siehst du [mich|mir]?", "a": "mich" },
+        { "q": "Gib [mich|mir] bitte das Salz!", "a": "mir" },
+        { "q": "Herr Weber fragt [mich|mir] etwas.", "a": "mich" },
+        { "q": "Das Fahrrad gehört [mich|mir].", "a": "mir" },
+        { "q": "Jonas besucht [mich|mir] am Samstag.", "a": "mich" },
+        { "q": "Der Film gefällt [mich|mir] nicht.", "a": "mir" },
+        { "q": "Ist das Geschenk für [mich|mir]?", "a": "mich" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Wen o Wem?",
+      "title_de": "Akkusativ oder Dativ?",
+      "icon": "🗂️",
+      "es": "¿Qué caso pide cada verbo? Escríbelo en su columna.",
+      "de": "Welchen Kasus hat das Verb? Sortiere.",
+      "cats": [
+        { "name": "👀 + acusativo (mich)", "words": ["sehen", "fragen", "besuchen", "lieben", "anrufen", "verstehen", "brauchen"] },
+        { "name": "🤲 + dativo (mir)", "words": ["helfen", "danken", "gefallen", "gehören", "antworten", "schmecken", "gratulieren"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Frases de cada día",
+      "title_de": "Alltagssätze",
+      "icon": "🔗",
+      "es": "Une cada frase con su traducción.",
+      "de": "Verbinde die Sätze.",
+      "pairs": [
+        ["Wie geht es dir?", "¿Qué tal estás?"],
+        ["Mir ist kalt.", "Tengo frío."],
+        ["Es tut mir leid.", "Lo siento."],
+        ["Das ist mir egal.", "Me da igual."],
+        ["Das gefällt mir.", "Eso me gusta."],
+        ["Ich liebe dich.", "Te quiero."],
+        ["Kannst du mir helfen?", "¿Me puedes ayudar?"],
+        ["Ich gebe es dir.", "Te lo doy."]
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Completa los huecos con los pronombres que faltan.",
+      "de": "Ergänze die Pronomen.",
+      "head": ["Nominativ", "Akkusativ", "Dativ"],
+      "rows": [
+        ["ich", "?mich", "?mir"],
+        ["du", "?dich", "dir"],
+        ["er", "?ihn", "?ihm"],
+        ["sie (ella)", "sie", "?ihr"],
+        ["es", "?es", "?ihm"],
+        ["wir", "?uns", "uns"],
+        ["ihr", "euch", "?euch"],
+        ["sie (ellos)", "?sie", "?ihnen"],
+        ["Sie (usted)", "Sie", "?Ihnen"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Manos abiertas: dativo",
+      "title_de": "Dativ, bitte!",
+      "icon": "🤲",
+      "es": "Todos van en dativo. Escribe el pronombre de la persona entre paréntesis.",
+      "de": "Schreib das Pronomen im Dativ.",
+      "items": [
+        { "q": "Ich helfe ___ gern. <i>(tú)</i>", "a": "dir" },
+        { "q": "Das Kleid gefällt ___. <i>(ella)</i>", "a": "ihr" },
+        { "q": "Wir danken ___ für die Hilfe. <i>(usted)</i>", "a": "Ihnen" },
+        { "q": "Der Kuchen schmeckt ___. <i>(nosotros)</i>", "a": "uns" },
+        { "q": "Gehört das Auto ___? <i>(él)</i>", "a": "ihm" },
+        { "q": "Ich antworte ___ morgen. <i>(vosotros)</i>", "a": "euch" },
+        { "q": "Die Schuhe passen ___ nicht. <i>(yo)</i>", "a": "mir" },
+        { "q": "Lena gratuliert ___ zum Geburtstag. <i>(ellos)</i>", "a": "ihnen" },
+        { "q": "Wie geht es ___, Frau Schmidt? <i>(usted)</i>", "a": "Ihnen" },
+        { "q": "Mehmet, der Döner schmeckt ___ super! <i>(yo)</i>", "a": "mir" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿Acusativo o dativo?",
+      "title_de": "Akkusativ oder Dativ?",
+      "icon": "🕵️",
+      "es": "Ahora, mezclados. Mira el verbo o la preposición y escribe el pronombre.",
+      "de": "Akkusativ oder Dativ? Schreib das Pronomen.",
+      "items": [
+        { "q": "Ich liebe ___. <i>(tú)</i>", "a": "dich" },
+        { "q": "Ich helfe ___. <i>(tú)</i>", "a": "dir" },
+        { "q": "Siehst du ___? <i>(él)</i>", "a": "ihn" },
+        { "q": "Ich danke ___. <i>(él)</i>", "a": "ihm" },
+        { "q": "Wir besuchen ___ am Sonntag. <i>(ella)</i>", "a": "sie" },
+        { "q": "Wir helfen ___ beim Umzug. <i>(ella)</i>", "a": "ihr" },
+        { "q": "Herr Weber ruft ___ an. <i>(nosotros)</i>", "a": "uns" },
+        { "q": "Das Geschenk ist für ___. <i>(vosotros)</i>", "a": "euch" },
+        { "q": "Kommst du mit ___? <i>(nosotros)</i>", "a": "uns" },
+        { "q": "Ich verstehe ___ nicht, Herr Weber. <i>(usted)</i>", "a": "Sie" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "Frases hechas",
+      "title_de": "Feste Ausdrücke",
+      "icon": "💬",
+      "es": "Rodea la forma correcta.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Wie geht es [du|dich|dir]?", "a": "dir" },
+        { "q": "[Ich|Mich|Mir] ist warm.", "a": "Mir" },
+        { "q": "Es tut [mich|mir] leid.", "a": "mir" },
+        { "q": "Das ist [mich|mir] egal.", "a": "mir" },
+        { "q": "Wie geht es [Sie|Ihnen], Herr Weber?", "a": "Ihnen" },
+        { "q": "[Ich|Mir] geht es gut, danke.", "a": "Mir" },
+        { "q": "Jonas hat Kopfweh. Der Kopf tut [ihn|ihm] weh.", "a": "ihm" },
+        { "q": "Ich habe nichts zu tun. [Ich bin|Mir ist] langweilig.", "a": "Mir ist" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cambia por un pronombre",
+      "title_de": "Ersetze durch ein Pronomen",
+      "icon": "🔁",
+      "es": "Cambia lo subrayado por un pronombre. Ojo: ¿acusativo o dativo?",
+      "de": "Ersetze die unterstrichenen Wörter durch ein Pronomen.",
+      "items": [
+        { "q": "Ich sehe <u>den Mann</u>.", "a": "Ich sehe ihn." },
+        { "q": "Ich helfe <u>dem Mann</u>.", "a": "Ich helfe ihm." },
+        { "q": "Wir besuchen <u>die Oma</u>.", "a": "Wir besuchen sie." },
+        { "q": "Wir danken <u>der Oma</u>.", "a": "Wir danken ihr." },
+        { "q": "Das Handy gehört <u>dem Kind</u>.", "a": "Das Handy gehört ihm." },
+        { "q": "Lena ruft <u>die Kollegen</u> an.", "a": "Lena ruft sie an." },
+        { "q": "Lena antwortet <u>den Kollegen</u>.", "a": "Lena antwortet ihnen." },
+        { "q": "Ich kaufe <u>das Buch</u>.", "a": "Ich kaufe es." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Te lo doy: es dir",
+      "title_de": "Zwei Pronomen",
+      "icon": "🎁",
+      "es": "Cambia la cosa subrayada por es, ihn o sie y ordena: primero el acusativo, luego el dativo.",
+      "de": "Ersetze die Sache durch ein Pronomen: erst Akkusativ, dann Dativ.",
+      "items": [
+        { "q": "Ich gebe dir <u>das Buch</u>.", "a": "Ich gebe es dir." },
+        { "q": "Ich zeige dir <u>die Wohnung</u>.", "a": "Ich zeige sie dir." },
+        { "q": "Lena schenkt mir <u>den Kuchen</u>.", "a": "Lena schenkt ihn mir." },
+        { "q": "Kannst du mir <u>das Foto</u> schicken?", "a": "Kannst du es mir schicken?" },
+        { "q": "Ich bringe Ihnen <u>den Kaffee</u>.", "a": "Ich bringe ihn Ihnen." },
+        { "q": "Jonas leiht ihr <u>das Fahrrad</u>.", "a": "Jonas leiht es ihr." },
+        { "q": "Wir erklären euch <u>die Regel</u>.", "a": "Wir erklären sie euch." },
+        { "q": "Gibst du uns <u>die Schlüssel</u>?", "a": "Gibst du sie uns?" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La palabra con mayúscula va primero (salvo los nombres).",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "dir / Ich / helfe / gern", "a": "Ich helfe dir gern." },
+        { "q": "es / gebe / dir / Ich / morgen", "a": "Ich gebe es dir morgen." },
+        { "q": "geht / Wie / Ihnen / es / ?", "a": "Wie geht es Ihnen?" },
+        { "q": "sehr / Mir / kalt / ist", "a": "Mir ist sehr kalt." },
+        { "q": "mich / ruft / an / Lena", "a": "Lena ruft mich an." },
+        { "q": "gefällt / Die / mir / Stadt", "a": "Die Stadt gefällt mir." },
+        { "q": "sie / Ich / Ihnen / schicke / sofort", "a": "Ich schicke sie Ihnen sofort." },
+        { "q": "mit / Kommst / uns / du / ?", "a": "Kommst du mit uns?" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich helfe dich beim Umzug.", "a": "Ich helfe dir beim Umzug." },
+        { "q": "Ich frage dir morgen.", "a": "Ich frage dich morgen." },
+        { "q": "Wie geht es du?", "a": "Wie geht es dir?" },
+        { "q": "Ich bin so kalt! <i>(quieres decir «tengo frío»)</i>", "a": "Mir ist so kalt!" },
+        { "q": "Die Pizza schmeckt mich nicht.", "a": "Die Pizza schmeckt mir nicht." },
+        { "q": "Ich gebe dir es später.", "a": "Ich gebe es dir später." },
+        { "q": "Das Buch ist für dir.", "a": "Das Buch ist für dich." },
+        { "q": "Ich sehe ihm jeden Tag im Büro.", "a": "Ich sehe ihn jeden Tag im Büro." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En «Ich helfe dir», dir está en dativo.", "a": true },
+        { "q": "fragen pide dativo, como «le pregunto» en español.", "a": false, "why": "fragen + acusativo: Ich frage dich." },
+        { "q": "uns y euch son iguales en acusativo y en dativo.", "a": true },
+        { "q": "«Ich bin kalt» significa «tengo frío».", "a": false, "why": "significa «soy frío»; tengo frío = Mir ist kalt" },
+        { "q": "Con dos pronombres va primero el acusativo: Ich gebe es dir.", "a": true },
+        { "q": "ihn e ihm significan lo mismo.", "a": false, "why": "ihn = lo (acusativo); ihm = le (dativo)" },
+        { "q": "Ihnen, con mayúscula, significa «a usted».", "a": true },
+        { "q": "En «Das gefällt mir», das es el sujeto.", "a": true }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿acusativo o dativo?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "¿Me ayudas? <i>(helfen)</i>", "a": "Hilfst du mir? (o: Kannst du mir helfen?)" },
+        { "q": "Te quiero.", "a": "Ich liebe dich." },
+        { "q": "Tengo frío.", "a": "Mir ist kalt." },
+        { "q": "¿Qué tal está usted?", "a": "Wie geht es Ihnen?" },
+        { "q": "Lo siento.", "a": "Es tut mir leid." },
+        { "q": "Te lo doy mañana. <i>(lo = das Buch)</i>", "a": "Ich gebe es dir morgen." },
+        { "q": "¿Vienes conmigo?", "a": "Kommst du mit mir?" },
+        { "q": "La ciudad nos gusta mucho. <i>(gefallen)</i>", "a": "Die Stadt gefällt uns sehr." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht laut und beantworte die Fragen.",
+      "text_title": "Eine Nachricht an Sophie",
+      "text": [
+        "Hallo Sophie! Wie geht es dir? Mir geht es super. Ich wohne jetzt mit Jonas in einer WG. Er ist nett, aber er findet nie seine Schlüssel. Ich helfe ihm jeden Tag!",
+        "Unsere Vermieterin, Frau Schmidt, ist sehr streng. Sie kontrolliert den Müll und fragt uns immer: „Wem gehört diese Flasche?“ Das gefällt mir gar nicht.",
+        "Morgen besucht mich Lena. Ich koche für sie. Und du? Kommst du im Dezember zu uns? Ich zeige dir die Stadt! Liebe Grüße"
+      ],
+      "items": [
+        { "q": "Jonas ayuda a quien escribe todos los días.", "tf": true, "a": false, "why": "Es al revés: «Ich helfe ihm» (yo le ayudo a él)." },
+        { "q": "A quien escribe le gusta el control de Frau Schmidt.", "tf": true, "a": false, "why": "«Das gefällt mir gar nicht.»" },
+        { "q": "¿A quién se refiere «ihm» en el primer párrafo?", "a": "A Jonas." },
+        { "q": "¿Qué pregunta siempre Frau Schmidt?", "a": "«Wem gehört diese Flasche?»: ¿de quién es esta botella?" },
+        { "q": "En «Morgen besucht mich Lena», ¿en qué caso está mich? ¿Por qué?", "a": "Acusativo: besuchen pide acusativo. El sujeto es Lena." },
+        { "q": "Copia del texto dos pronombres en dativo.", "a": "Dos de estos: dir (Wie geht es dir? / Ich zeige dir), mir (Mir geht es… / gefällt mir), ihm (Ich helfe ihm), uns (zu uns)." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases tuyas con pronombres. Léelas en voz alta.",
+      "de": "Schreib eigene Sätze mit Pronomen.",
+      "items": [
+        { "q": "Pregunta a Herr Weber qué tal está y contesta cómo estás tú.", "lines": 2, "a": "Ej.: Wie geht es Ihnen, Herr Weber? — Mir geht es gut, danke." },
+        { "q": "Escribe 2 cosas que te gustan con gefällt mir y schmeckt mir.", "lines": 2, "a": "Ej.: Berlin gefällt mir. Der Döner schmeckt mir." },
+        { "q": "Un amigo busca su libro. Dile que se lo das mañana (dos pronombres).", "lines": 2, "a": "Ej.: Dein Buch? Ich gebe es dir morgen." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé los pronombres en nominativo, acusativo y dativo: ich, mich, mir…", "de": "Ich kenne die Personalpronomen in drei Kasus." },
+    { "es": "Pregunto <b>Wen?</b> para el acusativo y <b>Wem?</b> para el dativo.", "de": "Ich frage: Wen? oder Wem?" },
+    { "es": "Uso dativo con helfen, danken, gefallen, gehören, antworten y schmecken.", "de": "Ich kenne die wichtigsten Dativverben." },
+    { "es": "Digo <b>Mir ist kalt</b>, Es tut mir leid y Das gefällt mir.", "de": "Ich sage: Mir ist kalt. Das gefällt mir." },
+    { "es": "Pregunto y contesto: Wie geht es dir / Ihnen? — Mir geht es gut.", "de": "Ich frage: Wie geht es dir?" },
+    { "es": "Con dos pronombres, pongo primero el acusativo: Ich gebe <b>es dir</b>.", "de": "Zwei Pronomen: erst Akkusativ, dann Dativ." }
+  ]
+}

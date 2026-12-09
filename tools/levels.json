@@ -1,0 +1,8 @@
+{
+  "A1": { "n": 1, "dir": "A1", "name": "A1 · Empiezo de cero", "de": "Anfänger",          "color": "green",  "icon": "🌱" },
+  "A2": { "n": 2, "dir": "A2", "name": "A2 · Me defiendo",     "de": "Grundlagen",        "color": "blue",   "icon": "🚲" },
+  "B1": { "n": 3, "dir": "B1", "name": "B1 · Me apaño solo",   "de": "Mittelstufe",       "color": "orange", "icon": "🧭" },
+  "B2": { "n": 4, "dir": "B2", "name": "B2 · Trabajo en alemán","de": "Gute Mittelstufe", "color": "purple", "icon": "💼" },
+  "C1": { "n": 5, "dir": "C1", "name": "C1 · Casi nativo",     "de": "Fortgeschritten",   "color": "red",    "icon": "🎓" },
+  "C2": { "n": 6, "dir": "C2", "name": "C2 · Maestría",        "de": "Muttersprachlich",  "color": "teal",   "icon": "🏆" }
+}

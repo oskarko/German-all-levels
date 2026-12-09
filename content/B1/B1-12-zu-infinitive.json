@@ -1,0 +1,563 @@
+{
+  "id": "B1-12",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "<em>ZU</em> + INFINITIVO",
+  "file_title": "Infinitivo con zu",
+  "subtitle": "Infinitiv mit zu · ganas de, para, sin y en vez de",
+  "icon": "🎯",
+  "map": {
+    "center": "El infinitivo con <b>zu</b> se va al final: Es ist schwer, Deutsch <b>zu lernen</b>. 🎯",
+    "listen": "Es ist schwer, Deutsch zu lernen.",
+    "nodes": [
+      { "title": "zu + infinitivo, al final", "icon": "🎯", "color": "blue", "rows": [["Ich habe keine Lust, …", "no tengo ganas de…"], ["… heute <b>zu kochen</b>.", "…cocinar hoy"]], "after": "coma + resto + <b>zu</b> + infinitivo" },
+      { "title": "¿Quién pide zu?", "icon": "🧲", "color": "green", "chips": ["versuchen", "vergessen", "anfangen", "aufhören", "Lust haben", "Es ist schwer"] },
+      { "title": "Separables: zu en medio", "icon": "🥪", "color": "orange", "rows": [["anrufen", "an<b>zu</b>rufen"], ["aufstehen", "auf<b>zu</b>stehen"], ["mitkommen", "mit<b>zu</b>kommen"]] },
+      { "title": "¿Para qué? um … zu / damit", "icon": "🎯", "color": "purple", "items": ["mismo sujeto: <b>um</b> … <b>zu</b> + inf.", "otro sujeto: <b>damit</b> … verbo al final"] },
+      { "title": "ohne … zu · statt … zu", "icon": "🚪", "color": "pink", "items": ["Er geht, <b>ohne</b> Tschüss <b>zu</b> sagen. = sin decir adiós", "<b>Statt zu</b> arbeiten, … = en vez de trabajar"] },
+      { "title": "¡Sin zu!", "icon": "🚫", "color": "teal", "html": "modales, werden/würde, lassen, gehen, sehen, hören: Ich <b>muss</b> arbeiten. Wir <b>gehen</b> schwimmen.", "art": "🏊" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich muss zu arbeiten.", "Ich habe vergessen, dich zu anrufen."],
+      "good": ["Ich <b>muss arbeiten</b>.", "Ich habe vergessen, dich <b>anzurufen</b>."],
+      "note": "Tras un modal no hay zu. Y en los separables, zu se mete en medio."
+    },
+    "mini": {
+      "es": "Completa: ¿con zu o sin zu?",
+      "de": "Ergänze: mit oder ohne zu?",
+      "items": [
+        { "q": "😴 Ich habe keine Lust, ___. (aufstehen)", "a": "aufzustehen" },
+        { "q": "🇩🇪 Es ist schwer, Deutsch ___ lernen.", "a": "zu" },
+        { "q": "💪 Ich trainiere, ___ fit zu werden.", "a": "um" },
+        { "q": "🚪 Er geht, ___ Tschüss zu sagen.", "a": "ohne" },
+        { "q": "📞 Ich muss Lena ___. (anrufen)", "a": "anrufen" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el infinitivo con zu?",
+      "title_de": "Was ist der Infinitiv mit zu?",
+      "icon": "🔎",
+      "es": "En español dices «tengo ganas <b>de</b> cocinar», «empiezo <b>a</b> trabajar», «es difícil aprender alemán». El alemán usa casi siempre la misma palabrita delante del infinitivo: <mark>zu</mark> (como el <i>to</i> inglés). Y, como siempre en alemán, ese infinitivo se va <b>al final</b> de la frase. Además aprenderás tres combinaciones muy útiles: <b>um … zu</b> (para), <b>ohne … zu</b> (sin) y <b>statt … zu</b> (en vez de). Y lo más importante: cuándo <b>no</b> hay que poner zu.",
+      "de": "Nach vielen Verben, Nomen und Adjektiven steht zu + Infinitiv am Satzende: Ich habe keine Lust, heute zu kochen.",
+      "formula": ["Ich habe keine Lust, + heute *zu kochen*.", "Es ist schwer, + Deutsch *zu lernen*."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · zu + infinitivo, al final",
+      "title_de": "zu + Infinitiv am Ende",
+      "icon": "🎯",
+      "es": "La parte con zu es como una mini-frase sin sujeto: todo lo que depende del verbo (Deutsch, heute, dich…) va delante, y <b>zu + infinitivo</b> cierra la frase. El infinitivo no se conjuga nunca. Delante de la parte con zu se pone coma: <mark>con um, ohne y statt es obligatoria</mark>; en los demás casos, ponla cuando la parte con zu es larga. Ojo: el zu va <b>justo</b> delante del infinitivo, nunca antes.",
+      "de": "Alles steht vor zu + Infinitiv: Es ist schön, dich zu sehen.",
+      "formula": ["…, + Deutsch / heute / dich + *zu* + *infinitivo*"],
+      "examples": [
+        { "de": "Ich habe keine Lust, heute zu kochen.", "es": "No tengo ganas de cocinar hoy.", "icon": "🍳" },
+        { "de": "Vergiss nicht, Milch zu kaufen!", "es": "¡No te olvides de comprar leche!", "icon": "🥛" },
+        { "de": "Es ist schön, dich zu sehen.", "es": "Qué alegría verte.", "icon": "🤗" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Verbos que piden zu",
+      "title_de": "Verben mit zu + Infinitiv",
+      "icon": "🧲",
+      "color": "green",
+      "es": "Muchos verbos llevan detrás zu + infinitivo. Los que más usarás: <b>versuchen</b> (intentar), <b>vergessen</b> (olvidar), <b>anfangen</b> / <b>beginnen</b> (empezar a), <b>aufhören</b> (dejar de), <b>vorhaben</b> (tener pensado), <b>beschließen</b> (decidir), <b>hoffen</b> (esperar), <b>sich freuen</b> (alegrarse de) y <b>versprechen</b> (prometer). Fíjate: en español cambia la preposición (a, de, nada); en alemán, <mark>siempre zu</mark>.",
+      "de": "versuchen, vergessen, anfangen, aufhören, vorhaben, beschließen, hoffen + zu + Infinitiv.",
+      "formula": ["Ich *versuche*, + … *zu* + inf.", "intentar / empezar a / dejar de → *zu*"],
+      "examples": [
+        { "de": "Ich versuche, jeden Tag Deutsch zu sprechen.", "say": "iç fa<u>s</u>úujə", "es": "Intento hablar alemán todos los días.", "icon": "🗣️" },
+        { "de": "Jonas hat angefangen, Gitarre zu spielen.", "es": "Jonas ha empezado a tocar la guitarra.", "icon": "🎸" },
+        { "de": "Hör auf, so viel Kaffee zu trinken!", "es": "¡Deja de beber tanto café!", "icon": "☕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Tras sustantivos y adjetivos",
+      "title_de": "Nach Nomen und Adjektiven",
+      "icon": "💡",
+      "es": "También piden zu muchas expresiones con <b>sustantivo</b>: Lust haben (tener ganas), Zeit haben (tener tiempo), Angst haben (tener miedo), die Idee, die Möglichkeit… Y las frases con <b>Es ist + adjetivo</b>: Es ist schwer / leicht / wichtig / verboten / schön, … zu… En español no ponemos nada («es difícil encontrar piso»); en alemán, <mark>coma + … + zu + infinitivo</mark>. <i>Más sobre sein + zu y haben + zu en → B2-05 y → C1-09.</i>",
+      "de": "Lust / Zeit / Angst haben + zu. Es ist schwer / wichtig / verboten, … zu …",
+      "formula": ["Hast du *Zeit*, + mir *zu helfen*?", "Es ist *schwer*, + … *zu finden*."],
+      "examples": [
+        { "de": "Hast du Zeit, mir zu helfen?", "es": "¿Tienes tiempo de ayudarme?", "icon": "🤝" },
+        { "de": "Es ist nicht leicht, in München eine Wohnung zu finden.", "es": "No es fácil encontrar piso en Múnich.", "icon": "🏠" },
+        { "de": "Lena hat Angst, im Meeting Fehler zu machen.", "es": "Lena tiene miedo de equivocarse en la reunión.", "icon": "😰" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Separables: zu en medio",
+      "title_de": "Trennbare Verben: an-zu-rufen",
+      "icon": "🥪",
+      "color": "orange",
+      "es": "Con los verbos separables (anrufen, aufstehen, einkaufen, mitkommen…), el zu se mete <b>entre el prefijo y el verbo</b>, todo junto: <mark>an·zu·rufen</mark>, auf·zu·stehen, ein·zu·kaufen, mit·zu·kommen. Es como un bocadillo: el zu es el jamón 🥪. En cambio, los prefijos que nunca se separan (be-, ver-, er-, ent-…) no dejan entrar al zu: <b>zu</b> verstehen, <b>zu</b> besuchen, <b>zu</b> bezahlen.",
+      "de": "Trennbare Verben: anzurufen, aufzustehen, mitzukommen. Aber: zu verstehen, zu besuchen.",
+      "formula": ["an + *zu* + rufen → *anzurufen*", "verstehen → *zu verstehen*"],
+      "examples": [
+        { "de": "Ich habe vergessen, dich anzurufen.", "say": "ántsuruufən", "es": "Se me ha olvidado llamarte.", "icon": "📞" },
+        { "de": "Es ist schwer, um sechs aufzustehen.", "say": "áuftsushteeən", "es": "Es duro levantarse a las seis.", "icon": "⏰" },
+        { "de": "Hast du Lust mitzukommen?", "say": "mítsukomən", "es": "¿Te apetece venir?", "icon": "🙋" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · um … zu = para",
+      "title_de": "um … zu: Wozu?",
+      "icon": "🎯",
+      "color": "purple",
+      "es": "Para decir el objetivo («¿para qué?» = <b>Wozu?</b>), el alemán usa <b>um</b> al principio de la parte y <b>zu</b> + infinitivo al final: «Ich lerne Deutsch, <b>um</b> in Berlin <b>zu</b> arbeiten». Solo funciona si <mark>el sujeto es el mismo</mark> en las dos partes (yo aprendo, yo trabajo). ¡No traduzcas «para» por für! für va con sustantivos (für dich), no con verbos.",
+      "de": "Ziel mit gleichem Subjekt: um … zu + Infinitiv. Ich lerne Deutsch, um in Berlin zu arbeiten.",
+      "formula": ["…, + *um* + … + *zu* + infinitivo", "para trabajar → *um* … *zu arbeiten*"],
+      "examples": [
+        { "de": "Ich lerne Deutsch, um in Berlin zu arbeiten.", "es": "Aprendo alemán para trabajar en Berlín.", "icon": "🇩🇪" },
+        { "de": "Mehmet steht um fünf auf, um den Laden zu öffnen.", "es": "Mehmet se levanta a las cinco para abrir la tienda.", "icon": "🏪" },
+        { "de": "Wir sparen, um nach Japan zu fliegen.", "es": "Ahorramos para volar a Japón.", "icon": "🗾" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · damit = para que",
+      "title_de": "damit: anderes Subjekt",
+      "icon": "🔀",
+      "es": "Si el sujeto <b>cambia</b> (yo hablo despacio para que <i>tú</i> me entiendas), um … zu no sirve: necesitas <b>damit</b> + frase completa con su propio sujeto y el <mark>verbo conjugado al final</mark>, como con weil o dass (→ A2-13). Truco: «para» → um … zu; «para que» → damit. <i>Más usos de damit y dass en → B2-07.</i>",
+      "de": "Anderes Subjekt: damit + Verb am Ende. Ich spreche langsam, damit du mich verstehst.",
+      "formula": ["…, + *damit* + sujeto + … + *verbo*", "para que entiendas → *damit* du … *verstehst*"],
+      "examples": [
+        { "de": "Ich spreche langsam, damit Sophie mich versteht.", "say": "damít", "es": "Hablo despacio para que Sophie me entienda.", "icon": "🐢" },
+        { "de": "Herr Weber kauft eine Kaffeemaschine, damit alle wach sind.", "es": "El señor Weber compra una cafetera para que todos estén despiertos.", "icon": "☕" },
+        { "de": "Ich gebe dir meine Nummer, damit du mich anrufen kannst.", "es": "Te doy mi número para que puedas llamarme.", "icon": "📱" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · ohne … zu · statt … zu",
+      "title_de": "ohne … zu und statt … zu",
+      "icon": "🚪",
+      "color": "pink",
+      "es": "Funcionan igual que um … zu: palabra al principio, <b>zu + infinitivo</b> al final. <b>ohne … zu</b> = sin + infinitivo: «Er geht, ohne Tschüss zu sagen» (se va sin decir adiós). <b>statt … zu</b> (o anstatt) = en vez de: «Statt zu arbeiten, schaut Jonas Serien». Si la parte con statt va delante, ocupa la posición 1: <mark>después viene el verbo</mark> (schaut Jonas). <i>ohne dass y anstatt dass, en → B2-07.</i>",
+      "de": "ohne … zu = sin, statt … zu = en vez de. Statt zu arbeiten, schaut Jonas Serien.",
+      "formula": ["…, + *ohne* + … + *zu* + inf.", "*Statt zu* arbeiten, + *schaut* Jonas …"],
+      "examples": [
+        { "de": "Jonas geht, ohne Tschüss zu sagen.", "es": "Jonas se va sin decir adiós.", "icon": "👋" },
+        { "de": "Er hat die Prüfung gemacht, ohne zu lernen.", "es": "Hizo el examen sin estudiar.", "icon": "📝" },
+        { "de": "Statt zu kochen, bestellen wir Pizza.", "es": "En vez de cocinar, pedimos pizza.", "icon": "🍕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · ¡Aquí no hay zu!",
+      "title_de": "Infinitiv ohne zu",
+      "icon": "🚫",
+      "color": "teal",
+      "es": "Algunos verbos van con infinitivo <b>sin zu</b>, y es aquí donde más se equivoca todo el mundo: los <b>modales</b> (können, müssen, wollen, dürfen, sollen, möchte), <b>werden</b> y <b>würde</b>, <b>lassen</b>, <b>gehen</b> (schwimmen gehen) y los de percepción <b>sehen</b> y <b>hören</b>. <mark>Ich muss arbeiten</mark>, nunca «Ich muss zu arbeiten». <i>lassen, sehen y hören a fondo en → B1-17.</i>",
+      "de": "Ohne zu: Modalverben, werden, lassen, gehen, sehen, hören. Ich muss arbeiten. Wir gehen schwimmen.",
+      "formula": ["*können / müssen / wollen* + inf.", "*lassen · gehen · sehen · hören* + inf."],
+      "examples": [
+        { "de": "Ich kann heute leider nicht kommen.", "es": "Hoy por desgracia no puedo venir.", "icon": "😕" },
+        { "de": "Wir gehen am Sonntag schwimmen.", "es": "El domingo vamos a nadar.", "icon": "🏊" },
+        { "de": "Ich lasse mein Fahrrad reparieren.", "es": "Llevo la bici a arreglar.", "icon": "🚲" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "¿Dónde va el zu?",
+      "title_de": "Wo steht zu?",
+      "icon": "📋",
+      "head": ["Verbo", "Tipo", "Con zu", "Ejemplo"],
+      "rows": [
+        ["arbeiten", "normal", "<b>zu</b> arbeiten", "Ich habe keine Lust zu arbeiten."],
+        ["verstehen", "inseparable (ver-)", "<b>zu</b> verstehen", "Es ist schwer, ihn zu verstehen."],
+        ["besuchen", "inseparable (be-)", "<b>zu</b> besuchen", "Ich habe vor, Oma zu besuchen."],
+        ["anrufen", "separable", "an<b>zu</b>rufen", "Vergiss nicht, Lena anzurufen."],
+        ["aufstehen", "separable", "auf<b>zu</b>stehen", "Ich hasse es, früh aufzustehen."],
+        ["einkaufen", "separable", "ein<b>zu</b>kaufen", "Ich habe keine Zeit einzukaufen."],
+        ["fernsehen", "separable", "fern<b>zu</b>sehen", "Hör auf, so viel fernzusehen!"]
+      ],
+      "note": "Regla rápida: si el prefijo se separa en presente (ich rufe … an), el zu va dentro. Si no se separa (ich verstehe), el zu va delante.",
+      "note_de": "Trennbar: anzurufen. Nicht trennbar: zu verstehen."
+    },
+    {
+      "t": "vocab",
+      "title": "Verbos y expresiones con zu",
+      "title_de": "Verben und Ausdrücke mit zu",
+      "icon": "🧲",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "versuchen", "es": "intentar", "icon": "🎯", "say": "fa<u>s</u>úujən" },
+        { "de": "vergessen", "es": "olvidar", "icon": "🤦", "say": "faguésən" },
+        { "de": "anfangen", "es": "empezar a", "icon": "🏁" },
+        { "de": "aufhören", "es": "dejar de", "icon": "✋" },
+        { "de": "vorhaben", "es": "tener pensado", "icon": "🗓️", "say": "fóoahaabən" },
+        { "de": "beschließen", "es": "decidir", "icon": "✅", "say": "bəshlíisən" },
+        { "de": "versprechen", "es": "prometer", "icon": "🤞", "say": "fashpréçən" },
+        { "de": "Lust haben", "es": "tener ganas de", "icon": "😋" },
+        { "de": "<die>die Angst</die>, ¨-e", "es": "el miedo", "icon": "😰" },
+        { "de": "<die>die Möglichkeit</die>, -en", "es": "la posibilidad", "icon": "🚪", "say": "möökliçkait" },
+        { "de": "<der>der Plan</der>, ¨-e", "es": "el plan", "icon": "🗺️" },
+        { "de": "Es ist verboten, …", "es": "está prohibido…", "icon": "🚭" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "¿um … zu o damit?",
+      "title_de": "um … zu oder damit?",
+      "icon": "🔀",
+      "es": "Pregúntate: ¿quién hace la segunda acción? Si es el mismo, um … zu. Si es otro, damit.",
+      "de": "Gleiches Subjekt: um … zu. Anderes Subjekt: damit.",
+      "cols": [
+        { "head": "🎯 um … zu (para)", "color": "purple", "items": ["mismo sujeto", "Ich spare, um ein Auto zu kaufen.", "yo ahorro → yo compro", "infinitivo al final"] },
+        { "head": "🔀 damit (para que)", "color": "blue", "items": ["otro sujeto", "Ich spare, damit meine Tochter studieren kann.", "yo ahorro → ella estudia", "verbo conjugado al final"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich habe keine Lust, am Wochenende E-Mails zu lesen.", "es": "No tengo ganas de leer correos el fin de semana.", "icon": "📧" },
+        { "de": "Frau Schmidt hat vergessen, den Müll rauszubringen.", "es": "La señora Schmidt se ha olvidado de sacar la basura.", "icon": "🗑️" },
+        { "de": "Es ist verboten, im Zug zu rauchen.", "es": "Está prohibido fumar en el tren.", "icon": "🚭" },
+        { "de": "Lena hat beschlossen, nach Lissabon zu ziehen.", "es": "Lena ha decidido mudarse a Lisboa.", "icon": "🇵🇹" },
+        { "de": "Ich trinke drei Kaffee, um im Meeting wach zu bleiben.", "es": "Me tomo tres cafés para no dormirme en la reunión.", "icon": "☕" },
+        { "de": "Herr Weber spricht laut, damit alle ihn hören.", "es": "El señor Weber habla alto para que todos lo oigan.", "icon": "📢" },
+        { "de": "Sophie ist gegangen, ohne zu bezahlen.", "es": "Sophie se ha ido sin pagar.", "icon": "💸" },
+        { "de": "Statt zu lernen, schaut Jonas Serien.", "es": "En vez de estudiar, Jonas ve series.", "icon": "📺" },
+        { "de": "Hast du Zeit, morgen mit mir einzukaufen?", "es": "¿Tienes tiempo de ir a comprar conmigo mañana?", "icon": "🛒" },
+        { "de": "Ich freue mich, dich kennenzulernen.", "es": "Encantado de conocerte.", "icon": "🤝" },
+        { "de": "Mehmet hat versprochen, uns Baklava mitzubringen.", "es": "Mehmet ha prometido traernos baklava.", "icon": "🍯" },
+        { "de": "Wir müssen morgen früh aufstehen.", "es": "Mañana tenemos que madrugar. (¡sin zu!)", "icon": "⏰" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "items": [
+        { "bad": "Ich muss zu arbeiten.", "good": "Ich muss <b>arbeiten</b>.", "why": "Tras un modal, infinitivo sin zu.", "why_de": "Modalverb + Infinitiv ohne zu." },
+        { "bad": "Ich habe vergessen, dich zu anrufen.", "good": "Ich habe vergessen, dich <b>anzurufen</b>.", "why": "Separable: el zu va dentro, todo junto.", "why_de": "Trennbar: anzurufen." },
+        { "bad": "Ich lerne Deutsch, für in Berlin zu arbeiten.", "good": "Ich lerne Deutsch, <b>um</b> in Berlin zu arbeiten.", "why": "«Para» + verbo es um … zu. für va con sustantivos.", "why_de": "Ziel = um … zu, nicht für." },
+        { "bad": "Ich spreche langsam, um du mich verstehst.", "good": "Ich spreche langsam, <b>damit</b> du mich verstehst.", "why": "Otro sujeto (du): damit.", "why_de": "Anderes Subjekt = damit." },
+        { "bad": "Ich habe keine Lust zu heute kochen.", "good": "Ich habe keine Lust, heute <b>zu kochen</b>.", "why": "zu va justo delante del infinitivo, al final.", "why_de": "zu steht direkt vor dem Infinitiv." },
+        { "bad": "Er geht, ohne zu Tschüss sagen.", "good": "Er geht, ohne Tschüss <b>zu sagen</b>.", "why": "ohne arriba, zu + infinitivo abajo, al final.", "why_de": "ohne … zu + Infinitiv am Ende." },
+        { "bad": "Es ist schwer, zu Deutsch lernen.", "good": "Es ist schwer, Deutsch <b>zu lernen</b>.", "why": "Primero el complemento (Deutsch), después zu + infinitivo.", "why_de": "Erst Deutsch, dann zu lernen." },
+        { "bad": "Wir gehen morgen zu schwimmen.", "good": "Wir gehen morgen <b>schwimmen</b>.", "why": "gehen + infinitivo, sin zu.", "why_de": "gehen + Infinitiv ohne zu." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "¿zu, um … zu o damit?",
+      "title_de": "So entscheidest du",
+      "color": "orange",
+      "items": [
+        { "es": "¿El verbo principal es un modal, werden, lassen, gehen, sehen u hören? → infinitivo <b>sin zu</b>. Fin.", "de": "Modalverb, werden, lassen, gehen, sehen, hören: ohne zu." },
+        { "es": "¿Es un verbo como versuchen o vergessen, o una expresión como Lust haben o Es ist schwer? → coma + … + <b>zu</b> + infinitivo.", "de": "versuchen, Lust haben, es ist schwer …: zu + Infinitiv." },
+        { "es": "¿Quieres decir «para»? Mira el sujeto: el mismo → <b>um … zu</b>; otro → <b>damit</b> + verbo conjugado al final.", "de": "Gleiches Subjekt: um … zu. Anderes Subjekt: damit." },
+        { "es": "¿«sin» o «en vez de» + verbo? → <b>ohne … zu</b> / <b>statt … zu</b>.", "de": "ohne … zu, statt … zu." },
+        { "es": "Último control: ¿es separable? Entonces el zu va <mark>dentro</mark>: anzurufen.", "de": "Trennbares Verb? Dann anzurufen." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Buenos propósitos con Lena",
+      "title_de": "Gute Vorsätze mit Lena",
+      "lines": [
+        { "who": "Lena", "de": "Hast du gute Vorsätze für das neue Jahr?", "es": "¿Tienes buenos propósitos para el año nuevo?" },
+        { "who": "Tú", "de": "Ja! Ich habe vor, jeden Tag Sport zu machen.", "es": "¡Sí! Tengo pensado hacer deporte todos los días." },
+        { "who": "Lena", "de": "Das hast du letztes Jahr auch gesagt. 😏", "es": "Eso también lo dijiste el año pasado." },
+        { "who": "Tú", "de": "Ja, aber dieses Jahr habe ich schon angefangen, früh aufzustehen.", "es": "Sí, pero este año ya he empezado a madrugar." },
+        { "who": "Lena", "de": "Echt? Um zu joggen?", "es": "¿En serio? ¿Para correr?" },
+        { "who": "Tú", "de": "Nein, um in Ruhe Kaffee zu trinken. ☕", "es": "No, para tomarme el café tranquilo." },
+        { "who": "Lena", "de": "Ich versuche, weniger am Handy zu sein.", "es": "Yo intento estar menos con el móvil." },
+        { "who": "Tú", "de": "Statt nur zu reden, sollten wir einfach anfangen!", "es": "¡En vez de solo hablar, deberíamos empezar de una vez!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El zu es el jamón del bocadillo",
+      "title_de": "zu ist der Schinken im Sandwich",
+      "es": "Recuerda dos imágenes. 1) <b>El bocadillo</b> 🥪: en los separables, el pan son el prefijo y el verbo, y el zu es el jamón del medio: an-<b>zu</b>-rufen, auf-<b>zu</b>-stehen. 2) <b>Los modales son vips</b> 🕶️: können, müssen y compañía no hacen cola con zu, van directos al infinitivo. Mantra: <mark>Ich muss arbeiten, aber ich habe keine Lust zu arbeiten.</mark>",
+      "de": "Ich muss arbeiten, aber ich habe keine Lust zu arbeiten."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Con zu o sin zu?",
+      "title_de": "Mit oder ohne zu?",
+      "icon": "🚫",
+      "es": "Rodea la forma correcta. Ojo a los modales y a gehen, lassen, sehen y hören.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich muss heute lange [arbeiten|zu arbeiten].", "a": "arbeiten" },
+        { "q": "Ich habe keine Lust, heute [kochen|zu kochen].", "a": "zu kochen" },
+        { "q": "Kannst du mir bitte [helfen|zu helfen]?", "a": "helfen" },
+        { "q": "Es ist wichtig, viel Wasser [trinken|zu trinken].", "a": "zu trinken" },
+        { "q": "Wir gehen am Samstag [tanzen|zu tanzen].", "a": "tanzen" },
+        { "q": "Vergiss nicht, den Müll [rausbringen|rauszubringen]!", "a": "rauszubringen" },
+        { "q": "Ich versuche, weniger Zucker [essen|zu essen].", "a": "zu essen" },
+        { "q": "Lena will nächstes Jahr nach Kanada [fliegen|zu fliegen].", "a": "fliegen" },
+        { "q": "Ich höre die Kinder im Garten [lachen|zu lachen].", "a": "lachen" },
+        { "q": "Hast du Zeit, mich vom Bahnhof [abholen|abzuholen]?", "a": "abzuholen" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada verbo o estructura con su traducción.",
+      "de": "Verbinde mit der Übersetzung.",
+      "pairs": [
+        ["versuchen, … zu", "intentar"],
+        ["vergessen, … zu", "olvidarse de"],
+        ["anfangen, … zu", "empezar a"],
+        ["aufhören, … zu", "dejar de"],
+        ["vorhaben, … zu", "tener pensado"],
+        ["um … zu", "para (mismo sujeto)"],
+        ["ohne … zu", "sin + infinitivo"],
+        ["statt … zu", "en vez de"]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Con zu o sin zu?",
+      "title_de": "Mit zu oder ohne zu?",
+      "icon": "🗂️",
+      "es": "¿Qué verbos y expresiones llevan zu + infinitivo y cuáles el infinitivo solo?",
+      "de": "Sortiere: mit zu oder ohne zu?",
+      "cats": [
+        { "name": "🎯 + zu + infinitivo", "words": ["versuchen", "vergessen", "anfangen", "aufhören", "Lust haben", "Es ist schwer"] },
+        { "name": "🚫 + infinitivo sin zu", "words": ["können", "müssen", "wollen", "lassen", "gehen", "hören"] }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "zu: ¿delante o dentro?",
+      "title_de": "zu: davor oder mittendrin?",
+      "icon": "🥪",
+      "es": "Escribe el infinitivo con zu. ¡Ojo con los separables!",
+      "de": "Schreib den Infinitiv mit zu.",
+      "items": [
+        { "q": "Ich habe vergessen, Lena ___. <i>(anrufen)</i>", "a": "anzurufen" },
+        { "q": "Es ist schwer, am Montag früh ___. <i>(aufstehen)</i>", "a": "aufzustehen" },
+        { "q": "Hast du Lust ___? <i>(mitkommen)</i>", "a": "mitzukommen" },
+        { "q": "Frau Schmidt bittet uns, die Musik ___. <i>(ausmachen)</i>", "a": "auszumachen" },
+        { "q": "Ich habe heute keine Zeit ___. <i>(einkaufen)</i>", "a": "einzukaufen" },
+        { "q": "Es ist verboten, hier ___. <i>(rauchen)</i>", "a": "zu rauchen" },
+        { "q": "Jonas versucht, den Chef ___. <i>(verstehen)</i>", "a": "zu verstehen" },
+        { "q": "Am Sonntag habe ich vor, nur ___. <i>(fernsehen)</i>", "a": "fernzusehen" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe la forma con zu. A la izquierda, verbos normales e inseparables; a la derecha, separables.",
+      "de": "Ergänze die Form mit zu.",
+      "head": ["Infinitivo", "Con zu", "Separable", "Con zu"],
+      "rows": [
+        ["arbeiten", "?zu arbeiten", "anrufen", "?anzurufen"],
+        ["lernen", "?zu lernen", "aufstehen", "?aufzustehen"],
+        ["verstehen", "?zu verstehen", "einkaufen", "?einzukaufen"],
+        ["besuchen", "?zu besuchen", "mitkommen", "?mitzukommen"],
+        ["vergessen", "?zu vergessen", "fernsehen", "?fernzusehen"],
+        ["bezahlen", "?zu bezahlen", "zumachen", "?zuzumachen"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "um, damit, ohne o statt",
+      "title_de": "um, damit, ohne oder statt?",
+      "icon": "✏️",
+      "es": "Completa con una palabra de la caja. Fíjate en el sujeto y en dónde está el verbo.",
+      "de": "Ergänze mit einem Wort aus dem Kasten.",
+      "bank": ["um", "damit", "ohne", "statt"],
+      "items": [
+        { "q": "Ich spare Geld, ___ ein Auto zu kaufen.", "a": "um" },
+        { "q": "Ich spreche langsam, ___ du mich verstehst.", "a": "damit" },
+        { "q": "Jonas geht nach Hause, ___ Tschüss zu sagen.", "a": "ohne" },
+        { "q": "Ich trinke Tee, ___ Kaffee zu trinken.", "a": "statt" },
+        { "q": "Mehmet öffnet um sechs, ___ die Leute frische Brötchen kaufen können.", "a": "damit" },
+        { "q": "Wir lernen Deutsch, ___ in Wien zu studieren.", "a": "um" },
+        { "q": "Er ist über die Straße gegangen, ___ nach links zu schauen.", "a": "ohne" },
+        { "q": "Ich gebe dir den Schlüssel, ___ du morgen reinkommen kannst.", "a": "damit" },
+        { "q": "Herr Weber kommt früh ins Büro, ___ in Ruhe zu arbeiten.", "a": "um" },
+        { "q": "Sophie hat die App gelöscht, ___ einen Grund zu nennen.", "a": "ohne" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "¿um … zu o damit?",
+      "title_de": "um … zu oder damit?",
+      "icon": "🔀",
+      "es": "Une las dos frases. Si el sujeto es el mismo, usa um … zu; si cambia, damit.",
+      "de": "Verbinde die Sätze mit um … zu oder damit.",
+      "items": [
+        { "q": "Ich lerne Deutsch. Ich will in Berlin arbeiten.", "a": "Ich lerne Deutsch, um in Berlin zu arbeiten." },
+        { "q": "Ich spreche laut. Alle sollen mich hören.", "a": "Ich spreche laut, damit alle mich hören." },
+        { "q": "Mehmet steht früh auf. Er will den Laden um sechs öffnen.", "a": "Mehmet steht früh auf, um den Laden um sechs zu öffnen." },
+        { "q": "Lena gibt mir ihre Nummer. Ich soll sie anrufen.", "a": "Lena gibt mir ihre Nummer, damit ich sie anrufe. (… anrufen kann)" },
+        { "q": "Wir sparen. Wir wollen nach Japan fliegen.", "a": "Wir sparen, um nach Japan zu fliegen." },
+        { "q": "Ich mache das Fenster auf. Frische Luft soll reinkommen.", "a": "Ich mache das Fenster auf, damit frische Luft reinkommt." },
+        { "q": "Jonas trinkt drei Kaffee. Er will wach bleiben.", "a": "Jonas trinkt drei Kaffee, um wach zu bleiben." },
+        { "q": "Ich erkläre es noch einmal. Du sollst es verstehen.", "a": "Ich erkläre es noch einmal, damit du es verstehst." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Sin… y en vez de…",
+      "title_de": "ohne … zu und statt … zu",
+      "icon": "🚪",
+      "es": "Une las dos frases con la palabra entre paréntesis.",
+      "de": "Verbinde die Sätze mit ohne … zu oder statt … zu.",
+      "items": [
+        { "q": "Jonas geht. Er sagt nicht Tschüss. <i>(ohne)</i>", "a": "Jonas geht, ohne Tschüss zu sagen." },
+        { "q": "Er arbeitet nicht. Er schaut Serien. <i>(statt)</i>", "a": "Statt zu arbeiten, schaut er Serien. (o: Er schaut Serien, statt zu arbeiten.)" },
+        { "q": "Ich habe den Vertrag unterschrieben. Ich habe ihn nicht gelesen. <i>(ohne)</i>", "a": "Ich habe den Vertrag unterschrieben, ohne ihn zu lesen." },
+        { "q": "Lena nimmt nicht das Auto. Sie fährt Rad. <i>(statt)</i>", "a": "Statt das Auto zu nehmen, fährt Lena Rad. (o: Lena fährt Rad, statt das Auto zu nehmen.)" },
+        { "q": "Sophie ist gegangen. Sie hat nicht bezahlt. <i>(ohne)</i>", "a": "Sophie ist gegangen, ohne zu bezahlen." },
+        { "q": "Ich koche nicht. Ich bestelle Pizza. <i>(statt)</i>", "a": "Statt zu kochen, bestelle ich Pizza. (o: Ich bestelle Pizza, statt zu kochen.)" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas y escribe la frase con su coma. La mayúscula te dice qué palabra va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "keine / Ich / habe / Lust / zu / arbeiten", "a": "Ich habe keine Lust zu arbeiten." },
+        { "q": "ist / Es / schwer / Deutsch / zu / lernen", "a": "Es ist schwer, Deutsch zu lernen." },
+        { "q": "habe / Ich / vergessen / dich / anzurufen", "a": "Ich habe vergessen, dich anzurufen." },
+        { "q": "lerne / Ich / Deutsch / um / in / Wien / zu / arbeiten", "a": "Ich lerne Deutsch, um in Wien zu arbeiten." },
+        { "q": "spreche / Ich / langsam / damit / du / mich / verstehst", "a": "Ich spreche langsam, damit du mich verstehst." },
+        { "q": "geht / Er / ohne / zu / bezahlen", "a": "Er geht, ohne zu bezahlen." },
+        { "q": "Lust / Hast / du / mitzukommen / ?", "a": "Hast du Lust mitzukommen?" },
+        { "q": "Statt / zu / arbeiten / schaut / Jonas / Serien", "a": "Statt zu arbeiten, schaut Jonas Serien." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Después de un modal (können, müssen) va zu.", "a": false, "why": "sin zu: Ich muss arbeiten" },
+        { "q": "En los verbos separables, el zu va en medio: anzurufen.", "a": true },
+        { "q": "um … zu se usa cuando las dos partes tienen el mismo sujeto.", "a": true },
+        { "q": "«Ich spreche langsam, um du mich verstehst» es correcto.", "a": false, "why": "otro sujeto → damit du mich verstehst" },
+        { "q": "En la parte con zu, el infinitivo va al final.", "a": true },
+        { "q": "«ohne … zu» significa «sin» + infinitivo.", "a": true },
+        { "q": "verstehen es separable: verzustehen.", "a": false, "why": "ver- no se separa: zu verstehen" },
+        { "q": "En «Wir gehen schwimmen» no hace falta zu.", "a": true }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich kann heute nicht zu kommen.", "a": "Ich kann heute nicht kommen." },
+        { "q": "Es ist schön, dich sehen.", "a": "Es ist schön, dich zu sehen." },
+        { "q": "Ich habe vor, nach Wien zu umziehen.", "a": "Ich habe vor, nach Wien umzuziehen." },
+        { "q": "Ich trinke Kaffee, für wach zu bleiben.", "a": "Ich trinke Kaffee, um wach zu bleiben." },
+        { "q": "Ich koche, um die Kinder etwas essen.", "a": "Ich koche, damit die Kinder etwas essen." },
+        { "q": "Sie hat bestellt, ohne zu die Karte lesen.", "a": "Sie hat bestellt, ohne die Karte zu lesen." },
+        { "q": "Wir gehen heute Abend zu essen.", "a": "Wir gehen heute Abend essen." },
+        { "q": "Hör auf, so laut Musik hören!", "a": "Hör auf, so laut Musik zu hören!" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿zu, sin zu, um … zu o damit?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "No tengo ganas de cocinar.", "a": "Ich habe keine Lust zu kochen." },
+        { "q": "Es difícil encontrar piso en Múnich.", "a": "Es ist schwer, in München eine Wohnung zu finden." },
+        { "q": "Se me ha olvidado llamar a Sophie.", "a": "Ich habe vergessen, Sophie anzurufen." },
+        { "q": "Aprendo alemán para trabajar en Berlín.", "a": "Ich lerne Deutsch, um in Berlin zu arbeiten." },
+        { "q": "Hablo despacio para que me entiendas.", "a": "Ich spreche langsam, damit du mich verstehst." },
+        { "q": "Jonas se ha ido sin pagar.", "a": "Jonas ist gegangen, ohne zu bezahlen." },
+        { "q": "En vez de estudiar, Jonas ve series.", "a": "Statt zu lernen, schaut Jonas Serien." },
+        { "q": "Mañana tengo que levantarme temprano.", "a": "Ich muss morgen früh aufstehen." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee la nota que la casera ha dejado en la nevera del piso compartido. Después marca V o F y contesta.",
+      "de": "Lies den Zettel und beantworte die Fragen.",
+      "text_title": "Ein Zettel am Kühlschrank",
+      "text": [
+        "Liebe WG, es ist nicht schön, jeden Morgen eine schmutzige Küche zu sehen! Bitte vergesst nicht, euer Geschirr zu spülen und den Müll rauszubringen.",
+        "Jonas, du hast versprochen, das Bad zu putzen. Aber statt zu putzen, hast du drei Stunden Playstation gespielt. Und bitte hör auf, um zwei Uhr nachts Gitarre zu spielen!",
+        "Ich habe eine Putzliste gemacht, damit alles fair ist. Wer keine Lust hat zu putzen, kann ja ausziehen. 😉 Viele Grüße, Frau Schmidt (eure Vermieterin)"
+      ],
+      "items": [
+        { "q": "A Frau Schmidt le gusta ver la cocina sucia.", "tf": true, "a": false, "why": "Dice que no es agradable verla sucia (es ist nicht schön, … zu sehen)." },
+        { "q": "Jonas ha limpiado el baño.", "tf": true, "a": false, "why": "En vez de limpiar, jugó a la Playstation (statt zu putzen …)." },
+        { "q": "Frau Schmidt ha hecho una lista de limpieza.", "tf": true, "a": true },
+        { "q": "¿Para qué ha hecho la lista?", "a": "Para que todo sea justo (damit alles fair ist)." },
+        { "q": "¿Qué tiene que dejar de hacer Jonas?", "a": "Tocar la guitarra a las dos de la noche (hör auf, … Gitarre zu spielen)." },
+        { "q": "Copia del texto un verbo separable con zu.", "a": "rauszubringen" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de letras",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, di una frase con ella.",
+      "de": "Finde die 10 Wörter und sag einen Satz damit.",
+      "words": ["anzurufen", "aufzustehen", "einzukaufen", "mitzukommen", "versuchen", "vergessen", "damit", "ohne", "statt", "lust"],
+      "clues": ["anzurufen · anrufen", "aufzustehen · aufstehen", "einzukaufen · einkaufen", "mitzukommen · mitkommen", "versuchen · intentar", "vergessen · olvidar", "damit · para que", "ohne · sin", "statt · en vez de", "Lust · ganas"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre ti. Usa zu, um … zu y statt … zu u ohne … zu.",
+      "de": "Schreib über dich.",
+      "items": [
+        { "q": "¿Para qué aprendes alemán? Escribe 2 frases con um … zu.", "lines": 2, "a": "Ej.: Ich lerne Deutsch, um in Berlin zu arbeiten. Ich lese viel, um neue Wörter zu lernen." },
+        { "q": "Escribe 2 propósitos: con vorhaben y con versuchen.", "lines": 2, "a": "Ej.: Ich habe vor, mehr Sport zu machen. Ich versuche, früher aufzustehen." },
+        { "q": "¿Qué haces en vez de trabajar o estudiar? Usa statt … zu.", "lines": 2, "a": "Ej.: Statt zu lernen, schaue ich manchmal Serien." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Pongo zu + infinitivo al final tras versuchen, vergessen, Lust haben, Es ist schwer…", "de": "Ich benutze zu + Infinitiv." },
+    { "es": "Meto el zu dentro de los separables: anzurufen, aufzustehen.", "de": "Ich kenne anzurufen, aufzustehen." },
+    { "es": "Digo «para» con um … zu (mismo sujeto).", "de": "Ich benutze um … zu." },
+    { "es": "Digo «para que» con damit (otro sujeto).", "de": "Ich benutze damit." },
+    { "es": "Uso ohne … zu (sin) y statt … zu (en vez de).", "de": "Ich benutze ohne … zu und statt … zu." },
+    { "es": "No pongo zu tras modales, werden, lassen, gehen, sehen y hören.", "de": "Nach Modalverben kein zu." }
+  ]
+}

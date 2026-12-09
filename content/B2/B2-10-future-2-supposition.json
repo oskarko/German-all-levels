@@ -1,0 +1,537 @@
+{
+  "id": "B2-10",
+  "level": "B2",
+  "kind": "grammar",
+  "title": "SUPOSICIONES",
+  "file_title": "Suposiciones",
+  "subtitle": "Vermutungen · werden, Futur II, wohl, dürfte",
+  "icon": "🕵️",
+  "map": {
+    "center": "Para suponer, el alemán usa <b>werden</b>: Er <b>wird</b> im Stau <b>stehen</b> (ahora). Er <b>wird</b> es <b>vergessen haben</b> (antes).",
+    "listen": "wird wohl",
+    "nodes": [
+      { "title": "Ahora: werden + inf.", "icon": "⏱️", "color": "blue", "html": "Jonas <b>wird</b> noch <b>schlafen</b>.<br><i>= estará durmiendo</i>", "art": "😴" },
+      { "title": "Antes: Futur II", "icon": "⏪", "color": "purple", "html": "Er <b>wird</b> den Bus <b>verpasst haben</b>.<br><i>= habrá perdido el bus</i>", "art": "🚌" },
+      { "title": "La fórmula", "icon": "🧪", "color": "green", "rows": [["wird + participio + <b>haben</b>", "gemacht haben"], ["wird + participio + <b>sein</b>", "gegangen sein"]], "after": "el auxiliar, como en el Perfekt" },
+      { "title": "El termómetro", "icon": "🌡️", "color": "red", "rows": [["bestimmt, sicher", "casi seguro"], ["wahrscheinlich", "muy probable"], ["dürfte, vermutlich, wohl", "supongo"], ["vielleicht", "puede ser"], ["wohl kaum", "improbable"]] },
+      { "title": "dürfte", "icon": "🎩", "color": "orange", "html": "Das <b>dürfte</b> kein Problem <b>sein</b>.<br><i>= no debería ser problema</i><br>formal, prensa y oficina" },
+      { "title": "Futuro acabado", "icon": "🏁", "color": "teal", "html": "Bis Freitag <b>werde</b> ich den Bericht <b>geschrieben haben</b>.<br><i>= lo habré terminado</i>", "art": "📄" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Er <s>würde</s> im Stau stehen."],
+      "good": ["Er <b>wird</b> (wohl) im Stau stehen."],
+      "note": "würde es el condicional (haría). Para suponer, werden: igual que el «estará» español."
+    },
+    "mini": {
+      "es": "Completa con werden, haben o sein:",
+      "de": "Ergänze werden, haben oder sein.",
+      "items": [
+        { "q": "👩‍💼 Lena ___ im Meeting sein.", "a": "wird" },
+        { "q": "🥱 Du ___ müde sein.", "a": "wirst" },
+        { "q": "🧒 Die Kinder ___ schon schlafen.", "a": "werden" },
+        { "q": "🤦 Er wird es vergessen ___.", "a": "haben" },
+        { "q": "🚶 Sie wird schon gegangen ___.", "a": "sein" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Adivinar en alemán",
+      "title_de": "Vermutungen ausdrücken",
+      "icon": "🔎",
+      "es": "«¿Dónde está Jonas?» — «<b>Estará</b> durmiendo». «<b>Habrá</b> perdido el tren». En español usamos el futuro para <b>suponer</b>, no para hablar del mañana. ¡El alemán hace <mark>exactamente lo mismo</mark>! Con <b>werden + infinitivo</b> supones algo del presente, y con el <b>Futur II</b> (werden + participio + haben/sein) supones algo del pasado. Además tienes un termómetro de palabras (bestimmt, wahrscheinlich, wohl, dürfte, vielleicht) para decir <b>cuánto</b> estás seguro.",
+      "de": "Mit werden + Infinitiv vermutet man etwas über die Gegenwart, mit dem Futur II etwas über die Vergangenheit. Wörter wie wohl, wahrscheinlich oder dürfte zeigen, wie sicher man ist.",
+      "formula": ["Estará en casa. → Er *wird* zu Hause *sein*.", "Habrá salido. → Er *wird* gegangen *sein*."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Suponer el presente",
+      "title_de": "Vermutung über die Gegenwart",
+      "icon": "⏱️",
+      "color": "blue",
+      "es": "Ya lo viste en → B1-06: <b>werden + infinitivo al final</b> no siempre es futuro. Si hablas de <b>ahora</b>, es una suposición: «Er wird im Stau stehen» = estará en un atasco. Para que no suene a futuro, añade <mark>wohl</mark>, <b>jetzt</b>, <b>gerade</b> o <b>schon</b>: Lena wird <b>wohl</b> im Meeting sein. Sin werden también vale: «Lena ist wohl im Meeting». Es igual de normal y más corto.",
+      "de": "werden + Infinitiv kann eine Vermutung über jetzt sein: Er wird im Stau stehen. Mit wohl ist es eindeutig.",
+      "formula": ["Er + *wird* + (wohl) im Stau + *stehen*.", "= Er steht *wohl* im Stau."],
+      "examples": [
+        { "de": "Lena geht nicht ans Telefon. Sie wird im Meeting sein.", "es": "Lena no coge el teléfono. Estará en una reunión.", "icon": "📵" },
+        { "de": "Es ist erst acht. Jonas wird noch schlafen.", "es": "Solo son las ocho. Jonas estará durmiendo todavía.", "icon": "😴" },
+        { "de": "Das wird wohl Mehmet sein. Er klingelt immer zweimal.", "es": "Será Mehmet. Siempre llama dos veces al timbre.", "icon": "🔔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · El Futur II: cómo se forma",
+      "title_de": "Die Form des Futur II",
+      "icon": "🧪",
+      "color": "green",
+      "es": "Tres piezas: <b>werden</b> conjugado en posición 2 + <b>participio</b> (gemacht, gegangen) + <b>haben</b> o <b>sein</b> sin conjugar, al final. ¿haben o sein? <mark>El mismo que en el Perfekt</mark> (→ A2-04): er hat gemacht → er wird gemacht <b>haben</b>; er ist gegangen → er wird gegangen <b>sein</b>. En una subordinada, werden se va al final del todo: …, dass er es vergessen haben <b>wird</b>.",
+      "de": "Futur II = werden + Partizip II + haben/sein. Das Hilfsverb ist wie im Perfekt. Im Nebensatz steht werden am Ende.",
+      "formula": ["Er + *wird* + es + *vergessen* + *haben*.", "…, dass + er + es + vergessen haben + *wird*."],
+      "examples": [
+        { "de": "Er wird den Termin vergessen haben.", "es": "Habrá olvidado la cita.", "icon": "📅" },
+        { "de": "Sophie wird schon angekommen sein.", "es": "Sophie ya habrá llegado.", "icon": "🚉" },
+        { "de": "Ich glaube, dass er es vergessen haben wird.", "es": "Creo que lo habrá olvidado.", "icon": "🤔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Futur II = suponer el pasado",
+      "title_de": "Vermutung über die Vergangenheit",
+      "icon": "⏪",
+      "color": "purple",
+      "es": "Este es su uso <mark>número uno</mark>: adivinar qué <b>ha pasado</b>. Corresponde al «habrá + participio» español: Habrá perdido el bus → Er wird den Bus verpasst haben. Ojo con el «sería / estaría» español de suposición en pasado (Serían las diez): en alemán <b>no</b> es würde, sino también Futur II: Es wird zehn Uhr gewesen sein. Hablando, muchos alemanes prefieren el Perfekt o el Präteritum + <b>wohl</b>: Er hat den Bus wohl verpasst. Es war wohl zehn Uhr.",
+      "de": "Das Futur II drückt meistens eine Vermutung über die Vergangenheit aus. Im Gespräch auch: Perfekt + wohl.",
+      "formula": ["Habrá perdido el bus.", "→ Er *wird* den Bus *verpasst haben*.", "→ Er *hat* den Bus *wohl verpasst*."],
+      "examples": [
+        { "de": "Das Paket ist nicht da. Der Bote wird es bei Mehmet abgegeben haben.", "es": "El paquete no está. El repartidor lo habrá dejado en lo de Mehmet.", "icon": "📦" },
+        { "de": "Frau Schmidt ist sauer. Jonas wird den Müll nicht getrennt haben.", "es": "La señora Schmidt está enfadada. Jonas no habrá separado la basura.", "icon": "🗑️" },
+        { "de": "Es wird kurz nach Mitternacht gewesen sein.", "es": "Sería poco después de medianoche.", "icon": "🕛" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · El futuro ya acabado",
+      "title_de": "Abgeschlossene Zukunft",
+      "icon": "🏁",
+      "color": "teal",
+      "es": "El otro uso: algo que <b>estará terminado</b> en un momento del futuro, como el «habré terminado» español. Casi siempre lleva un <b>bis</b> (para, antes de): Bis Freitag werde ich den Bericht geschrieben haben. Suena formal y planificador, muy de Herr Weber. En la charla, el alemán dice lo mismo con el <mark>Perfekt</mark>: Bis Freitag habe ich den Bericht geschrieben.",
+      "de": "Das Futur II kann auch eine abgeschlossene Handlung in der Zukunft ausdrücken: Bis Freitag werde ich es geschafft haben. Im Alltag: Perfekt.",
+      "formula": ["*Bis* Freitag + *werde* + ich + den Bericht + *geschrieben haben*."],
+      "examples": [
+        { "de": "Bis Ende des Monats werden wir das Projekt abgeschlossen haben.", "es": "Para final de mes habremos terminado el proyecto.", "icon": "📊" },
+        { "de": "In zwei Jahren werde ich die C1-Prüfung bestanden haben.", "es": "Dentro de dos años habré aprobado el examen de C1.", "icon": "🎓" },
+        { "de": "Bis du kommst, habe ich gekocht.", "es": "Para cuando llegues, habré cocinado.", "icon": "🍝" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Las palabras del termómetro",
+      "title_de": "Wie sicher bin ich?",
+      "icon": "🌡️",
+      "color": "red",
+      "es": "Con un adverbio puedes suponer sin werden: <b>bestimmt</b> y <b>sicher</b> (casi seguro), <b>wahrscheinlich</b> (probablemente), <b>vermutlich</b> (supongo, más formal), <b>wohl</b> (seguramente, supongo), <b>vielleicht</b> y <b>möglicherweise</b> (quizá) y <b>wohl kaum</b> (difícilmente). Truco de orden: wahrscheinlich, vermutlich y vielleicht pueden abrir la frase (Wahrscheinlich <b>ist</b> er krank), pero <mark>wohl nunca va en posición 1</mark>: Er ist wohl krank.",
+      "de": "bestimmt, sicher > wahrscheinlich > vermutlich, wohl > vielleicht > wohl kaum. „wohl“ steht nie auf Position 1.",
+      "formula": ["*Wahrscheinlich* + ist + er krank.", "Er + ist + *wohl* + krank."],
+      "examples": [
+        { "de": "Die Kollegen sind bestimmt schon in der Kantine.", "es": "Seguro que los compañeros ya están en el comedor.", "icon": "🍽️" },
+        { "de": "Vermutlich ist der Drucker wieder kaputt.", "say": "feamúutliç", "es": "Supongo que la impresora vuelve a estar rota.", "icon": "🖨️" },
+        { "de": "Das wird wohl kaum funktionieren.", "es": "Difícilmente funcionará eso.", "icon": "🙄" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · dürfte: bastante probable",
+      "title_de": "dürfte + Infinitiv",
+      "icon": "🎩",
+      "color": "orange",
+      "es": "<b>dürfte</b> es el Konjunktiv II de dürfen, pero aquí <em>no</em> tiene nada que ver con «poder, tener permiso». Significa «<mark>lo más probable es que</mark>», como el «debe de» español (Debe de estar en casa). Es elegante y prudente: lo verás en noticias, informes y correos. Va con infinitivo al final, y para el pasado, con infinitivo de pasado: Er dürfte den Zug verpasst <b>haben</b>. Plural: sie dürft<b>en</b>. Los otros modales de suposición (muss, kann, soll) van en → B2-11.",
+      "de": "dürfte + Infinitiv = wahrscheinlich. Für die Vergangenheit: dürfte + Partizip II + haben/sein.",
+      "formula": ["Das + *dürfte* + teuer + *werden*.", "Er + *dürfte* + den Zug + *verpasst haben*."],
+      "examples": [
+        { "de": "Das dürfte kein Problem sein.", "say": "dürftə", "es": "Eso no debería ser ningún problema.", "icon": "👌" },
+        { "de": "Die Mieten in Berlin dürften weiter steigen.", "es": "Lo más probable es que los alquileres en Berlín sigan subiendo.", "icon": "📈" },
+        { "de": "Herr Weber dürfte die Mail schon gelesen haben.", "es": "El señor Weber ya debe de haber leído el correo.", "icon": "📧" }
+      ]
+    },
+    {
+      "t": "table",
+      "title": "El Futur II, conjugado",
+      "title_de": "Futur II: Konjugation",
+      "icon": "🧪",
+      "head": ["Persona", "con haben (machen)", "con sein (gehen)"],
+      "rows": [
+        ["ich", "werde … gemacht haben", "werde … gegangen sein"],
+        ["du", "wirst … gemacht haben", "wirst … gegangen sein"],
+        ["er / sie / es", "wird … gemacht haben", "wird … gegangen sein"],
+        ["wir", "werden … gemacht haben", "werden … gegangen sein"],
+        ["ihr", "werdet … gemacht haben", "werdet … gegangen sein"],
+        ["sie / Sie", "werden … gemacht haben", "werden … gegangen sein"]
+      ],
+      "note": "Solo se conjuga werden. El participio y haben/sein no cambian nunca.",
+      "note_de": "Nur werden wird konjugiert."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "El termómetro de la certeza",
+      "title_de": "Wie sicher ist das?",
+      "icon": "🌡️",
+      "head": ["Certeza", "Palabras", "Ejemplo", "Español"],
+      "rows": [
+        ["≈ 95 % · casi seguro", "bestimmt, sicher, garantiert", "Er ist bestimmt krank.", "Seguro que está enfermo."],
+        ["≈ 80 % · muy probable", "wahrscheinlich", "Er ist wahrscheinlich krank.", "Probablemente está enfermo."],
+        ["≈ 75 % · bastante probable", "dürfte + infinitivo", "Er dürfte krank sein.", "Debe de estar enfermo."],
+        ["≈ 70 % · supongo", "vermutlich, wohl, werden + infinitivo", "Er wird wohl krank sein.", "Estará enfermo."],
+        ["≈ 50 % · puede ser", "vielleicht, möglicherweise, eventuell", "Vielleicht ist er krank.", "Quizá esté enfermo."],
+        ["≈ 10 % · improbable", "wohl kaum, kaum", "Er ist wohl kaum krank.", "Difícilmente estará enfermo."]
+      ],
+      "note": "Los porcentajes son orientativos: el tono y el contexto también cuentan. Para el pasado, cambia el infinitivo por participio + haben/sein.",
+      "note_de": "Die Prozente sind nur eine Orientierung."
+    },
+    {
+      "t": "compare",
+      "title": "El espejo español",
+      "title_de": "Spanisch und Deutsch im Spiegel",
+      "es": "El español y el alemán suponen casi igual. La única trampa: el condicional español de suposición (sería, estaría) no es würde.",
+      "de": "Spanisches Futur = werden + Infinitiv. Spanisches Futur perfecto = Futur II.",
+      "cols": [
+        { "head": "🇪🇸 Español", "color": "yellow", "items": ["<b>Estará</b> en casa.", "<b>Habrá</b> salido ya.", "<b>Serían</b> las diez.", "<b>Debe de</b> estar cansado.", "<b>Habré</b> terminado para el lunes."] },
+        { "head": "🇩🇪 Deutsch", "color": "blue", "items": ["Er <b>wird</b> zu Hause <b>sein</b>.", "Er <b>wird</b> schon gegangen <b>sein</b>.", "Es <b>wird</b> zehn Uhr gewesen <b>sein</b>.", "Er <b>dürfte</b> müde <b>sein</b>.", "Bis Montag <b>werde</b> ich fertig geworden <b>sein</b>. <i>(mejor: … habe ich es geschafft)</i>"] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Palabras para suponer",
+      "title_de": "Wörter für Vermutungen",
+      "icon": "🧠",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "vermuten", "es": "suponer, sospechar", "icon": "🤔", "say": "feamúutən" },
+        { "de": "annehmen (nimmt an)", "es": "suponer, dar por hecho", "icon": "💭", "say": "áneemən" },
+        { "de": "schätzen", "es": "calcular, imaginarse (coloquial)", "icon": "🎯", "say": "shétsən" },
+        { "de": "<die>die Vermutung</die>, -en", "es": "la suposición, la sospecha", "icon": "🕵️" },
+        { "de": "<die>die Annahme</die>, -n", "es": "la suposición, la hipótesis", "icon": "📝", "say": "ánaamə" },
+        { "de": "wahrscheinlich", "es": "probablemente", "icon": "📊", "say": "vaasháinliç" },
+        { "de": "vermutlich", "es": "presumiblemente", "icon": "🔍", "say": "feamúutliç" },
+        { "de": "bestimmt", "es": "seguro que", "icon": "✅", "say": "bəshtímt" },
+        { "de": "wohl", "es": "seguramente, supongo", "icon": "🤷" },
+        { "de": "möglicherweise", "es": "posiblemente", "icon": "🌫️", "say": "möökliçavaizə" },
+        { "de": "eventuell", "es": "quizá (¡no «finalmente»!)", "icon": "⚠️", "say": "eventuél" },
+        { "de": "kaum", "es": "apenas, difícilmente", "icon": "🙅" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Herr Weber ist nicht im Büro. Er wird beim Kunden sein.", "es": "El señor Weber no está en la oficina. Estará con el cliente.", "icon": "💼" },
+        { "de": "Die Bahn wird wieder Verspätung haben.", "es": "El tren llevará retraso otra vez.", "icon": "🚆" },
+        { "de": "Jonas wird den Schlüssel wieder verloren haben.", "es": "Jonas habrá vuelto a perder la llave.", "icon": "🔑" },
+        { "de": "Sophie wird schon in München angekommen sein.", "es": "Sophie ya habrá llegado a Múnich.", "icon": "🥨" },
+        { "de": "Er hat den Termin wahrscheinlich vergessen.", "es": "Probablemente ha olvidado la cita.", "icon": "📅" },
+        { "de": "Mehmet hat heute wohl keine Brezeln mehr.", "es": "Seguramente Mehmet ya no tiene pretzels hoy.", "icon": "🥨" },
+        { "de": "Das dürfte teuer werden.", "es": "Eso va a salir caro, me temo.", "icon": "💸" },
+        { "de": "Ich nehme an, dass Sie die Unterlagen bekommen haben.", "es": "Supongo que ha recibido los documentos.", "icon": "📂" },
+        { "de": "Vielleicht ist Lena schon nach Hause gegangen.", "es": "Quizá Lena ya se ha ido a casa.", "icon": "🏠" },
+        { "de": "Es wird gleich regnen. Schau mal die Wolken!", "es": "Va a llover enseguida. ¡Mira las nubes!", "icon": "🌧️" },
+        { "de": "Die Pizza wird kalt geworden sein.", "es": "La pizza se habrá quedado fría.", "icon": "🍕" },
+        { "de": "Das ist garantiert wieder Frau Schmidt mit ihrem Mülltrennungs-Zettel.", "es": "Seguro que es otra vez la señora Schmidt con su nota de reciclaje.", "icon": "🗑️" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "error",
+      "title": "¡Caza al monstruo!",
+      "items": [
+        { "bad": "Er <s>würde</s> im Stau stehen.", "good": "Er <b>wird</b> im Stau stehen.", "why": "würde es condicional (stehen würde = estaría, si…). Para suponer: werden. El «estaría» de pasado (Estaría enfermo ayer) es Futur II: Er wird krank gewesen sein.", "why_de": "Vermutung = werden, nicht würde." },
+        { "bad": "Sie wird den Bus <s>verpasst</s>.", "good": "Sie wird den Bus verpasst <b>haben</b>.", "why": "Al Futur II le falta una pieza: haben o sein al final.", "why_de": "Futur II braucht haben oder sein am Ende." },
+        { "bad": "Er wird nach Hause gegangen <s>haben</s>.", "good": "Er wird nach Hause gegangen <b>sein</b>.", "why": "Mismo auxiliar que el Perfekt: er ist gegangen → gegangen sein.", "why_de": "Hilfsverb wie im Perfekt." },
+        { "bad": "<s>Wohl</s> ist er krank.", "good": "Er ist <b>wohl</b> krank.", "why": "wohl (suposición) no va en posición 1. Si quieres empezar así, usa Wahrscheinlich o Vermutlich.", "why_de": "„wohl“ steht nicht auf Position 1." },
+        { "bad": "…, dass er es vergessen <s>wird haben</s>.", "good": "…, dass er es vergessen haben <b>wird</b>.", "why": "En la subordinada, el verbo conjugado (wird) va el último.", "why_de": "Im Nebensatz steht wird ganz am Ende." },
+        { "bad": "Das <s>darf</s> teuer sein.", "good": "Das <b>dürfte</b> teuer sein.", "why": "darf = está permitido. Para «probablemente» hace falta el Konjunktiv II: dürfte.", "why_de": "Vermutung: dürfte, nicht darf." },
+        { "bad": "Ich komme <s>eventuell</s> (= al final, seguro).", "good": "Ich komme <b>schließlich</b> / <b>bestimmt</b>.", "why": "Falso amigo: eventuell = quizá, a lo mejor.", "why_de": "eventuell = vielleicht." },
+        { "bad": "Er wird sicher krank. <i>(= seguro que está enfermo)</i>", "good": "Er wird sicher krank <b>sein</b>. / Er ist sicher krank.", "why": "Sin sein, werden + adjetivo = ponerse (→ B1-06): «seguro que se pone enfermo».", "why_de": "werden + Adjektiv = Veränderung." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo formular una suposición",
+      "title_de": "So formulierst du eine Vermutung",
+      "color": "purple",
+      "items": [
+        { "es": "¿Sobre <b>ahora</b> o sobre <b>antes</b>? Ahora → werden + infinitivo. Antes → werden + participio + haben/sein.", "de": "Gegenwart oder Vergangenheit?" },
+        { "es": "¿Cuánto estás seguro? Elige tu palabra en el termómetro: bestimmt, wahrscheinlich, wohl, vielleicht, wohl kaum.", "de": "Wähle das passende Wort." },
+        { "es": "Para el pasado, busca el auxiliar del Perfekt: ist gegangen → gegangen <b>sein</b>; hat vergessen → vergessen <b>haben</b>.", "de": "haben oder sein wie im Perfekt." },
+        { "es": "Coloca: werden en posición 2, wohl en el medio y el bloque infinitivo al final.", "de": "werden auf Position 2, Infinitiv am Ende." },
+        { "es": "¿Correo formal o informe? Prueba con <b>dürfte</b>. ¿Charla? Perfekt + wohl y listo.", "de": "Formell: dürfte. Im Gespräch: Perfekt + wohl." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Detectives en la WG",
+      "title_de": "Detektive in der WG",
+      "lines": [
+        { "who": "Jonas", "de": "Hörst du das? Was ist das für ein Lärm?", "es": "¿Oyes eso? ¿Qué ruido es ese?" },
+        { "who": "Tú", "de": "Das wird der neue Nachbar sein. Er wird wohl gerade einziehen.", "es": "Será el vecino nuevo. Estará mudándose." },
+        { "who": "Jonas", "de": "Um elf Uhr abends? Der dürfte Ärger mit Frau Schmidt bekommen.", "es": "¿A las once de la noche? Lo más probable es que tenga problemas con la señora Schmidt." },
+        { "who": "Tú", "de": "Bestimmt. Sie wird die Hausordnung schon ausgedruckt haben. 😄", "es": "Seguro. Ya habrá impreso las normas de la comunidad." },
+        { "who": "Jonas", "de": "Und wo ist eigentlich mein Paket? Es war für heute angekündigt.", "es": "¿Y dónde está mi paquete? Lo anunciaron para hoy." },
+        { "who": "Tú", "de": "Der Bote wird es bei Mehmet abgegeben haben.", "es": "El repartidor lo habrá dejado en lo de Mehmet." },
+        { "who": "Jonas", "de": "Und wenn es Schokolade war? Dann wird Mehmet sie schon gegessen haben!", "es": "¿Y si era chocolate? ¡Entonces Mehmet ya se lo habrá comido!" },
+        { "who": "Tú", "de": "Das wohl kaum. Du hast doch Socken bestellt!", "es": "Difícilmente. ¡Si pediste calcetines!" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¿Futuro o suposición?",
+      "es": "«Er wird krank sein» puede ser «estará enfermo» (ahora) o «se pondrá enfermo / estará enfermo» (mañana). El <b>contexto</b> decide: una palabra de tiempo futuro (morgen, nächste Woche) → futuro; <b>wohl</b>, <b>jetzt</b>, <b>schon</b> o una situación presente → suposición. En la duda, añade wohl y nadie se equivoca.",
+      "de": "Ob Zukunft oder Vermutung, zeigt der Kontext. Mit wohl ist es immer eine Vermutung."
+    },
+    {
+      "t": "tip",
+      "title": "Habla como Sherlock",
+      "title_de": "Sprich wie Sherlock",
+      "es": "Juega a ser detective 🕵️ por la calle o en el metro: mira a alguien y suponlo todo en alemán. «Er wird Lehrer sein. Er wird heute früh aufgestanden sein. Er dürfte müde sein.» Usa <b>una frase de cada tipo</b>: presente (wird … sein), pasado (wird … gemacht haben) y dürfte. En una semana te saldrán solas, y nadie sabrá que estás jugando.",
+      "de": "Spiel Detektiv: Mach Vermutungen über Leute in der U-Bahn – mit werden, Futur II und dürfte."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Ahora o antes?",
+      "title_de": "Jetzt oder vorher?",
+      "icon": "⏳",
+      "es": "Lee la situación y rodea la forma correcta.",
+      "de": "Lies die Situation und kreise die richtige Form ein.",
+      "items": [
+        { "q": "Es ist 9 Uhr und Jonas antwortet nicht. Er wird noch [schlafen|geschlafen haben].", "a": "schlafen" },
+        { "q": "Lena ist heute so müde. Sie wird gestern lange [feiern|gefeiert haben].", "a": "gefeiert haben" },
+        { "q": "Herr Weber ist nicht im Büro. Er wird gerade beim Kunden [sein|gewesen sein].", "a": "sein" },
+        { "q": "Das Paket ist nicht da. Der Bote wird es beim Nachbarn [abgeben|abgegeben haben].", "a": "abgegeben haben" },
+        { "q": "Sophie ist nicht mehr da. Sie wird zum Bahnhof [gegangen sein|gegangen haben].", "a": "gegangen sein" },
+        { "q": "Mehmets Späti ist zu. Er wird nach Hause [gefahren sein|gefahren haben].", "a": "gefahren sein" },
+        { "q": "Frau Schmidt ist sauer. Jonas wird den Müll nicht [getrennt haben|getrennt sein].", "a": "getrennt haben" },
+        { "q": "Bis Montag [werde|würde] ich den Bericht geschrieben haben.", "a": "werde" },
+        { "q": "Wo ist mein Handy? — Es [wird|würde] im Auto liegen.", "a": "wird" },
+        { "q": "Wir sind zu spät. Der Film wird schon [anfangen|angefangen haben].", "a": "angefangen haben" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "El termómetro",
+      "title_de": "Das Thermometer",
+      "icon": "🌡️",
+      "es": "¿Cuánta seguridad expresa cada palabra? Clasifícala.",
+      "de": "Wie sicher ist das? Sortiere.",
+      "cats": [
+        { "name": "🔥 casi seguro", "words": ["bestimmt", "sicher", "garantiert", "zweifellos"] },
+        { "name": "🌤️ probable", "words": ["wahrscheinlich", "vermutlich", "wohl", "dürfte"] },
+        { "name": "🌫️ posible", "words": ["vielleicht", "möglicherweise", "eventuell", "unter Umständen"] },
+        { "name": "❄️ improbable", "words": ["kaum", "wohl kaum", "unwahrscheinlich"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "El espejo",
+      "title_de": "Der Spiegel",
+      "icon": "🪞",
+      "es": "Une cada frase española con su versión alemana.",
+      "de": "Verbinde die Sätze.",
+      "pairs": [
+        ["Estará en casa.", "Er wird zu Hause sein."],
+        ["Habrá salido ya.", "Er wird schon gegangen sein."],
+        ["Serían las diez.", "Es wird zehn Uhr gewesen sein."],
+        ["Lo habrá olvidado.", "Er wird es vergessen haben."],
+        ["Debe de estar cansado.", "Er dürfte müde sein."],
+        ["Puede que llueva.", "Vielleicht regnet es."],
+        ["Difícilmente lo sabe.", "Er weiß es wohl kaum."],
+        ["Seguro que tiene razón.", "Er hat bestimmt recht."]
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Conjuga el Futur II",
+      "title_de": "Konjugiere das Futur II",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa la tabla. Recuerda: solo cambia werden.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Persona", "machen", "gehen"],
+      "rows": [
+        ["ich", "?werde gemacht haben", "?werde gegangen sein"],
+        ["du", "?wirst gemacht haben", "wirst gegangen sein"],
+        ["er / sie / es", "wird gemacht haben", "?wird gegangen sein"],
+        ["wir", "?werden gemacht haben", "werden gegangen sein"],
+        ["ihr", "?werdet gemacht haben", "?werdet gegangen sein"],
+        ["sie / Sie", "werden gemacht haben", "?werden gegangen sein"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿Qué habrá pasado?",
+      "title_de": "Was wird passiert sein?",
+      "icon": "🕵️",
+      "es": "Completa con participio + haben o sein.",
+      "de": "Ergänze Partizip II + haben oder sein.",
+      "items": [
+        { "q": "Jonas findet seinen Schlüssel nicht. Er wird ihn ______.", "hint": "verlieren", "a": "verloren haben" },
+        { "q": "Der Bahnsteig ist leer. Der Zug wird schon ______.", "hint": "abfahren", "a": "abgefahren sein" },
+        { "q": "Keine Antwort. Herr Weber wird die Mail noch nicht ______.", "hint": "lesen", "a": "gelesen haben" },
+        { "q": "Sophie schreibt nicht. Sie wird noch nicht ______.", "hint": "ankommen", "a": "angekommen sein" },
+        { "q": "Es ist ganz still. Die Kinder werden schon ______.", "hint": "einschlafen", "a": "eingeschlafen sein" },
+        { "q": "Der Späti ist dunkel. Mehmet wird früher ______.", "hint": "zumachen", "a": "zugemacht haben" },
+        { "q": "Das stimmt nicht. Du wirst dich ______.", "hint": "irren", "a": "geirrt haben" },
+        { "q": "Ihr seid so genervt. Ihr werdet lange ______.", "hint": "warten", "a": "gewartet haben" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Dilo con werden",
+      "title_de": "Sag es mit werden",
+      "icon": "🔁",
+      "es": "Expresa la misma suposición con werden (Futur I o Futur II). Puedes añadir wohl.",
+      "de": "Drück die Vermutung mit werden aus.",
+      "items": [
+        { "q": "Er steht wahrscheinlich im Stau.", "a": "Er wird (wohl) im Stau stehen." },
+        { "q": "Sie hat vermutlich keine Zeit.", "a": "Sie wird (wohl) keine Zeit haben." },
+        { "q": "Das kostet wahrscheinlich viel.", "a": "Das wird (wohl) viel kosten." },
+        { "q": "Jonas schläft bestimmt noch.", "a": "Jonas wird bestimmt noch schlafen." },
+        { "q": "Er hat den Termin wahrscheinlich vergessen.", "a": "Er wird den Termin (wohl) vergessen haben." },
+        { "q": "Lena ist vermutlich schon gegangen.", "a": "Lena wird (wohl) schon gegangen sein." },
+        { "q": "Der Brief ist wohl verloren gegangen.", "a": "Der Brief wird verloren gegangen sein." },
+        { "q": "Die Touristen haben sich wahrscheinlich verlaufen.", "a": "Die Touristen werden sich (wohl) verlaufen haben." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Dilo con dürfte",
+      "title_de": "Sag es mit dürfte",
+      "icon": "🎩",
+      "es": "Cambia wahrscheinlich por dürfte. Ojo con el plural y con el pasado.",
+      "de": "Ersetze wahrscheinlich durch dürfte.",
+      "items": [
+        { "q": "Das ist wahrscheinlich kein Problem.", "a": "Das dürfte kein Problem sein." },
+        { "q": "Er ist wahrscheinlich schon zu Hause.", "a": "Er dürfte schon zu Hause sein." },
+        { "q": "Die Preise steigen wahrscheinlich weiter.", "a": "Die Preise dürften weiter steigen." },
+        { "q": "Das Meeting dauert wahrscheinlich eine Stunde.", "a": "Das Meeting dürfte eine Stunde dauern." },
+        { "q": "Sie hat die Mail wahrscheinlich schon gelesen.", "a": "Sie dürfte die Mail schon gelesen haben." },
+        { "q": "Der Zug ist wahrscheinlich schon abgefahren.", "a": "Der Zug dürfte schon abgefahren sein." },
+        { "q": "Die Kollegen wissen es wahrscheinlich schon.", "a": "Die Kollegen dürften es schon wissen." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "«Er wird zu Hause sein» puede significar «estará en casa» ahora.", "a": true },
+        { "q": "El Futur II sirve sobre todo para suponer algo del pasado.", "a": true },
+        { "q": "En el Futur II se usa siempre haben.", "a": false, "why": "haben o sein, como en el Perfekt: gegangen sein" },
+        { "q": "«Wohl ist er krank» es correcto.", "a": false, "why": "wohl no va en posición 1: Er ist wohl krank" },
+        { "q": "dürfte expresa aquí permiso.", "a": false, "why": "significa «probablemente», como el «debe de» español" },
+        { "q": "«eventuell» significa «quizá».", "a": true },
+        { "q": "«Sería medianoche» se traduce con würde.", "a": false, "why": "Es wird Mitternacht gewesen sein / Es war wohl Mitternacht" },
+        { "q": "En la charla, «Er hat es wohl vergessen» es más frecuente que el Futur II.", "a": true }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Lena antwortet nicht. Sie würde im Meeting sein.", "a": "Lena antwortet nicht. Sie wird im Meeting sein." },
+        { "q": "Er wird den Bus verpasst.", "a": "Er wird den Bus verpasst haben." },
+        { "q": "Sie wird nach Hause gegangen haben.", "a": "Sie wird nach Hause gegangen sein." },
+        { "q": "Wohl ist der Drucker kaputt.", "a": "Der Drucker ist wohl kaputt." },
+        { "q": "Jonas wird wohl noch schläft.", "a": "Jonas wird wohl noch schlafen." },
+        { "q": "Ich glaube, dass er es vergessen wird haben.", "a": "Ich glaube, dass er es vergessen haben wird." },
+        { "q": "Das darf teuer werden. (= probablemente)", "a": "Das dürfte teuer werden." },
+        { "q": "Bis Freitag werde ich den Bericht geschrieben sein.", "a": "Bis Freitag werde ich den Bericht geschrieben haben." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la suposición",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. La mayúscula te dice cuál va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "wird / Lena / im / sein / wohl / Meeting", "a": "Lena wird wohl im Meeting sein." },
+        { "q": "haben / Er / vergessen / wird / den / Termin", "a": "Er wird den Termin vergessen haben." },
+        { "q": "sein / Der / schon / abgefahren / Zug / wird", "a": "Der Zug wird schon abgefahren sein." },
+        { "q": "dürfte / Das / Problem / sein / kein", "a": "Das dürfte kein Problem sein." },
+        { "q": "ist / Wahrscheinlich / krank / er", "a": "Wahrscheinlich ist er krank." },
+        { "q": "Montag / werde / Bis / ich / Bericht / den / haben / geschrieben", "a": "Bis Montag werde ich den Bericht geschrieben haben." },
+        { "q": "dass / glaube / Ich / er / es / haben / vergessen / wird", "a": "Ich glaube, dass er es vergessen haben wird." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Primero decide: ¿ahora o antes? ¿Qué grado de certeza?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "El señor Weber estará en una reunión.", "a": "Herr Weber wird (wohl) in einer Besprechung sein." },
+        { "q": "Jonas habrá perdido el tren.", "a": "Jonas wird den Zug verpasst haben." },
+        { "q": "Serían las once cuando Jonas llegó a casa.", "a": "Es wird elf Uhr gewesen sein, als Jonas nach Hause kam. (o: Es war wohl elf Uhr, …)" },
+        { "q": "Seguramente Lena ya lo sabe. <i>(wohl)</i>", "a": "Lena weiß es wohl schon." },
+        { "q": "Eso no debería ser ningún problema. <i>(dürfte)</i>", "a": "Das dürfte kein Problem sein." },
+        { "q": "Para el viernes habré terminado el proyecto.", "a": "Bis Freitag werde ich das Projekt abgeschlossen haben." },
+        { "q": "Probablemente lloverá mañana.", "a": "Morgen regnet es wahrscheinlich. (o: Morgen wird es wahrscheinlich regnen.)" },
+        { "q": "Jonas difícilmente habrá tenido tiempo. <i>(wohl kaum)</i>", "a": "Jonas wird wohl kaum Zeit gehabt haben." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "¿Dónde está Herr Weber?",
+      "title_de": "Wo ist Herr Weber?",
+      "icon": "📖",
+      "es": "Lee la historia y contesta.",
+      "de": "Lies den Text und beantworte die Fragen.",
+      "text_title": "Montagmorgen im Büro",
+      "text": [
+        "Montag, 9:30 Uhr. Herr Weber ist noch nicht im Büro und antwortet nicht auf Nachrichten. Normalerweise kommt er immer um acht.",
+        "Lena überlegt: „Er wird im Stau stehen. Oder sein Zug wird wieder Verspätung haben.“ Du sagst: „Vielleicht ist er krank.“ – „Das glaube ich kaum“, sagt Lena. „Er war am Freitag topfit.“",
+        "Um zehn kommt endlich eine Mail: „Ich bin heute beim Kunden in Potsdam. Ich habe es letzte Woche in den Kalender eingetragen, aber Sie werden es nicht gesehen haben.“ Lena lacht: „Das dürfte der Termin sein, von dem er dauernd geredet hat.“"
+      ],
+      "items": [
+        { "q": "Herr Weber suele llegar a las ocho.", "tf": true, "a": true },
+        { "q": "Lena cree que es muy probable que esté enfermo.", "tf": true, "a": false, "why": "„Das glaube ich kaum“" },
+        { "q": "Copia la suposición de Lena sobre el tren.", "a": "Sein Zug wird wieder Verspätung haben." },
+        { "q": "«Sie werden es nicht gesehen haben»: ¿suposición sobre el presente o el pasado?", "a": "Sobre el pasado (Futur II): no lo habrán visto." },
+        { "q": "Escribe «Er wird im Stau stehen» con wahrscheinlich y sin werden.", "a": "Er steht wahrscheinlich im Stau." },
+        { "q": "¿Qué significa «Das dürfte der Termin sein»?", "a": "Esa debe de ser la cita (probablemente es esa cita)." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de suposiciones",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, di una suposición con ella.",
+      "de": "Finde die 10 Wörter und mach eine Vermutung damit.",
+      "words": ["bestimmt", "sicher", "wohl", "vermutlich", "vielleicht", "kaum", "Vermutung", "Annahme", "dürfte", "eventuell"],
+      "clues": ["bestimmt · seguro que", "sicher · seguro", "wohl · seguramente", "vermutlich · presumiblemente", "vielleicht · quizá", "kaum · difícilmente", "die Vermutung · la suposición", "die Annahme · la hipótesis", "dürfte · debe de", "eventuell · quizá"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Haz de detective. Usa werden, el Futur II y dürfte.",
+      "de": "Spiel Detektiv.",
+      "items": [
+        { "q": "Tu compañero de piso no ha vuelto a casa esta noche. Escribe dos suposiciones.", "lines": 2, "a": "Ej.: Er wird bei seiner Freundin geschlafen haben. Er wird wohl den letzten Zug verpasst haben." },
+        { "q": "Un cliente no contesta a tu email desde hace una semana. Escribe una suposición formal con dürfte.", "lines": 2, "a": "Ej.: Er dürfte im Urlaub sein. Die Mail dürfte im Spam gelandet sein." },
+        { "q": "Escribe qué habrás conseguido dentro de un año (Futur II con bis).", "lines": 2, "a": "Ej.: Bis nächsten Dezember werde ich das B2-Niveau erreicht haben." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Supongo cosas del presente con werden: Er wird im Stau stehen.", "de": "Ich kann Vermutungen über die Gegenwart ausdrücken." },
+    { "es": "Formo el Futur II con haben o sein: Er wird es vergessen haben / gegangen sein.", "de": "Ich kann das Futur II bilden." },
+    { "es": "Supongo cosas del pasado: Er wird den Bus verpasst haben.", "de": "Ich kann Vermutungen über die Vergangenheit ausdrücken." },
+    { "es": "Gradúo mi certeza: bestimmt, wahrscheinlich, wohl, vielleicht, wohl kaum.", "de": "Ich kann sagen, wie sicher ich bin." },
+    { "es": "Uso dürfte en contextos formales: Das dürfte kein Problem sein.", "de": "Ich benutze dürfte für Vermutungen." },
+    { "es": "No confundo wird (suposición) con würde (condicional).", "de": "Ich verwechsle wird und würde nicht." }
+  ]
+}

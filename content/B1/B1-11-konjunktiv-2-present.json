@@ -1,0 +1,584 @@
+{
+  "id": "B1-11",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "SI YO FUERA…",
+  "file_title": "Konjunktiv II presente",
+  "subtitle": "Konjunktiv II · sueños, deseos y «como si»",
+  "icon": "☁️",
+  "map": {
+    "center": "El modo de los sueños: <b>Wenn ich reich wäre, würde ich…</b> = «Si fuera rico, haría…» ☁️",
+    "listen": "wenn ich reich wäre",
+    "nodes": [
+      { "title": "¿Real o soñado?", "icon": "⚖️", "color": "blue", "rows": [["Wenn ich Zeit <b>habe</b>…", "si tengo (posible)"], ["Wenn ich Zeit <b>hätte</b>…", "si tuviera (sueño)"]], "after": "Puntitos = nube de sueño ☁️" },
+      { "title": "würde + infinitivo", "icon": "🛠️", "color": "green", "rows": [["ich würde reisen", "viajaría"], ["du würdest kommen", "vendrías"]], "after": "el infinitivo, <b>al final</b>" },
+      { "title": "Los jefes: forma propia", "icon": "👑", "color": "purple", "rows": [["sein → <b>wäre</b>", "fuera / sería"], ["haben → <b>hätte</b>", "tuviera / tendría"], ["können → <b>könnte</b>", "pudiera / podría"]] },
+      { "title": "Más formas propias", "icon": "✨", "color": "orange", "chips": ["käme", "ginge", "wüsste", "müsste", "gäbe"], "after": "pretérito + puntitos + -e: kam → käme" },
+      { "title": "Deseos: ¡ojalá!", "icon": "🌠", "color": "pink", "items": ["Wenn ich <b>doch</b> Zeit hätte!", "Ich <b>wünschte</b>, ich wäre am Meer."] },
+      { "title": "Als ob = como si", "icon": "🎭", "color": "teal", "html": "Jonas tut so, <b>als ob</b> er krank <b>wäre</b>. = Hace como si estuviera enfermo.", "art": "🤒" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Wenn ich Zeit habe, würde ich reisen."],
+      "good": ["Wenn ich Zeit <b>hätte</b>, würde ich reisen. ☁️"],
+      "note": "Si sueñas, sueñan las dos mitades: wenn + hätte/wäre, y würde en la otra parte."
+    },
+    "mini": {
+      "es": "Completa con el Konjunktiv II:",
+      "de": "Ergänze den Konjunktiv II.",
+      "items": [
+        { "q": "💰 Wenn ich reich ___, …", "a": "wäre" },
+        { "q": "⏰ Wenn ich mehr Zeit ___, …", "a": "hätte" },
+        { "q": "✈️ Ich ___ gern nach Japan fliegen.", "a": "würde" },
+        { "q": "🤷 Ach, wenn ich das ___! (wissen)", "a": "wüsste" },
+        { "q": "🤒 Er tut so, als ob er krank ___.", "a": "wäre" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el Konjunktiv II?",
+      "title_de": "Was ist der Konjunktiv II?",
+      "icon": "🔎",
+      "es": "Hasta ahora hablabas de la realidad: lo que es y lo que fue. Pero a veces quieres <b>soñar</b>: «si fuera rico», «si tuviera tiempo», «ojalá estuviera en la playa». En español mezclas el subjuntivo («fuera») y el condicional («haría»). El alemán lo hace todo con un solo modo: el <mark>Konjunktiv II</mark>, el modo de lo imaginario. Ya lo usaste para pedir con educación (Könnten Sie…?, → A2-19). Ahora toca soñar, desear y fingir.",
+      "de": "Mit dem Konjunktiv II sprechen wir über Träume, Wünsche und irreale Situationen: Wenn ich reich wäre, würde ich reisen.",
+      "formula": ["Wenn ich reich *wäre*, …", "… *würde* ich um die Welt *reisen*."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · ¿Real o imaginario?",
+      "title_de": "Real oder irreal?",
+      "icon": "⚖️",
+      "es": "Compara: «Wenn ich Zeit <b>habe</b>, komme ich» = si tengo tiempo, vengo (puede pasar). «Wenn ich Zeit <b>hätte</b>, würde ich kommen» = si tuviera tiempo, vendría… pero no lo tengo, así que <em>no voy</em>. El indicativo habla de lo posible; el Konjunktiv II, de lo que <mark>ahora mismo no es verdad</mark>. Truco: si en español te sale «si fuera / si tuviera / -ría», en alemán toca Konjunktiv II.",
+      "de": "Indikativ = real oder möglich. Konjunktiv II = irreal, nur ein Traum.",
+      "formula": ["Wenn ich Zeit *habe*, komme ich. → real", "Wenn ich Zeit *hätte*, würde ich kommen. → sueño"],
+      "examples": [
+        { "de": "Wenn das Wetter schön ist, grillen wir.", "es": "Si hace bueno, hacemos barbacoa. (Puede pasar.)", "icon": "☀️" },
+        { "de": "Wenn das Wetter schön wäre, würden wir grillen.", "es": "Si hiciera bueno, haríamos barbacoa. (Pero llueve.)", "icon": "🌧️" },
+        { "de": "Wenn ich Millionär wäre, würde ich nicht arbeiten.", "es": "Si fuera millonario, no trabajaría.", "icon": "💰" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · würde + infinitivo = «-ría»",
+      "title_de": "würde + Infinitiv",
+      "icon": "🛠️",
+      "es": "Para casi cualquier verbo, nuestro «viajaría, compraría» se hace con <b>würde</b> + infinitivo (el verbo sin conjugar: reisen, kaufen). würde se conjuga y va en la posición del verbo; el infinitivo se va <mark>al final</mark>, igual que con los modales: ich würde, du würdest, er/sie würde, wir würden, ihr würdet, sie/Sie würden. Viene de werden (→ B1-06): es wurde con puntitos.",
+      "de": "würde + Infinitiv am Satzende: Ich würde eine Weltreise machen.",
+      "formula": ["ich + *würde* + … + *reisen*", "wurde + ¨ → *würde*"],
+      "examples": [
+        { "de": "Ich würde sofort kündigen.", "say": "iç vürdə <u>s</u>ofórt kündigən", "es": "Dejaría el trabajo ahora mismo.", "icon": "📝" },
+        { "de": "Wir würden ein Haus am Meer kaufen.", "es": "Compraríamos una casa junto al mar.", "icon": "🏖️" },
+        { "de": "Würdest du mitkommen?", "es": "¿Vendrías conmigo?", "icon": "🙋" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · wäre y hätte: los jefes",
+      "title_de": "sein → wäre, haben → hätte",
+      "icon": "👑",
+      "color": "purple",
+      "es": "Con <b>sein</b> y <b>haben</b> casi nunca se usa würde: tienen forma propia, corta y elegante. sein → <b>wäre</b> (<code>véerə</code>), haben → <b>hätte</b> (<code>hétə</code>). «Ich würde reich sein» no es un crimen, pero suena torpe: un alemán dice <mark>Ich wäre reich</mark>. Y sirven para las dos mitades de la frase: wäre = «fuera» y también «sería»; hätte = «tuviera» y «tendría».",
+      "de": "sein → wäre, haben → hätte. „Würde sein“ und „würde haben“ sagt man fast nie.",
+      "formula": ["war + ¨ + e → *wäre*", "hatte + ¨ → *hätte*"],
+      "examples": [
+        { "de": "Wenn ich reich wäre, hätte ich einen Porsche.", "es": "Si fuera rico, tendría un Porsche.", "icon": "🏎️" },
+        { "de": "Das wäre super!", "es": "¡Eso sería genial!", "icon": "🤩" },
+        { "de": "Wenn ich ein Auto hätte, wäre alles einfacher.", "es": "Si tuviera coche, todo sería más fácil.", "icon": "🚗" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Los modales: könnte, müsste…",
+      "title_de": "Modalverben im Konjunktiv II",
+      "icon": "🔧",
+      "es": "Los modales (→ A1-24) también tienen forma propia, y es la que se usa siempre: <b>könnte</b> (podría), <b>müsste</b> (tendría que), <b>dürfte</b> (podría, con permiso). Fíjate: son el pretérito <mark>con puntitos</mark>: konnte → könnte, musste → müsste, durfte → dürfte. En cambio, <b>sollte</b> (debería) y <b>wollte</b> (querría) no llevan puntitos: son iguales que el pretérito y el contexto decide.",
+      "de": "können → könnte, müssen → müsste, dürfen → dürfte. Aber: sollen → sollte, wollen → wollte (ohne Umlaut).",
+      "formula": ["konnte + ¨ → *könnte*", "musste + ¨ → *müsste*", "sollte → *sollte* (¡igual!)"],
+      "examples": [
+        { "de": "Wenn ich Zeit hätte, könnte ich dir helfen.", "es": "Si tuviera tiempo, podría ayudarte.", "icon": "🤝" },
+        { "de": "Wenn Jonas pünktlich wäre, müssten wir nicht warten.", "es": "Si Jonas fuera puntual, no tendríamos que esperar.", "icon": "⏰" },
+        { "de": "Du solltest mehr schlafen.", "es": "Deberías dormir más.", "icon": "😴" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Formas propias: käme, wüsste…",
+      "title_de": "Eigene Formen starker Verben",
+      "icon": "✨",
+      "color": "orange",
+      "es": "Algunos verbos irregulares tienen forma propia. Receta: coge el <b>pretérito</b> (→ B1-04), ponle <b>puntitos</b> si puede y añade <b>-e</b>: kam → <b>käme</b>, ging → <b>ginge</b>, gab → <b>gäbe</b>, fand → <b>fände</b>, y wusste → <b>wüsste</b>. En el habla las estrellas son <mark>wüsste, gäbe (es gäbe) y fände</mark>. Con los demás, würde + infinitivo vale igual: wenn er käme = wenn er kommen würde.",
+      "de": "Einige starke Verben haben eine eigene Form: kam → käme, ging → ginge, wusste → wüsste. Im Alltag sagt man oft würde + Infinitiv.",
+      "formula": ["kam + ¨ + e → *käme*", "gab + ¨ + e → *gäbe*", "wusste + ¨ → *wüsste*"],
+      "examples": [
+        { "de": "Wenn ich das wüsste, würde ich es dir sagen.", "say": "ven iç das vüstə", "es": "Si lo supiera, te lo diría.", "icon": "🤷" },
+        { "de": "Ohne Mehmet gäbe es hier keinen guten Döner.", "say": "guéebə", "es": "Sin Mehmet aquí no habría ningún döner bueno.", "icon": "🥙" },
+        { "de": "Ich fände es toll, wenn du mitkommen würdest.", "say": "féndə", "es": "Me parecería genial que vinieras.", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · El orden de la frase",
+      "title_de": "Die Wortstellung",
+      "icon": "🧱",
+      "es": "La parte con <b>wenn</b> es una subordinada: su verbo se va al <mark>final</mark> (→ A2-13). Si empiezas por ella, la otra mitad arranca con el verbo: «Wenn ich Zeit hätte, <b>würde ich</b>…». También puedes empezar por el sueño: «Ich würde reisen, wenn ich Geld hätte». <i>En la parte del wenn, con verbos normales, el habla también usa würde: Wenn ich im Lotto gewinnen würde, …</i>",
+      "de": "Im wenn-Satz steht das Verb am Ende. Danach kommt sofort das Verb: Wenn ich Zeit hätte, würde ich …",
+      "formula": ["Wenn ich Zeit *hätte*, + *würde* ich + … + reisen", "Ich *würde* reisen, + wenn ich Geld *hätte*"],
+      "examples": [
+        { "de": "Wenn ich mehr Geld hätte, würde ich in München wohnen.", "es": "Si tuviera más dinero, viviría en Múnich.", "icon": "💶" },
+        { "de": "Ich würde mehr Sport machen, wenn ich Zeit hätte.", "es": "Haría más deporte si tuviera tiempo.", "icon": "🏃" },
+        { "de": "Wenn ich im Lotto gewinnen würde, wäre ich sofort weg.", "es": "Si me tocara la lotería, me iría inmediatamente.", "icon": "🎰" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Deseos: ¡ojalá!",
+      "title_de": "Wünsche: Wenn doch …!",
+      "icon": "🌠",
+      "color": "pink",
+      "es": "Para decir «¡ojalá…!» o «¡si al menos…!» tienes dos fórmulas. 1) <b>Wenn</b> + <b>doch</b> / <b>nur</b> + verbo en Konjunktiv II al final, con exclamación: «Wenn ich doch Zeit hätte!». 2) <b>Ich wünschte</b>, + frase normal con Konjunktiv II: «Ich wünschte, ich wäre am Meer». <mark>Tras ich wünschte, normalmente no hay dass</mark> y el verbo va en segunda posición. <i>También oirás «Hätte ich doch…!» sin wenn (→ B2-03).</i>",
+      "de": "Wünsche: Wenn ich doch Zeit hätte! Ich wünschte, ich wäre am Meer.",
+      "formula": ["Wenn ich *doch* Zeit *hätte*!", "Ich *wünschte*, + ich *wäre* am Meer."],
+      "examples": [
+        { "de": "Wenn der Zug doch endlich käme!", "es": "¡Ojalá llegara ya el tren!", "icon": "🚆" },
+        { "de": "Wenn ich nur besser Deutsch sprechen könnte!", "es": "¡Si al menos hablara mejor alemán!", "icon": "🗣️" },
+        { "de": "Ich wünschte, du wärst hier.", "say": "iç vünshtə", "es": "Ojalá estuvieras aquí.", "icon": "💌" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Als ob = como si",
+      "title_de": "als ob + Konjunktiv II",
+      "icon": "🎭",
+      "color": "teal",
+      "es": "«Como si» se dice <b>als ob</b> + Konjunktiv II, con el verbo al final: «Er tut so, <b>als ob</b> er krank <b>wäre</b>» (hace como si estuviera enfermo). Fórmula estrella: <mark>so tun, als ob</mark> = hacer como si, fingir. Versión corta: <b>als</b> + verbo justo detrás: «als wäre er krank». <i>La variante als wenn y más subordinadas, en → B2-07.</i>",
+      "de": "als ob + Konjunktiv II, Verb am Ende: Er tut so, als ob er krank wäre.",
+      "formula": ["Er tut so, + *als ob* er krank *wäre*.", "Er tut so, + *als wäre* er krank."],
+      "examples": [
+        { "de": "Jonas tut so, als ob er nichts wüsste.", "es": "Jonas hace como si no supiera nada.", "icon": "🙈" },
+        { "de": "Lena redet, als ob sie die Chefin wäre.", "es": "Lena habla como si fuera la jefa.", "icon": "👩‍💼" },
+        { "de": "Es sieht so aus, als ob es gleich regnen würde.", "es": "Parece como si fuera a llover enseguida.", "icon": "🌦️" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las formas que más usarás",
+      "title_de": "Die wichtigsten Formen",
+      "icon": "📋",
+      "head": ["Persona", "sein → wäre", "haben → hätte", "werden → würde", "können → könnte", "wissen → wüsste"],
+      "rows": [
+        ["ich", "wäre", "hätte", "würde", "könnte", "wüsste"],
+        ["du", "wärst", "hättest", "würdest", "könntest", "wüsstest"],
+        ["er / sie / es", "wäre", "hätte", "würde", "könnte", "wüsste"],
+        ["wir", "wären", "hätten", "würden", "könnten", "wüssten"],
+        ["ihr", "wärt", "hättet", "würdet", "könntet", "wüsstet"],
+        ["sie / Sie", "wären", "hätten", "würden", "könnten", "wüssten"]
+      ],
+      "note": "Truco: ich y er/sie/es son iguales, como en el pretérito. <i>du wärst y ihr wärt también se escriben wärest y wäret (más formal).</i>",
+      "note_de": "ich und er/sie/es haben immer dieselbe Form. Auch möglich: wärest, wäret."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "¿Forma propia o würde?",
+      "title_de": "Eigene Form oder würde?",
+      "icon": "🧭",
+      "head": ["Verbo", "Pretérito", "Konjunktiv II", "En el día a día"],
+      "rows": [
+        ["sein · haben", "war · hatte", "wäre · hätte", "<b>siempre</b> la forma propia"],
+        ["können · müssen · dürfen", "konnte · musste · durfte", "könnte · müsste · dürfte", "<b>siempre</b> la forma propia"],
+        ["sollen · wollen", "sollte · wollte", "sollte · wollte", "igual que el pretérito"],
+        ["wissen", "wusste", "wüsste", "casi siempre wüsste"],
+        ["geben · finden", "gab · fand", "gäbe · fände", "muy común: es gäbe, ich fände"],
+        ["kommen · gehen", "kam · ging", "käme · ginge", "las dos: käme = kommen würde"],
+        ["regulares: machen, kaufen…", "machte · kaufte", "machte · kaufte (¡igual!)", "<b>siempre</b> würde machen"]
+      ],
+      "note": "¿Por qué würde con los regulares? Porque «wenn ich kaufte» parece pasado. würde deja claro que estás soñando.",
+      "note_de": "Bei regelmäßigen Verben ist der Konjunktiv II gleich wie das Präteritum. Deshalb: würde + Infinitiv."
+    },
+    {
+      "t": "vocab",
+      "title": "Para soñar a lo grande",
+      "title_de": "Große Träume",
+      "icon": "💭",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Traum</der>, ¨-e", "es": "el sueño", "icon": "💭" },
+        { "de": "<der>der Lottogewinn</der>, -e", "es": "el premio de la lotería", "icon": "🎰" },
+        { "de": "<die>die Weltreise</die>, -n", "es": "la vuelta al mundo", "icon": "🌍" },
+        { "de": "<die>die Zeitmaschine</die>, -n", "es": "la máquina del tiempo", "icon": "⏳", "say": "tsáitmashiinə" },
+        { "de": "im Lotto gewinnen", "es": "ganar la lotería", "icon": "🍀" },
+        { "de": "kündigen", "es": "dejar el trabajo, despedirse", "icon": "📝", "say": "kündigən" },
+        { "de": "auswandern", "es": "emigrar", "icon": "🧳", "say": "áusvandan" },
+        { "de": "faulenzen", "es": "vaguear, no hacer nada", "icon": "🛋️", "say": "fáulentsən" },
+        { "de": "reich", "es": "rico", "icon": "💰" },
+        { "de": "berühmt", "es": "famoso", "icon": "⭐", "say": "bərüümt" },
+        { "de": "unsichtbar", "es": "invisible", "icon": "👻", "say": "ún<u>s</u>içtbaa" },
+        { "de": "so tun, als ob", "es": "hacer como si, fingir", "icon": "🎭" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Real, sueño y cortesía",
+      "title_de": "Real, irreal, höflich",
+      "icon": "🔀",
+      "es": "El mismo Konjunktiv II sirve para soñar y para ser educado. Lo que cambia es la situación.",
+      "de": "Der Konjunktiv II ist für Träume und für Höflichkeit.",
+      "cols": [
+        { "head": "✅ Real (indicativo)", "color": "green", "items": ["Wenn ich Zeit habe, komme ich.", "puede pasar", "si tengo → vengo"] },
+        { "head": "☁️ Sueño (Konj. II)", "color": "purple", "items": ["Wenn ich Zeit hätte, würde ich kommen.", "no pasa: es imaginario", "si tuviera → vendría"] },
+        { "head": "🎩 Cortesía (→ A2-19)", "color": "orange", "items": ["Könnten Sie mir helfen?", "no es un sueño, es educación", "¿podría…?"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Wenn ich Millionär wäre, würde ich mit Lena nach Japan fliegen.", "es": "Si fuera millonario, volaría a Japón con Lena.", "icon": "🗾" },
+        { "de": "Wenn Frau Schmidt nicht so streng wäre, wäre die WG perfekt.", "es": "Si la señora Schmidt no fuera tan estricta, el piso compartido sería perfecto.", "icon": "🗑️" },
+        { "de": "Wenn der Zug pünktlich wäre, wäre ich schon zu Hause.", "es": "Si el tren fuera puntual, ya estaría en casa.", "icon": "🚆" },
+        { "de": "Ich wünschte, ich hätte mehr Urlaub.", "es": "Ojalá tuviera más vacaciones.", "icon": "🏝️" },
+        { "de": "Wenn ich doch nur nicht so müde wäre!", "es": "¡Si al menos no estuviera tan cansado!", "icon": "😩" },
+        { "de": "Herr Weber tut so, als ob er alles wüsste.", "es": "El señor Weber hace como si lo supiera todo.", "icon": "👔" },
+        { "de": "Was würdest du machen, wenn du unsichtbar wärst?", "es": "¿Qué harías si fueras invisible?", "icon": "👻" },
+        { "de": "Ohne Kaffee wäre ich im Büro nutzlos.", "es": "Sin café, en la oficina no serviría para nada.", "icon": "☕" },
+        { "de": "Wenn Mehmet auch Pizza verkaufen würde, wäre sein Späti perfekt.", "es": "Si Mehmet vendiera también pizza, su tienda sería perfecta.", "icon": "🍕" },
+        { "de": "Wenn ich du wäre, würde ich Sophie anrufen.", "es": "Yo que tú, llamaría a Sophie.", "icon": "📞" },
+        { "de": "Es wäre schön, wenn wir uns öfter sehen könnten.", "es": "Sería bonito poder vernos más a menudo.", "icon": "🤗" },
+        { "de": "Wenn ich einen Garten hätte, hätte ich einen Hund.", "es": "Si tuviera jardín, tendría un perro.", "icon": "🐕" },
+        { "de": "Wenn ich Zeit hätte, würde ich alle Folgen von <i>Babylon Berlin</i> schauen.", "es": "Si tuviera tiempo, vería todos los capítulos de <i>Babylon Berlin</i>.", "icon": "📺" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "Wenn ich Zeit habe, würde ich reisen.", "good": "Wenn ich Zeit <b>hätte</b>, würde ich reisen.", "why": "Si es un sueño, las dos mitades llevan Konjunktiv II.", "why_de": "Irreal: beide Teile im Konjunktiv II." },
+        { "bad": "Wenn ich mehr Geld hatte, …", "good": "Wenn ich mehr Geld <b>hätte</b>, …", "why": "Sin puntitos es pasado real (tenía). Los puntitos son el sueño.", "why_de": "hatte = Präteritum, hätte = Konjunktiv II." },
+        { "bad": "Wenn ich würde reich sein, …", "good": "Wenn ich reich <b>wäre</b>, …", "why": "sein → wäre. Y en la parte con wenn, el verbo va al final.", "why_de": "sein → wäre, Verb am Ende." },
+        { "bad": "Wenn ich Zeit hätte, ich würde kommen.", "good": "Wenn ich Zeit hätte, <b>würde ich</b> kommen.", "why": "La frase con wenn ocupa la posición 1: después va el verbo y luego el sujeto.", "why_de": "Nach dem wenn-Satz kommt sofort das Verb." },
+        { "bad": "Ich würde gehen ins Kino.", "good": "Ich würde ins Kino <b>gehen</b>.", "why": "El infinitivo se va al final, como con los modales.", "why_de": "Der Infinitiv steht am Ende." },
+        { "bad": "Ob ich reich wäre, …", "good": "<b>Wenn</b> ich reich wäre, …", "why": "El «si» de condición es wenn. ob es el «si» de las preguntas indirectas (→ B1-18).", "why_de": "Bedingung = wenn, nicht ob." },
+        { "bad": "Ich wünschte, dass ich wäre am Meer.", "good": "Ich wünschte, ich <b>wäre</b> am Meer.", "why": "Tras ich wünschte va una frase normal, con el verbo en 2.ª posición y sin dass.", "why_de": "Ich wünschte, + Hauptsatz." },
+        { "bad": "Er tut so, als ob er krank ist.", "good": "Er tut so, als ob er krank <b>wäre</b>.", "why": "als ob pide Konjunktiv II: es algo que no es verdad.", "why_de": "als ob + Konjunktiv II." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Construye tu frase de sueño",
+      "title_de": "So baust du einen Traumsatz",
+      "color": "orange",
+      "items": [
+        { "es": "Piensa la frase en español: «Si tuviera tiempo, viajaría a Canadá».", "de": "Denk zuerst an den Satz auf Spanisch." },
+        { "es": "Primera mitad: <b>Wenn</b> + sujeto + resto + verbo en Konjunktiv II <b>al final</b>: Wenn ich Zeit hätte,", "de": "Wenn + Subjekt + … + Verb im Konjunktiv II." },
+        { "es": "Coma. La segunda mitad empieza por el <b>verbo</b>: würde ich…", "de": "Komma, dann sofort das Verb: würde ich …" },
+        { "es": "El infinitivo, <b>al final</b>: … würde ich nach Kanada reisen.", "de": "Der Infinitiv kommt ans Ende." },
+        { "es": "Revisa: ¿sein, haben, un modal o wissen? Usa <mark>wäre, hätte, könnte, wüsste</mark> en lugar de würde.", "de": "sein, haben, Modalverben, wissen: eigene Form statt würde." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Pausa del café con Lena",
+      "title_de": "Kaffeepause mit Lena",
+      "lines": [
+        { "who": "Lena", "de": "Stell dir vor, du gewinnst im Lotto. Was würdest du machen?", "es": "Imagínate que te toca la lotería. ¿Qué harías?" },
+        { "who": "Tú", "de": "Ich würde sofort kündigen!", "es": "¡Dejaría el trabajo ahora mismo!" },
+        { "who": "Lena", "de": "Echt? Und Herr Weber?", "es": "¿En serio? ¿Y el señor Weber?" },
+        { "who": "Tú", "de": "Herr Weber wäre traurig, aber ich wäre am Strand. 😎", "es": "El señor Weber estaría triste, pero yo estaría en la playa." },
+        { "who": "Lena", "de": "Also, wenn ich reich wäre, würde ich ein Café in Lissabon aufmachen.", "es": "Pues si yo fuera rica, abriría un café en Lisboa." },
+        { "who": "Tú", "de": "Und ich wäre dein erster Gast!", "es": "¡Y yo sería tu primer cliente!" },
+        { "who": "Lena", "de": "Ach, ich wünschte, heute wäre schon Freitag …", "es": "Ay, ojalá hoy fuera ya viernes…" },
+        { "who": "Tú", "de": "Ich auch. Aber es ist Montag. Zurück an die Arbeit!", "es": "Yo también. Pero es lunes. ¡A trabajar!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Los puntitos son nubes",
+      "title_de": "Die Pünktchen sind Wolken",
+      "es": "Imagina que los dos puntitos de wäre, hätte, würde y könnte son <b>dos nubecitas</b> ☁️☁️: cuando las ves, estás en el mundo de los sueños. Sin nubes, todo es real y pasado: <i>war</i> (era), <i>hatte</i> (tenía). Con nubes, imaginario: <b>wäre</b> (fuera / sería), <b>hätte</b> (tuviera / tendría). Mantra para la ducha: <mark>Wenn ich reich wäre, würde ich nicht arbeiten… aber Herr Weber wäre traurig.</mark>",
+      "de": "Die Pünktchen sind Traumwolken: war → wäre, hatte → hätte, wurde → würde."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Real o sueño?",
+      "title_de": "Real oder Traum?",
+      "icon": "⚖️",
+      "es": "¿Puede pasar (indicativo) o es imaginario (Konjunktiv II)? Rodea la forma correcta.",
+      "de": "Real oder irreal? Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Wenn ich morgen Zeit [habe|hätte], komme ich mit.", "a": "habe" },
+        { "q": "Wenn ich Millionär [bin|wäre], würde ich nicht arbeiten.", "a": "wäre" },
+        { "q": "Wenn ich mehr Geld [habe|hätte], würde ich ein Auto kaufen.", "a": "hätte" },
+        { "q": "Wenn der Zug heute Verspätung [hat|hätte], nehme ich ein Taxi.", "a": "hat" },
+        { "q": "Ich [bin|wäre] jetzt so gern in Barcelona!", "a": "wäre" },
+        { "q": "Wenn ich das [weiß|wüsste], würde ich es dir sagen.", "a": "wüsste" },
+        { "q": "Ich wünschte, ich [habe|hätte] mehr Urlaub.", "a": "hätte" },
+        { "q": "Jonas tut so, als ob er krank [ist|wäre].", "a": "wäre" },
+        { "q": "Wenn ich heute früher fertig [bin|wäre], rufe ich dich an.", "a": "bin" },
+        { "q": "Wenn ich du [bin|wäre], würde ich kündigen.", "a": "wäre" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada forma con su traducción.",
+      "de": "Verbinde die Formen mit der Übersetzung.",
+      "pairs": [
+        ["wäre", "fuera / sería"],
+        ["hätte", "tuviera / tendría"],
+        ["würde reisen", "viajaría"],
+        ["könnte", "pudiera / podría"],
+        ["müsste", "tendría que"],
+        ["wüsste", "supiera / sabría"],
+        ["es gäbe", "habría"],
+        ["als ob", "como si"]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Pasado o sueño?",
+      "title_de": "Präteritum oder Konjunktiv II?",
+      "icon": "☁️",
+      "es": "Separa las formas: pasado real (pretérito) o mundo de los sueños (Konjunktiv II). Pista: busca las nubes.",
+      "de": "Präteritum oder Konjunktiv II? Sortiere die Formen.",
+      "cats": [
+        { "name": "🕰️ Pretérito (real)", "words": ["war", "hatte", "konnte", "musste", "kam", "wusste", "ging"] },
+        { "name": "☁️ Konjunktiv II (sueño)", "words": ["wäre", "hätte", "könnte", "müsste", "käme", "wüsste", "würde"] }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa las formas del Konjunktiv II. Pista: ich y er son iguales.",
+      "de": "Ergänze die Formen im Konjunktiv II.",
+      "head": ["Persona", "sein", "haben", "werden", "können"],
+      "rows": [
+        ["ich", "?wäre", "hätte", "?würde", "könnte"],
+        ["du", "wärst", "?hättest", "würdest", "?könntest"],
+        ["er / sie / es", "?wäre", "?hätte", "würde", "könnte"],
+        ["wir", "wären", "hätten", "?würden", "?könnten"],
+        ["ihr", "?wärt", "hättet", "?würdet", "könntet"],
+        ["sie / Sie", "wären", "?hätten", "würden", "?könnten"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "wäre, hätte o würde",
+      "title_de": "wäre, hätte oder würde?",
+      "icon": "✏️",
+      "es": "Completa con una forma de la caja. Puedes usar algunas más de una vez.",
+      "de": "Ergänze mit einer Form aus dem Kasten.",
+      "bank": ["wäre", "wären", "hätte", "hättest", "hätten", "würde", "würdest", "würden"],
+      "items": [
+        { "q": "Wenn ich mehr Zeit ___, würde ich Gitarre lernen.", "a": "hätte" },
+        { "q": "Wenn das Wetter besser ___, würden wir grillen.", "a": "wäre" },
+        { "q": "Was ___ du machen, wenn du unsichtbar wärst?", "a": "würdest" },
+        { "q": "Wenn wir ein Auto ___, könnten wir an die Ostsee fahren.", "a": "hätten" },
+        { "q": "Wenn du mehr Geld ___, was würdest du kaufen?", "a": "hättest" },
+        { "q": "Ich ___ jetzt so gern im Bett!", "a": "wäre" },
+        { "q": "Wenn Jonas und Lena hier ___, wäre die Party besser.", "a": "wären" },
+        { "q": "Wir ___ gern mitkommen, aber wir haben keine Zeit.", "a": "würden" },
+        { "q": "Wenn ich Herr Weber ___, würde ich allen mehr Urlaub geben.", "a": "wäre" },
+        { "q": "An deiner Stelle ___ ich das nicht sagen.", "a": "würde" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Formas propias",
+      "title_de": "Eigene Formen",
+      "icon": "✨",
+      "es": "Escribe la forma propia del Konjunktiv II del verbo entre paréntesis (no uses würde).",
+      "de": "Schreib die eigene Form im Konjunktiv II (ohne würde).",
+      "items": [
+        { "q": "Wenn ich das ___, würde ich es dir sagen. <i>(wissen)</i>", "a": "wüsste" },
+        { "q": "Ohne die Bahn ___ es weniger Stress. <i>(geben)</i>", "a": "gäbe" },
+        { "q": "Ich ___ es super, wenn du mitkommen würdest. <i>(finden)</i>", "a": "fände" },
+        { "q": "Wenn er jetzt ___, würde er den Bus noch erreichen. <i>(gehen)</i>", "a": "ginge" },
+        { "q": "Wenn Sophie heute ___, wäre die Party perfekt. <i>(kommen)</i>", "a": "käme" },
+        { "q": "Wir ___ eigentlich arbeiten, aber es ist so sonnig! <i>(müssen)</i>", "a": "müssten" },
+        { "q": "___ du mir bitte helfen? <i>(können)</i>", "a": "Könntest" },
+        { "q": "Du ___ dich mal ausruhen. <i>(sollen)</i>", "a": "solltest" },
+        { "q": "Wenn ich ___, würde ich im Büro schlafen. <i>(dürfen)</i>", "a": "dürfte" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De la realidad al sueño",
+      "title_de": "Von der Realität zum Traum",
+      "icon": "🌈",
+      "es": "Esta es la realidad. Escribe el sueño con wenn + Konjunktiv II (lo contrario de la realidad).",
+      "de": "Schreib den Traum: wenn + Konjunktiv II.",
+      "items": [
+        { "q": "Ich habe keine Zeit. Ich gehe nicht ins Kino.", "a": "Wenn ich Zeit hätte, würde ich ins Kino gehen." },
+        { "q": "Ich bin nicht reich. Ich kaufe keine Villa.", "a": "Wenn ich reich wäre, würde ich eine Villa kaufen." },
+        { "q": "Das Wetter ist schlecht. Wir gehen nicht schwimmen.", "a": "Wenn das Wetter gut (besser) wäre, würden wir schwimmen gehen." },
+        { "q": "Ich kann nicht kochen. Ich esse jeden Tag Döner.", "a": "Wenn ich kochen könnte, würde ich nicht jeden Tag Döner essen." },
+        { "q": "Jonas ist nicht pünktlich. Wir müssen immer warten.", "a": "Wenn Jonas pünktlich wäre, müssten wir nicht immer warten." },
+        { "q": "Ich weiß die Antwort nicht. Ich sage nichts.", "a": "Wenn ich die Antwort wüsste, würde ich etwas sagen." },
+        { "q": "Es gibt keinen Aufzug. Ich muss die Treppe nehmen.", "a": "Wenn es einen Aufzug gäbe, müsste ich nicht die Treppe nehmen." },
+        { "q": "Du bist nicht hier. Ich bin traurig.", "a": "Wenn du hier wärst, wäre ich nicht traurig." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "¡Ojalá!",
+      "title_de": "Wenn doch …!",
+      "icon": "🌠",
+      "es": "Convierte cada queja en un deseo, de las dos maneras.",
+      "de": "Mach aus jeder Klage einen Wunsch, auf zwei Arten.",
+      "labels": ["Wenn … doch", "Ich wünschte"],
+      "items": [
+        { "q": "Ich habe kein Auto.", "a": ["Wenn ich doch ein Auto hätte!", "Ich wünschte, ich hätte ein Auto."] },
+        { "q": "Ich bin nicht im Urlaub.", "a": ["Wenn ich doch im Urlaub wäre!", "Ich wünschte, ich wäre im Urlaub."] },
+        { "q": "Ich kann nicht gut tanzen.", "a": ["Wenn ich doch gut tanzen könnte!", "Ich wünschte, ich könnte gut tanzen."] },
+        { "q": "Der Zug kommt nicht.", "a": ["Wenn der Zug doch käme! (… kommen würde!)", "Ich wünschte, der Zug käme. (… würde kommen.)"] },
+        { "q": "Heute ist Montag.", "a": ["Wenn heute doch nicht Montag wäre!", "Ich wünschte, heute wäre nicht Montag."] },
+        { "q": "Ich weiß seine Nummer nicht.", "a": ["Wenn ich doch seine Nummer wüsste!", "Ich wünschte, ich wüsste seine Nummer."] }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas y escribe la frase. Ojo a la coma y al verbo al final.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "Zeit / Wenn / hätte / ich / ich / würde / reisen", "a": "Wenn ich Zeit hätte, würde ich reisen." },
+        { "q": "wäre / Wenn / reich / ich / ich / würde / kündigen", "a": "Wenn ich reich wäre, würde ich kündigen." },
+        { "q": "würdest / du / Was / machen / ?", "a": "Was würdest du machen?" },
+        { "q": "wünschte / ich / Ich / wäre / am / Meer", "a": "Ich wünschte, ich wäre am Meer." },
+        { "q": "so / tut / Er / als ob / krank / er / wäre", "a": "Er tut so, als ob er krank wäre." },
+        { "q": "doch / ich / Wenn / Zeit / hätte / !", "a": "Wenn ich doch Zeit hätte!" },
+        { "q": "Ich / mehr / Sport / würde / machen / wenn / Zeit / ich / hätte", "a": "Ich würde mehr Sport machen, wenn ich Zeit hätte." },
+        { "q": "Wenn / es / gäbe / keinen / Stau / wäre / ich / pünktlich", "a": "Wenn es keinen Stau gäbe, wäre ich pünktlich." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "«Wenn ich Zeit hätte» significa que tengo tiempo.", "a": false, "why": "no lo tengo: es un sueño" },
+        { "q": "Con sein y haben se usa casi siempre wäre y hätte, no würde.", "a": true },
+        { "q": "hatte (sin puntitos) es pasado real: «tenía».", "a": true },
+        { "q": "En la parte con wenn, el verbo va al final.", "a": true },
+        { "q": "sollen lleva puntitos en el Konjunktiv II: söllte.", "a": false, "why": "es sollte, igual que el pretérito" },
+        { "q": "«Ich wünschte, ich wäre…» significa «Ojalá estuviera…».", "a": true },
+        { "q": "Detrás de als ob, el alemán estándar usa el indicativo: als ob er krank ist.", "a": false, "why": "lleva Konjunktiv II: als ob er krank wäre" },
+        { "q": "Con verbos regulares (machen, kaufen) lo normal es würde + infinitivo.", "a": true }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Wenn ich reich wäre, ich würde ein Boot kaufen.", "a": "Wenn ich reich wäre, würde ich ein Boot kaufen." },
+        { "q": "Wenn ich Zeit hatte, würde ich kommen.", "a": "Wenn ich Zeit hätte, würde ich kommen." },
+        { "q": "Ich würde gern fliegen nach Kanada.", "a": "Ich würde gern nach Kanada fliegen." },
+        { "q": "Er tut so, als ob er alles weiß.", "a": "Er tut so, als ob er alles wüsste." },
+        { "q": "Ich wünschte, ich habe einen Garten.", "a": "Ich wünschte, ich hätte einen Garten." },
+        { "q": "Ob ich Zeit hätte, würde ich dir helfen.", "a": "Wenn ich Zeit hätte, würde ich dir helfen." },
+        { "q": "Wenn es mehr Züge gab, wäre alles einfacher.", "a": "Wenn es mehr Züge gäbe, wäre alles einfacher." },
+        { "q": "Wenn ich kochen konnte, würde ich jeden Tag Paella machen.", "a": "Wenn ich kochen könnte, würde ich jeden Tag Paella machen." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿es real o es un sueño?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Si tuviera tiempo, aprendería japonés.", "a": "Wenn ich Zeit hätte, würde ich Japanisch lernen." },
+        { "q": "Yo que tú, llamaría a Sophie. <i>(Si yo fuera tú…)</i>", "a": "Wenn ich du wäre, würde ich Sophie anrufen." },
+        { "q": "Ojalá estuviera en la playa. <i>(Ich wünschte…)</i>", "a": "Ich wünschte, ich wäre am Strand." },
+        { "q": "Jonas hace como si no supiera nada.", "a": "Jonas tut so, als ob er nichts wüsste." },
+        { "q": "¡Eso sería genial!", "a": "Das wäre super! (o: toll, genial)" },
+        { "q": "Si el tren fuera puntual, no tendríamos que esperar.", "a": "Wenn der Zug pünktlich wäre, müssten wir nicht warten." },
+        { "q": "¿Qué harías si te tocara la lotería?", "a": "Was würdest du machen, wenn du im Lotto gewinnen würdest?" },
+        { "q": "Sin café no habría oficina.", "a": "Ohne Kaffee gäbe es kein Büro." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Jonas träumt",
+      "text": [
+        "Jonas sitzt im Büro und schaut aus dem Fenster. Es ist Montag, es regnet, und die Kaffeemaschine ist kaputt. „Ich wünschte, ich wäre auf Mallorca“, denkt er.",
+        "„Wenn ich reich wäre, würde ich nicht arbeiten. Ich hätte ein Haus am Meer und einen Hund. Jeden Morgen würde ich schwimmen gehen, und abends würde ich mit Freunden grillen.“",
+        "Da kommt Herr Weber. Jonas tut sofort so, als ob er sehr beschäftigt wäre: „Herr Weber, wenn ich mehr Zeit hätte, könnte ich den Bericht heute noch schreiben …“ Herr Weber lächelt: „Ohne Kaffee wären wir alle langsamer. Ich kaufe heute eine neue Maschine.“"
+      ],
+      "items": [
+        { "q": "Jonas está de vacaciones en Mallorca.", "tf": true, "a": false, "why": "Está en la oficina: solo lo desea (Ich wünschte, ich wäre…)." },
+        { "q": "Jonas tiene una casa junto al mar.", "tf": true, "a": false, "why": "Es un sueño: hätte = tendría." },
+        { "q": "La cafetera no funciona.", "tf": true, "a": true },
+        { "q": "¿Qué haría Jonas cada mañana si fuera rico?", "a": "Iría a nadar (Er würde schwimmen gehen)." },
+        { "q": "¿Qué hace Jonas cuando llega Herr Weber?", "a": "Hace como si estuviera muy ocupado (Er tut so, als ob er sehr beschäftigt wäre)." },
+        { "q": "Copia del texto dos formas propias de Konjunktiv II y una frase con würde.", "a": "wäre, hätte, könnte, wären · Ej.: Ich würde nicht arbeiten." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de sueños",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 formas del Konjunktiv II. Cuando encuentres una, di una frase con ella.",
+      "de": "Finde die 10 Formen und sag einen Satz damit.",
+      "words": ["wäre", "hätte", "würde", "käme", "ginge", "wüsste", "müsste", "könnte", "gäbe", "fände"],
+      "clues": ["wäre · sein", "hätte · haben", "würde · werden", "käme · kommen", "ginge · gehen", "wüsste · wissen", "müsste · müssen", "könnte · können", "gäbe · geben", "fände · finden"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre tus sueños. Usa wäre, hätte, würde y como mínimo una forma propia.",
+      "de": "Schreib über deine Träume.",
+      "items": [
+        { "q": "¿Qué harías si te tocara la lotería? Escribe 2 frases.", "lines": 2, "a": "Ej.: Wenn ich im Lotto gewinnen würde, würde ich eine Weltreise machen. Ich hätte ein Haus am Meer." },
+        { "q": "Escribe 2 deseos: uno con «Wenn … doch» y otro con «Ich wünschte».", "lines": 2, "a": "Ej.: Wenn ich doch mehr Zeit hätte! Ich wünschte, ich könnte besser Deutsch." },
+        { "q": "Describe a alguien que finge con «tut so, als ob».", "lines": 2, "a": "Ej.: Jonas tut so, als ob er sehr beschäftigt wäre, aber er schaut Serien." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Distingo lo real (Wenn ich Zeit habe) de lo imaginario (Wenn ich Zeit hätte).", "de": "Ich unterscheide real und irreal." },
+    { "es": "Formo würde + infinitivo con el infinitivo al final.", "de": "Ich bilde würde + Infinitiv." },
+    { "es": "Uso wäre, hätte y los modales (könnte, müsste) en vez de würde.", "de": "Ich benutze wäre, hätte, könnte, müsste." },
+    { "es": "Reconozco formas propias: käme, ginge, wüsste, gäbe, fände.", "de": "Ich erkenne käme, ginge, wüsste, gäbe, fände." },
+    { "es": "Expreso deseos con «Wenn … doch!» y «Ich wünschte, …».", "de": "Ich kann Wünsche ausdrücken." },
+    { "es": "Digo «como si» con als ob + Konjunktiv II.", "de": "Ich kann „als ob“ benutzen." }
+  ]
+}

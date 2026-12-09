@@ -1,0 +1,561 @@
+{
+  "id": "A1-16",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "LOS PLURALES",
+  "file_title": "Los plurales",
+  "subtitle": "Der Plural · cinco maneras de decir «muchos»",
+  "icon": "👯",
+  "map": {
+    "center": "En plural el artículo es siempre <pl>die</pl>. Lo difícil es el final: hay <b>5 tipos</b>. ¡Apréndelo con cada palabra!",
+    "listen": "die Kinder",
+    "nodes": [
+      { "title": "Tipo -e", "icon": "🍽️", "color": "blue", "rows": [["<der>der Tisch</der>", "<pl>die Tische</pl>"], ["<der>der Stuhl</der>", "<pl>die Stühle</pl>"]], "after": "masculinos cortos · a veces con ¨" },
+      { "title": "Tipo -er (+ ¨)", "icon": "🏠", "color": "green", "rows": [["<das>das Kind</das>", "<pl>die Kinder</pl>"], ["<das>das Haus</das>", "<pl>die Häuser</pl>"]], "after": "neutros cortos · puntitos siempre que se pueda" },
+      { "title": "Tipo -n / -en", "icon": "👩", "color": "red", "rows": [["<die>die Lampe</die>", "<pl>die Lampen</pl>"], ["<die>die Frau</die>", "<pl>die Frauen</pl>"]], "after": "casi todos los femeninos" },
+      { "title": "Tipo -s", "icon": "🚗", "color": "orange", "rows": [["<das>das Auto</das>", "<pl>die Autos</pl>"], ["<das>das Handy</das>", "<pl>die Handys</pl>"]], "after": "extranjeras y finales en -a, -i, -o, -y" },
+      { "title": "Sin cambio (o solo ¨)", "icon": "🍎", "color": "purple", "rows": [["<der>der Lehrer</der>", "<pl>die Lehrer</pl>"], ["<der>der Apfel</der>", "<pl>die Äpfel</pl>"]], "after": "der/das en -er, -el, -en, -chen" },
+      { "title": "Así se apunta", "icon": "📒", "color": "yellow", "html": "<der>der Tisch</der>, -e<br><das>das Haus</das>, ¨-er<br><i>¨ = ponle puntitos</i>", "art": "✏️" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["die Kinds (la -s del español)"],
+      "good": ["<pl>die Kinder</pl>"],
+      "note": "La -s solo vale para Autos, Handys, Hotels… Aprende cada sustantivo con su plural."
+    },
+    "mini": {
+      "es": "Escribe el plural:",
+      "de": "Schreib den Plural.",
+      "items": [
+        { "q": "🍽️ der Tisch → die ____", "a": "Tische" },
+        { "q": "💡 die Lampe → die ____", "a": "Lampen" },
+        { "q": "🧒 das Kind → die ____", "a": "Kinder" },
+        { "q": "🚗 das Auto → die ____", "a": "Autos" },
+        { "q": "🧑‍🏫 der Lehrer → die ____", "a": "Lehrer" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el plural?",
+      "title_de": "Was ist der Plural?",
+      "icon": "🔎",
+      "es": "El <b>singular</b> es una cosa (una mesa); el <b>plural</b>, varias (dos mesas). En español casi siempre añades -s o -es y listo. El alemán tiene <mark>cinco maneras</mark> de hacer el plural: -e, -er, -n/-en, -s o nada, y a veces le pone <b>puntitos</b> a la vocal (ä, ö, ü). La buena noticia: el artículo plural es siempre <pl>die</pl> (→ A1-15). La otra: hay pistas que aciertan casi siempre.",
+      "de": "Im Deutschen gibt es fünf Pluralformen: -e, -er, -(e)n, -s und ohne Endung, oft mit Umlaut. Der Artikel im Plural ist immer die.",
+      "formula": ["Tisch → Tisch*e*", "Kind → Kind*er*", "Frau → Frau*en*", "Auto → Auto*s*", "Lehrer → Lehrer *(nada)*"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Tipo -e",
+      "title_de": "Plural mit -e",
+      "icon": "🍽️",
+      "color": "blue",
+      "es": "Muchos <b>masculinos</b> cortos (de una sílaba) y algunos neutros añaden una <b>-e</b>: <der>der Tisch</der> → <pl>die Tische</pl>. A veces, además, la vocal se pone <mark>puntitos</mark>: <der>der Stuhl</der> → <pl>die Stühle</pl>, <der>der Zug</der> → <pl>die Züge</pl>. También unas pocas femeninas cortas famosas: <die>die Hand</die> → <pl>die Hände</pl>, <die>die Stadt</die> → <pl>die Städte</pl>.",
+      "de": "Viele kurze maskuline Nomen bekommen -e, manchmal mit Umlaut: der Tisch → die Tische, der Stuhl → die Stühle.",
+      "formula": ["Tisch + *e* → Tische", "Stuhl → St*ü*hl + *e* → Stühle"],
+      "examples": [
+        { "de": "<der>der Tisch</der> → <pl>die Tische</pl>", "say": "deea tish · dii tíshə", "es": "la mesa → las mesas", "icon": "🍽️" },
+        { "de": "<der>der Tag</der> → <pl>die Tage</pl>", "say": "deea taak · dii táagə", "es": "el día → los días", "icon": "📅" },
+        { "de": "<der>der Stuhl</der> → <pl>die Stühle</pl>", "say": "deea shtuul · dii shtüülə", "es": "la silla → las sillas", "icon": "🪑" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Tipo -er (+ ¨)",
+      "title_de": "Plural mit -er und Umlaut",
+      "icon": "🏠",
+      "color": "green",
+      "es": "Sobre todo <b>neutros</b> cortos: <das>das Kind</das> → <pl>die Kinder</pl>. Y unos pocos masculinos, como <der>der Mann</der> → <pl>die Männer</pl>. Aquí hay una regla sin excepciones: <mark>si la vocal puede llevar puntitos (a, o, u, au), los lleva</mark>. <das>das Haus</das> → <pl>die Häuser</pl>, <das>das Buch</das> → <pl>die Bücher</pl>, <das>das Glas</das> → <pl>die Gläser</pl>. <i>Ojo: no confundas este -er con el -er de Lehrer, que ya está en el singular.</i>",
+      "de": "Viele kurze neutrale Nomen bekommen -er. Mit a, o, u oder au gibt es immer einen Umlaut: das Haus → die Häuser.",
+      "formula": ["Kind + *er* → Kinder", "Haus → H*äu*s + *er* → Häuser"],
+      "examples": [
+        { "de": "<das>das Kind</das> → <pl>die Kinder</pl>", "say": "das kint · dii kínda", "es": "el niño → los niños", "icon": "🧒" },
+        { "de": "<das>das Haus</das> → <pl>die Häuser</pl>", "say": "das haus · dii hói<u>s</u>a", "es": "la casa → las casas", "icon": "🏠" },
+        { "de": "<das>das Buch</das> → <pl>die Bücher</pl>", "say": "das buuj · dii büüça", "es": "el libro → los libros", "icon": "📚" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Tipo -n / -en",
+      "title_de": "Plural mit -n oder -en",
+      "icon": "👩",
+      "color": "red",
+      "es": "Es el plural de <mark>casi todos los femeninos</mark> (más de 9 de cada 10). Si la palabra acaba en <b>-e, -el o -er</b>, basta con <b>-n</b>: <die>die Lampe</die> → <pl>die Lampen</pl>, <die>die Gabel</die> → <pl>die Gabeln</pl>. Si no, <b>-en</b>: <die>die Frau</die> → <pl>die Frauen</pl>, <die>die Zeitung</die> → <pl>die Zeitungen</pl>. Las mujeres en <b>-in</b> doblan la n: <pl>die Lehrerinnen</pl>. Este tipo <em>nunca</em> lleva puntitos. <i>También algunos der/das: das Bett → die Betten.</i>",
+      "de": "Fast alle femininen Nomen bekommen -n oder -en, nie mit Umlaut. -in wird zu -innen.",
+      "formula": ["Lampe + *n* → Lampen", "Frau + *en* → Frauen", "Lehrerin + *nen* → Lehrerinnen"],
+      "examples": [
+        { "de": "<die>die Lampe</die> → <pl>die Lampen</pl>", "say": "dii lámpə · dii lámpən", "es": "la lámpara → las lámparas", "icon": "💡" },
+        { "de": "<die>die Frau</die> → <pl>die Frauen</pl>", "say": "dii frau · dii fráuən", "es": "la mujer → las mujeres", "icon": "👩" },
+        { "de": "<die>die Lehrerin</die> → <pl>die Lehrerinnen</pl>", "say": "dii léerərin · dii léerərinən", "es": "la profesora → las profesoras", "icon": "👩‍🏫" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Tipo -s",
+      "title_de": "Plural mit -s",
+      "icon": "🚗",
+      "color": "orange",
+      "es": "¡El plural «a la española»! Pero <mark>es el grupo más pequeño</mark>: solo lo llevan las palabras <b>extranjeras</b> (<das>das Hotel</das>, <der>der Chef</der>, <der>der Laptop</der>) y las que acaban en <b>-a, -i, -o, -u, -y</b> (<das>das Auto</das>, <das>das Handy</das>, <die>die Oma</die>, <das>das Kino</das>). Nunca lleva puntitos. <i>Moraleja: si no es de este club, no le pongas -s.</i>",
+      "de": "Fremdwörter und Nomen auf -a, -i, -o, -u, -y bekommen -s: das Auto → die Autos.",
+      "formula": ["Auto + *s* → Autos", "Handy + *s* → Handys"],
+      "examples": [
+        { "de": "<das>das Auto</das> → <pl>die Autos</pl>", "say": "das áuto · dii áutos", "es": "el coche → los coches", "icon": "🚗" },
+        { "de": "<das>das Handy</das> → <pl>die Handys</pl>", "say": "das héndi · dii héndis", "es": "el móvil → los móviles", "icon": "📱" },
+        { "de": "<das>das Hotel</das> → <pl>die Hotels</pl>", "say": "das hotél · dii hotéls", "es": "el hotel → los hoteles", "icon": "🏨" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Sin cambio (o solo ¨)",
+      "title_de": "Plural ohne Endung",
+      "icon": "🍎",
+      "color": "purple",
+      "es": "Los <b>masculinos y neutros</b> que acaban en <b>-er, -el, -en</b> y los diminutivos <b>-chen, -lein</b> casi nunca añaden nada: <der>der Lehrer</der> → <pl>die Lehrer</pl>, <das>das Zimmer</das> → <pl>die Zimmer</pl>. Solo cambia el artículo. Algunos se ponen <mark>solo puntitos</mark>: <der>der Apfel</der> → <pl>die Äpfel</pl>, <der>der Vater</der> → <pl>die Väter</pl>, y dos femeninas: <die>die Mutter</die> → <pl>die Mütter</pl>, <die>die Tochter</die> → <pl>die Töchter</pl>. ¿Cómo sabes si es singular o plural? Por el artículo y el verbo: der Lehrer <b>ist</b> / die Lehrer <b>sind</b>.",
+      "de": "Maskuline und neutrale Nomen auf -er, -el, -en, -chen und -lein haben keine Pluralendung, manche nur einen Umlaut.",
+      "formula": ["der Lehrer → *die* Lehrer", "der Apfel → die *Ä*pfel"],
+      "examples": [
+        { "de": "<der>der Lehrer</der> → <pl>die Lehrer</pl>", "say": "deea léera · dii léera", "es": "el profesor → los profesores", "icon": "🧑‍🏫" },
+        { "de": "<das>das Mädchen</das> → <pl>die Mädchen</pl>", "say": "das méetçən · dii méetçən", "es": "la chica → las chicas", "icon": "👧" },
+        { "de": "<der>der Apfel</der> → <pl>die Äpfel</pl>", "say": "deea ápfəl · dii épfəl", "es": "la manzana → las manzanas", "icon": "🍎" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · El plural cambia el sonido",
+      "title_de": "Der Plural klingt anders",
+      "icon": "👂",
+      "color": "teal",
+      "es": "Los puntitos (el <b>umlaut</b>) cambian la vocal: a → ä, o → ö, u → ü, au → äu (→ A1-03). Y con ella puede cambiar la ch: <code>najt</code> → <code>néçtə</code> (→ A1-06). Otro detalle: la b, d, g del final suenan p, t, k, pero en el plural vuelven a sonar «normales» porque ya no están al final: Hund <code>hunt</code> → Hunde <code>húndə</code> (→ A1-09). <mark>Escucha el plural, no solo lo escribas.</mark>",
+      "de": "Der Umlaut ändert den Vokal und manchmal auch das ch. Und im Plural klingen b, d, g wieder weich.",
+      "formula": ["Nacht *najt* → Nächte *néçtə*", "Hund *hunt* → Hunde *húndə*"],
+      "examples": [
+        { "de": "<der>der Hund</der> → <pl>die Hunde</pl>", "say": "deea hunt · dii húndə", "es": "el perro → los perros", "icon": "🐕" },
+        { "de": "<das>das Glas</das> → <pl>die Gläser</pl>", "say": "das glaas · dii glée<u>s</u>a", "es": "el vaso → los vasos", "icon": "🥛" },
+        { "de": "<die>die Nacht</die> → <pl>die Nächte</pl>", "say": "dii najt · dii néçtə", "es": "la noche → las noches", "icon": "🌙" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Tres pistas que casi nunca fallan",
+      "title_de": "Drei sichere Tipps",
+      "icon": "🧭",
+      "color": "yellow",
+      "es": "<b>Pista 1:</b> ¿es <die>die</die>? → <b>-n / -en</b>. <b>Pista 2:</b> ¿es der/das y acaba en -er, -el, -en, -chen o -lein? → <b>nada</b> (quizá puntitos). <b>Pista 3:</b> ¿es extranjera o acaba en -a, -i, -o, -u, -y? → <b>-s</b>. ¿Ninguna pista? Si es masculina, apuesta por <b>-e</b>; si es neutra y corta, por <b>-e</b> o <b>-er</b>. Y <mark>comprueba siempre en el diccionario</mark>: las pistas ayudan, pero el plural se aprende con la palabra.",
+      "de": "Feminin: -(e)n. Der/das auf -er, -el, -en, -chen: keine Endung. Fremdwörter: -s. Sonst im Wörterbuch nachsehen.",
+      "formula": ["*die* … → -n / -en", "der/das … -er, -el, -chen → *(nada)*", "Hotel, Kino, Oma → *-s*"],
+      "examples": [
+        { "de": "<die>die Wohnung</die> → <pl>die Wohnungen</pl>", "say": "dii vóonung · dii vóonung-ən", "es": "el piso → los pisos", "icon": "🏢" },
+        { "de": "<das>das Zimmer</das> → <pl>die Zimmer</pl>", "say": "das tsíma · dii tsíma", "es": "la habitación → las habitaciones", "icon": "🚪" },
+        { "de": "<das>das Sofa</das> → <pl>die Sofas</pl>", "say": "das <u>s</u>óofa · dii <u>s</u>óofas", "es": "el sofá → los sofás", "icon": "🛋️" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los cinco plurales de un vistazo",
+      "title_de": "Die fünf Pluralformen",
+      "icon": "🧭",
+      "head": ["Tipo", "Se añade", "¿Puntitos?", "¿Quién lo lleva?", "Ejemplos"],
+      "rows": [
+        ["1 · -e", "-e", "a veces", "masculinos cortos (y algunos neutros)", "Tische, Tage, Stühle, Hände"],
+        ["2 · -er", "-er", "siempre que se pueda", "neutros cortos, algún masculino", "Kinder, Bilder, Häuser, Männer"],
+        ["3 · -(e)n", "-n, -en, -nen", "nunca", "casi todos los femeninos", "Lampen, Frauen, Lehrerinnen, Betten"],
+        ["4 · -s", "-s", "nunca", "extranjeras y finales en -a, -i, -o, -u, -y", "Autos, Handys, Hotels, Omas"],
+        ["5 · sin cambio", "nada", "a veces", "der/das en -er, -el, -en, -chen, -lein", "Lehrer, Zimmer, Mädchen, Äpfel"],
+        ["artículo", "<pl>die</pl>", "—", "todos los plurales", "<pl>die Tische</pl>, <pl>die Kinder</pl>, <pl>die Autos</pl>"]
+      ],
+      "note": "En el diccionario el plural sale en clave: <b>-e</b>, <b>-er</b>, <b>-n</b>, <b>-en</b>, <b>-s</b>, <b>-</b> (nada), <b>¨-e</b>, <b>¨-er</b> o <b>¨</b> (solo puntitos).",
+      "note_de": "Im Wörterbuch: der Tisch, -e · das Haus, ¨-er · der Lehrer, - · der Apfel, ¨"
+    },
+    {
+      "t": "compare",
+      "title": "¿Die singular o die plural?",
+      "title_de": "Singular oder Plural?",
+      "icon": "🔍",
+      "es": "<b>die</b> hace dos trabajos: femenino singular y plural. Para saber cuál es, mira el <b>final</b> de la palabra y el <b>verbo</b>.",
+      "de": "„die“ ist feminin Singular oder Plural. Schau auf die Endung und das Verb.",
+      "cols": [
+        { "head": "🔴 die + singular", "color": "red", "items": ["<die>Die Lampe</die> <b>ist</b> neu.", "verbo en singular: <b>ist</b>", "pronombre: <b>sie</b> (ella)", "palabra sin final de plural"] },
+        { "head": "🟠 die + plural", "color": "orange", "items": ["<pl>Die Lampen</pl> <b>sind</b> neu.", "verbo en plural: <b>sind</b>", "pronombre: <b>sie</b> (ellas)", "final -n, -e, -er, -s…"] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Tu piso y tu barrio, con plural",
+      "title_de": "Wohnung und Viertel mit Plural",
+      "icon": "🏘️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Schrank</der>, ¨-e", "es": "el armario", "icon": "🚪", "say": "deea shrank" },
+        { "de": "<der>der Teller</der>, -", "es": "el plato", "icon": "🍽️", "say": "deea téla" },
+        { "de": "<der>der Nachbar</der>, -n", "es": "el vecino", "icon": "🧑", "say": "deea nájbaa" },
+        { "de": "<der>der Supermarkt</der>, ¨-e", "es": "el supermercado", "icon": "🛒", "say": "deea <u>s</u>úupamarkt" },
+        { "de": "<die>die Straße</die>, -n", "es": "la calle", "icon": "🛣️", "say": "dii shtráasə" },
+        { "de": "<die>die Flasche</die>, -n", "es": "la botella", "icon": "🍾", "say": "dii fláshə" },
+        { "de": "<die>die Pflanze</die>, -n", "es": "la planta", "icon": "🪴", "say": "dii pflántsə" },
+        { "de": "<die>die Rechnung</die>, -en", "es": "la factura", "icon": "🧾", "say": "dii réçnung" },
+        { "de": "<das>das Glas</das>, ¨-er", "es": "el vaso", "icon": "🥛", "say": "das glaas" },
+        { "de": "<das>das Regal</das>, -e", "es": "la estantería", "icon": "📚", "say": "das regáal" },
+        { "de": "<das>das Kissen</das>, -", "es": "el cojín", "icon": "🛋️", "say": "das kísən" },
+        { "de": "<das>das Foto</das>, -s", "es": "la foto", "icon": "📷", "say": "das fóoto" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "Rarezas útiles",
+      "es": "Algunas palabras <b>solo existen en plural</b>: <pl>die Leute</pl> (la gente), <pl>die Eltern</pl> (los padres), <pl>die Ferien</pl> (las vacaciones). ¡Ojo! «La gente <b>es</b> maja» = <pl>Die Leute</pl> <b>sind</b> nett. Otras casi nunca van en plural: <die>die Milch</die>, <das>das Obst</das>, <der>der Müll</der>. Y en el bar, las bebidas que pides, los euros y las medidas no hacen plural: <b>Zwei Kaffee, bitte!</b> · <b>drei Euro</b> · <b>zwei Kilo</b>.",
+      "de": "Nur Plural: die Leute, die Eltern, die Ferien. Beim Bestellen: Zwei Kaffee, bitte! Drei Euro, zwei Kilo."
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "<pl>Die Kinder</pl> sind laut.", "say": "dii kínda <u>s</u>int laut", "es": "Los niños hacen mucho ruido.", "icon": "🧒" },
+        { "de": "<pl>Die Äpfel</pl> sind sehr gut.", "say": "dii épfəl <u>s</u>int <u>s</u>eea guut", "es": "Las manzanas están muy buenas.", "icon": "🍎" },
+        { "de": "Jonas, <pl>die Teller</pl> sind schmutzig!", "say": "yóonas, dii téla <u>s</u>int shmútsiç!", "es": "¡Jonas, los platos están sucios!", "icon": "🍽️" },
+        { "de": "<pl>Die Züge</pl> haben Verspätung. Wie immer!", "say": "dii tsüügə háabən feashpéetung. vii íma!", "es": "Los trenes llevan retraso. ¡Como siempre!", "icon": "🚆" },
+        { "de": "<pl>Die Wohnungen</pl> hier sind teuer.", "say": "dii vóonung-ən hiia <u>s</u>int tóia", "es": "Los pisos de aquí son caros.", "icon": "💸" },
+        { "de": "Sechs Brötchen, bitte!", "say": "<u>s</u>eks bröötçən, bítə!", "es": "¡Seis panecillos, por favor!", "icon": "🥐" },
+        { "de": "Zwei Kaffee, bitte!", "say": "tsvai káfe, bítə!", "es": "¡Dos cafés, por favor!", "icon": "☕" },
+        { "de": "<pl>Die Leute</pl> hier sind nett.", "say": "dii lóitə hiia <u>s</u>int net", "es": "La gente de aquí es maja.", "icon": "😊" },
+        { "de": "Herr Weber hat zwei Büros.", "say": "her véeba hat tsvai büróos", "es": "El señor Weber tiene dos despachos.", "icon": "🏢" },
+        { "de": "<pl>Die Fenster</pl> sind offen.", "say": "dii fénsta <u>s</u>int ófən", "es": "Las ventanas están abiertas.", "icon": "🪟" },
+        { "de": "Frau Schmidt hat drei Katzen.", "say": "frau shmit hat drai kátsən", "es": "La señora Schmidt tiene tres gatos.", "icon": "🐈" },
+        { "de": "<pl>Die Hotels</pl> in München sind voll.", "say": "dii hotéls in münçən <u>s</u>int fol", "es": "Los hoteles de Múnich están llenos.", "icon": "🍺" },
+        { "de": "Wo sind <pl>die Schlüssel</pl>?", "say": "voo <u>s</u>int dii shlüsəl?", "es": "¿Dónde están las llaves?", "icon": "🔑" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "die Kinds", "good": "<pl>die Kinder</pl>", "why": "La -s española no vale para todo. Kind hace el plural con -er.", "why_de": "Kind → Kinder, nicht Kinds." },
+        { "bad": "die Hauser", "good": "<pl>die Häuser</pl>", "why": "¡Los puntitos! En el tipo -er, a, o, u y au se convierten en ä, ö, ü y äu.", "why_de": "Plural mit -er: immer Umlaut, wenn möglich." },
+        { "bad": "der Tische", "good": "<pl>die Tische</pl>", "why": "En plural el artículo es siempre die.", "why_de": "Im Plural immer die." },
+        { "bad": "die Lehrers", "good": "<pl>die Lehrer</pl>", "why": "Masculino en -er: no se añade nada. Solo cambia el artículo.", "why_de": "Maskulin auf -er: keine Endung." },
+        { "bad": "die Frauens", "good": "<pl>die Frauen</pl>", "why": "-en ya es el plural. ¡No le pongas una -s encima!", "why_de": "Nur eine Pluralendung." },
+        { "bad": "die Lehrerinen", "good": "<pl>die Lehrerinnen</pl>", "why": "Las palabras en -in doblan la n: -innen.", "why_de": "-in → -innen." },
+        { "bad": "Die Kinder ist laut.", "good": "Die Kinder <b>sind</b> laut.", "why": "Plural = verbo en plural: sind, no ist.", "why_de": "Plural: sind." },
+        { "bad": "Die Leute ist nett.", "good": "Die Leute <b>sind</b> nett.", "why": "«La gente» es singular en español, pero die Leute es plural.", "why_de": "Leute ist Plural." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo adivinar un plural",
+      "title_de": "So findest du den Plural",
+      "color": "orange",
+      "items": [
+        { "es": "¿Es <die>die</die> (femenino)? → <b>-n</b> o <b>-en</b>. Acierto casi seguro.", "de": "Feminin? Dann -n oder -en." },
+        { "es": "¿Es der/das y acaba en <b>-er, -el, -en, -chen</b> o <b>-lein</b>? → no añadas nada (quizá puntitos).", "de": "Der/das auf -er, -el, -en, -chen: keine Endung." },
+        { "es": "¿Es extranjera o acaba en <b>-a, -i, -o, -u, -y</b>? → <b>-s</b>.", "de": "Fremdwort oder Vokal am Ende: -s." },
+        { "es": "¿Nada de lo anterior? Masculino → apuesta por <b>-e</b>. Neutro corto → <b>-e</b> o <b>-er</b>.", "de": "Sonst: maskulin oft -e, kurze Neutra -e oder -er." },
+        { "es": "Compruébalo en el diccionario y <mark>apúntalo</mark>: <der>der Tisch</der>, -e. Después dilo en pareja en voz alta: «der Tisch, die Tische».", "de": "Im Wörterbuch prüfen, aufschreiben und laut sagen." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "De compras en el Späti",
+      "title_de": "Einkaufen im Späti",
+      "lines": [
+        { "who": "Mehmet", "de": "Hallo! Was brauchst du heute?", "say": "hálo! vas braujst du hóitə?", "es": "¡Hola! ¿Qué necesitas hoy?" },
+        { "who": "Tú", "de": "Zwei Brötchen und drei Äpfel, bitte.", "say": "tsvai bröötçən unt drai épfəl, bítə", "es": "Dos panecillos y tres manzanas, por favor." },
+        { "who": "Mehmet", "de": "Die Äpfel sind heute super. Noch etwas?", "say": "dii épfəl <u>s</u>int hóitə <u>s</u>úupa. noj étvas?", "es": "Las manzanas están genial hoy. ¿Algo más?" },
+        { "who": "Tú", "de": "Ja, sechs Eier und vier Bananen.", "say": "yaa, <u>s</u>eks áia unt fiia banáanən", "es": "Sí, seis huevos y cuatro plátanos." },
+        { "who": "Mehmet", "de": "Oh, sorry! Die Eier sind leider aus.", "say": "oo, sóri! dii áia <u>s</u>int láida aus", "es": "¡Uy, perdona! Los huevos se han acabado." },
+        { "who": "Tú", "de": "Kein Problem. Und zwei Kaffee, bitte!", "say": "kain probléem. unt tsvai káfe, bítə!", "es": "No pasa nada. ¡Y dos cafés, por favor!" },
+        { "who": "Mehmet", "de": "Zwei Kaffee? Für dich und Jonas?", "say": "tsvai káfe? füüa diç unt yóonas?", "es": "¿Dos cafés? ¿Para ti y para Jonas?" },
+        { "who": "Tú", "de": "Nein, beide für mich. Heute ist Montag! 😅", "say": "nain, báidə füüa miç. hóitə ist móontaak!", "es": "No, los dos para mí. ¡Hoy es lunes!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El mantra de los cinco plurales",
+      "title_de": "Das Plural-Mantra",
+      "es": "Aprende esta frase como un mantra: «<pl>Tische</pl>, <pl>Kinder</pl>, <pl>Frauen</pl>, <pl>Autos</pl>, <pl>Lehrer</pl>». Son los cinco tipos en orden: -e, -er, -en, -s y nada. Y los puntitos, imagínalos como <b>gafas</b> 🤓: cuando una palabra se multiplica, a veces se pone gafas para verlo todo. der Apfel → die <b>Ä</b>pfel, das Haus → die H<b>äu</b>ser. ¿Dudas? Busca a qué palabra del mantra se parece.",
+      "de": "Das Plural-Mantra: Tische, Kinder, Frauen, Autos, Lehrer. Der Umlaut ist wie eine Brille."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Elige el plural",
+      "title_de": "Wähle den Plural",
+      "icon": "⭕",
+      "es": "Rodea el plural correcto.",
+      "de": "Kreise den richtigen Plural ein.",
+      "items": [
+        { "q": "das Kind → die [Kinde|Kinder|Kinds]", "a": "Kinder" },
+        { "q": "die Lampe → die [Lampen|Lampes|Lämpe]", "a": "Lampen" },
+        { "q": "der Tisch → die [Tischen|Tische|Tischs]", "a": "Tische" },
+        { "q": "das Auto → die [Autos|Auten|Auter]", "a": "Autos" },
+        { "q": "der Lehrer → die [Lehrers|Lehreren|Lehrer]", "a": "Lehrer" },
+        { "q": "das Haus → die [Hauser|Häuser|Hause]", "a": "Häuser" },
+        { "q": "die Frau → die [Fraus|Frauen|Fräue]", "a": "Frauen" },
+        { "q": "der Apfel → die [Äpfel|Apfels|Apfeln]", "a": "Äpfel" },
+        { "q": "das Handy → die [Handyen|Handys|Handies]", "a": "Handys" },
+        { "q": "die Zeitung → die [Zeitungen|Zeitunge|Zeitungs]", "a": "Zeitungen" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Qué tipo de plural?",
+      "title_de": "Welcher Plural?",
+      "icon": "🗂️",
+      "es": "Mira el final de cada plural y escríbelo en su columna.",
+      "de": "Sortiere die Pluralformen nach ihrer Endung.",
+      "cats": [
+        { "name": "-e / ¨-e", "words": ["Tische", "Tage", "Hunde", "Stühle", "Züge", "Hände"] },
+        { "name": "-er / ¨-er", "words": ["Kinder", "Bilder", "Häuser", "Bücher", "Männer", "Gläser"] },
+        { "name": "-n / -en", "words": ["Lampen", "Frauen", "Betten", "Katzen", "Zeitungen", "Türen"] },
+        { "name": "-s", "words": ["Autos", "Handys", "Hotels", "Omas", "Fotos", "Büros"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Ponle las gafas",
+      "title_de": "Mit Umlaut",
+      "icon": "🤓",
+      "es": "Une cada singular con su plural. ¡Todos llevan puntitos!",
+      "de": "Verbinde Singular und Plural. Alle haben einen Umlaut.",
+      "pairs": [
+        ["<der>der Apfel</der>", "<pl>die Äpfel</pl>"],
+        ["<das>das Haus</das>", "<pl>die Häuser</pl>"],
+        ["<die>die Hand</die>", "<pl>die Hände</pl>"],
+        ["<der>der Vater</der>", "<pl>die Väter</pl>"],
+        ["<das>das Buch</das>", "<pl>die Bücher</pl>"],
+        ["<die>die Stadt</die>", "<pl>die Städte</pl>"],
+        ["<der>der Zug</der>", "<pl>die Züge</pl>"],
+        ["<die>die Mutter</die>", "<pl>die Mütter</pl>"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Lee el diccionario",
+      "title_de": "Lies das Wörterbuch",
+      "icon": "📒",
+      "es": "Lee la clave del diccionario y escribe el plural. Recuerda: ¨ = ponle puntitos; - = nada.",
+      "de": "Lies die Angabe im Wörterbuch und schreib den Plural.",
+      "items": [
+        { "q": "🍽️ der Tisch, -e → die ___", "a": "Tische" },
+        { "q": "🪑 der Stuhl, ¨-e → die ___", "a": "Stühle" },
+        { "q": "🖼️ das Bild, -er → die ___", "a": "Bilder" },
+        { "q": "📖 das Buch, ¨-er → die ___", "a": "Bücher" },
+        { "q": "🚪 die Tür, -en → die ___", "a": "Türen" },
+        { "q": "☕ die Tasse, -n → die ___", "a": "Tassen" },
+        { "q": "👩‍🏫 die Lehrerin, -nen → die ___", "a": "Lehrerinnen" },
+        { "q": "📷 das Foto, -s → die ___", "a": "Fotos" },
+        { "q": "🧳 der Koffer, - → die ___", "a": "Koffer" },
+        { "q": "👨 der Vater, ¨ → die ___", "a": "Väter" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa los huecos. En «Tipo» escribe -e, -er, ¨-er, -n, -en, -s, solo ¨ o sin cambio.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Español", "Singular", "Plural", "Tipo"],
+      "rows": [
+        ["la mesa", "der Tisch", "?die Tische", "?-e"],
+        ["el niño", "?das Kind", "die Kinder", "?-er"],
+        ["la mujer", "die Frau", "?die Frauen", "-en"],
+        ["?el coche", "das Auto", "die Autos", "?-s"],
+        ["el profesor", "der Lehrer", "?die Lehrer", "?sin cambio"],
+        ["la casa", "?das Haus", "die Häuser", "?¨-er"],
+        ["la manzana", "der Apfel", "?die Äpfel", "?solo ¨"],
+        ["?la taza", "die Tasse", "die Tassen", "?-n"]
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "Escribe el plural",
+      "title_de": "Schreib den Plural",
+      "icon": "✏️",
+      "es": "Escribe solo el sustantivo en plural, sin artículo. ¡No olvides los puntitos!",
+      "de": "Schreib nur das Nomen im Plural, ohne Artikel.",
+      "items": [
+        { "q": "🍎🍎 las manzanas", "a": "Äpfel" },
+        { "q": "🏠🏠 las casas", "a": "Häuser" },
+        { "q": "📚 los libros", "a": "Bücher" },
+        { "q": "🌙🌙 las noches", "a": "Nächte" },
+        { "q": "✋✋ las manos", "a": "Hände" },
+        { "q": "🥚🥚 los huevos", "a": "Eier" },
+        { "q": "👨👨 los hombres", "a": "Männer" },
+        { "q": "🚆🚆 los trenes", "a": "Züge" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Ist o sind?",
+      "title_de": "Ist oder sind?",
+      "icon": "⚖️",
+      "es": "¿Singular o plural? Rodea el verbo correcto.",
+      "de": "Singular oder Plural? Kreise das Verb ein.",
+      "items": [
+        { "q": "Die Lampe [ist|sind] neu.", "a": "ist" },
+        { "q": "Die Lampen [ist|sind] neu.", "a": "sind" },
+        { "q": "Die Lehrer [ist|sind] nett.", "a": "sind" },
+        { "q": "Der Lehrer [ist|sind] nett.", "a": "ist" },
+        { "q": "Die Zimmer [ist|sind] klein.", "a": "sind" },
+        { "q": "Das Zimmer [ist|sind] klein.", "a": "ist" },
+        { "q": "Die Leute [ist|sind] freundlich.", "a": "sind" },
+        { "q": "Die Milch [ist|sind] kalt.", "a": "ist" },
+        { "q": "Die Wohnung [ist|sind] teuer.", "a": "ist" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En plural el artículo es siempre die.", "a": true },
+        { "q": "Casi todos los femeninos hacen el plural con -n o -en.", "a": true },
+        { "q": "La -s es el plural más frecuente en alemán.", "a": false, "why": "es el grupo más pequeño: extranjeras y finales en -a, -i, -o, -u, -y" },
+        { "q": "«Lehrer» se escribe igual en singular y en plural.", "a": true },
+        { "q": "Los plurales en -n/-en llevan puntitos.", "a": false, "why": "nunca: die Frau → die Frauen" },
+        { "q": "El plural de Lehrerin es Lehrerinen.", "a": false, "why": "con doble n: Lehrerinnen" },
+        { "q": "En «Die Leute sind nett» el verbo va en plural.", "a": true },
+        { "q": "En un bar se dice «Zwei Kaffee, bitte».", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Pásalo al plural",
+      "title_de": "Schreib im Plural",
+      "icon": "🔁",
+      "es": "Escribe la frase en plural. ¡Cambia también el verbo!",
+      "de": "Schreib den Satz im Plural.",
+      "items": [
+        { "q": "Der Tisch ist neu.", "a": "Die Tische sind neu." },
+        { "q": "Das Kind ist müde.", "a": "Die Kinder sind müde." },
+        { "q": "Die Tasse ist leer.", "a": "Die Tassen sind leer." },
+        { "q": "Das Auto ist schnell.", "a": "Die Autos sind schnell." },
+        { "q": "Der Apfel ist grün.", "a": "Die Äpfel sind grün." },
+        { "q": "Das Zimmer ist hell.", "a": "Die Zimmer sind hell." },
+        { "q": "Die Lehrerin ist nett.", "a": "Die Lehrerinnen sind nett." },
+        { "q": "Das Haus ist alt. Es ist schön.", "a": "Die Häuser sind alt. Sie sind schön." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras y escribe la frase. Pinta de naranja el plural.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "sind / Die / teuer / Wohnungen", "a": "Die Wohnungen sind teuer." },
+        { "q": "Kinder / Die / laut / sind", "a": "Die Kinder sind laut." },
+        { "q": "die / Wo / Schlüssel / sind / ?", "a": "Wo sind die Schlüssel?" },
+        { "q": "Äpfel / sind / Die / frisch", "a": "Die Äpfel sind frisch." },
+        { "q": "bitte / Kaffee / Zwei", "a": "Zwei Kaffee, bitte!" },
+        { "q": "Hotels / voll / sind / Die", "a": "Die Hotels sind voll." },
+        { "q": "Die / nett / Leute / sind", "a": "Die Leute sind nett." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Die Kinds sind laut.", "a": "Die Kinder sind laut." },
+        { "q": "Die Hauser sind alt.", "a": "Die Häuser sind alt." },
+        { "q": "Der Tische sind neu.", "a": "Die Tische sind neu." },
+        { "q": "Die Lehrers sind nett.", "a": "Die Lehrer sind nett." },
+        { "q": "Die Frauens sind hier.", "a": "Die Frauen sind hier." },
+        { "q": "Die Autos ist teuer.", "a": "Die Autos sind teuer." },
+        { "q": "Die Apfel sind grün.", "a": "Die Äpfel sind grün." },
+        { "q": "Wo sind die Lehrerinen?", "a": "Wo sind die Lehrerinnen?" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Piensa: ¿qué tipo de plural es? ¿Lleva puntitos?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Las mesas son nuevas.", "a": "Die Tische sind neu." },
+        { "q": "Los niños tienen hambre.", "a": "Die Kinder haben Hunger." },
+        { "q": "Las casas son caras.", "a": "Die Häuser sind teuer." },
+        { "q": "¿Dónde están las llaves?", "a": "Wo sind die Schlüssel?" },
+        { "q": "Los coches son rápidos.", "a": "Die Autos sind schnell." },
+        { "q": "Dos cafés, por favor.", "a": "Zwei Kaffee, bitte." },
+        { "q": "La gente es maja.", "a": "Die Leute sind nett." },
+        { "q": "Los trenes llevan retraso.", "a": "Die Züge haben Verspätung." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje en voz alta. Después contesta y marca V o F.",
+      "de": "Lies die Nachricht laut und beantworte die Fragen.",
+      "text_title": "Unsere neue WG",
+      "text": [
+        "Hallo Sophie! Jonas und ich haben jetzt eine WG. Die Wohnung ist toll: Sie hat drei Zimmer, zwei Bäder und eine Küche.",
+        "Aber die Küche ist leer! Wir brauchen vier Teller, vier Tassen, zwei Messer und drei Gläser. Jonas sagt: „Und sechs Flaschen Bier!“ Typisch Jonas! 🍺",
+        "Die Nachbarn sind sehr nett. Nur Frau Schmidt nicht: Sie hat fünf Katzen und sehr viele Regeln. 😅 Liebe Grüße!"
+      ],
+      "items": [
+        { "q": "¿Cuántas habitaciones tiene el piso?", "a": "Drei Zimmer: tres." },
+        { "q": "La cocina está llena de cosas.", "tf": true, "a": false, "why": "Die Küche ist leer." },
+        { "q": "Copia los plurales de la lista de la cocina y escribe su singular.", "a": "Teller (der Teller), Tassen (die Tasse), Messer (das Messer), Gläser (das Glas), Flaschen (die Flasche)." },
+        { "q": "Los vecinos son majos.", "tf": true, "a": true },
+        { "q": "Escribe los tres plurales del texto que llevan puntitos.", "a": "Bäder (das Bad), Gläser (das Glas) y Grüße (der Gruß)." },
+        { "q": "La señora Schmidt tiene cinco gatos.", "tf": true, "a": true }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de plurales",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 10 plurales. Cuando encuentres uno, dilo en voz alta con die.",
+      "de": "Finde die 10 Pluralformen und sag sie mit die.",
+      "words": ["Kinder", "Tische", "Lampen", "Autos", "Häuser", "Äpfel", "Frauen", "Bücher", "Handys", "Zimmer"],
+      "clues": ["Kinder · niños", "Tische · mesas", "Lampen · lámparas", "Autos · coches", "Häuser · casas", "Äpfel · manzanas", "Frauen · mujeres", "Bücher · libros", "Handys · móviles", "Zimmer · habitaciones"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe con plurales. Píntalos de naranja.",
+      "de": "Schreib Sätze mit Pluralformen.",
+      "items": [
+        { "q": "Describe tu habitación con 3 plurales.", "lines": 2, "a": "Ej.: Ich habe zwei Fenster. Die Bücher sind alt. Die Pflanzen sind grün." },
+        { "q": "Haz la lista de la compra de la WG: 5 cosas en plural, con número.", "lines": 2, "a": "Ej.: sechs Eier, vier Äpfel, drei Bananen, zehn Brötchen, zwei Flaschen Milch." },
+        { "q": "Apunta 3 palabras nuevas como en el diccionario: artículo, palabra y plural.", "lines": 2, "a": "Ej.: der Teller, - · die Flasche, -n · das Glas, ¨-er" }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé que en plural el artículo es siempre <pl>die</pl>.", "de": "Im Plural sage ich immer die." },
+    { "es": "Conozco los 5 tipos: Tische, Kinder, Frauen, Autos, Lehrer.", "de": "Ich kenne die fünf Pluraltypen." },
+    { "es": "Sé que casi todos los femeninos hacen -n o -en.", "de": "Feminine Nomen: meistens -n oder -en." },
+    { "es": "No me olvido de los puntitos: Äpfel, Häuser, Bücher.", "de": "Ich vergesse den Umlaut nicht." },
+    { "es": "Entiendo la clave del diccionario: <der>der Tisch</der>, -e · <das>das Haus</das>, ¨-er.", "de": "Ich verstehe die Pluralangabe im Wörterbuch." },
+    { "es": "No le pongo -s a todo: solo a Autos, Handys, Hotels…", "de": "Ich sage nicht „die Kinds“." }
+  ]
+}

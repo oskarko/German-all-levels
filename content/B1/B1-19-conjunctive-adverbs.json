@@ -1,0 +1,588 @@
+{
+  "id": "B1-19",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "DESHALB Y TROTZDEM",
+  "file_title": "deshalb y trotzdem",
+  "subtitle": "Konnektoren · unir ideas con inversión",
+  "icon": "🧩",
+  "map": {
+    "center": "Ich bin müde. <em>Deshalb gehe</em> ich ins Bett. El conector ocupa la posición 1: ¡el verbo va justo detrás!",
+    "listen": "deshalb",
+    "nodes": [
+      { "title": "Por eso: deshalb", "icon": "➡️", "color": "blue", "rows": [["deshalb · deswegen · darum", "por eso"], ["…, <b>deshalb bleibe</b> ich hier.", "consecuencia"]] },
+      { "title": "Aun así: trotzdem", "icon": "💪", "color": "green", "rows": [["Es regnet.", "llueve"], ["<b>Trotzdem gehen</b> wir raus.", "aun así salimos"]] },
+      { "title": "Inversión", "icon": "🔄", "color": "purple", "items": ["1 · conector", "2 · verbo conjugado", "3 · sujeto y lo demás"] },
+      { "title": "Si no: sonst", "icon": "⏰", "color": "orange", "rows": [["Beeil dich,", "date prisa,"], ["<b>sonst verpasst</b> du den Bus.", "si no, pierdes el bus"]] },
+      { "title": "Orden y suma", "icon": "📋", "color": "pink", "rows": [["dann · danach", "luego · después"], ["außerdem", "además"], ["also", "así que (¡no «también»!)"]], "art": "🤓" },
+      { "title": "Tres posiciones", "icon": "🚦", "color": "teal", "items": ["<b>denn</b> ich bin (posición 0)", "<b>weil</b> ich … bin (verbo al final)", "<b>deshalb</b> bin ich (inversión)"] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich bin krank, deshalb <em>ich bleibe</em> zu Hause."],
+      "good": ["Ich bin krank, deshalb <b>bleibe ich</b> zu Hause. ✅"],
+      "note": "deshalb ya ocupa la posición 1: el verbo conjugado va justo detrás y el sujeto, después."
+    },
+    "mini": {
+      "es": "Completa la frase:",
+      "de": "Ergänze.",
+      "items": [
+        { "q": "😴 Ich bin müde. Deshalb ___ ich. (schlafen)", "a": "schlafe" },
+        { "q": "☔ Es regnet. ___ gehen wir raus. (aun así)", "a": "Trotzdem" },
+        { "q": "🏃 Beeil dich, ___ ist der Bus weg! (si no)", "a": "sonst" },
+        { "q": "🏠 Sie ist teuer. ___ ist sie klein. (además)", "a": "Außerdem" },
+        { "q": "🚲 Kein Auto, also ___ ich Rad. (fahren)", "a": "fahre" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Conectores que ocupan un sitio",
+      "title_de": "Konnektoren auf Position 1",
+      "icon": "🧩",
+      "es": "Con <b>und</b>, <b>aber</b> o <b>denn</b> unes dos frases sin tocar el orden (→ A2-12). Con <b>weil</b> o <b>dass</b> el verbo se va al final (→ A2-13). Hoy toca el tercer grupo: <b>deshalb</b>, <b>trotzdem</b>, <b>sonst</b>, <b>außerdem</b>… Son <b>adverbios</b>, no conjunciones, así que <mark>ocupan la posición 1</mark> de la frase. Y como en alemán el verbo siempre quiere la posición 2, el sujeto tiene que pasar detrás: <b>inversión</b>.",
+      "de": "Deshalb, trotzdem, sonst und außerdem stehen auf Position 1. Dann kommt das Verb, dann das Subjekt.",
+      "formula": ["Ich + *bleibe* + zu Hause.", "*Deshalb* + *bleibe* + ich + zu Hause."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Posición 1 + verbo + sujeto",
+      "title_de": "Position 1, Verb, Subjekt",
+      "icon": "🔄",
+      "color": "purple",
+      "es": "Ya conoces la regla de oro: el verbo conjugado va <b>segundo</b>. Si la frase empieza por «Heute» o «Am Montag», el sujeto pasa detrás. Con estos conectores pasa lo mismo: el conector es el elemento 1, el verbo el 2 y el sujeto <mark>se pone detrás del verbo</mark>. Delante del conector va una <b>coma</b> o un <b>punto</b>. El resto de la frase no cambia: infinitivos y participios, al final.",
+      "de": "Konnektor auf Position 1, Verb auf Position 2, dann das Subjekt. Davor: Komma oder Punkt.",
+      "formula": ["Ich habe Hunger, + *deshalb* + *koche* + ich + Nudeln."],
+      "examples": [
+        { "de": "Ich habe Hunger, deshalb koche ich Nudeln.", "es": "Tengo hambre, por eso hago pasta.", "icon": "🍝" },
+        { "de": "Es ist schon spät. Trotzdem will Jonas noch spielen.", "es": "Ya es tarde. Aun así, Jonas quiere seguir jugando.", "icon": "🎮" },
+        { "de": "Herr Weber ist krank, deshalb ist das Meeting ausgefallen.", "es": "El señor Weber está enfermo, por eso se ha cancelado la reunión.", "icon": "🤒" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · deshalb, deswegen, darum: por eso",
+      "title_de": "deshalb, deswegen, darum",
+      "icon": "➡️",
+      "color": "blue",
+      "es": "Los tres significan <b>por eso</b> y presentan la <mark>consecuencia</mark>: primero dices la causa y luego lo que pasa. <b>deshalb</b> <code>déshalp</code> es el más neutro, <b>deswegen</b> <code>désveeguən</code> es muy de conversación y <b>darum</b> <code>darúm</code> suena algo más enfático. Puedes cambiar uno por otro sin miedo.",
+      "de": "Deshalb, deswegen und darum bedeuten dasselbe. Sie zeigen die Folge.",
+      "formula": ["Der Bus kommt nicht. (causa) → *Deswegen* + *nehme* + ich + ein Taxi. (consecuencia)"],
+      "examples": [
+        { "de": "Der Zug hatte Verspätung. Deswegen bin ich zu spät gekommen.", "es": "El tren llevaba retraso. Por eso he llegado tarde.", "icon": "🚆" },
+        { "de": "Mehmet arbeitet bis Mitternacht, darum ist er morgens müde.", "es": "Mehmet trabaja hasta medianoche, por eso está cansado por las mañanas.", "icon": "🏪" },
+        { "de": "Ich will in Berlin arbeiten, deshalb lerne ich Deutsch.", "es": "Quiero trabajar en Berlín, por eso estudio alemán.", "icon": "💼" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · trotzdem: aun así",
+      "title_de": "trotzdem",
+      "icon": "💪",
+      "color": "green",
+      "es": "<b>trotzdem</b> <code>trótsdeem</code> dice que algo pasa <mark>a pesar de lo anterior</mark>: «aun así», «a pesar de todo». La primera frase pone un obstáculo y la segunda lo ignora. En textos formales verás <b>dennoch</b> <code>dénoj</code>, que funciona igual. Ojo: trotzdem <b>no</b> es «aunque»; eso es obwohl, con el verbo al final (→ B2-07).",
+      "de": "Trotzdem: Es gibt ein Problem, aber es passiert doch. Formell: dennoch.",
+      "formula": ["Es regnet. (obstáculo) → *Trotzdem* + *gehen* + wir + joggen."],
+      "examples": [
+        { "de": "Es regnet. Trotzdem gehen Lena und Jonas joggen.", "es": "Llueve. Aun así, Lena y Jonas salen a correr.", "icon": "🏃" },
+        { "de": "Ich war müde, trotzdem habe ich bis zwei Uhr Serien geschaut.", "es": "Estaba cansado; aun así, estuve viendo series hasta las dos.", "icon": "📺" },
+        { "de": "Die Wohnung ist teuer. Trotzdem nehmen wir sie.", "es": "El piso es caro. Aun así, nos lo quedamos.", "icon": "🏠" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · sonst: si no, o",
+      "title_de": "sonst",
+      "icon": "⏰",
+      "color": "orange",
+      "es": "<b>sonst</b> <code><u>s</u>onst</code> avisa de lo que pasará <mark>si no haces lo de antes</mark>: «si no», «de lo contrario», o nuestro «o»: «Date prisa, o pierdes el bus». Suele ir detrás de un imperativo o de müssen/sollen. Bonus: sonst también significa «normalmente, otras veces»: <i>Sonst ist er immer pünktlich</i> (normalmente siempre es puntual).",
+      "de": "Sonst = wenn nicht. Oft nach einem Imperativ oder nach müssen.",
+      "formula": ["Beeil dich, + *sonst* + *verpasst* + du + den Bus."],
+      "examples": [
+        { "de": "Nimm einen Schirm mit, sonst wirst du nass.", "es": "Llévate un paraguas, si no te vas a mojar.", "icon": "☂️" },
+        { "de": "Wir müssen jetzt los, sonst verpassen wir den Zug.", "es": "Tenemos que irnos ya, si no perdemos el tren.", "icon": "🚉" },
+        { "de": "Trenn den Müll richtig, sonst ärgert sich Frau Schmidt.", "es": "Separa bien la basura, o la señora Schmidt se enfada.", "icon": "♻️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · zuerst, dann, danach: en orden",
+      "title_de": "zuerst, dann, danach",
+      "icon": "🔢",
+      "color": "pink",
+      "es": "Para contar cosas en orden: <b>zuerst</b> <code>tsu'éerst</code> (primero), <b>dann</b> (luego), <b>danach</b> <code>danáaj</code> (después) y <b>zum Schluss</b> (al final). Todos ocupan la posición 1, con inversión. <b>dann</b> también es el «entonces» de las condiciones: <mark>Wenn du müde bist, dann schlaf doch.</mark>",
+      "de": "Reihenfolge: zuerst, dann, danach, zum Schluss. Immer mit Inversion.",
+      "formula": ["*Zuerst* + *dusche* + ich, + *dann* + *frühstücke* + ich."],
+      "examples": [
+        { "de": "Zuerst gehe ich zum Bürgeramt, dann gehe ich zur Bank.", "es": "Primero voy a la oficina del ciudadano, luego voy al banco.", "icon": "🏛️" },
+        { "de": "Wir essen zu Abend. Danach schauen wir einen Film.", "es": "Cenamos. Después vemos una película.", "icon": "🎬" },
+        { "de": "Zum Schluss räumt Jonas die Küche auf.", "es": "Al final, Jonas recoge la cocina.", "icon": "🧽" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · außerdem y also",
+      "title_de": "außerdem und also",
+      "icon": "➕",
+      "color": "teal",
+      "es": "<b>außerdem</b> <code>'áusadeem</code> suma un argumento más: «además». <b>also</b> saca una conclusión: «así que», «o sea». <mark>¡Falso amigo!</mark> El also alemán <b>nunca</b> es el «also» inglés: «yo también» se dice <b>ich auch</b>. Los dos van en posición 1 con inversión.",
+      "de": "Außerdem = noch ein Argument. Also = Folge, Schluss. Also ist nicht „auch“!",
+      "formula": ["Die Wohnung ist zu teuer. + *Außerdem* + *ist* + sie + zu klein."],
+      "examples": [
+        { "de": "Die Wohnung ist zu teuer. Außerdem hat sie keinen Balkon.", "es": "El piso es demasiado caro. Además, no tiene balcón.", "icon": "🏢" },
+        { "de": "Der Späti ist zu, also kaufen wir morgen Chips.", "es": "La tienda está cerrada, así que compramos patatas fritas mañana.", "icon": "🥔" },
+        { "de": "Ich habe kein Auto, also fahre ich mit dem Rad.", "es": "No tengo coche, así que voy en bici.", "icon": "🚲" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Tres posiciones para el verbo",
+      "title_de": "Drei Positionen für das Verb",
+      "icon": "🚦",
+      "color": "yellow",
+      "es": "La misma idea se puede decir de tres maneras. <b>denn</b> y <b>aber</b> están en la posición 0: no cambian nada. <b>weil</b> y <b>obwohl</b> mandan el verbo al final. <b>deshalb</b> y <b>trotzdem</b> ocupan la posición 1: inversión. Y fíjate: con weil la <b>causa</b> va detrás; con deshalb, <mark>la causa va delante</mark> y detrás va la consecuencia.",
+      "de": "denn/aber: Position 0. weil/obwohl: Verb am Ende. deshalb/trotzdem: Inversion.",
+      "formula": ["…, *denn* ich *bin* krank.", "…, *weil* ich krank *bin*.", "Ich bin krank, *deshalb* *bleibe* ich hier."],
+      "examples": [
+        { "de": "Ich bleibe zu Hause, denn ich bin krank.", "es": "Me quedo en casa, pues estoy enfermo.", "icon": "0️⃣" },
+        { "de": "Ich bleibe zu Hause, weil ich krank bin.", "es": "Me quedo en casa porque estoy enfermo.", "icon": "🔚" },
+        { "de": "Ich bin krank, deshalb bleibe ich zu Hause.", "es": "Estoy enfermo, por eso me quedo en casa.", "icon": "🔄" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡Ojo! También en medio y con und",
+      "es": "Estos adverbios pueden ir también <b>en medio</b>, detrás del verbo: Ich bleibe <b>deshalb</b> zu Hause. · Wir gehen <b>trotzdem</b>. Con <b>und</b>, que no cuenta (posición 0), el conector sigue en la posición 1: …, <b>und deshalb bleibe</b> ich hier. Y recuerda: si la subordinada va delante, también hay inversión: <i>Obwohl es regnet, <b>gehen wir</b> raus.</i> Por último, el «Also, …» de las conversaciones, con coma, es solo una muletilla («bueno…»): Also, ich finde das gut.",
+      "de": "Auch im Mittelfeld: Ich bleibe deshalb zu Hause. Mit und: und deshalb bleibe ich hier."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "La misma idea, tres órdenes",
+      "title_de": "Gleiche Idee, drei Wortstellungen",
+      "icon": "🚦",
+      "head": ["Relación", "Posición 0", "Verbo al final", "Inversión"],
+      "rows": [
+        ["causa / consecuencia", "Ich bleibe hier, <b>denn</b> ich <b>bin</b> krank.", "Ich bleibe hier, <b>weil</b> ich krank <b>bin</b>.", "Ich bin krank, <b>deshalb bleibe</b> ich hier."],
+        ["a pesar de", "Es regnet, <b>aber</b> wir <b>gehen</b> raus.", "Wir gehen raus, <b>obwohl</b> es <b>regnet</b>.", "Es regnet, <b>trotzdem gehen</b> wir raus."],
+        ["condición", "Beeil dich, <b>oder</b> du <b>verpasst</b> den Bus!", "<b>Wenn</b> du dich nicht <b>beeilst</b>, …", "Beeil dich, <b>sonst verpasst</b> du den Bus."]
+      ],
+      "note": "Posición 0: und, aber, oder, denn, sondern. Verbo al final: weil, obwohl, dass, wenn, ob. Inversión: deshalb, trotzdem, sonst, dann, danach, außerdem, also.",
+      "note_de": "Position 0: ADUSO. Verb am Ende: weil, obwohl. Inversion: deshalb, trotzdem, sonst."
+    },
+    {
+      "t": "table",
+      "title": "Cada conector, su idea",
+      "title_de": "Welcher Konnektor wofür?",
+      "icon": "🧭",
+      "head": ["Conector", "Idea", "Español"],
+      "rows": [
+        ["deshalb · deswegen · darum", "consecuencia", "por eso"],
+        ["also", "conclusión", "así que"],
+        ["trotzdem · dennoch", "a pesar de", "aun así"],
+        ["sonst", "aviso", "si no, o"],
+        ["außerdem", "suma", "además"],
+        ["zuerst · dann · danach", "orden", "primero · luego · después"],
+        ["zum Schluss", "final", "al final"]
+      ],
+      "note": "Todos: posición 1 + verbo + sujeto.",
+      "note_de": "Alle: Position 1 + Verb + Subjekt."
+    },
+    {
+      "t": "vocab",
+      "title": "Conectores con inversión",
+      "title_de": "Konnektoren mit Inversion",
+      "icon": "🧩",
+      "wide": true,
+      "cols": 3,
+      "items": [
+        { "de": "deshalb", "es": "por eso", "icon": "➡️", "say": "déshalp" },
+        { "de": "deswegen", "es": "por eso", "icon": "➡️", "say": "désveeguən" },
+        { "de": "darum", "es": "por eso", "icon": "➡️", "say": "darúm" },
+        { "de": "also", "es": "así que, o sea", "icon": "🎯" },
+        { "de": "trotzdem", "es": "aun así", "icon": "💪", "say": "trótsdeem" },
+        { "de": "dennoch", "es": "no obstante (formal)", "icon": "🎩", "say": "dénoj" },
+        { "de": "sonst", "es": "si no, de lo contrario", "icon": "⏰", "say": "<u>s</u>onst" },
+        { "de": "außerdem", "es": "además", "icon": "➕", "say": "'áusadeem" },
+        { "de": "zuerst", "es": "primero", "icon": "1️⃣", "say": "tsu'éerst" },
+        { "de": "dann", "es": "luego, entonces", "icon": "2️⃣" },
+        { "de": "danach", "es": "después", "icon": "3️⃣", "say": "danáaj" },
+        { "de": "zum Schluss", "es": "al final", "icon": "🏁" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "¿Causa o consecuencia?",
+      "title_de": "weil oder deshalb?",
+      "es": "weil presenta la causa; deshalb, la consecuencia. Por eso, al pasar de una a otra, las dos ideas cambian de sitio.",
+      "de": "weil + Grund. deshalb + Folge.",
+      "cols": [
+        { "head": "🔚 weil · causa detrás", "color": "pink", "items": ["Ich esse, <b>weil</b> ich Hunger <b>habe</b>.", "Lena lernt, <b>weil</b> sie eine Prüfung <b>hat</b>.", "Wir bleiben hier, <b>weil</b> es <b>regnet</b>.", "Jonas spart, <b>weil</b> er ein Auto <b>will</b>."] },
+        { "head": "🔄 deshalb · causa delante", "color": "blue", "items": ["Ich habe Hunger, <b>deshalb esse</b> ich.", "Lena hat eine Prüfung, <b>deshalb lernt</b> sie.", "Es regnet, <b>deshalb bleiben</b> wir hier.", "Jonas will ein Auto, <b>deshalb spart</b> er."] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich habe den Bus verpasst, deshalb komme ich zu spät.", "es": "He perdido el bus, por eso llego tarde.", "icon": "🚌" },
+        { "de": "Sophie hat wenig geschlafen. Trotzdem ist sie gut gelaunt.", "es": "Sophie ha dormido poco. Aun así, está de buen humor.", "icon": "😄" },
+        { "de": "Ruf mich an, sonst mache ich mir Sorgen.", "es": "Llámame, si no me preocupo.", "icon": "📱" },
+        { "de": "Zuerst lese ich die E-Mails, danach rufe ich Herrn Weber an.", "es": "Primero leo los correos, después llamo al señor Weber.", "icon": "📧" },
+        { "de": "Das Hotel ist billig. Außerdem liegt es direkt am Strand.", "es": "El hotel es barato. Además, está justo en la playa.", "icon": "🏖️" },
+        { "de": "Der Kurs ist voll, also melde ich mich für den nächsten an.", "es": "El curso está lleno, así que me apunto al siguiente.", "icon": "📝" },
+        { "de": "Es gibt Stau. Deswegen nehmen wir die U-Bahn.", "es": "Hay atasco. Por eso cogemos el metro.", "icon": "🚇" },
+        { "de": "Mehmet hat Fieber. Trotzdem öffnet er heute den Späti.", "es": "Mehmet tiene fiebre. Aun así, hoy abre la tienda.", "icon": "🤒" },
+        { "de": "Sprich bitte lauter, sonst versteht dich niemand.", "es": "Habla más alto, por favor, si no nadie te entiende.", "icon": "📢" },
+        { "de": "Ich spreche Spanisch und Englisch. Außerdem lerne ich Deutsch.", "es": "Hablo español e inglés. Además, estudio alemán.", "icon": "🌍" },
+        { "de": "Frau Schmidt war im Urlaub, darum hat niemand den Müll kontrolliert.", "es": "La señora Schmidt estaba de vacaciones, por eso nadie ha revisado la basura.", "icon": "🗑️" },
+        { "de": "Wir haben keine Milch mehr, also gehe ich schnell einkaufen.", "es": "No nos queda leche, así que voy un momento a comprar.", "icon": "🥛" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "Ich bin krank, deshalb ich bleibe zu Hause.", "good": "Ich bin krank, deshalb <b>bleibe ich</b> zu Hause.", "why": "deshalb es la posición 1: verbo justo detrás.", "why_de": "Nach deshalb: erst das Verb, dann das Subjekt." },
+        { "bad": "Es regnet, trotzdem wir gehen raus.", "good": "Es regnet, trotzdem <b>gehen wir</b> raus.", "why": "trotzdem también provoca inversión.", "why_de": "Nach trotzdem: Inversion." },
+        { "bad": "Ich bleibe zu Hause, deshalb ich krank bin.", "good": "Ich bleibe zu Hause, <b>weil</b> ich krank bin.", "why": "La causa va con weil. deshalb introduce la consecuencia.", "why_de": "Grund: weil. Folge: deshalb." },
+        { "bad": "Trotzdem es regnet, gehen wir raus.", "good": "<b>Obwohl</b> es regnet, gehen wir raus.", "why": "«aunque» es obwohl; trotzdem no es una conjunción.", "why_de": "Obwohl ist eine Konjunktion, trotzdem ein Adverb." },
+        { "bad": "Beeil dich, sonst du verpasst den Bus.", "good": "Beeil dich, sonst <b>verpasst du</b> den Bus.", "why": "sonst ocupa la posición 1: inversión.", "why_de": "Nach sonst: Verb, dann Subjekt." },
+        { "bad": "Ich bleibe hier, denn bin ich krank.", "good": "Ich bleibe hier, denn <b>ich bin</b> krank.", "why": "denn es posición 0: no hay inversión.", "why_de": "denn zählt nicht: keine Inversion." },
+        { "bad": "Ich komme aus Spanien. Mein Freund kommt also aus Spanien.", "good": "Mein Freund kommt <b>auch</b> aus Spanien.", "why": "«también» es auch. also = así que.", "why_de": "also bedeutet nicht „auch“." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo unir dos ideas con inversión",
+      "title_de": "So verbindest du zwei Sätze",
+      "color": "orange",
+      "items": [
+        { "es": "Escribe la primera idea: <b>Ich bin krank.</b>", "de": "Schreib den ersten Satz." },
+        { "es": "Piensa en la relación: ¿consecuencia? <b>deshalb</b>. ¿A pesar de? <b>trotzdem</b>. ¿Aviso? <b>sonst</b>. ¿Algo más? <b>außerdem</b>.", "de": "Wähle den Konnektor." },
+        { "es": "Pon coma o punto, y el conector en la <b>posición 1</b>.", "de": "Komma oder Punkt, dann der Konnektor." },
+        { "es": "Verbo conjugado <mark>justo detrás</mark>: deshalb <b>bleibe</b>…", "de": "Dann das konjugierte Verb." },
+        { "es": "Después el sujeto y el resto, con infinitivos y participios al final: …, deshalb <b>bleibe ich</b> zu Hause.", "de": "Dann das Subjekt und der Rest." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "¿Playa con lluvia?",
+      "title_de": "Ostsee im Regen?",
+      "lines": [
+        { "who": "Jonas", "de": "Lena, am Samstag soll es regnen.", "es": "Lena, dicen que el sábado va a llover." },
+        { "who": "Lena", "de": "Na und? Wir fahren trotzdem an die Ostsee.", "say": "'óst<u>s</u>ee", "es": "¿Y qué? Aun así vamos al Báltico." },
+        { "who": "Jonas", "de": "Ich habe aber keine Regenjacke. Deshalb bleibe ich lieber hier.", "es": "Pero yo no tengo chubasquero. Por eso prefiero quedarme aquí." },
+        { "who": "Lena", "de": "Du kannst meine alte Jacke nehmen. Außerdem gibt es dort tolle Cafés.", "es": "Puedes coger mi chaqueta vieja. Además, allí hay cafeterías geniales." },
+        { "who": "Jonas", "de": "Okay, überredet! Wann fährt der Zug?", "say": "übaréedət", "es": "¡Vale, me has convencido! ¿A qué hora sale el tren?" },
+        { "who": "Lena", "de": "Um sieben. Wir müssen früh los, sonst bekommen wir keinen Sitzplatz.", "es": "A las siete. Tenemos que salir pronto, si no, no tendremos asiento." },
+        { "who": "Jonas", "de": "Um sieben?! Na gut. Dann schlafe ich im Zug.", "es": "¿¡A las siete!? Bueno. Entonces duermo en el tren." },
+        { "who": "Lena", "de": "Zuerst frühstücken wir am Strand, danach gehen wir spazieren.", "es": "Primero desayunamos en la playa, después vamos a pasear." },
+        { "who": "Jonas", "de": "Im Regen. Super. Also nehme ich auch einen Schirm mit.", "es": "Bajo la lluvia. Genial. Así que me llevo también un paraguas." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El VIP y su guardaespaldas 🕶️",
+      "title_de": "Der VIP und sein Bodyguard",
+      "es": "Imagina la frase como una fila de sillas. El conector (deshalb, trotzdem, sonst…) es un <b>VIP</b>: se sienta en la silla 1. El verbo conjugado es su <b>guardaespaldas</b> y nunca se separa de él: <mark>silla 2, pegado al VIP</mark>. El sujeto, que normalmente iba primero, espera en la silla 3. Y denn, aber y und no son VIP: se quedan en la puerta (posición 0) y no mueven a nadie.",
+      "de": "Der Konnektor sitzt auf Platz 1, das Verb direkt daneben auf Platz 2. Das Subjekt wartet auf Platz 3."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Qué conector encaja?",
+      "title_de": "Welcher Konnektor passt?",
+      "icon": "⭕",
+      "es": "Rodea el conector que tiene sentido.",
+      "de": "Kreise den passenden Konnektor ein.",
+      "items": [
+        { "q": "Es ist kalt. [Deshalb|Trotzdem] trage ich einen Mantel.", "a": "Deshalb" },
+        { "q": "Es ist kalt. [Deshalb|Trotzdem] trägt Jonas nur ein T-Shirt.", "a": "Trotzdem" },
+        { "q": "Nimm den Schlüssel mit, [sonst|also] kommst du nicht rein.", "a": "sonst" },
+        { "q": "Die Wohnung ist hell. [Außerdem|Trotzdem] hat sie einen Balkon.", "a": "Außerdem" },
+        { "q": "Zuerst lese ich die E-Mails, [danach|sonst] rufe ich Herrn Weber an.", "a": "danach" },
+        { "q": "Der Späti ist zu, [also|trotzdem] gehen wir zur Tankstelle.", "a": "also" },
+        { "q": "Lena hat viel gelernt. [Trotzdem|Deshalb] hat sie die Prüfung bestanden.", "a": "Deshalb" },
+        { "q": "Sophie hat wenig gelernt. [Trotzdem|Außerdem] hat sie die Prüfung bestanden.", "a": "Trotzdem" },
+        { "q": "Wir müssen leise sein, [sonst|danach] wacht das Baby auf.", "a": "sonst" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Dónde va el verbo?",
+      "title_de": "Wo steht das Verb?",
+      "icon": "🚦",
+      "es": "Clasifica cada palabra según lo que hace con el verbo.",
+      "de": "Ordne die Wörter zu.",
+      "cats": [
+        { "name": "posición 0", "words": ["und", "aber", "oder", "denn", "sondern"] },
+        { "name": "verbo al final", "words": ["weil", "obwohl", "dass", "wenn", "ob"] },
+        { "name": "inversión", "words": ["deshalb", "trotzdem", "sonst", "außerdem", "danach"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une conector y significado",
+      "title_de": "Verbinde",
+      "icon": "🔗",
+      "es": "Une cada conector con su traducción.",
+      "de": "Verbinde die Konnektoren.",
+      "pairs": [
+        ["deswegen", "por eso"],
+        ["trotzdem", "aun así"],
+        ["sonst", "si no"],
+        ["außerdem", "además"],
+        ["also", "así que"],
+        ["danach", "después"],
+        ["zuerst", "primero"],
+        ["dennoch", "no obstante"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Inversión o no?",
+      "title_de": "Wortstellung",
+      "icon": "🔄",
+      "es": "Rodea el orden correcto. Piensa: ¿posición 0, verbo al final o inversión?",
+      "de": "Kreise die richtige Wortstellung ein.",
+      "items": [
+        { "q": "Ich bin müde, deshalb [gehe ich|ich gehe] ins Bett.", "a": "gehe ich" },
+        { "q": "Es regnet. Trotzdem [wir fahren|fahren wir] an den See.", "a": "fahren wir" },
+        { "q": "Ich bleibe zu Hause, weil [ich krank bin|ich bin krank].", "a": "ich krank bin" },
+        { "q": "Ich bleibe zu Hause, denn [ich bin krank|bin ich krank].", "a": "ich bin krank" },
+        { "q": "Beeil dich, sonst [verpasst du|du verpasst] den Zug.", "a": "verpasst du" },
+        { "q": "Wir gehen raus, obwohl [es regnet|regnet es].", "a": "es regnet" },
+        { "q": "Zuerst kaufe ich ein, dann [ich koche|koche ich].", "a": "koche ich" },
+        { "q": "Er hat kein Auto, also [fährt er|er fährt] mit dem Rad.", "a": "fährt er" },
+        { "q": "Ich habe Hunger, aber [ich habe|habe ich] keine Zeit.", "a": "ich habe" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El verbo, justo detrás",
+      "title_de": "Das Verb auf Position 2",
+      "icon": "✏️",
+      "es": "Conjuga el verbo y escríbelo en su sitio.",
+      "de": "Ergänze das Verb in der richtigen Form.",
+      "items": [
+        { "q": "Lena hat Fieber. Trotzdem ___ sie zur Arbeit. (gehen)", "a": "geht" },
+        { "q": "Beeil dich, sonst ___ du den Zug. (verpassen)", "a": "verpasst" },
+        { "q": "Zuerst kaufe ich ein, danach ___ ich. (kochen)", "a": "koche" },
+        { "q": "Jonas hat kein Geld, also ___ er zu Hause. (bleiben)", "a": "bleibt" },
+        { "q": "Die Miete ist hoch. Außerdem ___ die Wohnung dunkel. (sein)", "a": "ist" },
+        { "q": "Herr Weber ist krank, darum ___ das Meeting aus. (fallen)", "a": "fällt" },
+        { "q": "Ich habe den Bus verpasst. Deswegen ___ ich zu spät. (kommen)", "a": "komme" },
+        { "q": "Sophie ist müde. Trotzdem ___ sie noch ein Kapitel. (lesen)", "a": "liest" },
+        { "q": "Es ist heiß, deshalb ___ wir ein Eis. (essen)", "a": "essen" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Elige el conector",
+      "title_de": "Ergänze den Konnektor",
+      "icon": "🧩",
+      "es": "Completa con un conector del recuadro. Cada uno tiene una idea distinta.",
+      "de": "Ergänze: Trotzdem, sonst, Außerdem, Danach, Deshalb.",
+      "bank": ["Trotzdem", "sonst", "Außerdem", "Danach", "Deshalb"],
+      "items": [
+        { "q": "Ich habe viel gegessen. ___ habe ich noch Hunger.", "a": "Trotzdem" },
+        { "q": "Zieh eine Jacke an, ___ frierst du.", "a": "sonst" },
+        { "q": "Das Hotel ist billig. ___ liegt es direkt am Strand.", "a": "Außerdem" },
+        { "q": "Erst arbeite ich bis fünf. ___ gehe ich ins Fitnessstudio.", "a": "Danach" },
+        { "q": "Der Zug fällt aus. ___ nehme ich den Bus.", "a": "Deshalb" },
+        { "q": "Mehmet ist krank. ___ öffnet er heute den Späti.", "a": "Trotzdem" },
+        { "q": "Sprich lauter, ___ versteht dich niemand.", "a": "sonst" },
+        { "q": "Die Wohnung ist zu klein. ___ ist sie zu teuer.", "a": "Außerdem" },
+        { "q": "Ich habe meinen Schlüssel vergessen. ___ warte ich vor der Tür.", "a": "Deshalb" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De weil a deshalb",
+      "title_de": "Von weil zu deshalb",
+      "icon": "🔄",
+      "es": "Reescribe con deshalb. ¡Ojo: la causa pasa delante!",
+      "de": "Schreib den Satz mit deshalb.",
+      "items": [
+        { "q": "Ich bleibe zu Hause, weil ich krank bin.", "a": "Ich bin krank, deshalb bleibe ich zu Hause." },
+        { "q": "Ich nehme ein Taxi, weil der Bus nicht kommt.", "a": "Der Bus kommt nicht, deshalb nehme ich ein Taxi." },
+        { "q": "Jonas ist müde, weil er bis zwei Uhr gespielt hat.", "a": "Jonas hat bis zwei Uhr gespielt, deshalb ist er müde." },
+        { "q": "Ich lerne Deutsch, weil ich in Berlin arbeiten will.", "a": "Ich will in Berlin arbeiten, deshalb lerne ich Deutsch." },
+        { "q": "Frau Schmidt ist sauer, weil der Müll nicht getrennt ist.", "a": "Der Müll ist nicht getrennt, deshalb ist Frau Schmidt sauer." },
+        { "q": "Wir essen zu Hause, weil das Restaurant geschlossen ist.", "a": "Das Restaurant ist geschlossen, deshalb essen wir zu Hause." },
+        { "q": "Lena kauft einen Schirm, weil es regnet.", "a": "Es regnet, deshalb kauft Lena einen Schirm." },
+        { "q": "Ich komme zu spät, weil ich den Bus verpasst habe.", "a": "Ich habe den Bus verpasst, deshalb komme ich zu spät." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De obwohl a trotzdem",
+      "title_de": "Von obwohl zu trotzdem",
+      "icon": "💪",
+      "es": "Reescribe con trotzdem: primero el obstáculo, después lo que pasa.",
+      "de": "Schreib den Satz mit trotzdem.",
+      "items": [
+        { "q": "Wir gehen spazieren, obwohl es regnet.", "a": "Es regnet, trotzdem gehen wir spazieren." },
+        { "q": "Lena geht zur Arbeit, obwohl sie Fieber hat.", "a": "Lena hat Fieber, trotzdem geht sie zur Arbeit." },
+        { "q": "Jonas kauft das Handy, obwohl er wenig Geld hat.", "a": "Jonas hat wenig Geld, trotzdem kauft er das Handy." },
+        { "q": "Ich trinke Kaffee, obwohl es schon spät ist.", "a": "Es ist schon spät, trotzdem trinke ich Kaffee." },
+        { "q": "Sophie lacht, obwohl der Witz schlecht ist.", "a": "Der Witz ist schlecht, trotzdem lacht Sophie." },
+        { "q": "Herr Weber arbeitet, obwohl heute Sonntag ist.", "a": "Heute ist Sonntag, trotzdem arbeitet Herr Weber." },
+        { "q": "Wir fahren an die Ostsee, obwohl das Wetter schlecht ist.", "a": "Das Wetter ist schlecht, trotzdem fahren wir an die Ostsee." }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Tres órdenes, una idea",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe la misma idea con los otros dos conectores.",
+      "de": "Schreib den Satz mit denn, weil und deshalb.",
+      "head": ["denn (posición 0)", "weil (verbo al final)", "deshalb (inversión)"],
+      "rows": [
+        ["Ich esse, denn ich habe Hunger.", "?Ich esse, weil ich Hunger habe.", "?Ich habe Hunger, deshalb esse ich."],
+        ["?Ich schlafe, denn ich bin müde.", "Ich schlafe, weil ich müde bin.", "?Ich bin müde, deshalb schlafe ich."],
+        ["?Lena lernt, denn sie hat morgen eine Prüfung.", "?Lena lernt, weil sie morgen eine Prüfung hat.", "Lena hat morgen eine Prüfung, deshalb lernt sie."],
+        ["Wir bleiben hier, denn es regnet.", "?Wir bleiben hier, weil es regnet.", "?Es regnet, deshalb bleiben wir hier."],
+        ["?Jonas spart, denn er will ein Auto kaufen.", "Jonas spart, weil er ein Auto kaufen will.", "?Jonas will ein Auto kaufen, deshalb spart er."]
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las piezas. La segunda parte empieza por el conector.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "bleibe / Ich bin krank, / ich / deshalb / zu Hause", "a": "Ich bin krank, deshalb bleibe ich zu Hause." },
+        { "q": "gehen / trotzdem / Es regnet, / spazieren / wir", "a": "Es regnet, trotzdem gehen wir spazieren." },
+        { "q": "du / Beeil dich, / verpasst / sonst / den Bus", "a": "Beeil dich, sonst verpasst du den Bus." },
+        { "q": "ich / dann / Zuerst dusche ich, / frühstücke", "a": "Zuerst dusche ich, dann frühstücke ich." },
+        { "q": "schauen / Wir essen. / Danach / einen Film / wir", "a": "Wir essen. Danach schauen wir einen Film." },
+        { "q": "es / Außerdem / Das Zimmer ist klein. / laut / ist", "a": "Das Zimmer ist klein. Außerdem ist es laut." },
+        { "q": "wir / kaufen / Der Späti ist zu, / morgen Chips / also", "a": "Der Späti ist zu, also kaufen wir morgen Chips." },
+        { "q": "aus / darum / Herr Weber hat keine Zeit, / fällt / das Meeting", "a": "Herr Weber hat keine Zeit, darum fällt das Meeting aus." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Después de deshalb, el verbo conjugado va justo detrás.", "a": true },
+        { "q": "«Es regnet, trotzdem wir gehen raus» es correcto.", "a": false, "why": "trotzdem gehen wir raus" },
+        { "q": "Con weil y con deshalb, la causa va en el mismo sitio.", "a": false, "why": "weil + causa; deshalb + consecuencia" },
+        { "q": "denn no cambia el orden: está en la posición 0.", "a": true },
+        { "q": "also significa «también».", "a": false, "why": "also = así que; también = auch" },
+        { "q": "trotzdem puede ir también en medio: Wir gehen trotzdem.", "a": true },
+        { "q": "sonst se traduce a menudo por «si no» o por «o».", "a": true },
+        { "q": "«Trotzdem es regnet, gehen wir raus» es correcto.", "a": false, "why": "Obwohl es regnet, gehen wir raus." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error de orden. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler.",
+      "items": [
+        { "q": "Ich habe Hunger, deshalb ich koche Nudeln.", "a": "Ich habe Hunger, deshalb koche ich Nudeln." },
+        { "q": "Es ist spät. Trotzdem Jonas spielt noch.", "a": "Es ist spät. Trotzdem spielt Jonas noch." },
+        { "q": "Nimm eine Jacke mit, sonst du frierst.", "a": "Nimm eine Jacke mit, sonst frierst du." },
+        { "q": "Ich bin müde, weil ich habe schlecht geschlafen.", "a": "Ich bin müde, weil ich schlecht geschlafen habe." },
+        { "q": "Ich bleibe hier, denn bin ich krank.", "a": "Ich bleibe hier, denn ich bin krank." },
+        { "q": "Obwohl ich keine Zeit habe, ich helfe dir.", "a": "Obwohl ich keine Zeit habe, helfe ich dir." },
+        { "q": "Zuerst gehe ich zur Bank, danach ich gehe zur Post.", "a": "Zuerst gehe ich zur Bank, danach gehe ich zur Post." },
+        { "q": "Die Wohnung ist teuer. Außerdem sie ist dunkel.", "a": "Die Wohnung ist teuer. Außerdem ist sie dunkel." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Usa el conector que se indica cuando lo haya.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Estoy cansado, por eso me voy a la cama.", "a": "Ich bin müde, deshalb gehe ich ins Bett. (También: deswegen, darum)" },
+        { "q": "Llueve. Aun así vamos a la playa.", "a": "Es regnet. Trotzdem gehen wir an den Strand." },
+        { "q": "Date prisa, si no llegamos tarde.", "a": "Beeil dich, sonst kommen wir zu spät." },
+        { "q": "Primero ceno, luego veo una serie.", "a": "Zuerst esse ich zu Abend, dann schaue ich eine Serie." },
+        { "q": "El piso es caro. Además, no tiene balcón.", "a": "Die Wohnung ist teuer. Außerdem hat sie keinen Balkon." },
+        { "q": "No tengo coche, así que voy en bici.", "a": "Ich habe kein Auto, also fahre ich mit dem Rad." },
+        { "q": "Me quedo en casa porque estoy enfermo. <i>(weil)</i>", "a": "Ich bleibe zu Hause, weil ich krank bin." },
+        { "q": "Salimos a pasear aunque llueve. <i>(obwohl)</i>", "a": "Wir gehen spazieren, obwohl es regnet." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el blog de Lucía, una española en Hamburgo. Después marca V o F y contesta.",
+      "de": "Lies den Text und beantworte die Fragen.",
+      "text_title": "Mein erster Monat in Hamburg",
+      "text": [
+        "Seit vier Wochen wohne ich in Hamburg. Meine Wohnung ist klein und ziemlich teuer. Trotzdem bin ich glücklich, denn sie liegt direkt an der Alster. Außerdem sind meine Nachbarn sehr nett.",
+        "Am Anfang war alles schwierig. Ich habe die Leute oft nicht verstanden, deshalb mache ich jetzt einen Deutschkurs. Der Kurs ist abends, also habe ich tagsüber Zeit für die Arbeit.",
+        "Morgens gehe ich zuerst joggen, dann frühstücke ich. Danach fahre ich mit dem Rad ins Büro. Ich muss um acht Uhr los, sonst komme ich zu spät."
+      ],
+      "items": [
+        { "q": "El piso de Lucía es grande y barato.", "tf": true, "a": false, "why": "klein und ziemlich teuer" },
+        { "q": "Lucía está contenta con su piso.", "tf": true, "a": true },
+        { "q": "Lucía va al curso de alemán por la mañana.", "tf": true, "a": false, "why": "Der Kurs ist abends." },
+        { "q": "¿Por qué hace Lucía un curso? Contesta con weil.", "a": "Weil sie die Leute oft nicht verstanden hat." },
+        { "q": "¿Qué hace Lucía después de desayunar?", "a": "Sie fährt mit dem Rad ins Büro." },
+        { "q": "Copia los conectores con inversión que hay en el texto.", "a": "Trotzdem, Außerdem, deshalb, also, dann, Danach, sonst (y zuerst, en medio)." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de conectores",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 8 conectores con inversión.",
+      "de": "Finde die 8 Konnektoren.",
+      "words": ["deshalb", "deswegen", "darum", "trotzdem", "dennoch", "sonst", "danach", "also"],
+      "clues": ["deshalb · por eso", "deswegen · por eso", "darum · por eso", "trotzdem · aun así", "dennoch · no obstante", "sonst · si no", "danach · después", "also · así que"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases sobre tu vida con los conectores nuevos.",
+      "de": "Schreib eigene Sätze.",
+      "items": [
+        { "q": "Escribe 2 frases sobre tu semana: una con deshalb y otra con trotzdem.", "lines": 2, "a": "Ej.: Ich habe viel Arbeit, deshalb gehe ich spät ins Bett. Ich bin müde, trotzdem lerne ich Deutsch." },
+        { "q": "Dale un consejo a un amigo con sonst.", "lines": 2, "a": "Ej.: Lern jeden Tag ein bisschen, sonst vergisst du alles." },
+        { "q": "Cuenta tu mañana con zuerst, dann y danach.", "lines": 2, "a": "Ej.: Zuerst dusche ich, dann trinke ich einen Kaffee. Danach fahre ich zur Arbeit." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Pongo el verbo justo detrás de deshalb, trotzdem o sonst.", "de": "Nach deshalb, trotzdem und sonst kommt das Verb." },
+    { "es": "Uso deshalb, deswegen y darum para la consecuencia.", "de": "Ich benutze deshalb, deswegen und darum für die Folge." },
+    { "es": "Distingo trotzdem (aun así) de obwohl (aunque).", "de": "Ich unterscheide trotzdem und obwohl." },
+    { "es": "Aviso con sonst: Beeil dich, sonst …", "de": "Ich warne mit sonst." },
+    { "es": "Ordeno con zuerst, dann, danach y sumo con außerdem.", "de": "Ich ordne mit zuerst, dann, danach." },
+    { "es": "Comparo las tres posiciones: denn, weil, deshalb.", "de": "Ich kenne die drei Positionen: denn, weil, deshalb." }
+  ]
+}

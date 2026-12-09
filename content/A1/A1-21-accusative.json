@@ -1,0 +1,635 @@
+{
+  "id": "A1-21",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "EL <em>ACUSATIVO</em>",
+  "file_title": "El acusativo",
+  "subtitle": "Akkusativ · el complemento directo",
+  "icon": "🎯",
+  "map": {
+    "center": "El <b>acusativo</b> es el complemento directo: lo que recibe la acción. ¡Y solo cambia el <b>masculino</b>!",
+    "listen": "einen Kaffee",
+    "nodes": [
+      {
+        "title": "¿Qué es?",
+        "icon": "🔎",
+        "color": "blue",
+        "items": [
+          "el <b>complemento directo</b>",
+          "responde a <b>Wen?</b> / <b>Was?</b>",
+          "Ich sehe <b>den Hund</b>."
+        ]
+      },
+      {
+        "title": "Solo cambia el masculino",
+        "icon": "🔄",
+        "color": "red",
+        "rows": [
+          ["<der>der</der> → <b>den</b>", "el"],
+          ["ein → <b>einen</b>", "un"],
+          ["kein → <b>keinen</b>", "ningún"]
+        ]
+      },
+      {
+        "title": "Los demás, iguales",
+        "icon": "🟰",
+        "color": "green",
+        "chips": ["<die>die</die>", "<das>das</das>", "<pl>die</pl>", "eine", "keine"],
+        "after": "femenino, neutro y plural no cambian"
+      },
+      {
+        "title": "Verbos con acusativo",
+        "icon": "🛒",
+        "color": "purple",
+        "chips": ["haben", "brauchen", "kaufen", "möchten", "sehen", "es gibt"]
+      },
+      {
+        "title": "Pronombres",
+        "icon": "👉",
+        "color": "orange",
+        "rows": [
+          ["ich → <b>mich</b>", "me"],
+          ["du → <b>dich</b>", "te"],
+          ["er → <b>ihn</b>", "lo"]
+        ]
+      },
+      {
+        "title": "¿Quién muerde a quién?",
+        "icon": "🐕",
+        "color": "yellow",
+        "html": "<b>Den</b> Hund beißt <b>der</b> Mann: ¡aquí el que muerde es el hombre!",
+        "art": "😱"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich habe ein Hund."],
+      "good": ["Ich habe <b>einen</b> Hund."],
+      "note": "Hund es masculino y recibe la acción de haben: ein → einen."
+    },
+    "mini": {
+      "es": "Escribe el artículo:",
+      "de": "Schreib den Artikel.",
+      "items": [
+        { "q": "☕ Ich möchte ____ Kaffee. (ein)", "a": "einen" },
+        { "q": "🚌 Ich sehe ____ Bus. (der)", "a": "den" },
+        { "q": "🏠 Wir haben ____ Wohnung. (eine)", "a": "eine" },
+        { "q": "🚗 Ich habe ____ Auto. (kein)", "a": "kein" },
+        { "q": "🔑 Ich brauche ____ Schlüssel. (ein)", "a": "einen" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el acusativo?",
+      "title_de": "Was ist der Akkusativ?",
+      "icon": "🔎",
+      "es": "En «Compro <b>pan</b>» o «Veo <b>a Lena</b>», lo que recibe la acción es el <b>complemento directo</b> (CD). Truco: si puedes cambiarlo por <i>lo / la</i> («<i>lo</i> compro», «<i>la</i> veo»), es el CD. El que hace la acción es el <b>sujeto</b>. En alemán, el sujeto va en <b>nominativo</b> (la forma del diccionario) y el CD va en <mark>acusativo</mark>. ¿La buena noticia? Solo se nota en el <b>masculino</b>: der → <b>den</b>.",
+      "de": "Das Subjekt steht im Nominativ, das direkte Objekt im Akkusativ. Nur das Maskulinum ändert sich.",
+      "formula": ["Der Hund + *ist* + hier", "Ich + *sehe* + *den* Hund"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Sujeto y complemento",
+      "title_de": "Subjekt und Objekt",
+      "icon": "🎯",
+      "color": "blue",
+      "es": "Busca el verbo y pregúntate: ¿<b>quién</b> lo hace? Ese es el sujeto (nominativo, no cambia nada). Después: ¿<b>qué</b> o <b>a quién</b>? Esa es la diana, el CD, y va en <mark>acusativo</mark>. Ojo: el alemán no tiene la «a» personal del español: «Veo <b>a</b> Lena» es <b>Ich sehe Lena</b>. Y los nombres propios no cambian nunca.",
+      "de": "Wer macht es? Das ist das Subjekt. Was oder wen? Das ist das Objekt im Akkusativ.",
+      "formula": ["Lena + *trinkt* + den Kaffee", "sujeto + verbo + CD (acusativo)"],
+      "examples": [
+        { "de": "Der Hund sucht <b>den</b> Ball.", "say": "deea hunt <u>s</u>uujt deen bal", "es": "El perro busca la pelota.", "icon": "🐕" },
+        { "de": "Lena trinkt <b>den</b> Kaffee.", "say": "léena trinkt deen káfe", "es": "Lena se bebe el café.", "icon": "☕" },
+        { "de": "Der Chef braucht <b>einen</b> Stift.", "say": "deea shef braujt áinən shtift", "es": "El jefe necesita un boli.", "icon": "🖊️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Solo cambia el masculino",
+      "title_de": "Nur das Maskulinum ändert sich",
+      "icon": "🔄",
+      "color": "red",
+      "es": "Aquí está toda la magia del acusativo, y cabe en una línea: <mark>der → den, ein → einen, kein → keinen</mark>. Solo con palabras masculinas (las de <der>der</der>) y solo cuando son el CD. Por eso aprender cada sustantivo con su artículo (→ A1-15) es tan importante: si no sabes que es <b>der</b> Bus, no sabrás que es <b>den</b> Bus.",
+      "de": "Maskulin im Akkusativ: der wird den, ein wird einen, kein wird keinen.",
+      "formula": ["der Bus → Ich sehe *den* Bus", "ein Bruder → Ich habe *einen* Bruder"],
+      "examples": [
+        { "de": "Ich sehe <b>den</b> Bus.", "say": "iç <u>s</u>éeə deen bus", "es": "Veo el autobús.", "icon": "🚌" },
+        { "de": "Lena hat <b>einen</b> Bruder.", "say": "léena hat áinən brúuda", "es": "Lena tiene un hermano.", "icon": "👦" },
+        { "de": "Jonas hat <b>keinen</b> Job.", "say": "yóonas hat káinən dyop", "es": "Jonas no tiene trabajo.", "icon": "🛋️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Femenino, neutro y plural: iguales",
+      "title_de": "Feminin, Neutrum, Plural: gleich",
+      "icon": "🟰",
+      "color": "green",
+      "es": "<die>die</die>, <das>das</das>, el plural <pl>die</pl>, <b>eine</b>, <b>ein</b> (neutro) y <b>keine</b> se quedan <mark>exactamente igual</mark> en acusativo. Copia y pega. El error típico es pasarse de frenada y meter -en a todo: <s>einen Auto</s>, <s>einen Lampe</s>. Si no es masculino, no lo toques.",
+      "de": "Feminin, Neutrum und Plural sind im Akkusativ wie im Nominativ.",
+      "formula": ["die Katze → Ich sehe *die* Katze", "das Auto → Wir kaufen *das* Auto"],
+      "examples": [
+        { "de": "Ich sehe <b>die</b> Katze.", "say": "iç <u>s</u>éeə dii kátsə", "es": "Veo al gato.", "icon": "🐈" },
+        { "de": "Wir kaufen <b>das</b> Auto.", "say": "viia káufən das áuto", "es": "Compramos el coche.", "icon": "🚗" },
+        { "de": "Ich habe <b>keine</b> Kinder.", "say": "iç háabə káinə kínda", "es": "No tengo hijos.", "icon": "👶" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Verbos que piden acusativo",
+      "title_de": "Verben mit Akkusativ",
+      "icon": "🛒",
+      "color": "purple",
+      "es": "La mayoría de los verbos con CD van con acusativo. Empieza por estos seis, que usarás a diario: <b>haben</b> (tener), <b>brauchen</b> (necesitar), <b>kaufen</b> (comprar), <b>möchten</b> (querer, educado), <b>sehen</b> (ver) y <b>es gibt</b> (hay). ⚠️ Con es gibt, lo que «hay» va en acusativo: <mark>Es gibt einen Park</mark>, nunca <s>ein Park</s>.",
+      "de": "haben, brauchen, kaufen, möchten, sehen und es gibt haben ein Akkusativobjekt.",
+      "formula": ["Hier + *gibt* + es + *einen* Park", "Ich + *möchte* + *einen* Kaffee"],
+      "examples": [
+        { "de": "Ich habe <b>einen</b> Termin.", "say": "iç háabə áinən termíin", "es": "Tengo una cita.", "icon": "📅" },
+        { "de": "Ich brauche <b>einen</b> Stift.", "say": "iç bráujə áinən shtift", "es": "Necesito un boli.", "icon": "🖊️" },
+        { "de": "Jonas kauft <b>einen</b> Tisch.", "say": "yóonas kauft áinən tish", "es": "Jonas compra una mesa.", "icon": "🪑" },
+        { "de": "Ich möchte <b>einen</b> Kaffee, bitte.", "say": "iç möçtə áinən káfe, bítə", "es": "Quiero un café, por favor.", "icon": "☕" },
+        { "de": "Wir sehen <b>den</b> Zug.", "say": "viia <u>s</u>éeən deen tsuuk", "es": "Vemos el tren.", "icon": "🚆" },
+        { "de": "Hier gibt es <b>einen</b> Park.", "say": "hiia guiipt es áinən park", "es": "Aquí hay un parque.", "icon": "🌳" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Wer? Wen? Was?",
+      "title_de": "Wer? Wen? Was?",
+      "icon": "❓",
+      "color": "orange",
+      "es": "Las preguntas también tienen caso. <b>Wer?</b> (¿quién?) pregunta por el sujeto. <b>Wen?</b> (¿a quién?) pregunta por una persona que es el CD: fíjate en la -n, la misma de <b>den</b>. Y <b>Was?</b> (¿qué?) sirve para cosas, sea sujeto o CD. La respuesta corta mantiene el caso: <mark>Wen suchst du? – Den Chef.</mark>",
+      "de": "Wer? fragt nach dem Subjekt, Wen? nach der Person im Akkusativ, Was? nach Sachen.",
+      "formula": ["*Wer* + kommt? → *Der* Chef", "*Wen* + suchst du? → *Den* Chef"],
+      "examples": [
+        { "de": "<b>Wer</b> kommt? – Der Chef.", "say": "veea komt? deea shef", "es": "¿Quién viene? – El jefe.", "icon": "👔" },
+        { "de": "<b>Wen</b> suchst du? – <b>Den</b> Chef.", "say": "veen <u>s</u>uujst du? deen shef", "es": "¿A quién buscas? – Al jefe.", "icon": "🔍" },
+        { "de": "<b>Was</b> kaufst du? – <b>Einen</b> Tisch.", "say": "vas kaufst du? áinən tish", "es": "¿Qué compras? – Una mesa.", "icon": "🛒" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · El artículo manda, no el orden",
+      "title_de": "Der Artikel zeigt die Rolle",
+      "icon": "🐕",
+      "color": "teal",
+      "es": "Como el verbo va en la casilla 2 (→ A1-20), el CD puede ir delante. ¿Cómo sabes entonces quién hace qué? <mark>Por el artículo</mark>: <b>der</b> = sujeto, <b>den</b> = CD. «Den Mann beißt der Hund» significa lo mismo que «Der Hund beißt den Mann». Pero «<b>Den</b> Hund beißt <b>der</b> Mann»… ¡noticia del día: el hombre muerde al perro!",
+      "de": "Die Position sagt nicht, wer was macht. Der Artikel sagt es: der = Subjekt, den = Objekt.",
+      "formula": ["*Der* Hund + beißt + *den* Mann", "*Den* Mann + beißt + *der* Hund"],
+      "examples": [
+        { "de": "<b>Der</b> Hund beißt <b>den</b> Mann.", "say": "deea hunt baist deen man", "es": "El perro muerde al hombre.", "icon": "🐕" },
+        { "de": "<b>Den</b> Mann beißt <b>der</b> Hund.", "say": "deen man baist deea hunt", "es": "Al hombre lo muerde el perro.", "icon": "🩹" },
+        { "de": "<b>Den</b> Hund beißt <b>der</b> Mann.", "say": "deen hunt baist deea man", "es": "Al perro lo muerde el hombre.", "icon": "😱" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Pronombres: mich, dich, ihn",
+      "title_de": "Pronomen: mich, dich, ihn",
+      "icon": "👉",
+      "color": "pink",
+      "es": "Los pronombres también se disfrazan: <b>ich → mich</b> (me), <b>du → dich</b> (te), <b>er → ihn</b> (lo). Como en español «él» pasa a «lo». Y como en alemán una mesa es «él» (<der>der</der> Tisch), para cosas masculinas también usas <mark>ihn</mark>: «¿La mesa? La compro» = <b>Ich kaufe ihn</b>. sie y es no cambian; wir → <b>uns</b>, ihr → <b>euch</b> (todos los casos, → A2-10).",
+      "de": "ich → mich, du → dich, er → ihn, wir → uns, ihr → euch. sie und es bleiben gleich.",
+      "formula": ["Lena + *sucht* + *mich*", "Der Tisch? + Ich + *kaufe* + *ihn*"],
+      "examples": [
+        { "de": "Lena sucht <b>mich</b>.", "say": "léena <u>s</u>uujt miç", "es": "Lena me busca.", "icon": "🙋" },
+        { "de": "Ich liebe <b>dich</b>.", "say": "iç líibə diç", "es": "Te quiero.", "icon": "❤️" },
+        { "de": "Der Tisch? Ich kaufe <b>ihn</b>.", "say": "deea tish? iç káufə iin", "es": "¿La mesa? La compro.", "icon": "🪑" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "La trampa de sein",
+      "es": "Con <b>sein</b> (ser, estar) no hay complemento directo: lo que va detrás es el mismo sujeto con otro nombre, como un signo =. Por eso va en nominativo: Das ist <b>der</b> Chef. Er ist <b>ein</b> Freund. Nunca <s>Das ist den Chef</s>.",
+      "de": "Nach sein steht der Nominativ: Das ist der Chef."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los artículos en acusativo",
+      "title_de": "Die Artikel im Akkusativ",
+      "icon": "🧮",
+      "head": ["Caso", "<der>Masculino</der>", "<die>Femenino</die>", "<das>Neutro</das>", "<pl>Plural</pl>"],
+      "rows": [
+        ["Nominativo (sujeto)", "<der>der</der> Tisch", "<die>die</die> Lampe", "<das>das</das> Buch", "<pl>die</pl> Kinder"],
+        ["Acusativo (CD)", "<b>den</b> Tisch", "die Lampe", "das Buch", "die Kinder"],
+        ["Nominativo (sujeto)", "ein Tisch", "eine Lampe", "ein Buch", "Kinder"],
+        ["Acusativo (CD)", "<b>einen</b> Tisch", "eine Lampe", "ein Buch", "Kinder"],
+        ["Nominativo (sujeto)", "kein Tisch", "keine Lampe", "kein Buch", "keine Kinder"],
+        ["Acusativo (CD)", "<b>keinen</b> Tisch", "keine Lampe", "kein Buch", "keine Kinder"]
+      ],
+      "note": "Solo cambia la columna del masculino. Lo demás: copia y pega.",
+      "note_de": "Nur die Spalte Maskulin ändert sich."
+    },
+    {
+      "t": "table",
+      "title": "Los pronombres en acusativo",
+      "title_de": "Die Pronomen im Akkusativ",
+      "icon": "👉",
+      "head": ["Nominativo", "Acusativo", "Español"],
+      "rows": [
+        ["ich", "<b>mich</b>", "me"],
+        ["du", "<b>dich</b>", "te"],
+        ["er", "<b>ihn</b>", "lo (a él)"],
+        ["sie", "sie", "la (a ella)"],
+        ["es", "es", "lo (a ello)"],
+        ["wir", "<b>uns</b>", "nos"],
+        ["ihr", "<b>euch</b>", "os"],
+        ["sie / Sie", "sie / Sie", "los, las / le (usted)"]
+      ],
+      "note": "Aprende de memoria mich, dich, ihn: son los que más usarás.",
+      "note_de": "Lerne mich, dich, ihn auswendig."
+    },
+    {
+      "t": "vocab",
+      "title": "Masculinos que vas a usar en acusativo",
+      "title_de": "Maskuline Nomen für den Akkusativ",
+      "icon": "🔵",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Kaffee</der>", "es": "el café", "icon": "☕", "say": "deea káfe" },
+        { "de": "<der>der Tisch</der>, -e", "es": "la mesa", "icon": "🪑", "say": "deea tish" },
+        { "de": "<der>der Stuhl</der>, ¨-e", "es": "la silla", "icon": "💺", "say": "deea shtuul" },
+        { "de": "<der>der Hund</der>, -e", "es": "el perro", "icon": "🐕", "say": "deea hunt" },
+        { "de": "<der>der Bruder</der>, ¨-", "es": "el hermano", "icon": "👦", "say": "deea brúuda" },
+        { "de": "<der>der Stift</der>, -e", "es": "el boli, el lápiz", "icon": "🖊️", "say": "deea shtift" },
+        { "de": "<der>der Schlüssel</der>, -", "es": "la llave", "icon": "🔑", "say": "deea shlüsəl" },
+        { "de": "<der>der Termin</der>, -e", "es": "la cita", "icon": "📅", "say": "deea termíin" },
+        { "de": "<der>der Bus</der>, -se", "es": "el autobús", "icon": "🚌", "say": "deea bus" },
+        { "de": "<der>der Zug</der>, ¨-e", "es": "el tren", "icon": "🚆", "say": "deea tsuuk" },
+        { "de": "<der>der Apfel</der>, ¨-", "es": "la manzana", "icon": "🍎", "say": "deea ápfəl" },
+        { "de": "<der>der Supermarkt</der>, ¨-e", "es": "el supermercado", "icon": "🏪", "say": "deea <u>s</u>úupamarkt" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "¿Quién hace y quién recibe?",
+      "title_de": "Wer macht, wer bekommt?",
+      "icon": "⚖️",
+      "es": "El mismo sustantivo cambia de traje según su papel en la frase.",
+      "de": "Das gleiche Nomen, eine andere Rolle.",
+      "cols": [
+        {
+          "head": "🙋 Nominativo: hace (sujeto)",
+          "color": "blue",
+          "items": ["<b>Der</b> Hund ist süß.", "<b>Ein</b> Bus kommt.", "<b>Er</b> wohnt hier.", "Das ist <b>der</b> Chef."]
+        },
+        {
+          "head": "🎯 Acusativo: recibe (CD)",
+          "color": "red",
+          "items": ["Ich suche <b>den</b> Hund.", "Ich sehe <b>einen</b> Bus.", "Ich kenne <b>ihn</b>.", "Ich suche <b>den</b> Chef."]
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich brauche <b>einen</b> Schlüssel.", "say": "iç bráujə áinən shlüsəl", "es": "Necesito una llave.", "icon": "🔑" },
+        { "de": "Frau Schmidt hat <b>keinen</b> Humor.", "say": "frau shmit hat káinən humóoa", "es": "La señora Schmidt no tiene sentido del humor.", "icon": "😐" },
+        { "de": "Jonas kauft <b>einen</b> Kühlschrank.", "say": "yóonas kauft áinən küülshrank", "es": "Jonas compra una nevera.", "icon": "🧊" },
+        { "de": "Herr Weber hat heute <b>keinen</b> Termin.", "say": "her véeba hat hóitə káinən termíin", "es": "El señor Weber hoy no tiene ninguna cita.", "icon": "👔" },
+        { "de": "Ich sehe <b>den</b> Zug!", "say": "iç <u>s</u>éeə deen tsuuk", "es": "¡Veo el tren!", "icon": "🚆" },
+        { "de": "Hast du <b>einen</b> Stift?", "say": "hast du áinən shtift?", "es": "¿Tienes un boli?", "icon": "🖊️" },
+        { "de": "Wir möchten <b>einen</b> Hund.", "say": "viia möçtən áinən hunt", "es": "Queremos un perro.", "icon": "🐕" },
+        { "de": "Hier gibt es <b>keinen</b> Supermarkt.", "say": "hiia guiipt es káinən <u>s</u>úupamarkt", "es": "Aquí no hay ningún supermercado.", "icon": "🏪" },
+        { "de": "Lena hat <b>eine</b> Katze.", "say": "léena hat áinə kátsə", "es": "Lena tiene un gato.", "icon": "🐈" },
+        { "de": "<b>Den</b> Kaffee trinke ich schwarz.", "say": "deen káfe trínkə iç shvarts", "es": "El café me lo tomo solo.", "icon": "☕" },
+        { "de": "Ich kenne <b>ihn</b> nicht.", "say": "iç kénə iin niçt", "es": "No lo conozco.", "icon": "🤷" },
+        { "de": "Sophie besucht <b>mich</b> am Samstag.", "say": "<u>s</u>ofíi bəsúujt miç am <u>s</u>ámstaak", "es": "Sophie me visita el sábado.", "icon": "🧳" },
+        { "de": "Ich liebe <b>dich</b>, Berlin!", "say": "iç líibə diç, berlíin!", "es": "¡Te quiero, Berlín!", "icon": "🐻" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "title": "¡Caza al Camaleón de los Casos!",
+      "title_de": "Fang das Kasus-Chamäleon!",
+      "items": [
+        { "bad": "Ich habe ein Hund.", "good": "Ich habe <b>einen</b> Hund.", "why": "der Hund es masculino y es el CD: ein → einen.", "why_de": "Maskulin im Akkusativ: einen." },
+        { "bad": "Ich möchte ein Kaffee.", "good": "Ich möchte <b>einen</b> Kaffee.", "why": "En el bar, el café también es masculino: einen.", "why_de": "der Kaffee → einen Kaffee." },
+        { "bad": "Ich sehe der Bus.", "good": "Ich sehe <b>den</b> Bus.", "why": "El bus no ve nada: lo ves tú. Es CD: der → den.", "why_de": "Objekt: den Bus." },
+        { "bad": "Ich kaufe einen Lampe.", "good": "Ich kaufe <b>eine</b> Lampe.", "why": "die Lampe es femenino: no cambia.", "why_de": "Feminin bleibt gleich." },
+        { "bad": "Ich habe einen Auto.", "good": "Ich habe <b>ein</b> Auto.", "why": "das Auto es neutro: no cambia.", "why_de": "Neutrum bleibt gleich." },
+        { "bad": "Das ist den Chef.", "good": "Das ist <b>der</b> Chef.", "why": "Con sein no hay acusativo: es un signo =.", "why_de": "Nach sein: Nominativ." },
+        { "bad": "Der Tisch? Ich kaufe er.", "good": "Der Tisch? Ich kaufe <b>ihn</b>.", "why": "El CD masculino es ihn (lo), también para cosas.", "why_de": "er → ihn." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "¿den o der? En cinco pasos",
+      "title_de": "den oder der? In fünf Schritten",
+      "color": "orange",
+      "items": [
+        { "es": "Busca el <b>verbo conjugado</b> (está en la casilla 2).", "de": "Finde das Verb." },
+        { "es": "Pregunta <b>¿quién lo hace?</b> Ese es el sujeto: nominativo, no toques nada.", "de": "Wer? → Nominativ." },
+        { "es": "Pregunta al verbo <b>Wen? / Was?</b> La respuesta es el CD: acusativo.", "de": "Wen? Was? → Akkusativ." },
+        { "es": "¿Es <b>masculino</b>? Ponle la -n: <b>den, einen, keinen, ihn</b>.", "de": "Maskulin: den, einen, keinen, ihn." },
+        { "es": "¿Es die, das o plural? ¿El verbo es sein? Entonces <b>no cambia nada</b>.", "de": "Sonst bleibt alles gleich." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "En el Döner de Mehmet",
+      "title_de": "Bei Mehmet im Imbiss",
+      "lines": [
+        { "who": "Mehmet", "de": "Hallo! Was möchtest du?", "say": "hálo! vas möçtəst du?", "es": "¡Hola! ¿Qué quieres?" },
+        { "who": "Tú", "de": "<b>Einen</b> Döner, bitte. Scharf!", "say": "áinən dööna, bítə. sharf!", "es": "Un döner, por favor. ¡Picante!" },
+        { "who": "Mehmet", "de": "Gern. Und was trinkst du?", "say": "guern. unt vas trinkst du?", "es": "Claro. ¿Y qué bebes?" },
+        { "who": "Tú", "de": "<b>Einen</b> Tee, bitte.", "say": "áinən tee, bítə", "es": "Un té, por favor." },
+        { "who": "Mehmet", "de": "Tut mir leid, ich habe <b>keinen</b> Tee. Es gibt Wasser oder Ayran.", "say": "tuut miia lait, iç háabə káinən tee. es guiipt vása óoda áiran", "es": "Lo siento, no tengo té. Hay agua o ayran." },
+        { "who": "Tú", "de": "Dann <b>einen</b> Ayran. Und Jonas möchte auch <b>einen</b> Döner.", "say": "dan áinən áiran. unt yóonas möçtə auj áinən dööna", "es": "Entonces un ayran. Y Jonas también quiere un döner." },
+        { "who": "Mehmet", "de": "Jonas? Ich kenne <b>ihn</b>! Er liebt <b>den</b> Döner hier.", "say": "yóonas? iç kénə iin! eea liipt deen dööna hiia", "es": "¿Jonas? ¡Lo conozco! Le encanta el döner de aquí." },
+        { "who": "Tú", "de": "Ja, er kommt oft. Was kostet das?", "say": "yaa, eea komt oft. vas kóstət das?", "es": "Sí, viene a menudo. ¿Cuánto es?" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La N del dardo",
+      "title_de": "Das N vom Pfeil",
+      "es": "Imagina que el verbo lanza un dardo 🎯. Cuando acierta a un masculino, este grita «¡N!» y la N se le queda pegada: de<b>n</b>, eine<b>n</b>, keine<b>n</b>, ih<b>n</b>, y hasta la pregunta: We<b>n</b>? Las demás (die, das y el plural) llevan chaleco antibalas: el dardo rebota y no cambian. Y con sein no hay dardo: <mark>solo el masculino que recibe la acción lleva -n</mark>.",
+      "de": "Maskulin im Akkusativ bekommt ein N: den, einen, keinen, ihn, wen."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Cuál es la buena?",
+      "title_de": "Was ist richtig?",
+      "icon": "⭕",
+      "es": "Rodea la forma correcta. Pregúntate: ¿es el CD? ¿Es masculino?",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich sehe [den|der] Bus.", "a": "den" },
+        { "q": "[Der|Den] Bus kommt um acht.", "a": "Der" },
+        { "q": "Ich möchte [ein|einen] Kaffee.", "a": "einen" },
+        { "q": "Wir haben [einen|ein] Auto.", "a": "ein" },
+        { "q": "Lena kauft [eine|einen] Lampe.", "a": "eine" },
+        { "q": "Jonas hat [kein|keinen] Job.", "a": "keinen" },
+        { "q": "Hier gibt es [einen|ein] Supermarkt.", "a": "einen" },
+        { "q": "Ich brauche [die|den] Tasche.", "a": "die" },
+        { "q": "Das ist [der|den] Chef.", "a": "der" },
+        { "q": "Ich liebe [dich|du].", "a": "dich" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Cambia o no cambia?",
+      "title_de": "Ändert es sich oder nicht?",
+      "icon": "🗂️",
+      "es": "Si estas palabras son el CD, ¿cambian en acusativo o se quedan igual?",
+      "de": "Ändert sich das Wort im Akkusativ?",
+      "cats": [
+        { "name": "🔄 Cambia", "words": ["der Hund", "der Tisch", "der Kaffee", "der Bus", "ein Bruder", "kein Termin"] },
+        { "name": "🟰 Se queda igual", "words": ["die Katze", "das Buch", "die Kinder", "eine Lampe", "ein Auto", "keine Zeit"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada palabra con su traducción.",
+      "de": "Verbinde die Wörter.",
+      "pairs": [
+        ["mich", "me"],
+        ["dich", "te"],
+        ["ihn", "lo (a él)"],
+        ["uns", "nos"],
+        ["euch", "os"],
+        ["Wer?", "¿Quién?"],
+        ["Wen?", "¿A quién?"],
+        ["Was?", "¿Qué?"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Quién hace qué?",
+      "title_de": "Wer macht was?",
+      "icon": "🐕",
+      "es": "Cuidado: aquí el CD a veces va delante. Decide si es sujeto o CD y rodea.",
+      "de": "Subjekt oder Objekt? Kreise ein.",
+      "items": [
+        { "q": "[Der|Den] Chef trinkt Kaffee.", "a": "Der" },
+        { "q": "Ich suche [der|den] Chef.", "a": "den" },
+        { "q": "[Den|Der] Kaffee trinke ich schwarz.", "a": "Den" },
+        { "q": "Heute kommt [der|den] Techniker.", "a": "der" },
+        { "q": "Das ist [ein|einen] Hund.", "a": "ein" },
+        { "q": "Den Hund sucht [der|den] Mann.", "a": "der" },
+        { "q": "[Wer|Wen] suchst du? – Den Chef.", "a": "Wen" },
+        { "q": "[Wer|Wen] kommt heute? – Lena.", "a": "Wer" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Pon el artículo",
+      "title_de": "Ergänze den Artikel",
+      "icon": "✍️",
+      "es": "Escribe la forma correcta del artículo entre paréntesis.",
+      "de": "Schreib den Artikel in der richtigen Form.",
+      "items": [
+        { "q": "Ich habe ___ Bruder. <i>(ein)</i>", "a": "einen" },
+        { "q": "Wir brauchen ___ Tisch. <i>(ein)</i>", "a": "einen" },
+        { "q": "Jonas kauft ___ Fahrrad. <i>(ein)</i>", "a": "ein" },
+        { "q": "Ich sehe ___ Zug. <i>(der)</i>", "a": "den" },
+        { "q": "Lena möchte ___ Tasse Tee. <i>(eine)</i>", "a": "eine" },
+        { "q": "Hier gibt es ___ Park. <i>(kein)</i>", "a": "keinen" },
+        { "q": "Ich habe ___ Zeit. <i>(kein)</i>", "a": "keine" },
+        { "q": "Frau Schmidt sucht ___ Schlüssel. <i>(der)</i>", "a": "den" },
+        { "q": "Herr Weber hat heute ___ Termin. <i>(kein)</i>", "a": "keinen" },
+        { "q": "Wir kaufen ___ Brot. <i>(das)</i>", "a": "das" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "De nominativo a acusativo",
+      "title_de": "Vom Nominativ zum Akkusativ",
+      "icon": "📋",
+      "es": "Completa la columna del acusativo. Ojo: no todo cambia.",
+      "de": "Ergänze den Akkusativ.",
+      "head": ["Nominativo", "Acusativo", "Español"],
+      "rows": [
+        ["der Hund", "?den Hund", "el perro"],
+        ["ein Tisch", "?einen Tisch", "una mesa"],
+        ["kein Bus", "?keinen Bus", "ningún autobús"],
+        ["die Katze", "?die Katze", "el gato"],
+        ["das Buch", "?das Buch", "el libro"],
+        ["eine Lampe", "?eine Lampe", "una lámpara"],
+        ["keine Kinder", "?keine Kinder", "ningún niño"],
+        ["ich", "?mich", "me"],
+        ["du", "?dich", "te"],
+        ["er", "?ihn", "lo"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "El acusativo es el complemento directo: lo que recibe la acción.", "a": true },
+        { "q": "En acusativo cambian todos los géneros.", "a": false, "why": "solo el masculino: der → den, ein → einen, kein → keinen" },
+        { "q": "die, das y el plural son iguales en nominativo y en acusativo.", "a": true },
+        { "q": "«Ich habe einen Auto» es correcto.", "a": false, "why": "das Auto es neutro: Ich habe ein Auto" },
+        { "q": "Lo que va detrás de «es gibt» va en acusativo: Es gibt einen Park.", "a": true },
+        { "q": "Con sein también se usa acusativo: «Das ist den Chef».", "a": false, "why": "sein no lleva acusativo: Das ist der Chef" },
+        { "q": "«Wen?» pregunta por una persona que es el CD.", "a": true },
+        { "q": "En «Der Tisch? Ich kaufe ihn», ihn se refiere a una cosa.", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cámbialo por un pronombre",
+      "title_de": "Ersetze durch ein Pronomen",
+      "icon": "👉",
+      "es": "Sustituye la parte en negrita por ihn, sie o es.",
+      "de": "Ersetze das fett gedruckte Objekt durch ein Pronomen.",
+      "items": [
+        { "q": "Ich kenne <b>den Chef</b>.", "a": "Ich kenne ihn." },
+        { "q": "Lena sucht <b>den Schlüssel</b>.", "a": "Lena sucht ihn." },
+        { "q": "Ich kaufe <b>die Lampe</b>.", "a": "Ich kaufe sie." },
+        { "q": "Wir brauchen <b>das Auto</b>.", "a": "Wir brauchen es." },
+        { "q": "Jonas liebt <b>Sophie</b>.", "a": "Jonas liebt sie." },
+        { "q": "Ich besuche <b>Jonas</b>.", "a": "Ich besuche ihn." },
+        { "q": "Möchtest du <b>den Kaffee</b>?", "a": "Möchtest du ihn?" },
+        { "q": "Ich suche <b>die Kinder</b>.", "a": "Ich suche sie." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. Empieza por la ficha subrayada.",
+      "de": "Bring die Wörter in die richtige Reihenfolge. Beginne mit dem unterstrichenen Wort.",
+      "items": [
+        { "q": "einen / <u>Ich</u> / Kaffee / möchte", "a": "Ich möchte einen Kaffee." },
+        { "q": "hat / <u>Lena</u> / Hund / einen", "a": "Lena hat einen Hund." },
+        { "q": "<u>Heute</u> / einen Termin / habe / ich", "a": "Heute habe ich einen Termin." },
+        { "q": "den Zug / <u>Wir</u> / sehen", "a": "Wir sehen den Zug." },
+        { "q": "keinen / gibt / <u>Hier</u> / Supermarkt / es", "a": "Hier gibt es keinen Supermarkt." },
+        { "q": "dich / <u>Ich</u> / liebe", "a": "Ich liebe dich." },
+        { "q": "ihn / kenne / <u>Ich</u> / nicht", "a": "Ich kenne ihn nicht." },
+        { "q": "trinke / <u>Den Kaffee</u> / schwarz / ich", "a": "Den Kaffee trinke ich schwarz." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Dilo en negativo",
+      "title_de": "Sag es negativ",
+      "icon": "🚫",
+      "es": "Reescribe la frase en negativo con kein. Cuidado con el masculino.",
+      "de": "Schreib den Satz negativ mit kein.",
+      "items": [
+        { "q": "Ich habe einen Hund.", "a": "Ich habe keinen Hund." },
+        { "q": "Wir brauchen einen Tisch.", "a": "Wir brauchen keinen Tisch." },
+        { "q": "Lena hat ein Auto.", "a": "Lena hat kein Auto." },
+        { "q": "Jonas kauft eine Lampe.", "a": "Jonas kauft keine Lampe." },
+        { "q": "Hier gibt es einen Park.", "a": "Hier gibt es keinen Park." },
+        { "q": "Ich möchte einen Kaffee.", "a": "Ich möchte keinen Kaffee." },
+        { "q": "Herr Weber hat einen Termin.", "a": "Herr Weber hat keinen Termin." },
+        { "q": "Wir haben Kinder.", "a": "Wir haben keine Kinder." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich habe ein Bruder.", "a": "Ich habe einen Bruder." },
+        { "q": "Wir brauchen der Schlüssel.", "a": "Wir brauchen den Schlüssel." },
+        { "q": "Lena kauft einen Tasche.", "a": "Lena kauft eine Tasche." },
+        { "q": "Ich möchte einen Bier.", "a": "Ich möchte ein Bier." },
+        { "q": "Hier gibt es kein Supermarkt.", "a": "Hier gibt es keinen Supermarkt." },
+        { "q": "Das ist den Chef.", "a": "Das ist der Chef." },
+        { "q": "Jonas? Ich kenne er.", "a": "Jonas? Ich kenne ihn." },
+        { "q": "Lena sucht du.", "a": "Lena sucht dich." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Piensa en el género antes de escribir el artículo.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Tengo un hermano.", "a": "Ich habe einen Bruder." },
+        { "q": "Necesito una llave.", "a": "Ich brauche einen Schlüssel." },
+        { "q": "Quiero un café, por favor. <i>(möchten)</i>", "a": "Ich möchte einen Kaffee, bitte." },
+        { "q": "Aquí no hay ningún supermercado.", "a": "Hier gibt es keinen Supermarkt." },
+        { "q": "Jonas compra una mesa.", "a": "Jonas kauft einen Tisch." },
+        { "q": "Te quiero. <i>(lieben)</i>", "a": "Ich liebe dich." },
+        { "q": "¿El perro? No lo veo. <i>(sehen)</i>", "a": "Der Hund? Ich sehe ihn nicht." },
+        { "q": "Lena tiene una gata.", "a": "Lena hat eine Katze." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee en voz alta el mensaje de Jonas al grupo de la WG. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht laut und beantworte die Fragen.",
+      "text_title": "Die WG braucht Sachen!",
+      "text": [
+        "Hallo! Hier ist Jonas. Wir haben einen Kühlschrank, aber wir haben keinen Tisch. Ich kaufe morgen einen Tisch und vier Stühle.",
+        "Wir haben auch keine Lampe und kein Sofa. Frau Schmidt hat ein Sofa, aber sie braucht es.",
+        "Und du? Hast du einen Toaster? Ich brauche ihn am Samstag!"
+      ],
+      "items": [
+        { "q": "En la WG hay nevera.", "tf": true, "a": true },
+        { "q": "En la WG hay mesa.", "tf": true, "a": false, "why": "Wir haben keinen Tisch." },
+        { "q": "Frau Schmidt les da su sofá.", "tf": true, "a": false, "why": "Frau Schmidt hat ein Sofa, aber sie braucht es." },
+        { "q": "Copia un acusativo masculino con einen.", "a": "einen Kühlschrank (también: einen Tisch, einen Toaster)" },
+        { "q": "¿Por qué pone «kein Sofa» y no «keinen Sofa»?", "a": "Porque das Sofa es neutro, y el neutro no cambia en acusativo." },
+        { "q": "¿A qué se refiere ihn en la última frase?", "a": "Al tostador: der Toaster → ihn." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de acusativos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Con cada una, di una frase en voz alta.",
+      "de": "Finde die 10 Wörter und sag einen Satz.",
+      "words": ["einen", "keinen", "den", "mich", "dich", "ihn", "uns", "euch", "brauchen", "kaufen"],
+      "clues": ["einen · un (acus.)", "keinen · ningún (acus.)", "den · el (acus.)", "mich · me", "dich · te", "ihn · lo", "uns · nos", "euch · os", "brauchen · necesitar", "kaufen · comprar"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre tu vida. Subraya cada acusativo.",
+      "de": "Schreib über dein Leben.",
+      "items": [
+        { "q": "¿Qué hay en tu casa? Usa es gibt + einen, eine, ein y kein.", "lines": 2, "a": "Ej.: Hier gibt es einen Tisch, eine Lampe und ein Sofa. Es gibt keinen Fernseher." },
+        { "q": "¿Qué necesitas o quieres hoy? Usa ich brauche e ich möchte.", "lines": 2, "a": "Ej.: Ich brauche einen Stift und ich möchte einen Kaffee." },
+        { "q": "Dos frases con mich, dich o ihn.", "lines": 2, "a": "Ej.: Lena sucht mich. Der Chef? Ich kenne ihn nicht." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé qué es el complemento directo y lo encuentro con Wen? / Was?", "de": "Ich finde das Akkusativobjekt mit Wen? / Was?" },
+    { "es": "Cambio solo el masculino: <b>den, einen, keinen</b>.", "de": "Maskulin: den, einen, keinen." },
+    { "es": "Dejo igual die, das, eine, ein (neutro) y el plural.", "de": "Feminin, Neutrum und Plural bleiben gleich." },
+    { "es": "Uso acusativo con haben, brauchen, kaufen, möchten, sehen y es gibt.", "de": "Diese Verben haben einen Akkusativ." },
+    { "es": "Uso <b>mich, dich, ihn</b> (y uns, euch).", "de": "Ich benutze mich, dich, ihn." },
+    { "es": "Sé que con sein no hay acusativo: Das ist der Chef.", "de": "Nach sein steht der Nominativ." }
+  ]
+}

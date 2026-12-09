@@ -1,0 +1,586 @@
+{
+  "id": "B2-05",
+  "level": "B2",
+  "kind": "grammar",
+  "title": "PASIVA <em>AVANZADA</em>",
+  "file_title": "pasiva avanzada",
+  "subtitle": "Passiv mit Modalverb und Ersatzformen · el alemán de los papeles",
+  "icon": "📋",
+  "map": {
+    "center": "Siete formas de decir «<b>se tiene que</b>» o «<b>se puede</b>» sin decir quién: el alemán de las cartas, los carteles y la oficina.",
+    "listen": "muss gemacht werden",
+    "nodes": [
+      { "title": "Pasiva + modal", "icon": "⚙️", "color": "blue", "rows": [["presente", "muss + participio + <b>werden</b>"], ["pasado", "<b>musste</b> … gemacht werden"], ["subordinada", "…, dass es gemacht werden <b>muss</b>"]] },
+      { "title": "¿Vídeo o foto?", "icon": "📸", "color": "red", "rows": [["Die Tür <b>wird</b> geöffnet.", "🎬 la abren"], ["Die Tür <b>ist</b> geöffnet.", "📸 está abierta"]], "after": "werden = acción · sein = resultado" },
+      { "title": "sein + zu", "icon": "📌", "color": "purple", "rows": [["Das <b>ist zu</b> beachten.", "= hay que…"], ["Das <b>ist</b> nicht <b>zu</b> ändern.", "= no se puede…"]] },
+      { "title": "lassen sich", "icon": "🧩", "color": "green", "html": "Das Problem <b>lässt sich</b> lösen.<br>= kann gelöst werden", "after": "Estrella de la oficina: <b>Das lässt sich machen.</b>" },
+      { "title": "-bar · -lich", "icon": "🔧", "color": "orange", "chips": ["lösbar", "machbar", "lesbar", "trinkbar", "verständlich", "erhältlich"], "after": "= «se puede…», como nuestro <b>-ble</b>" },
+      { "title": "man y bekommen", "icon": "🗣️", "color": "pink", "items": ["<b>Man</b> muss den Antrag einreichen.", "Ich <b>bekomme</b> das Paket geschickt. = me lo mandan"], "art": "📦" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Die Rechnung muss bezahlt wird."],
+      "good": ["Die Rechnung muss bezahlt <b>werden</b>. 🧾"],
+      "note": "Con un modal, el que se conjuga es el modal. werden se queda al final, en infinitivo: participio + werden."
+    },
+    "mini": {
+      "es": "Completa:",
+      "de": "Ergänze.",
+      "items": [
+        { "q": "🧾 Die Rechnung muss ___ werden. (bezahlen)", "a": "bezahlt" },
+        { "q": "🏪 Der Späti ___ seit 22 Uhr geschlossen.", "a": "ist" },
+        { "q": "📋 Das Formular ist ___. (ausfüllen)", "a": "auszufüllen" },
+        { "q": "🧩 Das Problem ___ sich lösen.", "a": "lässt" },
+        { "q": "🥛 Man kann es trinken: Es ist trink___.", "a": "bar" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Más allá de werden",
+      "title_de": "Mehr als werden + Partizip",
+      "icon": "🔎",
+      "es": "En → B1-14 viste la pasiva básica: <b>werden + participio</b> (el participio es la forma gemacht, bezahlt, geschrieben): Das Auto wird repariert. Ahora toca el nivel oficina: «<b>tiene que</b> pagarse», «<b>está</b> cerrado», «<b>hay que</b> tener en cuenta», «<b>se puede</b> arreglar». Las cartas oficiales, los emails de Herr Weber y los carteles de Frau Schmidt están llenos de estas formas. Hay <mark>siete</mark>, y casi todas significan lo mismo: «se tiene que» o «se puede».",
+      "de": "Auf B2-Niveau brauchst du mehr als werden + Partizip: Passiv mit Modalverb, Zustandspassiv, sein + zu, lassen sich, -bar, man und das bekommen-Passiv.",
+      "formula": ["Die Rechnung + *muss* + bezahlt + *werden*.", "Die Rechnung + *ist* + *zu bezahlen*.", "Das Problem + *lässt sich* + *lösen*."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Modal + participio + werden",
+      "title_de": "Modalverb + Partizip II + werden",
+      "icon": "⚙️",
+      "es": "Los modales (müssen, können, dürfen, sollen, wollen: → A1-24, → A2-18) también entran en la pasiva. El modal se conjuga en posición 2 y al final va un bloque fijo de dos piezas: <mark>participio + werden</mark>, con werden en infinitivo. Receta: piensa la frase activa con modal (Man muss die Rechnung <b>bezahlen</b>) y cambia el infinitivo por «<b>bezahlt werden</b>». El final suena siempre igual, «…gemacht werden», como un estribillo. <i>Ojo: con una sola cosa, muss; con varias, müssen.</i>",
+      "de": "Modalverb (Position 2) + Partizip II + werden (Infinitiv) am Ende.",
+      "formula": ["Die Rechnung + *muss* + bis Freitag + *bezahlt werden*.", "Die Pakete + *können* + morgen + *abgeholt werden*."],
+      "examples": [
+        { "de": "Die Rechnung muss bis Freitag bezahlt werden.", "es": "La factura tiene que pagarse antes del viernes.", "icon": "🧾" },
+        { "de": "Hier darf nicht geraucht werden.", "es": "Aquí no se puede fumar.", "icon": "🚭" },
+        { "de": "Kann das Meeting verschoben werden?", "say": "… feashóobən …", "es": "¿Se puede aplazar la reunión?", "icon": "📅" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · En pasado y en subordinada",
+      "title_de": "Präteritum und Nebensatz",
+      "icon": "⏪",
+      "color": "yellow",
+      "es": "En pasado solo cambia el modal: <b>musste</b>, <b>konnte</b>, <b>durfte</b>, <b>sollte</b> + participio + werden. En una <b>subordinada</b> (la frase con dass, weil, ob…: → A2-13), el verbo conjugado se va al final, así que el modal se pone <mark>detrás de werden</mark>: tres verbos seguidos, siempre en este orden: participio → werden → modal. <i>El Perfekt existe (hat … bezahlt werden müssen), pero es tan pesado que hasta los alemanes prefieren el Präteritum.</i>",
+      "de": "Präteritum: musste/konnte + Partizip + werden. Nebensatz: Partizip + werden + Modalverb am Ende.",
+      "formula": ["Der Zug + *musste* + gestoppt + *werden*.", "…, dass + der Bericht + heute + *geschickt werden muss*."],
+      "examples": [
+        { "de": "Der Zug musste in Fulda gestoppt werden.", "es": "Hubo que detener el tren en Fulda.", "icon": "🚆" },
+        { "de": "Das Problem konnte nicht gelöst werden.", "es": "No se pudo resolver el problema.", "icon": "🧩" },
+        { "de": "Lena sagt, dass der Bericht heute geschickt werden muss.", "es": "Lena dice que el informe tiene que enviarse hoy.", "icon": "📧" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · ¿Vídeo o foto? wird o ist",
+      "title_de": "Vorgangspassiv oder Zustandspassiv",
+      "icon": "📸",
+      "color": "red",
+      "es": "Con <b>werden</b> + participio cuentas una <b>acción</b> en marcha: es un vídeo 🎬 (Vorgangspassiv). Con <b>sein</b> + participio describes el <b>resultado</b>, cómo está la cosa después: es una foto 📸 (Zustandspassiv, «pasiva de estado»). ¡El español ya lo tiene! Es la diferencia entre «la tienda <b>se abre</b> a las 8» y «la tienda <b>está</b> abierta». Truco: <mark>si en español dices «está» + participio, en alemán es sein</mark>.",
+      "de": "werden + Partizip = Vorgang (Aktion). sein + Partizip = Zustand (Resultat).",
+      "formula": ["Vorgang: Die Tür + *wird* + geöffnet. 🎬", "Zustand: Die Tür + *ist* + geöffnet. 📸"],
+      "examples": [
+        { "de": "Das Büro wird um acht Uhr geöffnet.", "es": "La oficina se abre a las ocho.", "icon": "🔑" },
+        { "de": "Das Büro ist bis 17 Uhr geöffnet.", "es": "La oficina está abierta hasta las 17 h.", "icon": "🏢" },
+        { "de": "Die Stelle ist leider schon besetzt.", "say": "… bə<u>s</u>étst", "es": "Lo siento, el puesto ya está ocupado.", "icon": "💼" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · La foto en pasado: war",
+      "title_de": "Zustandspassiv im Präteritum: war",
+      "icon": "🖼️",
+      "color": "teal",
+      "es": "En pasado, la foto es <b>war</b> + participio y el vídeo, <b>wurde</b> + participio. «Als ich ankam, <b>war</b> der Späti schon geschlossen» = ya estaba cerrado (llegué y me lo encontré así). «Der Späti <b>wurde</b> um 22 Uhr geschlossen» = Mehmet lo cerró a las 22 (la acción). Solo hay foto con verbos que <mark>dejan un resultado visible</mark>: öffnen, schließen, reparieren, erledigen, besetzen, verletzen… Con helfen o lachen no hay nada que fotografiar.",
+      "de": "Zustand in der Vergangenheit: war + Partizip. Vorgang: wurde + Partizip.",
+      "formula": ["Zustand: Der Späti + *war* + schon geschlossen. 📸", "Vorgang: Der Späti + *wurde* + um 22 Uhr geschlossen. 🎬"],
+      "examples": [
+        { "de": "Als ich ankam, war der Späti schon geschlossen.", "es": "Cuando llegué, el Späti ya estaba cerrado.", "icon": "🏪" },
+        { "de": "Der Späti wurde um 22 Uhr geschlossen.", "es": "El Späti se cerró a las 22 h.", "icon": "🌙" },
+        { "de": "Keine Sorge, alles ist schon erledigt.", "say": "… ealéediçt", "es": "Tranquilo, ya está todo hecho.", "icon": "✅" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · sein + zu + infinitivo",
+      "title_de": "sein + zu + Infinitiv",
+      "icon": "📌",
+      "color": "purple",
+      "es": "La forma favorita de los documentos: <b>ist/sind … zu + infinitivo</b> al final. Significa <mark>«tiene que hacerse»</mark> (= muss … werden) o <mark>«puede hacerse»</mark> (= kann … werden); el contexto decide. Con <b>nicht</b>, <b>kaum</b> o <b>leicht</b> casi siempre es «poder»: Das ist nicht zu glauben (no se puede creer). Con separables, el zu va en medio: <b>abzugeben</b>, <b>auszufüllen</b> (→ B1-12). Se parece a nuestro «asuntos <b>a tratar</b>». <i>Su hermana activa, haben … zu, en → C1-09.</i>",
+      "de": "sein + zu + Infinitiv = muss oder kann + Passiv. Trennbare Verben: abzugeben.",
+      "formula": ["Das Formular + *ist* + bis Montag + *abzugeben*.", "= Das Formular + muss + bis Montag + abgegeben werden."],
+      "examples": [
+        { "de": "Der Antrag ist bis zum 30. Juni einzureichen.", "say": "… áintsuraiçən", "es": "La solicitud debe presentarse antes del 30 de junio.", "icon": "📋" },
+        { "de": "Die Hausordnung ist unbedingt zu beachten.", "say": "… bə'ájtən", "es": "Hay que respetar sin falta las normas de la casa.", "icon": "🗑️" },
+        { "de": "Das ist kaum zu glauben!", "es": "¡Cuesta creerlo!", "icon": "😲" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · lassen sich = se puede",
+      "title_de": "sich lassen + Infinitiv",
+      "icon": "🧩",
+      "color": "green",
+      "es": "<b>sich lassen + infinitivo</b> = «se puede»: Das Problem lässt sich lösen = Das Problem <b>kann gelöst werden</b>. Ya lo viste de pasada en → B1-17; aquí lo usamos como alternativa elegante a la pasiva. El sujeto es la cosa, <b>sich</b> va en el centro y el infinitivo, al final, sin zu. Muy típico con leicht, nicht y kaum, y en la frase mágica de la oficina: <mark>Das lässt sich machen</mark> («eso se puede arreglar»).",
+      "de": "sich lassen + Infinitiv = kann + Passiv: Das Problem lässt sich lösen.",
+      "formula": ["Das Problem + *lässt sich* + leicht + *lösen*.", "= Das Problem + kann + leicht + gelöst werden."],
+      "examples": [
+        { "de": "Das Problem lässt sich leicht lösen.", "es": "El problema se puede resolver fácilmente.", "icon": "🧩" },
+        { "de": "Das Fenster lässt sich nicht öffnen.", "es": "La ventana no hay manera de abrirla.", "icon": "🪟" },
+        { "de": "Der Termin lässt sich leider nicht verschieben.", "say": "… feashíibən", "es": "Por desgracia, la cita no se puede aplazar.", "icon": "📅" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · -bar y -lich: el «-ble» alemán",
+      "title_de": "Adjektive auf -bar und -lich",
+      "icon": "🔧",
+      "color": "orange",
+      "es": "La versión ultracompacta es un adjetivo. Raíz del verbo + <b>-bar</b> = «que se puede…»: lösen → <b>lösbar</b> (soluble), machen → <b>machbar</b> (factible), lesen → <b>lesbar</b> (legible). Es <mark>nuestro -ble</mark>. Con <b>un-</b> sale lo contrario: unlösbar. Algunos verbos usan <b>-lich</b>: verstehen → <b>verständlich</b> (comprensible), vermeiden → <b>unvermeidlich</b> (inevitable), erhalten → <b>erhältlich</b> (a la venta). No se inventan a lo loco: apréndelos como vocabulario (más en → C1-06).",
+      "de": "Verbstamm + -bar = man kann es machen: lösbar, machbar. Manchmal -lich: verständlich.",
+      "formula": ["lösen + *bar* → lösbar = kann gelöst werden", "*un* + lösbar → unlösbar"],
+      "examples": [
+        { "de": "Das Projekt ist machbar.", "es": "El proyecto es factible.", "icon": "💪" },
+        { "de": "Das Leitungswasser ist hier trinkbar.", "say": "… láitungsvasa …", "es": "Aquí el agua del grifo es potable.", "icon": "🚰" },
+        { "de": "Das neue Handy ist ab Mai erhältlich.", "say": "… eahéltliç", "es": "El móvil nuevo está a la venta desde mayo.", "icon": "📱" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · man: la vía rápida",
+      "title_de": "man statt Passiv",
+      "icon": "🗣️",
+      "color": "blue",
+      "es": "Hablando, lo más cómodo es <b>man</b> + verbo en 3.ª persona del singular (= «se», «uno»). La frase es <b>activa</b>, así que lo que recibe la acción (el complemento directo, el acusativo) sigue en acusativo: Man muss <b>den</b> Antrag einreichen, frente a <b>Der</b> Antrag muss eingereicht werden. <i>man ≠ der Mann: man es un pronombre, con minúscula y una sola n.</i>",
+      "de": "man + Verb (3. Person Singular). Das Objekt bleibt im Akkusativ: Man muss den Antrag einreichen.",
+      "formula": ["Man + *muss* + *den* Antrag + einreichen.", "= *Der* Antrag + muss + eingereicht werden."],
+      "examples": [
+        { "de": "Man muss den Antrag online einreichen.", "say": "… áinraiçən", "es": "La solicitud hay que presentarla en línea.", "icon": "💻" },
+        { "de": "In Deutschland trennt man den Müll.", "es": "En Alemania se separa la basura.", "icon": "♻️" },
+        { "de": "So etwas sagt man nicht!", "es": "¡Eso no se dice!", "icon": "🤐" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 9,
+      "title": "9 · bekommen + participio",
+      "title_de": "Das bekommen-Passiv",
+      "icon": "📦",
+      "color": "pink",
+      "es": "Un truco muy hablado. Con verbos de «dar» (schicken, schenken, liefern, erklären, erstatten), la persona que <b>recibe</b> (el dativo: mir, dir, ihm) pasa a ser el sujeto con <b>bekommen + participio</b>: Mir wird das Paket geschickt → <mark>Ich bekomme das Paket geschickt</mark> («me mandan el paquete»). En la calle también con <b>kriegen</b>. ⚠️ Falso amigo: bekommen = recibir, nunca «convertirse» (eso es werden).",
+      "de": "Dativ-Person wird Subjekt: Mir wird das Paket geschickt → Ich bekomme das Paket geschickt.",
+      "formula": ["*Mir* + wird + das Paket + geschickt.", "→ *Ich* + *bekomme* + das Paket + geschickt."],
+      "examples": [
+        { "de": "Ich bekomme das Essen nach Hause geliefert.", "es": "Me traen la comida a casa.", "icon": "🛵" },
+        { "de": "Lena bekommt die Reisekosten erstattet.", "say": "… eashtátət", "es": "A Lena le reembolsan los gastos del viaje.", "icon": "💶" },
+        { "de": "Jonas hat zum Geburtstag ein Fahrrad geschenkt bekommen.", "es": "A Jonas le regalaron una bici por su cumpleaños.", "icon": "🎁" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Siete formas, una idea",
+      "title_de": "Sieben Formen auf einen Blick",
+      "icon": "🧭",
+      "head": ["Forma", "Ejemplo", "Equivale a…", "Dónde la oyes"],
+      "rows": [
+        ["modal + participio + werden", "Das <b>muss</b> gemacht <b>werden</b>.", "—", "en todas partes"],
+        ["sein + participio (estado)", "Das <b>ist</b> schon gemacht.", "resultado, no acción", "en todas partes"],
+        ["sein + zu + infinitivo", "Das <b>ist</b> bis Montag <b>zu</b> machen.", "muss / kann gemacht werden", "cartas oficiales, carteles"],
+        ["sich lassen + infinitivo", "Das <b>lässt sich</b> machen.", "kann gemacht werden", "oficina, prensa"],
+        ["adjetivo en -bar / -lich", "Das ist <b>machbar</b>.", "kann gemacht werden", "oficina, publicidad"],
+        ["man + verbo", "<b>Man</b> muss das machen.", "muss gemacht werden", "conversación"],
+        ["bekommen + participio", "Ich <b>bekomme</b> es erklärt.", "es wird mir erklärt", "conversación"]
+      ],
+      "note": "Para leer, reconócelas todas. Para hablar, te bastan man, la pasiva con modal y «Das lässt sich machen».",
+      "note_de": "Lesen: alle Formen erkennen. Sprechen: man, Passiv mit Modalverb und lassen sich reichen."
+    },
+    {
+      "t": "compare",
+      "title": "El vídeo y la foto",
+      "title_de": "Vorgang oder Zustand?",
+      "es": "Pregúntate: ¿alguien está haciendo algo (vídeo) o solo veo cómo ha quedado (foto)?",
+      "de": "Passiert gerade etwas, oder sehe ich nur das Resultat?",
+      "cols": [
+        { "head": "🎬 werden + participio · acción", "color": "blue", "items": ["Die Heizung <b>wird</b> gerade repariert.", "Der Tisch <b>wird</b> gedeckt.", "Die Straße <b>wurde</b> gestern gesperrt.", "= alguien lo está haciendo / lo hizo"] },
+        { "head": "📸 sein + participio · estado", "color": "red", "items": ["Die Heizung <b>ist</b> schon repariert.", "Der Tisch <b>ist</b> gedeckt.", "Die Straße <b>war</b> den ganzen Tag gesperrt.", "= así está / así estaba"] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "El kit de los papeles",
+      "title_de": "Wortschatz: Behörden und Büro",
+      "icon": "🗂️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Antrag</der>, ¨-e", "es": "la solicitud", "icon": "📋", "say": "deea ántraak" },
+        { "de": "<die>die Frist</die>, -en", "es": "el plazo", "icon": "⏳", "say": "dii frist" },
+        { "de": "<pl>die Unterlagen</pl>", "es": "los documentos", "icon": "📁", "say": "dii úntalaaguən" },
+        { "de": "<die>die Gebühr</die>, -en", "es": "la tasa", "icon": "💶", "say": "dii guəbüüa" },
+        { "de": "<die>die Hausordnung</die>, -en", "es": "las normas de la casa", "icon": "🏠", "say": "dii háus'ortnung" },
+        { "de": "einreichen", "es": "presentar (papeles)", "icon": "📨", "say": "áinraiçən" },
+        { "de": "beachten", "es": "tener en cuenta, respetar", "icon": "👀", "say": "bə'ájtən" },
+        { "de": "genehmigen", "es": "aprobar, autorizar", "icon": "✅", "say": "guənéemiguən" },
+        { "de": "erstatten", "es": "reembolsar", "icon": "💸", "say": "eashtátən" },
+        { "de": "erledigen", "es": "despachar, hacer", "icon": "✔️", "say": "ealéediguən" },
+        { "de": "verschieben", "es": "aplazar", "icon": "📅", "say": "feashíibən" },
+        { "de": "besetzt", "es": "ocupado", "icon": "🚻", "say": "bə<u>s</u>étst" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Die Mülltonnen müssen bis sieben Uhr rausgestellt werden.", "es": "Los cubos tienen que sacarse antes de las siete.", "icon": "🗑️" },
+        { "de": "Die Heizung wird gerade repariert.", "es": "Están arreglando la calefacción.", "icon": "🔧" },
+        { "de": "Die Heizung ist schon repariert.", "es": "La calefacción ya está arreglada.", "icon": "🔥" },
+        { "de": "Das Formular ist vollständig auszufüllen.", "es": "El formulario debe rellenarse entero.", "icon": "📝" },
+        { "de": "Die Kosten können leider nicht erstattet werden.", "es": "Por desgracia, los gastos no se pueden reembolsar.", "icon": "💸" },
+        { "de": "Das lässt sich bestimmt klären.", "es": "Seguro que eso se puede aclarar.", "icon": "🗣️" },
+        { "de": "Diese Handschrift ist kaum lesbar.", "es": "Esta letra apenas se puede leer.", "icon": "✍️" },
+        { "de": "Im Hof darf nicht gegrillt werden.", "es": "En el patio no se puede hacer barbacoa.", "icon": "🍖" },
+        { "de": "Der Döner ist schon bezahlt, Mehmet!", "es": "¡El döner ya está pagado, Mehmet!", "icon": "🥙" },
+        { "de": "Ich habe den Vertrag noch nicht zugeschickt bekommen.", "es": "Todavía no me han mandado el contrato.", "icon": "📨" },
+        { "de": "Weißt du, ob der Raum reserviert werden muss?", "es": "¿Sabes si hay que reservar la sala?", "icon": "🏢" },
+        { "de": "Bei der Bahn ist mit Verspätungen zu rechnen.", "es": "Con la Deutsche Bahn hay que contar con retrasos.", "icon": "🚆" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "error",
+      "items": [
+        { "bad": "Die Rechnung muss bezahlt wird.", "good": "Die Rechnung muss bezahlt <b>werden</b>.", "why": "Tras un modal, werden va en infinitivo al final.", "why_de": "Nach einem Modalverb steht werden im Infinitiv am Ende." },
+        { "bad": "…, dass das Problem gelöst muss werden.", "good": "…, dass das Problem gelöst werden <b>muss</b>.", "why": "En subordinada: participio → werden → modal. El modal, el último.", "why_de": "Im Nebensatz steht das Modalverb ganz am Ende." },
+        { "bad": "Hier dürfen nicht geraucht werden.", "good": "Hier <b>darf</b> nicht geraucht werden.", "why": "No hay sujeto: el verbo va en singular.", "why_de": "Ohne Subjekt steht das Verb im Singular." },
+        { "bad": "Der Laden wird schon seit Montag geschlossen.", "good": "Der Laden <b>ist</b> schon seit Montag geschlossen.", "why": "Es un estado («está cerrado»), no una acción: sein.", "why_de": "Zustand = sein + Partizip." },
+        { "bad": "Das Formular ist bis Montag zu ausfüllen.", "good": "Das Formular ist bis Montag <b>auszufüllen</b>.", "why": "Con separables, el zu va en medio y todo junto.", "why_de": "Bei trennbaren Verben steht zu in der Mitte: auszufüllen." },
+        { "bad": "Das Problem lässt lösen.", "good": "Das Problem lässt <b>sich</b> lösen.", "why": "Sin sich significa otra cosa («deja resolver»).", "why_de": "Für die Bedeutung „man kann“ braucht man sich." },
+        { "bad": "Man muss der Antrag einreichen.", "good": "Man muss <b>den</b> Antrag einreichen.", "why": "Con man la frase es activa: el complemento sigue en acusativo.", "why_de": "Mit man bleibt das Objekt im Akkusativ." },
+        { "bad": "Ich bekomme müde.", "good": "Ich <b>werde</b> müde.", "why": "Falso amigo: bekommen = recibir. «Ponerse, volverse» = werden.", "why_de": "bekommen ist nicht werden." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "¿Qué forma elijo?",
+      "title_de": "Welche Form passt?",
+      "color": "orange",
+      "items": [
+        { "es": "¿Describes <b>cómo está</b> algo ahora? Foto: <b>sein + participio</b> (Das Büro ist geschlossen).", "de": "Zustand? Dann sein + Partizip." },
+        { "es": "¿Hablas con un amigo? Lo más natural es <b>man</b>: Man muss das bis Freitag machen.", "de": "Im Gespräch: man." },
+        { "es": "¿Escribes un email de trabajo? <b>Pasiva con modal</b>: Das muss bis Freitag erledigt werden.", "de": "In der E-Mail: Passiv mit Modalverb." },
+        { "es": "¿Quieres sonar positivo y resolutivo? <mark>Das lässt sich machen</mark> o Das ist machbar.", "de": "Positiv klingen: lassen sich, -bar." },
+        { "es": "¿Lees una carta oficial? Busca <b>ist … zu</b>: casi siempre significa «tienes que hacerlo tú».", "de": "Im Brief vom Amt: ist … zu = du musst." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Los gastos del viaje",
+      "title_de": "Die Reisekostenabrechnung",
+      "lines": [
+        { "who": "Lena", "de": "Hast du die Reisekosten schon abgerechnet?", "say": "… ápgəreçnət", "es": "¿Ya has pasado los gastos del viaje?" },
+        { "who": "Tú", "de": "Nein. Was muss denn gemacht werden?", "es": "No. ¿Qué hay que hacer?" },
+        { "who": "Lena", "de": "Das Formular ist bis Freitag auszufüllen und bei Herrn Weber einzureichen.", "es": "Hay que rellenar el formulario antes del viernes y entregárselo a Herr Weber." },
+        { "who": "Tú", "de": "Und die Hotelrechnung? Da ist Kaffee drauf. Sie ist kaum noch lesbar. ☕", "es": "¿Y la factura del hotel? Tiene café encima. Apenas se puede leer." },
+        { "who": "Lena", "de": "Das lässt sich lösen. Das Hotel kann dir eine Kopie schicken.", "es": "Eso tiene solución. El hotel te puede mandar una copia." },
+        { "who": "Tú", "de": "Und wann bekomme ich das Geld erstattet?", "es": "¿Y cuándo me devuelven el dinero?" },
+        { "who": "Lena", "de": "Normalerweise wird es mit dem nächsten Gehalt überwiesen.", "es": "Normalmente se ingresa con el próximo sueldo." },
+        { "who": "Tú", "de": "Super. Dann ist das Problem ja schon fast gelöst!", "es": "Genial. ¡Entonces el problema ya está casi resuelto!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El detector de cartas oficiales",
+      "title_de": "Der Behördenbrief-Detektor",
+      "es": "Cuando te llegue una carta del Finanzamt o del Bürgeramt, pasa el «detector»: <b>ist … zu</b> y <b>muss … werden</b> = <em>tienes que hacerlo</em> (y la fecha que va al lado es tu plazo ⏳). <b>-bar</b> y <b>lässt sich</b> = <i>se puede</i>, buenas noticias. <b>ist + participio</b> = algo ya está hecho. Spoiler: en el «se tiene que» de las cartas, ese «se» casi siempre eres tú. 😅",
+      "de": "ist … zu und muss … werden = du musst etwas tun. -bar und lässt sich = es ist möglich."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Vídeo o foto?",
+      "title_de": "Vorgang oder Zustand?",
+      "icon": "📸",
+      "es": "¿Es una acción (werden) o un estado (sein)? Rodea la forma correcta.",
+      "de": "Vorgang oder Zustand? Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Pssst! Hier [wird|ist] gerade ein Film gedreht.", "a": "wird" },
+        { "q": "Der Tisch [wird|ist] schon gedeckt. Wir können essen.", "a": "ist" },
+        { "q": "Die Straße [wird|ist] seit Montag gesperrt.", "a": "ist" },
+        { "q": "Die Briefe [werden|sind] jeden Morgen vom Briefträger verteilt.", "a": "werden" },
+        { "q": "Der Fehler [wird|ist] seit gestern korrigiert.", "a": "ist" },
+        { "q": "Im Moment [wird|ist] die Küche renoviert. Es ist sehr laut.", "a": "wird" },
+        { "q": "Als ich um 23 Uhr kam, [wurde|war] der Späti schon geschlossen.", "a": "war" },
+        { "q": "Das Rathaus [wurde|war] im Jahr 1911 gebaut.", "a": "wurde" },
+        { "q": "Das Fenster [wird|ist] die ganze Nacht geöffnet. Mir ist kalt!", "a": "ist" },
+        { "q": "Hier [wird|ist] nicht geraucht!", "a": "wird" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Hay que o se puede?",
+      "title_de": "Müssen oder können?",
+      "icon": "⚖️",
+      "es": "sein + zu tiene dos significados. Clasifica cada expresión.",
+      "de": "sein + zu: müssen oder können? Sortiere.",
+      "cats": [
+        { "name": "= muss … werden", "words": ["ist sofort zu melden", "ist bis Freitag zu bezahlen", "ist unbedingt zu beachten", "ist vollständig auszufüllen"] },
+        { "name": "= kann … werden", "words": ["ist nicht zu ändern", "ist kaum zu glauben", "ist leicht zu finden", "ist nicht zu übersehen"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "El «-ble» alemán",
+      "title_de": "Adjektive auf -bar und -lich",
+      "icon": "🔗",
+      "es": "Une cada adjetivo con su traducción.",
+      "de": "Verbinde die Adjektive mit der Übersetzung.",
+      "pairs": [
+        ["lösbar", "que tiene solución"],
+        ["machbar", "factible"],
+        ["essbar", "comestible"],
+        ["lesbar", "legible"],
+        ["unvermeidlich", "inevitable"],
+        ["verständlich", "comprensible"],
+        ["erhältlich", "a la venta, disponible"],
+        ["unbezahlbar", "impagable, carísimo"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Pasiva con modal",
+      "title_de": "Passiv mit Modalverb",
+      "icon": "⚙️",
+      "es": "Completa con el participio del verbo entre paréntesis (o con el modal, en la 9).",
+      "de": "Ergänze das Partizip II (oder in Nr. 9 das Modalverb).",
+      "items": [
+        { "q": "Die Miete muss bis zum Dritten ___ werden. (überweisen)", "a": "überwiesen" },
+        { "q": "Das Meeting kann leider nicht ___ werden. (verschieben)", "a": "verschoben" },
+        { "q": "Hier darf nicht ___ werden. (parken)", "a": "geparkt" },
+        { "q": "Der Müll muss richtig ___ werden. (trennen)", "a": "getrennt" },
+        { "q": "Der Bericht soll bis Freitag ___ werden. (schreiben)", "a": "geschrieben" },
+        { "q": "Die Formulare mussten zweimal ___ werden. (ausfüllen)", "a": "ausgefüllt" },
+        { "q": "Das Problem konnte schnell ___ werden. (lösen)", "a": "gelöst" },
+        { "q": "Die Gäste sollen am Flughafen ___ werden. (abholen)", "a": "abgeholt" },
+        { "q": "Weißt du, ob die Rechnung heute bezahlt werden ___? (müssen)", "a": "muss" },
+        { "q": "Lena sagt, dass der Vertrag noch ___ werden muss. (unterschreiben)", "a": "unterschrieben" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Tres formas, una idea",
+      "title_de": "Drei Formen, eine Idee",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa la tabla. En la última columna: con müssen usa sein + zu; con können, lassen sich.",
+      "de": "Ergänze. Letzte Spalte: müssen → sein + zu, können → lassen sich.",
+      "head": ["man + modal", "pasiva con modal", "sein + zu / lassen sich"],
+      "rows": [
+        ["Man muss die Rechnung bezahlen.", "?Die Rechnung muss bezahlt werden.", "?Die Rechnung ist zu bezahlen."],
+        ["Man kann das Problem lösen.", "?Das Problem kann gelöst werden.", "?Das Problem lässt sich lösen."],
+        ["?Man muss die Regeln beachten.", "Die Regeln müssen beachtet werden.", "?Die Regeln sind zu beachten."],
+        ["?Man kann das Fenster nicht öffnen.", "?Das Fenster kann nicht geöffnet werden.", "Das Fenster lässt sich nicht öffnen."],
+        ["Man muss den Antrag einreichen.", "?Der Antrag muss eingereicht werden.", "?Der Antrag ist einzureichen."],
+        ["Man kann den Termin verschieben.", "?Der Termin kann verschoben werden.", "?Der Termin lässt sich verschieben."]
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De man a pasiva",
+      "title_de": "Von man zum Passiv",
+      "icon": "🔁",
+      "es": "Escribe la frase en pasiva con el mismo modal y el mismo tiempo. Ojo: el acusativo pasa a nominativo.",
+      "de": "Schreib den Satz im Passiv mit Modalverb.",
+      "items": [
+        { "q": "Man muss die Wohnung putzen.", "a": "Die Wohnung muss geputzt werden." },
+        { "q": "Man darf hier nicht fotografieren.", "a": "Hier darf nicht fotografiert werden." },
+        { "q": "Man soll den Müll trennen.", "a": "Der Müll soll getrennt werden." },
+        { "q": "Man kann die Tickets online kaufen.", "a": "Die Tickets können online gekauft werden." },
+        { "q": "Man musste den Zug evakuieren.", "a": "Der Zug musste evakuiert werden." },
+        { "q": "Man konnte den Fehler nicht finden.", "a": "Der Fehler konnte nicht gefunden werden." },
+        { "q": "Man muss die Kollegen informieren.", "a": "Die Kollegen müssen informiert werden." },
+        { "q": "Man muss das Paket bei der Post abholen.", "a": "Das Paket muss bei der Post abgeholt werden." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Estilo cartel: sein + zu",
+      "title_de": "Im Amtsstil: sein + zu",
+      "icon": "📌",
+      "es": "Escribe la frase con sein + zu + infinitivo.",
+      "de": "Schreib den Satz mit sein + zu + Infinitiv.",
+      "items": [
+        { "q": "Die Gebühr muss bar bezahlt werden.", "a": "Die Gebühr ist bar zu bezahlen." },
+        { "q": "Der Ausweis muss immer mitgebracht werden.", "a": "Der Ausweis ist immer mitzubringen." },
+        { "q": "Das kann nicht geändert werden.", "a": "Das ist nicht zu ändern." },
+        { "q": "Die Unterlagen müssen bis Montag eingereicht werden.", "a": "Die Unterlagen sind bis Montag einzureichen." },
+        { "q": "Der Lärm kann kaum ertragen werden.", "a": "Der Lärm ist kaum zu ertragen." },
+        { "q": "Die Hausordnung muss beachtet werden.", "a": "Die Hausordnung ist zu beachten." },
+        { "q": "Die Haustür muss nachts abgeschlossen werden.", "a": "Die Haustür ist nachts abzuschließen." },
+        { "q": "Das Formular muss unterschrieben werden.", "a": "Das Formular ist zu unterschreiben." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Se puede: lassen sich y -bar",
+      "title_de": "lassen sich und -bar",
+      "icon": "🧩",
+      "es": "Escribe cada frase de dos maneras: con lassen sich y con un adjetivo en -bar.",
+      "de": "Schreib jeden Satz zweimal: mit lassen sich und mit -bar.",
+      "labels": ["lassen sich", "-bar"],
+      "items": [
+        { "q": "Das Problem kann gelöst werden.", "a": ["Das Problem lässt sich lösen.", "Das Problem ist lösbar."] },
+        { "q": "Das Projekt kann gemacht werden.", "a": ["Das Projekt lässt sich machen.", "Das Projekt ist machbar."] },
+        { "q": "Die Schrift kann kaum gelesen werden.", "a": ["Die Schrift lässt sich kaum lesen.", "Die Schrift ist kaum lesbar."] },
+        { "q": "Der Fehler kann leicht erklärt werden.", "a": ["Der Fehler lässt sich leicht erklären.", "Der Fehler ist leicht erklärbar."] },
+        { "q": "Der Schrank kann nicht verschoben werden.", "a": ["Der Schrank lässt sich nicht verschieben.", "Der Schrank ist nicht verschiebbar."] },
+        { "q": "Das Handy kann nicht repariert werden.", "a": ["Das Handy lässt sich nicht reparieren.", "Das Handy ist nicht reparierbar."] }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Me lo mandan: bekommen",
+      "title_de": "Das bekommen-Passiv",
+      "icon": "📦",
+      "es": "Convierte la persona en dativo en sujeto con bekommen. Mantén el tiempo verbal.",
+      "de": "Schreib die Sätze mit bekommen + Partizip II.",
+      "items": [
+        { "q": "Mir wird das Essen geliefert.", "a": "Ich bekomme das Essen geliefert." },
+        { "q": "Lena wird die Reise bezahlt.", "a": "Lena bekommt die Reise bezahlt." },
+        { "q": "Uns wird alles erklärt.", "a": "Wir bekommen alles erklärt." },
+        { "q": "Jonas wurde ein Fahrrad geschenkt.", "a": "Jonas bekam ein Fahrrad geschenkt." },
+        { "q": "Dir werden die Kosten erstattet.", "a": "Du bekommst die Kosten erstattet." },
+        { "q": "Den Kunden wird die Ware nach Hause geschickt.", "a": "Die Kunden bekommen die Ware nach Hause geschickt." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Tres verbos al final",
+      "title_de": "Drei Verben am Ende",
+      "icon": "🧱",
+      "es": "Ordena. Recuerda: en subordinada, participio → werden → modal.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "Lena sagt, dass / werden / der Bericht / muss / heute / geschickt", "a": "Lena sagt, dass der Bericht heute geschickt werden muss." },
+        { "q": "Ich weiß nicht, ob / darf / hier / werden / geparkt", "a": "Ich weiß nicht, ob hier geparkt werden darf." },
+        { "q": "Herr Weber meint, dass / verschoben / das Meeting / kann / werden", "a": "Herr Weber meint, dass das Meeting verschoben werden kann." },
+        { "q": "Frau Schmidt sagt, dass / getrennt / muss / der Müll / werden", "a": "Frau Schmidt sagt, dass der Müll getrennt werden muss." },
+        { "q": "Leider ist klar, dass / nicht / gelöst / konnte / das Problem / werden", "a": "Leider ist klar, dass das Problem nicht gelöst werden konnte." },
+        { "q": "Wir warten, weil / repariert / der Drucker / werden / muss", "a": "Wir warten, weil der Drucker repariert werden muss." },
+        { "q": "muss / bis Freitag / Die Wohnung / werden / geputzt", "a": "Die Wohnung muss bis Freitag geputzt werden." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Die Miete muss bis zum Dritten bezahlt wird.", "a": "Die Miete muss bis zum Dritten bezahlt werden." },
+        { "q": "Ich glaube, dass der Vertrag unterschrieben muss werden.", "a": "Ich glaube, dass der Vertrag unterschrieben werden muss." },
+        { "q": "Das Formular ist bis Montag zu ausfüllen.", "a": "Das Formular ist bis Montag auszufüllen." },
+        { "q": "Die Tür lässt nicht öffnen.", "a": "Die Tür lässt sich nicht öffnen." },
+        { "q": "Man muss der Antrag online einreichen.", "a": "Man muss den Antrag online einreichen." },
+        { "q": "Ich werde das Essen nach Hause geliefert.", "a": "Ich bekomme das Essen nach Hause geliefert." },
+        { "q": "Hier dürfen nicht geraucht werden.", "a": "Hier darf nicht geraucht werden." },
+        { "q": "Als ich kam, wurde das Büro schon seit einer Stunde geschlossen.", "a": "Als ich kam, war das Büro schon seit einer Stunde geschlossen." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En «Die Rechnung muss bezahlt werden», werden va en infinitivo al final.", "a": true },
+        { "q": "«Die Tür ist geöffnet» describe la acción de abrir la puerta.", "a": false, "why": "es un estado: la puerta está abierta" },
+        { "q": "«Das ist nicht zu ändern» significa «no hay que cambiarlo».", "a": false, "why": "significa «no se puede cambiar»" },
+        { "q": "«Das Formular ist auszufüllen» significa que tienes que rellenarlo.", "a": true },
+        { "q": "lösbar significa «que tiene solución».", "a": true },
+        { "q": "Con man, el complemento pasa a nominativo: «Man muss der Antrag einreichen».", "a": false, "why": "sigue en acusativo: den Antrag" },
+        { "q": "«Ich bekomme das Paket geschickt» = «Me mandan el paquete».", "a": true },
+        { "q": "En subordinada el orden es participio + modal + werden.", "a": false, "why": "participio + werden + modal" },
+        { "q": "«bekommen» significa «convertirse».", "a": false, "why": "significa «recibir»; convertirse = werden" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Si hay una pista entre paréntesis, úsala.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "La factura tiene que pagarse hoy.", "a": "Die Rechnung muss heute bezahlt werden." },
+        { "q": "El Späti ya está cerrado.", "a": "Der Späti ist schon geschlossen." },
+        { "q": "Este problema se puede resolver. <i>(lassen)</i>", "a": "Dieses Problem lässt sich lösen." },
+        { "q": "Aquí no se puede aparcar. <i>(pasiva con dürfen)</i>", "a": "Hier darf nicht geparkt werden." },
+        { "q": "El proyecto es factible.", "a": "Das Projekt ist machbar." },
+        { "q": "Hay que respetar las normas de la casa. <i>(sein + zu)</i>", "a": "Die Hausordnung ist zu beachten." },
+        { "q": "Me reembolsan los gastos. <i>(bekommen)</i>", "a": "Ich bekomme die Kosten erstattet." },
+        { "q": "Nadie sabe si la reunión se puede aplazar. <i>(pasiva con können)</i>", "a": "Niemand weiß, ob das Meeting verschoben werden kann." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Frau Schmidt ha colgado un cartel en la escalera. Léelo y contesta.",
+      "de": "Lies den Aushang und beantworte die Fragen.",
+      "text_title": "Aushang im Treppenhaus",
+      "text": [
+        "Liebe Mieterinnen und Mieter, leider muss ich Sie wieder an unsere Hausordnung erinnern. Sie ist von allen Bewohnern zu beachten, auch von der WG im dritten Stock!",
+        "1. Der Müll muss richtig getrennt werden. Glas ist nicht in die gelbe Tonne zu werfen. 2. Die Haustür ist ab 22 Uhr abzuschließen. 3. Im Hof darf nicht gegrillt werden.",
+        "Außerdem ist die Waschmaschine im Keller kaputt. Laut Techniker lässt sich das Problem erst nächste Woche lösen. Bis dahin ist der Keller geschlossen. Vielen Dank für Ihr Verständnis! H. Schmidt"
+      ],
+      "items": [
+        { "q": "Las normas solo valen para la WG del tercero.", "tf": true, "a": false, "why": "Sie ist von allen Bewohnern zu beachten." },
+        { "q": "A partir de las 22 h hay que cerrar la puerta de casa con llave.", "tf": true, "a": true },
+        { "q": "En el patio se puede hacer barbacoa.", "tf": true, "a": false, "why": "Im Hof darf nicht gegrillt werden." },
+        { "q": "«Der Keller ist geschlossen»: ¿acción o estado?", "a": "Estado (sein + participio): el sótano está cerrado." },
+        { "q": "Reescribe con pasiva y modal: «Glas ist nicht in die gelbe Tonne zu werfen.»", "a": "Glas darf nicht in die gelbe Tonne geworfen werden." },
+        { "q": "¿Qué significa «das Problem lässt sich erst nächste Woche lösen»?", "a": "Que el problema no se puede arreglar hasta la semana que viene (= kann erst nächste Woche gelöst werden)." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe tus propias frases con las formas del mapa.",
+      "de": "Schreib eigene Sätze.",
+      "items": [
+        { "q": "Escribe 3 normas para tu WG con muss / darf … werden.", "lines": 2, "a": "Ej.: Das Bad muss jeden Samstag geputzt werden. Nach 22 Uhr darf keine laute Musik gespielt werden." },
+        { "q": "Escribe un cartel para la cocina de la oficina con 2 frases con sein + zu.", "lines": 2, "a": "Ej.: Die Tassen sind sofort zu spülen. Der Kühlschrank ist jeden Freitag leer zu machen." },
+        { "q": "Contesta a Herr Weber, que pregunta si el proyecto llega a tiempo. Usa lassen sich y un adjetivo en -bar.", "lines": 2, "a": "Ej.: Sehr geehrter Herr Weber, das lässt sich bis Freitag machen. Der Zeitplan ist machbar." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Formo la pasiva con modal: Das muss gemacht werden.", "de": "Ich kann das Passiv mit Modalverb bilden." },
+    { "es": "Pongo bien tres verbos al final: …, dass es gemacht werden muss.", "de": "Ich kenne die Wortstellung im Nebensatz." },
+    { "es": "Distingo la acción (wird geöffnet) del estado (ist geöffnet).", "de": "Ich unterscheide Vorgangs- und Zustandspassiv." },
+    { "es": "Entiendo sein + zu en cartas y carteles: Das ist bis Montag abzugeben.", "de": "Ich verstehe sein + zu in Briefen und Aushängen." },
+    { "es": "Digo «se puede» con lassen sich y con -bar: Das lässt sich machen, das ist machbar.", "de": "Ich sage „man kann“ mit lassen sich und -bar." },
+    { "es": "Uso man al hablar y bekommen para «me lo mandan, me lo pagan».", "de": "Ich benutze man und das bekommen-Passiv." }
+  ]
+}

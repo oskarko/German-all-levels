@@ -1,0 +1,1452 @@
+{
+  "id": "B2-03",
+  "level": "B2",
+  "kind": "grammar",
+  "title": "SI HUBIERA…",
+  "file_title": "Konjunktiv II pasado",
+  "subtitle": "Konjunktiv II der Vergangenheit · lo que pudo ser y no fue",
+  "icon": "🕰️",
+  "map": {
+    "center": "Para lo que <b>pudo ser y no fue</b>: <b>hätte/wäre + participio</b>. Wenn ich das gewusst hätte… = Si lo hubiera sabido… 🕰️",
+    "listen": "hätte ich das gewusst",
+    "nodes": [
+      {
+        "title": "La receta",
+        "icon": "🧪",
+        "color": "blue",
+        "rows": [
+          [
+            "<b>hätte</b> + participio",
+            "hätte gemacht"
+          ],
+          [
+            "<b>wäre</b> + participio",
+            "wäre gegangen"
+          ]
+        ],
+        "after": "= hubiera hecho / habría hecho"
+      },
+      {
+        "title": "¿hätte o wäre?",
+        "icon": "⚖️",
+        "color": "green",
+        "items": [
+          "Igual que en el Perfekt:",
+          "ich <b>bin</b> gegangen → ich <b>wäre</b> gegangen",
+          "ich <b>habe</b> gesagt → ich <b>hätte</b> gesagt"
+        ]
+      },
+      {
+        "title": "Si hubiera…, habría…",
+        "icon": "🚆",
+        "color": "purple",
+        "html": "Wenn ich früher <b>losgefahren wäre</b>, <b>hätte</b> ich den Zug nicht <b>verpasst</b>."
+      },
+      {
+        "title": "Con modales",
+        "icon": "🔧",
+        "color": "orange",
+        "rows": [
+          [
+            "hätte … machen <b>müssen</b>",
+            "tendría que haber"
+          ],
+          [
+            "hätte … machen <b>sollen</b>",
+            "debería haber"
+          ],
+          [
+            "hätte … machen <b>können</b>",
+            "podría haber"
+          ]
+        ]
+      },
+      {
+        "title": "Reproches y ¡ojalá!",
+        "icon": "😤",
+        "color": "red",
+        "items": [
+          "Du hättest anrufen können!",
+          "Hätte ich <b>doch</b> nur gefragt!",
+          "Ich wünschte, ich wäre geblieben."
+        ]
+      },
+      {
+        "title": "Sin wenn · als ob · fast",
+        "icon": "🎭",
+        "color": "teal",
+        "items": [
+          "<b>Hätte</b> ich das gewusst, …",
+          "als <b>wäre</b> nichts passiert",
+          "<b>Fast</b> hätte ich… = casi…"
+        ],
+        "art": "🙈"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": [
+        "Du hättest anrufen <s>gekonnt</s>."
+      ],
+      "good": [
+        "Du hättest anrufen <b>können</b>. 📞"
+      ],
+      "note": "Con modal, doble infinitivo: el modal no va en participio, sino en infinitivo, al final del todo."
+    },
+    "mini": {
+      "es": "Completa con el Konjunktiv II pasado:",
+      "de": "Ergänze den Konjunktiv II der Vergangenheit.",
+      "items": [
+        {
+          "q": "🤷 Wenn ich das gewusst ___, …",
+          "a": "hätte"
+        },
+        {
+          "q": "🏃 Ich ___ gern mitgekommen.",
+          "a": "wäre"
+        },
+        {
+          "q": "📞 Du hättest anrufen ___! (können)",
+          "a": "können"
+        },
+        {
+          "q": "🚆 Fast hätte ich den Zug ___. (verpassen)",
+          "a": "verpasst"
+        },
+        {
+          "q": "🎭 Er tut so, als ___ nichts passiert.",
+          "a": "wäre"
+        }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el Konjunktiv II pasado?",
+      "title_de": "Was ist der Konjunktiv II der Vergangenheit?",
+      "icon": "🔎",
+      "es": "En → B1-11 soñabas en presente: «si fuera rico, viajaría». Ahora toca mirar atrás: «si lo <b>hubiera sabido</b>, <b>habría venido</b>». Es el modo de <mark>lo que pudo pasar y no pasó</mark>: arrepentimientos, reproches, «casi» y «como si». La buena noticia: en alemán no hay que distinguir «hubiera» y «habría». Las dos cosas son lo mismo: <b>hätte</b> o <b>wäre</b> + el <b>participio</b> (la forma del Perfekt: gemacht = hecho, gegangen = ido).",
+      "de": "Mit dem Konjunktiv II der Vergangenheit sprechen wir über Dinge, die nicht passiert sind: Wenn ich das gewusst hätte, wäre ich gekommen.",
+      "formula": [
+        "Wenn ich das *gewusst hätte*, …",
+        "… *wäre* ich *gekommen*."
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · ¿Ahora o antes?",
+      "title_de": "Gegenwart oder Vergangenheit?",
+      "icon": "⏳",
+      "es": "Compara: «Wenn ich Zeit <b>hätte</b>, würde ich kommen» = si tuviera tiempo, vendría (hoy no tengo, hoy no voy). «Wenn ich Zeit <b>gehabt hätte</b>, <b>wäre</b> ich <b>gekommen</b>» = si hubiera tenido tiempo, habría venido (ayer no tuve, ayer no fui). Es igual de irreal, pero <mark>la oportunidad ya pasó</mark>. Truco: si en español te sale «hubiera / habría + -do», en alemán toca participio.",
+      "de": "Konjunktiv II Gegenwart: Wenn ich Zeit hätte … Konjunktiv II Vergangenheit: Wenn ich Zeit gehabt hätte …",
+      "formula": [
+        "hätte Zeit → *hoy* ☁️",
+        "hätte Zeit *gehabt* → *ayer* 🕰️"
+      ],
+      "examples": [
+        {
+          "de": "Wenn ich Zeit hätte, würde ich kommen.",
+          "es": "Si tuviera tiempo, vendría. (Hoy.)",
+          "icon": "☁️"
+        },
+        {
+          "de": "Wenn ich Zeit gehabt hätte, wäre ich gekommen.",
+          "say": "ven iç tsait guəhápt hétə, véerə iç guəkómən",
+          "es": "Si hubiera tenido tiempo, habría venido. (Ayer.)",
+          "icon": "🕰️"
+        },
+        {
+          "de": "Gestern wäre ich gern zur Party gekommen.",
+          "es": "Ayer me habría encantado ir a la fiesta.",
+          "icon": "🎉"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · La receta: hätte/wäre + participio",
+      "title_de": "hätte/wäre + Partizip II",
+      "icon": "🧪",
+      "es": "Coge el Plusquamperfekt (→ B1-05) y ponle <mark>puntitos</mark>: ich hatte gemacht → ich <b>hätte</b> gemacht; ich war gegangen → ich <b>wäre</b> gegangen. hätte/wäre se conjuga y va en la posición del verbo; el participio se va <b>al final</b>. Y vale para las dos mitades de la frase: «hätte gemacht» es «hubiera hecho» y también «habría hecho». <i>Existe «würde … gemacht haben», pero suena pesadísimo: olvídalo.</i>",
+      "de": "Plusquamperfekt + Umlaut: hatte → hätte, war → wäre. Das Partizip steht am Ende.",
+      "formula": [
+        "hatte gemacht + ¨ → *hätte gemacht*",
+        "war gegangen + ¨ → *wäre gegangen*"
+      ],
+      "examples": [
+        {
+          "de": "Das hätte ich nie gedacht.",
+          "es": "Nunca lo habría pensado.",
+          "icon": "😮"
+        },
+        {
+          "de": "Wir wären gern länger geblieben.",
+          "es": "Nos habríamos quedado más tiempo con gusto.",
+          "icon": "🏖️"
+        },
+        {
+          "de": "Das hätte ich auch gemacht.",
+          "es": "Yo también lo habría hecho.",
+          "icon": "🤝"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · ¿hätte o wäre?",
+      "title_de": "hätte oder wäre?",
+      "icon": "⚖️",
+      "color": "green",
+      "es": "Exactamente como en el Perfekt (→ A2-04): si dices «ich <b>bin</b> …», aquí dices «ich <b>wäre</b> …». Llevan <b>wäre</b> los verbos de <mark>movimiento</mark> (gehen, fahren, kommen, fliegen, umziehen), de <mark>cambio de estado</mark> (aufstehen, einschlafen, sterben) y los tres rebeldes <b>sein, bleiben, passieren</b>. Todo lo demás, <b>hätte</b>. Ojo con sein: «habría sido» = <b>wäre … gewesen</b> (Das wäre schön gewesen).",
+      "de": "Wie im Perfekt: Bewegung, Zustandswechsel, sein, bleiben, passieren → wäre. Alle anderen → hätte.",
+      "formula": [
+        "ich *bin* eingeschlafen → ich *wäre* eingeschlafen",
+        "ich *habe* gesagt → ich *hätte* gesagt"
+      ],
+      "examples": [
+        {
+          "de": "Ich wäre fast eingeschlafen.",
+          "es": "Casi me quedo dormido.",
+          "icon": "😴"
+        },
+        {
+          "de": "Was wäre passiert, wenn du nicht gekommen wärst?",
+          "say": "vas véerə pasíiat, ven du niçt guəkómən veeast",
+          "es": "¿Qué habría pasado si no hubieras venido?",
+          "icon": "😱"
+        },
+        {
+          "de": "Ohne dich wäre ich nie nach Berlin gezogen.",
+          "es": "Sin ti nunca me habría mudado a Berlín.",
+          "icon": "🏙️"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Si hubiera…, habría…",
+      "title_de": "Irreale Bedingung in der Vergangenheit",
+      "icon": "🚆",
+      "color": "purple",
+      "es": "La frase completa tiene dos mitades, y <mark>las dos van en Konjunktiv II pasado</mark>. En la parte con <b>wenn</b> (subordinada), todo el verbo se va al final: primero el participio, luego hätte/wäre. Detrás de la coma empieza la otra mitad <b>con el verbo</b>: hätte/wäre … participio. El error español típico es dejar la condición en indicativo (<s>Wenn ich das wusste</s>): «si lo hubiera sabido» pide <b>gewusst hätte</b>.",
+      "de": "Beide Teile stehen im Konjunktiv II der Vergangenheit. Im wenn-Satz steht das Verb am Ende.",
+      "formula": [
+        "Wenn ich das *gewusst hätte*, + *hätte* ich dich *angerufen*."
+      ],
+      "examples": [
+        {
+          "de": "Wenn ich früher losgefahren wäre, hätte ich den Zug nicht verpasst.",
+          "es": "Si hubiera salido antes, no habría perdido el tren.",
+          "icon": "🚆"
+        },
+        {
+          "de": "Wenn du mich gefragt hättest, hätte ich dir geholfen.",
+          "es": "Si me hubieras preguntado, te habría ayudado.",
+          "icon": "🙋"
+        },
+        {
+          "de": "Wenn es nicht geregnet hätte, wären wir an den See gefahren.",
+          "es": "Si no hubiera llovido, habríamos ido al lago.",
+          "icon": "🌧️"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Mezclas: ayer → hoy",
+      "title_de": "Gemischte Zeiten",
+      "icon": "🔀",
+      "es": "A veces el pasado tiene consecuencias <b>hoy</b>: «si hubiera estudiado Medicina, <em>ahora sería</em> médica». Entonces mezclas: la mitad del pasado con participio y la del presente como en → B1-11 (wäre, hätte, würde + infinitivo). Funciona también al revés: «si no fuera tan despistado (siempre), no habría perdido la llave (ayer)». <mark>Cada mitad lleva su tiempo.</mark>",
+      "de": "Vergangenheit → Folge in der Gegenwart: Wenn ich Medizin studiert hätte, wäre ich jetzt Ärztin.",
+      "formula": [
+        "pasado: *studiert hätte* + presente: *wäre* ich *jetzt* …"
+      ],
+      "examples": [
+        {
+          "de": "Wenn ich damals Deutsch gelernt hätte, wäre jetzt alles einfacher.",
+          "es": "Si entonces hubiera aprendido alemán, ahora todo sería más fácil.",
+          "icon": "📚"
+        },
+        {
+          "de": "Wenn Jonas nicht so chaotisch wäre, hätte er den Schlüssel nicht verloren.",
+          "es": "Si Jonas no fuera tan desastre, no habría perdido la llave.",
+          "icon": "🔑"
+        },
+        {
+          "de": "Wenn wir gestern nicht so lange gefeiert hätten, wären wir heute nicht so müde.",
+          "es": "Si ayer no hubiéramos estado de fiesta hasta tan tarde, hoy no estaríamos tan cansados.",
+          "icon": "🥱"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Con modales: el doble infinitivo",
+      "title_de": "Modalverben: doppelter Infinitiv",
+      "icon": "🔧",
+      "color": "orange",
+      "es": "«Tendría que haberlo hecho», «debería haber llamado», «podría haber venido»: el alemán lo dice con <b>hätte</b> + infinitivo + <b>modal en infinitivo</b>, los dos al final. Nada de participio del modal (<s>gekonnt</s>, <s>gemusst</s>): es el <mark>doble infinitivo</mark>, como el de «Ich habe das Auto reparieren lassen» (→ B1-17). Y con modal siempre <b>hätte</b>, aunque el verbo sea de movimiento: ich <b>hätte</b> gehen müssen.",
+      "de": "hätte + Infinitiv + Modalverb im Infinitiv: Ich hätte früher anfangen sollen. Mit Modalverb immer hätte.",
+      "formula": [
+        "müssen → *hätte* … *machen müssen*",
+        "sollen → *hätte* … *machen sollen*",
+        "können → *hätte* … *machen können*"
+      ],
+      "examples": [
+        {
+          "de": "Ich hätte früher anfangen sollen.",
+          "es": "Debería haber empezado antes.",
+          "icon": "⏰"
+        },
+        {
+          "de": "Du hättest mich anrufen können!",
+          "es": "¡Podrías haberme llamado!",
+          "icon": "📞"
+        },
+        {
+          "de": "Er hätte zum Arzt gehen müssen.",
+          "es": "Tendría que haber ido al médico.",
+          "icon": "🩺"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · En subordinada, hätte se adelanta",
+      "title_de": "Nebensatz: hätte vor dem doppelten Infinitiv",
+      "icon": "🏃",
+      "es": "Aquí está la trampa de nivel B2. En una subordinada (con dass, weil, wenn…) el verbo conjugado suele ir al final. Pero con doble infinitivo, <b>hätte</b> se cuela <mark>delante de los dos infinitivos</mark>: «…, dass ich mehr <b>hätte</b> lernen müssen». No «<s>lernen müssen hätte</s>». Piensa que los dos infinitivos son un bloque inseparable y hätte no se atreve a meterse detrás. <i>En Austria se oye «lernen hätte müssen», pero el estándar es el de arriba.</i>",
+      "de": "Im Nebensatz steht hätte vor den zwei Infinitiven: …, dass ich mehr hätte lernen müssen.",
+      "formula": [
+        "…, dass ich mehr + *hätte* + *lernen müssen*."
+      ],
+      "examples": [
+        {
+          "de": "Ich weiß, dass ich mehr hätte lernen müssen.",
+          "es": "Sé que tendría que haber estudiado más.",
+          "icon": "📖"
+        },
+        {
+          "de": "Lena sagt, dass wir früher hätten fragen sollen.",
+          "es": "Lena dice que deberíamos haber preguntado antes.",
+          "icon": "💬"
+        },
+        {
+          "de": "Wenn ich hätte bleiben können, wäre ich geblieben.",
+          "es": "Si hubiera podido quedarme, me habría quedado.",
+          "icon": "🏠"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Reproches y arrepentimientos",
+      "title_de": "Vorwürfe und Bedauern",
+      "icon": "😤",
+      "color": "red",
+      "es": "Aquí es donde más lo vas a oír. <b>Reproche</b>: Du hättest … sollen/können! Con la partícula <b>auch</b> (→ B2-02) suena aún más picado: «Das hättest du mir auch früher sagen können!». <b>Arrepentimiento</b>: Ich hätte … sollen. <b>¡Ojalá!</b> (deseo imposible): <mark>Hätte ich doch / bloß / nur …!</mark>, Wenn ich doch nur … hätte! o Ich wünschte, ich hätte / wäre … (→ B1-11 para el presente).",
+      "de": "Vorwurf: Du hättest anrufen können! Bedauern: Ich hätte fragen sollen. Wunsch: Hätte ich doch …! Ich wünschte, ich hätte …",
+      "formula": [
+        "Du *hättest* … *können*! → reproche",
+        "*Hätte* ich *doch* …! → ¡ojalá!"
+      ],
+      "examples": [
+        {
+          "de": "Das hättest du mir auch früher sagen können!",
+          "es": "¡Ya me lo podrías haber dicho antes!",
+          "icon": "😠"
+        },
+        {
+          "de": "Hätte ich bloß nicht so viel getrunken!",
+          "es": "¡Ojalá no hubiera bebido tanto!",
+          "icon": "🍺"
+        },
+        {
+          "de": "Ich wünschte, ich wäre zu Hause geblieben.",
+          "es": "Ojalá me hubiera quedado en casa.",
+          "icon": "🛋️"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 9,
+      "title": "9 · Sin wenn, y el «casi»",
+      "title_de": "Ohne wenn · fast / beinahe",
+      "icon": "✂️",
+      "color": "teal",
+      "es": "Puedes borrar el <b>wenn</b>: entonces <mark>hätte/wäre salta a la primera posición</mark>, como en una pregunta: «<b>Hätte</b> ich das gewusst, wäre ich gekommen». Y un regalo: el «<b>casi</b>» español va en presente («casi pierdo el tren»), pero en alemán es algo que no pasó: <b>Fast / Beinahe hätte ich</b> den Zug verpasst.",
+      "de": "Ohne wenn steht hätte/wäre am Anfang: Hätte ich das gewusst, … Fast hätte ich den Zug verpasst.",
+      "formula": [
+        "*Hätte* ich das gewusst, …",
+        "casi pierdo → *Fast hätte* ich … *verpasst*"
+      ],
+      "examples": [
+        {
+          "de": "Hätte ich das gewusst, wäre ich nicht gekommen.",
+          "es": "Si lo hubiera sabido, no habría venido.",
+          "icon": "🙄"
+        },
+        {
+          "de": "Wäre der Zug pünktlich gewesen, hätten wir das Meeting nicht verpasst.",
+          "es": "Si el tren hubiera sido puntual, no nos habríamos perdido la reunión.",
+          "icon": "🚉"
+        },
+        {
+          "de": "Fast hätte ich den Termin vergessen!",
+          "es": "¡Casi se me olvida la cita!",
+          "icon": "📅"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 10,
+      "title": "10 · als ob + pasado: «como si hubiera…»",
+      "title_de": "als ob + Konjunktiv II der Vergangenheit",
+      "icon": "🎭",
+      "es": "«Hace como si no hubiera oído nada»: <b>als ob</b> + … participio + hätte/wäre al final. O la versión corta, sin ob: <b>als</b> + hätte/wäre <mark>justo detrás</mark> + … participio. Usa el presente (als ob er krank wäre, → B1-11) para algo que finge <i>ahora</i>, y el pasado para algo que finge que <i>ya ocurrió</i>. Las demás conjunciones de este tipo están en → B2-07.",
+      "de": "als ob … gehört hätte / als hätte … gehört: Er tut so, als hätte er nichts gehört.",
+      "formula": [
+        "als ob er nichts *gehört hätte*",
+        "als *hätte* er nichts *gehört*"
+      ],
+      "examples": [
+        {
+          "de": "Jonas tut so, als ob er schon abgewaschen hätte.",
+          "es": "Jonas hace como si ya hubiera fregado.",
+          "icon": "🍽️"
+        },
+        {
+          "de": "Du siehst aus, als hättest du die ganze Nacht nicht geschlafen.",
+          "es": "Tienes cara de no haber dormido en toda la noche.",
+          "icon": "🧟"
+        },
+        {
+          "de": "Herr Weber redet, als wäre nichts passiert.",
+          "es": "El señor Weber habla como si no hubiera pasado nada.",
+          "icon": "👔"
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Todas las formas",
+      "title_de": "Alle Formen auf einen Blick",
+      "icon": "🧭",
+      "head": [
+        "Persona",
+        "con haben (machen)",
+        "con sein (gehen)",
+        "con modal (machen müssen)"
+      ],
+      "rows": [
+        [
+          "ich",
+          "hätte gemacht",
+          "wäre gegangen",
+          "hätte machen müssen"
+        ],
+        [
+          "du",
+          "hättest gemacht",
+          "wär(e)st gegangen",
+          "hättest machen müssen"
+        ],
+        [
+          "er / sie / es",
+          "hätte gemacht",
+          "wäre gegangen",
+          "hätte machen müssen"
+        ],
+        [
+          "wir",
+          "hätten gemacht",
+          "wären gegangen",
+          "hätten machen müssen"
+        ],
+        [
+          "ihr",
+          "hättet gemacht",
+          "wär(e)t gegangen",
+          "hättet machen müssen"
+        ],
+        [
+          "sie / Sie",
+          "hätten gemacht",
+          "wären gegangen",
+          "hätten machen müssen"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Del español al alemán",
+      "title_de": "Vom Spanischen ins Deutsche",
+      "icon": "🇪🇸",
+      "head": [
+        "Español",
+        "Alemán",
+        "Ejemplo"
+      ],
+      "rows": [
+        [
+          "si hubiera hecho / habría hecho",
+          "hätte … gemacht",
+          "Wenn ich das gewusst hätte, hätte ich geholfen."
+        ],
+        [
+          "tendría que haber hecho",
+          "hätte … machen müssen",
+          "Ich hätte es wissen müssen."
+        ],
+        [
+          "debería haber hecho",
+          "hätte … machen sollen",
+          "Du hättest fragen sollen."
+        ],
+        [
+          "podría haber hecho",
+          "hätte … machen können",
+          "Wir hätten ein Taxi nehmen können."
+        ],
+        [
+          "¡ojalá hubiera…!",
+          "Hätte ich doch …! · Ich wünschte, …",
+          "Hätte ich doch Nein gesagt!"
+        ],
+        [
+          "como si hubiera…",
+          "als ob … hätte · als hätte …",
+          "als hätte er nichts gehört"
+        ],
+        [
+          "casi + presente (casi me caigo)",
+          "fast / beinahe + hätte/wäre",
+          "Fast wäre ich hingefallen."
+        ]
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Frases hechas que oirás a diario",
+      "title_de": "Feste Wendungen",
+      "icon": "💬",
+      "wide": true,
+      "cols": 2,
+      "items": [
+        {
+          "de": "Das hätte ich nie gedacht.",
+          "es": "Nunca lo habría pensado.",
+          "icon": "😮"
+        },
+        {
+          "de": "Wer hätte das gedacht?",
+          "es": "¿Quién lo iba a decir?",
+          "icon": "🤯"
+        },
+        {
+          "de": "Das wäre nicht nötig gewesen!",
+          "es": "¡No hacía falta! (al recibir un regalo)",
+          "icon": "🎁"
+        },
+        {
+          "de": "Das hätte schiefgehen können.",
+          "es": "Podría haber salido mal.",
+          "icon": "😬"
+        },
+        {
+          "de": "Ich hätte es wissen müssen.",
+          "es": "Tendría que haberlo sabido.",
+          "icon": "🤦"
+        },
+        {
+          "de": "Um ein Haar wäre ich zu spät gekommen.",
+          "es": "Por un pelo llego tarde.",
+          "icon": "💇"
+        },
+        {
+          "de": "So, das hätten wir!",
+          "es": "¡Listo, ya está! (al acabar algo)",
+          "icon": "✅"
+        },
+        {
+          "de": "Hätte, hätte, Fahrradkette.",
+          "say": "hétə, hétə, fáaraatketə",
+          "es": "De nada sirve lamentarse (lit. «habría, habría, cadena de bici»).",
+          "icon": "🚲"
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {
+          "de": "Wenn ich gewusst hätte, dass Frau Schmidt heute kontrolliert, hätte ich den Müll getrennt.",
+          "es": "Si hubiera sabido que la señora Schmidt revisaba hoy, habría separado la basura.",
+          "icon": "🗑️"
+        },
+        {
+          "de": "Hätte die Bahn keine Verspätung gehabt, wäre ich pünktlich gewesen.",
+          "es": "Si el tren no hubiera llevado retraso, habría llegado puntual.",
+          "icon": "🚆"
+        },
+        {
+          "de": "Herr Weber: „Sie hätten mich vorher informieren müssen.“",
+          "es": "El señor Weber: «Tendría que haberme informado antes».",
+          "icon": "👔"
+        },
+        {
+          "de": "Mehmet, ohne deinen Döner wäre ich gestern verhungert!",
+          "es": "Mehmet, ¡sin tu döner ayer me habría muerto de hambre!",
+          "icon": "🥙"
+        },
+        {
+          "de": "Sophie wäre gern aufs Oktoberfest gegangen, aber sie war krank.",
+          "es": "A Sophie le habría encantado ir al Oktoberfest, pero estaba enferma.",
+          "icon": "🥨"
+        },
+        {
+          "de": "Wenn ich in Madrid geblieben wäre, hätte ich Lena nie kennengelernt.",
+          "es": "Si me hubiera quedado en Madrid, nunca habría conocido a Lena.",
+          "icon": "🇪🇸"
+        },
+        {
+          "de": "Das hättest du auch allein herausfinden können.",
+          "es": "Eso podrías haberlo averiguado tú solo.",
+          "icon": "🔍"
+        },
+        {
+          "de": "Ich wünschte, ich hätte mehr Fotos gemacht.",
+          "es": "Ojalá hubiera hecho más fotos.",
+          "icon": "📸"
+        },
+        {
+          "de": "Jonas tut so, als hätte er die Nachricht nicht gelesen.",
+          "es": "Jonas hace como si no hubiera leído el mensaje.",
+          "icon": "📱"
+        },
+        {
+          "de": "Wenn du „Dark“ gesehen hättest, wüsstest du, wovon ich rede.",
+          "es": "Si hubieras visto «Dark», sabrías de qué hablo.",
+          "icon": "📺"
+        },
+        {
+          "de": "Fast hätte ich Herrn Weber geduzt!",
+          "say": "fast hétə iç hern véeba guədúutst",
+          "es": "¡Casi tuteo al señor Weber!",
+          "icon": "😱"
+        },
+        {
+          "de": "Was hättest du an meiner Stelle gemacht?",
+          "es": "¿Qué habrías hecho tú en mi lugar?",
+          "icon": "🤔"
+        }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "error",
+      "items": [
+        {
+          "bad": "Ich hätte gestern gekommen.",
+          "good": "Ich <b>wäre</b> gestern gekommen.",
+          "why": "kommen hace el Perfekt con sein (ich bin gekommen), así que aquí va wäre.",
+          "why_de": "kommen → ich bin gekommen → ich wäre gekommen."
+        },
+        {
+          "bad": "Du hättest mich anrufen gekonnt.",
+          "good": "Du hättest mich anrufen <b>können</b>.",
+          "why": "Con modal no hay participio: doble infinitivo.",
+          "why_de": "Doppelter Infinitiv: anrufen können."
+        },
+        {
+          "bad": "Er wäre zum Arzt gehen müssen.",
+          "good": "Er <b>hätte</b> zum Arzt gehen müssen.",
+          "why": "Con modal siempre hätte, aunque el verbo sea de movimiento.",
+          "why_de": "Mit Modalverb immer hätte."
+        },
+        {
+          "bad": "Wenn ich das wusste, hätte ich geholfen.",
+          "good": "Wenn ich das <b>gewusst hätte</b>, hätte ich geholfen.",
+          "why": "«Si lo hubiera sabido»: la condición también va en Konjunktiv II pasado. wusste es indicativo («sabía»).",
+          "why_de": "Auch der wenn-Satz steht im Konjunktiv II."
+        },
+        {
+          "bad": "Wenn ich hätte mehr Zeit gehabt, …",
+          "good": "Wenn ich mehr Zeit <b>gehabt hätte</b>, …",
+          "why": "Con wenn, el verbo conjugado va al final (solo se adelanta con doble infinitivo).",
+          "why_de": "Im wenn-Satz steht hätte am Ende."
+        },
+        {
+          "bad": "…, dass ich mehr lernen müssen hätte.",
+          "good": "…, dass ich mehr <b>hätte lernen müssen</b>.",
+          "why": "Con doble infinitivo, hätte va delante de los dos infinitivos.",
+          "why_de": "hätte steht vor dem doppelten Infinitiv."
+        },
+        {
+          "bad": "Fast verpasse ich gestern den Zug.",
+          "good": "Fast <b>hätte</b> ich gestern den Zug <b>verpasst</b>.",
+          "why": "El «casi pierdo» español va en presente; en alemán, como no pasó, es Konjunktiv II pasado.",
+          "why_de": "fast + Konjunktiv II: Es ist nicht passiert."
+        },
+        {
+          "bad": "Er tut so, als hätte er nichts gehört hat.",
+          "good": "Er tut so, als <b>hätte</b> er nichts <b>gehört</b>.",
+          "why": "Un solo verbo conjugado. Con als (sin ob), hätte va justo detrás y el participio al final.",
+          "why_de": "als + hätte + … + Partizip."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "La reunión perdida",
+      "title_de": "Das verpasste Meeting",
+      "lines": [
+        {
+          "who": "Lena",
+          "de": "Wo warst du heute Morgen? Herr Weber hat dich gesucht.",
+          "es": "¿Dónde estabas esta mañana? El señor Weber te estaba buscando."
+        },
+        {
+          "who": "Tú",
+          "de": "Die Bahn! Wenn ich den früheren Zug genommen hätte, wäre ich pünktlich gewesen.",
+          "es": "¡El tren! Si hubiera cogido el tren anterior, habría llegado puntual."
+        },
+        {
+          "who": "Lena",
+          "de": "Du hättest mir wenigstens schreiben können!",
+          "es": "¡Al menos podrías haberme escrito!"
+        },
+        {
+          "who": "Tú",
+          "de": "Ich weiß, ich hätte dir Bescheid sagen sollen. Aber mein Akku war leer.",
+          "es": "Lo sé, tendría que haberte avisado. Pero no tenía batería."
+        },
+        {
+          "who": "Lena",
+          "de": "Hätte ich das gewusst, hätte ich dich entschuldigt.",
+          "es": "Si lo hubiera sabido, te habría disculpado."
+        },
+        {
+          "who": "Tú",
+          "de": "War Herr Weber sauer?",
+          "es": "¿Se enfadó el señor Weber?"
+        },
+        {
+          "who": "Lena",
+          "de": "Na ja, er hat so getan, als wäre nichts passiert …",
+          "es": "Bueno, hizo como si no hubiera pasado nada…"
+        },
+        {
+          "who": "Tú",
+          "de": "Hätte, hätte, Fahrradkette. Morgen nehme ich den Zug um sieben!",
+          "say": "hétə, hétə, fáaraatketə",
+          "es": "De nada sirve lamentarse. ¡Mañana cojo el tren de las siete!"
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Hätte, hätte, Fahrradkette",
+      "title_de": "Der Trick zum Merken",
+      "es": "Los alemanes cortan los lamentos con una rima absurda: <b>Hätte, hätte, Fahrradkette</b> («habría, habría, cadena de bici»). Úsala como gancho: cada vez que en español te salga «hubiera / habría + -do», piensa en la cadena de bici 🚲 y monta la frase con su receta: <mark>Perfekt + puntitos</mark>. ¿«ich bin gegangen»? → ich wäre gegangen. ¿«ich habe gesagt»? → ich hätte gesagt. ¿Hay modal? → hätte + dos infinitivos al final.",
+      "de": "Hätte, hätte, Fahrradkette: Perfekt + Umlaut. bin → wäre, habe → hätte. Mit Modalverb: hätte + zwei Infinitive."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿hätte o wäre?",
+      "title_de": "hätte oder wäre?",
+      "icon": "⚖️",
+      "es": "Piensa en el Perfekt del verbo y rodea la forma correcta.",
+      "de": "Denk an das Perfekt und kreise die richtige Form ein.",
+      "items": [
+        {
+          "q": "Wenn ich das gewusst [hätte|wäre], …",
+          "a": "hätte"
+        },
+        {
+          "q": "Wir [hätten|wären] gern länger geblieben.",
+          "a": "wären"
+        },
+        {
+          "q": "Ich [hätte|wäre] fast eingeschlafen.",
+          "a": "wäre"
+        },
+        {
+          "q": "Du [hättest|wärst] mich anrufen können!",
+          "a": "hättest"
+        },
+        {
+          "q": "Was [hätte|wäre] passiert, wenn …?",
+          "a": "wäre"
+        },
+        {
+          "q": "Sie [hätte|wäre] den Zug fast verpasst.",
+          "a": "hätte"
+        },
+        {
+          "q": "Ohne Navi [hätten|wären] wir uns verfahren.",
+          "a": "hätten"
+        },
+        {
+          "q": "Er [hätte|wäre] zum Arzt gehen müssen.",
+          "a": "hätte"
+        },
+        {
+          "q": "Wenn du früher aufgestanden [hättest|wärst], …",
+          "a": "wärst"
+        },
+        {
+          "q": "Das [hätte|wäre] schön gewesen.",
+          "a": "wäre"
+        }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Dos equipos",
+      "title_de": "Zwei Teams",
+      "icon": "🧺",
+      "es": "¿Con hätte o con wäre? Escribe cada participio en su columna.",
+      "de": "Mit hätte oder mit wäre? Sortiere die Partizipien.",
+      "cats": [
+        {
+          "name": "hätte …",
+          "words": [
+            "gewusst",
+            "gesagt",
+            "gegessen",
+            "geschlafen",
+            "angerufen",
+            "vergessen"
+          ]
+        },
+        {
+          "name": "wäre …",
+          "words": [
+            "gegangen",
+            "geblieben",
+            "passiert",
+            "aufgestanden",
+            "umgezogen",
+            "gewesen"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une español y alemán",
+      "title_de": "Verbinde Spanisch und Deutsch",
+      "icon": "🔗",
+      "es": "Une cada frase española con su versión alemana.",
+      "de": "Verbinde die Sätze.",
+      "pairs": [
+        [
+          "tendría que haberlo sabido",
+          "Ich hätte es wissen müssen."
+        ],
+        [
+          "¡podrías haber llamado!",
+          "Du hättest anrufen können!"
+        ],
+        [
+          "debería haber preguntado",
+          "Ich hätte fragen sollen."
+        ],
+        [
+          "si lo hubiera sabido…",
+          "Hätte ich das gewusst, …"
+        ],
+        [
+          "casi me caigo",
+          "Fast wäre ich hingefallen."
+        ],
+        [
+          "como si no hubiera pasado nada",
+          "als wäre nichts passiert"
+        ],
+        [
+          "ojalá me hubiera quedado",
+          "Ich wünschte, ich wäre geblieben."
+        ],
+        [
+          "habría sido bonito",
+          "Das wäre schön gewesen."
+        ]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El participio que falta",
+      "title_de": "Das fehlende Partizip",
+      "icon": "🧩",
+      "es": "Escribe el participio del verbo entre paréntesis.",
+      "de": "Schreib das Partizip II.",
+      "items": [
+        {
+          "q": "Wenn ich das ___ hätte, wäre ich gekommen. <i>(wissen)</i>",
+          "a": "gewusst"
+        },
+        {
+          "q": "Wenn du früher ___ wärst, hättest du den Bus erwischt. <i>(losfahren)</i>",
+          "a": "losgefahren"
+        },
+        {
+          "q": "Hätten wir doch mehr Fotos ___! <i>(machen)</i>",
+          "a": "gemacht"
+        },
+        {
+          "q": "Ich wäre gern länger in Berlin ___. <i>(bleiben)</i>",
+          "a": "geblieben"
+        },
+        {
+          "q": "Was wäre ___, wenn du nicht gekommen wärst? <i>(passieren)</i>",
+          "a": "passiert"
+        },
+        {
+          "q": "Fast hätte ich deinen Geburtstag ___! <i>(vergessen)</i>",
+          "a": "vergessen"
+        },
+        {
+          "q": "Wenn Jonas den Wecker ___ hätte, wäre er pünktlich gewesen. <i>(stellen)</i>",
+          "a": "gestellt"
+        },
+        {
+          "q": "Er tut so, als hätte er nichts ___. <i>(merken)</i>",
+          "a": "gemerkt"
+        },
+        {
+          "q": "Wenn wir nicht nach Berlin ___ wären, hätten wir Lena nie getroffen. <i>(umziehen)</i>",
+          "a": "umgezogen"
+        },
+        {
+          "q": "Ich hätte dich ___, aber mein Akku war leer. <i>(anrufen)</i>",
+          "a": "angerufen"
+        }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Conjuga hätte y wäre",
+      "title_de": "hätte und wäre konjugieren",
+      "icon": "🛠️",
+      "es": "Completa con la forma correcta de hätte o wäre.",
+      "de": "Ergänze hätte oder wäre in der richtigen Form.",
+      "bank": [
+        "hätte",
+        "hättest",
+        "hätten",
+        "hättet",
+        "wäre",
+        "wärst",
+        "wären",
+        "wärt"
+      ],
+      "items": [
+        {
+          "q": "Wenn ihr angerufen ___, hätten wir gewartet.",
+          "a": "hättet"
+        },
+        {
+          "q": "Wenn du gekommen ___, hättest du Lena kennengelernt.",
+          "a": "wärst"
+        },
+        {
+          "q": "Wir ___ gern mitgefahren.",
+          "a": "wären"
+        },
+        {
+          "q": "Was ___ du an meiner Stelle gemacht?",
+          "a": "hättest"
+        },
+        {
+          "q": "Sophie ___ fast den Flug verpasst.",
+          "a": "hätte"
+        },
+        {
+          "q": "Die Kinder ___ beinahe ins Wasser gefallen.",
+          "a": "wären"
+        },
+        {
+          "q": "Ich ___ lieber im Bett geblieben.",
+          "a": "wäre"
+        },
+        {
+          "q": "Ohne euch ___ wir das nie geschafft.",
+          "a": "hätten"
+        },
+        {
+          "q": "Wenn ihr länger geblieben ___, hättet ihr das Feuerwerk gesehen.",
+          "a": "wärt"
+        }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Del Perfekt al Konjunktiv",
+      "title_de": "Vom Perfekt zum Konjunktiv II",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa la tabla. Truco: bin → wäre, habe → hätte.",
+      "de": "Ergänze die Tabelle.",
+      "head": [
+        "Infinitivo",
+        "Perfekt (ich)",
+        "Konjunktiv II pasado (ich)",
+        "Español"
+      ],
+      "rows": [
+        [
+          "gehen",
+          "ich bin gegangen",
+          "?ich wäre gegangen",
+          "habría ido"
+        ],
+        [
+          "machen",
+          "?ich habe gemacht",
+          "ich hätte gemacht",
+          "habría hecho"
+        ],
+        [
+          "bleiben",
+          "ich bin geblieben",
+          "?ich wäre geblieben",
+          "me habría quedado"
+        ],
+        [
+          "wissen",
+          "?ich habe gewusst",
+          "?ich hätte gewusst",
+          "lo habría sabido"
+        ],
+        [
+          "sein",
+          "?ich bin gewesen",
+          "ich wäre gewesen",
+          "habría estado"
+        ],
+        [
+          "einschlafen",
+          "ich bin eingeschlafen",
+          "?ich wäre eingeschlafen",
+          "me habría dormido"
+        ],
+        [
+          "kommen können",
+          "—",
+          "?ich hätte kommen können",
+          "habría podido venir"
+        ],
+        [
+          "fragen sollen",
+          "—",
+          "?ich hätte fragen sollen",
+          "debería haber preguntado"
+        ]
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Ya es tarde: pásalo al pasado",
+      "title_de": "Zu spät! Setze in die Vergangenheit",
+      "icon": "🕰️",
+      "es": "La oportunidad ya pasó. Cambia «si tuviera… haría» por «si hubiera tenido… habría hecho».",
+      "de": "Setze die Sätze in den Konjunktiv II der Vergangenheit.",
+      "items": [
+        {
+          "q": "Wenn ich Zeit hätte, würde ich kommen.",
+          "a": "Wenn ich Zeit gehabt hätte, wäre ich gekommen."
+        },
+        {
+          "q": "Wenn es nicht regnen würde, würden wir grillen.",
+          "a": "Wenn es nicht geregnet hätte, hätten wir gegrillt."
+        },
+        {
+          "q": "Wenn du fragen würdest, würde ich dir helfen.",
+          "a": "Wenn du gefragt hättest, hätte ich dir geholfen."
+        },
+        {
+          "q": "Wenn der Zug pünktlich wäre, würde ich das Meeting nicht verpassen.",
+          "a": "Wenn der Zug pünktlich gewesen wäre, hätte ich das Meeting nicht verpasst."
+        },
+        {
+          "q": "Wenn Jonas aufräumen würde, wäre Frau Schmidt zufrieden.",
+          "a": "Wenn Jonas aufgeräumt hätte, wäre Frau Schmidt zufrieden gewesen."
+        },
+        {
+          "q": "Ich würde gern mitkommen.",
+          "a": "Ich wäre gern mitgekommen."
+        },
+        {
+          "q": "Hätte ich doch mehr Geld!",
+          "a": "Hätte ich doch mehr Geld gehabt!"
+        },
+        {
+          "q": "Wenn ich das wüsste, würde ich es dir sagen.",
+          "a": "Wenn ich das gewusst hätte, hätte ich es dir gesagt."
+        }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Reprocha con un modal",
+      "title_de": "Mach einen Vorwurf",
+      "icon": "😤",
+      "es": "Convierte el hecho en reproche o arrepentimiento con el modal indicado. Ojo: lo negativo pasa a positivo (nicht angerufen → hättest anrufen können).",
+      "de": "Mach aus dem Satz einen Vorwurf mit dem Modalverb.",
+      "items": [
+        {
+          "q": "Du hast nicht angerufen. <i>(können)</i>",
+          "a": "Du hättest anrufen können!"
+        },
+        {
+          "q": "Du hast nichts gesagt. <i>(sollen)</i>",
+          "a": "Du hättest etwas sagen sollen!"
+        },
+        {
+          "q": "Ich habe nicht gelernt. <i>(müssen)</i>",
+          "a": "Ich hätte lernen müssen."
+        },
+        {
+          "q": "Wir haben kein Taxi genommen. <i>(sollen)</i>",
+          "a": "Wir hätten ein Taxi nehmen sollen."
+        },
+        {
+          "q": "Jonas hat den Müll nicht rausgebracht. <i>(müssen)</i>",
+          "a": "Jonas hätte den Müll rausbringen müssen."
+        },
+        {
+          "q": "Ich bin nicht zum Arzt gegangen. <i>(sollen)</i>",
+          "a": "Ich hätte zum Arzt gehen sollen."
+        },
+        {
+          "q": "Ihr seid nicht früher gekommen. <i>(können)</i>",
+          "a": "Ihr hättet früher kommen können."
+        },
+        {
+          "q": "Du hast mir nicht geholfen. <i>(können)</i>",
+          "a": "Du hättest mir helfen können!"
+        }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. Recuerda: participio o infinitivos, al final.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        {
+          "q": "hätte / Ich / sollen / fragen / früher",
+          "a": "Ich hätte früher fragen sollen."
+        },
+        {
+          "q": "wäre / Fast / eingeschlafen / ich",
+          "a": "Fast wäre ich eingeschlafen."
+        },
+        {
+          "q": "gewesen / Das / schön / wäre",
+          "a": "Das wäre schön gewesen."
+        },
+        {
+          "q": "Du / können / anrufen / mich / hättest",
+          "a": "Du hättest mich anrufen können."
+        },
+        {
+          "q": "nichts / als / Er / so, / tut / wäre / passiert",
+          "a": "Er tut so, als wäre nichts passiert."
+        },
+        {
+          "q": "hätten / Taxi / ein / nehmen / sollen / Wir",
+          "a": "Wir hätten ein Taxi nehmen sollen."
+        },
+        {
+          "q": "Was / an meiner Stelle / gemacht / du / hättest / ?",
+          "a": "Was hättest du an meiner Stelle gemacht?"
+        },
+        {
+          "q": "Ich / geblieben / zu Hause / lieber / wäre",
+          "a": "Ich wäre lieber zu Hause geblieben."
+        }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        {
+          "q": "Ich hätte gestern gekommen, aber ich war krank.",
+          "a": "Ich wäre gestern gekommen, aber ich war krank."
+        },
+        {
+          "q": "Wenn ich das wusste, hätte ich dir geholfen.",
+          "a": "Wenn ich das gewusst hätte, hätte ich dir geholfen."
+        },
+        {
+          "q": "Du hättest mich anrufen gekonnt!",
+          "a": "Du hättest mich anrufen können!"
+        },
+        {
+          "q": "Er wäre zum Arzt gehen müssen.",
+          "a": "Er hätte zum Arzt gehen müssen."
+        },
+        {
+          "q": "Wenn ich hätte mehr Zeit gehabt, wäre ich gekommen.",
+          "a": "Wenn ich mehr Zeit gehabt hätte, wäre ich gekommen."
+        },
+        {
+          "q": "Fast verpasse ich gestern den Zug.",
+          "a": "Fast hätte ich gestern den Zug verpasst."
+        },
+        {
+          "q": "Ich weiß, dass ich mehr lernen müssen hätte.",
+          "a": "Ich weiß, dass ich mehr hätte lernen müssen."
+        },
+        {
+          "q": "Wenn wir früher losgefahren hätten, hätten wir den Bus erwischt.",
+          "a": "Wenn wir früher losgefahren wären, hätten wir den Bus erwischt."
+        }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {
+          "q": "«hätte gemacht» sirve para «hubiera hecho» y para «habría hecho».",
+          "a": true
+        },
+        {
+          "q": "Con modal y verbo de movimiento se usa wäre: «wäre gehen müssen».",
+          "a": false,
+          "why": "con modal siempre hätte: hätte gehen müssen"
+        },
+        {
+          "q": "«Fast hätte ich den Zug verpasst» significa que perdí el tren.",
+          "a": false,
+          "why": "fast = casi: al final no lo perdí"
+        },
+        {
+          "q": "«Hätte ich das gewusst, …» es correcta aunque no lleve wenn.",
+          "a": true
+        },
+        {
+          "q": "En subordinada se dice «…, dass ich hätte kommen können».",
+          "a": true
+        },
+        {
+          "q": "«Wenn ich Zeit gehabt hätte» habla del presente.",
+          "a": false,
+          "why": "habla del pasado: si hubiera tenido tiempo"
+        },
+        {
+          "q": "Tras als (sin ob), hätte o wäre va justo detrás: als hätte er…",
+          "a": true
+        },
+        {
+          "q": "«Das wäre nicht nötig gewesen!» es un reproche borde.",
+          "a": false,
+          "why": "es una frase amable al recibir un regalo: ¡no hacía falta!"
+        }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿hätte o wäre? ¿Hay modal?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        {
+          "q": "Si lo hubiera sabido, habría venido.",
+          "a": "Wenn ich das gewusst hätte, wäre ich gekommen. (o: Hätte ich das gewusst, wäre ich gekommen.)"
+        },
+        {
+          "q": "Deberías haberme preguntado.",
+          "a": "Du hättest mich fragen sollen."
+        },
+        {
+          "q": "¡Casi se me olvida la llave!",
+          "a": "Fast hätte ich den Schlüssel vergessen!"
+        },
+        {
+          "q": "Tendríamos que haber salido antes. <i>(losfahren)</i>",
+          "a": "Wir hätten früher losfahren müssen."
+        },
+        {
+          "q": "Hace como si no hubiera pasado nada. <i>(er)</i>",
+          "a": "Er tut so, als wäre nichts passiert. (o: …, als ob nichts passiert wäre.)"
+        },
+        {
+          "q": "Ojalá hubiera aprendido alemán antes.",
+          "a": "Ich wünschte, ich hätte früher Deutsch gelernt. (o: Hätte ich doch früher Deutsch gelernt!)"
+        },
+        {
+          "q": "Si no hubiera llovido, ahora estaríamos en la playa.",
+          "a": "Wenn es nicht geregnet hätte, wären wir jetzt am Strand."
+        },
+        {
+          "q": "¡No hacía falta! <i>(al recibir un regalo)</i>",
+          "a": "Das wäre nicht nötig gewesen!"
+        }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje de Jonas en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht und beantworte die Fragen.",
+      "text_title": "Ein Tag zum Vergessen",
+      "text": [
+        "Liebe Sophie, gestern war ein Tag zum Vergessen. Ich hatte um neun ein Vorstellungsgespräch, aber mein Wecker hat nicht geklingelt. Hätte ich ihn doch am Abend kontrolliert!",
+        "Ich bin ohne Frühstück losgerannt. Wenn die S-Bahn pünktlich gewesen wäre, wäre ich nur fünf Minuten zu spät gekommen. Aber sie hatte natürlich Verspätung. Fast hätte ich aufgegeben.",
+        "Als ich endlich ankam, tat die Chefin so, als wäre nichts passiert. Sie sagte nur: „Sie hätten uns kurz anrufen können.“ Da hat sie recht. Na ja: Hätte, hätte, Fahrradkette! Am Montag habe ich ein zweites Gespräch. Liebe Grüße, Jonas"
+      ],
+      "items": [
+        {
+          "q": "El despertador de Jonas sonó.",
+          "tf": true,
+          "a": false,
+          "why": "«mein Wecker hat nicht geklingelt»"
+        },
+        {
+          "q": "El tren llegó puntual.",
+          "tf": true,
+          "a": false,
+          "why": "«sie hatte natürlich Verspätung»"
+        },
+        {
+          "q": "Jonas se rindió y volvió a casa.",
+          "tf": true,
+          "a": false,
+          "why": "«Fast hätte ich aufgegeben»: casi, pero no"
+        },
+        {
+          "q": "¿Qué tendría que haber hecho Jonas la noche anterior?",
+          "a": "Revisar el despertador: «Hätte ich ihn doch am Abend kontrolliert!»"
+        },
+        {
+          "q": "¿Qué le reprocha la jefa?",
+          "a": "Que podría haber llamado: «Sie hätten uns kurz anrufen können.»"
+        },
+        {
+          "q": "Copia la frase con als + Konjunktiv II pasado.",
+          "a": "«… tat die Chefin so, als wäre nichts passiert.»"
+        }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de participios",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 10 participios. Para cada uno, di en voz alta si va con hätte o con wäre.",
+      "de": "Finde die 10 Partizipien. hätte oder wäre?",
+      "words": [
+        "gewusst",
+        "geblieben",
+        "passiert",
+        "gewesen",
+        "vergessen",
+        "gemacht",
+        "gesagt",
+        "gekommen",
+        "verpasst",
+        "gehabt"
+      ],
+      "clues": [
+        "gewusst · sabido",
+        "geblieben · quedado",
+        "passiert · pasado (ocurrido)",
+        "gewesen · sido / estado",
+        "vergessen · olvidado",
+        "gemacht · hecho",
+        "gesagt · dicho",
+        "gekommen · venido",
+        "verpasst · perdido (tren, cita)",
+        "gehabt · tenido"
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre tu vida: lo que pudo ser y no fue.",
+      "de": "Schreib über dein Leben.",
+      "items": [
+        {
+          "q": "Una decisión de tu vida y qué habría pasado si hubieras elegido otra cosa.",
+          "lines": 2,
+          "a": "Ej.: Wenn ich nicht nach Berlin gezogen wäre, hätte ich nie Deutsch gelernt."
+        },
+        {
+          "q": "Dos arrepentimientos con «Ich hätte … sollen» y «Hätte ich doch …!».",
+          "lines": 2,
+          "a": "Ej.: Ich hätte mehr reisen sollen. Hätte ich doch früher angefangen!"
+        },
+        {
+          "q": "Un reproche amable a Jonas, tu compañero de piso, con «Du hättest … können».",
+          "lines": 2,
+          "a": "Ej.: Jonas, du hättest wenigstens den Müll rausbringen können!"
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "es": "Formo el Konjunktiv II pasado: hätte/wäre + participio.",
+      "de": "Ich bilde den Konjunktiv II der Vergangenheit."
+    },
+    {
+      "es": "Elijo hätte o wäre como en el Perfekt.",
+      "de": "Ich wähle hätte oder wäre wie im Perfekt."
+    },
+    {
+      "es": "Digo frases irreales completas: Wenn ich das gewusst hätte, wäre ich gekommen.",
+      "de": "Ich bilde irreale Bedingungssätze in der Vergangenheit."
+    },
+    {
+      "es": "Uso el doble infinitivo con modales: hätte anrufen können.",
+      "de": "Ich benutze den doppelten Infinitiv."
+    },
+    {
+      "es": "Hago reproches y lamento cosas: Du hättest… / Hätte ich doch…!",
+      "de": "Ich kann Vorwürfe machen und etwas bedauern."
+    },
+    {
+      "es": "Uso las formas sin wenn, als ob / als + pasado y fast hätte ich…",
+      "de": "Ich benutze Sätze ohne wenn, als ob und fast."
+    }
+  ]
+}

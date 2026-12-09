@@ -1,0 +1,558 @@
+{
+  "id": "A1-25",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "MEIN, DEIN, SEIN…",
+  "file_title": "mein dein sein ihr unser euer",
+  "subtitle": "Possessivartikel · mi, tu, su…",
+  "icon": "👨‍👩‍👧",
+  "map": {
+    "center": "La <b>raíz</b> dice de <b>quién</b> es (mein, dein, sein…). La <b>terminación</b> dice <b>qué</b> es: como en <b>ein</b>.",
+    "listen": "meine Familie",
+    "nodes": [
+      { "title": "Uno por persona", "icon": "🧑‍🤝‍🧑", "color": "blue", "html": "ich <b>mein</b> · du <b>dein</b> · er/es <b>sein</b> · sie <b>ihr</b><br>wir <b>unser</b> · ihr <b>euer</b> · sie <b>ihr</b> · Sie <b>Ihr</b>" },
+      { "title": "Como ein", "icon": "🧩", "color": "orange", "rows": [["mein Vater", "der"], ["meine Mutter", "die"], ["mein Kind", "das"], ["meine Kinder", "plural"]] },
+      { "title": "¿sein o ihr?", "icon": "🔍", "color": "red", "items": ["el perro de Jonas → <b>sein</b> Hund", "el perro de Lena → <b>ihr</b> Hund", "mira al <b>dueño</b>, no a la cosa"] },
+      { "title": "Acusativo", "icon": "🎯", "color": "purple", "html": "Ich suche <b>meinen</b> Schlüssel.", "after": "solo cambia el masculino: -en (→ A1-21)" },
+      { "title": "Ihr = de usted", "icon": "🎩", "color": "teal", "items": ["<b>Ihr</b> Name, bitte? (usted)", "con mayúscula, siempre", "ihr = vosotros, de ella, de ellos"] },
+      { "title": "euer pierde la e", "icon": "✂️", "color": "green", "rows": [["euer Hund", "der / das"], ["eure Katze", "die / plural"], ["euren Hund", "acusativo"]] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Lena und sein Bruder"],
+      "good": ["Lena und <b>ihr</b> Bruder"],
+      "note": "El hermano es masculino, pero da igual: la dueña es Lena, así que <b>ihr</b>. En español «su» lo tapa todo."
+    },
+    "mini": {
+      "es": "Escribe el posesivo:",
+      "de": "Schreib den Possessivartikel.",
+      "items": [
+        { "q": "👨 (ich) Das ist ___ Vater.", "a": "mein" },
+        { "q": "👩 (du) Ist das ___ Mutter?", "a": "deine" },
+        { "q": "🐶 Lena und ___ Hund", "a": "ihr" },
+        { "q": "🐱 Jonas und ___ Katze", "a": "seine" },
+        { "q": "🔑 Ich suche ___ Schlüssel. (mein)", "a": "meinen" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es un posesivo?",
+      "title_de": "Was ist ein Possessivartikel?",
+      "icon": "🔎",
+      "es": "En «<b>mi</b> casa», «<b>tu</b> perro», «<b>nuestro</b> piso», la palabrita de delante dice <em>de quién</em> es algo: es un <mark>posesivo</mark>. En alemán funcionan como <b>ein</b> (→ A1-17): llevan la misma terminación. Y tienen dos ventajas: no hay «<s>el mi</s>», y el ambiguo «su» del español se divide en cuatro palabras claras. Dos preguntas y listo: ¿de quién es? y ¿qué género tiene la cosa?",
+      "de": "Possessivartikel zeigen, wem etwas gehört: mein, dein, sein, ihr, unser, euer, Ihr. Die Endungen sind wie bei ein.",
+      "formula": ["ein Vater → *mein* Vater", "eine Mutter → *meine* Mutter"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Un posesivo para cada persona",
+      "title_de": "Jede Person hat ihren Artikel",
+      "icon": "🧑‍🤝‍🧑",
+      "es": "Cada pronombre tiene su posesivo: ich → <b>mein</b>, du → <b>dein</b>, er → <b>sein</b>, sie (ella) → <b>ihr</b>, es → <b>sein</b>, wir → <b>unser</b>, ihr (vosotros) → <b>euer</b>, sie (ellos) → <b>ihr</b>, Sie (usted) → <b>Ihr</b>. Truco: <mark>mein, dein, sein riman con ein</mark>, y es que son ein con una letra delante. ⚠️ Nunca pongas artículo delante: «la mi casa» suena raro en español… y <s>die meine Wohnung</s>, en alemán, también.",
+      "de": "ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie → ihr, Sie → Ihr.",
+      "formula": ["ich → *mein* · du → *dein* · er → *sein*", "wir → *unser* · ihr → *euer* · Sie → *Ihr*"],
+      "examples": [
+        { "de": "Das ist <das>mein Handy</das>.", "say": "das ist main héndi", "es": "Este es mi móvil.", "icon": "📱" },
+        { "de": "Ist das <der>dein Schlüssel</der>?", "say": "ist das dain shlüsəl?", "es": "¿Es tuya esta llave?", "icon": "🔑" },
+        { "de": "Das ist <das>unser Zimmer</das>.", "say": "das ist ún<u>s</u>a tsíma", "es": "Esta es nuestra habitación.", "icon": "🛏️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Terminaciones: igual que ein",
+      "title_de": "Die Endungen wie bei ein",
+      "icon": "🧩",
+      "color": "orange",
+      "es": "La terminación depende de <mark>la cosa poseída</mark>, no del dueño. Mira el artículo de la cosa: con <b>der</b> y <b>das</b>, el posesivo va «desnudo» (mein Vater, mein Kind). Con <b>die</b>, -e (mein<b>e</b> Mutter). Y aquí hay algo nuevo: ein no tiene plural, pero mein sí: <b>meine</b> Kinder, <b>meine</b> Eltern. Regla de bolsillo: <mark>femenino y plural → -e</mark>.",
+      "de": "der/das → mein. die → meine. Plural → meine.",
+      "formula": ["der · das → *mein*", "die · Plural → *meine*"],
+      "examples": [
+        { "de": "<der>mein Vater</der>", "say": "main fáata", "es": "mi padre", "icon": "👨" },
+        { "de": "<die>meine Mutter</die>", "say": "máinə múta", "es": "mi madre", "icon": "👩" },
+        { "de": "<das>mein Kind</das>", "say": "main kint", "es": "mi hijo, mi niño", "icon": "🧒" },
+        { "de": "<pl>meine Kinder</pl>", "say": "máinə kínda", "es": "mis hijos", "icon": "👧" },
+        { "de": "<die>deine Schwester</die>", "say": "dáinə shvésta", "es": "tu hermana", "icon": "👱‍♀️" },
+        { "de": "<pl>deine Eltern</pl>", "say": "dáinə éltan", "es": "tus padres", "icon": "👫" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · ¿sein o ihr? Mira al dueño",
+      "title_de": "sein oder ihr?",
+      "icon": "🔍",
+      "color": "red",
+      "es": "El gran lío del español: «<b>su</b> perro» puede ser de él, de ella, de ellos o de usted. El alemán lo aclara. Si el dueño es <b>él</b> (o algo neutro, como das Kind), usa <b>sein</b>. Si la dueña es <b>ella</b>, o los dueños son <b>ellos</b>, usa <b>ihr</b>. Ojo: <mark>la raíz mira al dueño y la terminación mira a la cosa</mark>. Por eso Jonas tiene sein<b>e</b> Katze (el dueño es él; la gata es die) y Lena tiene ihr Hund (la dueña es ella; el perro es der).",
+      "de": "Der Besitzer ist ein Mann → sein. Die Besitzerin ist eine Frau oder es sind mehrere → ihr.",
+      "formula": ["Jonas → *sein*e Katze", "Lena → *ihr* Hund"],
+      "examples": [
+        { "de": "Jonas und <die>seine Katze</die>", "say": "yóonas unt <u>s</u>áinə kátsə", "es": "Jonas y su gata (de él)", "icon": "🐱" },
+        { "de": "Lena und <der>ihr Hund</der>", "say": "léena unt iia hunt", "es": "Lena y su perro (de ella)", "icon": "🐶" },
+        { "de": "Herr und Frau Schmidt und <das>ihr Haus</das>", "say": "her unt frau shmit unt iia haus", "es": "Los Schmidt y su casa (de ellos)", "icon": "🏠" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Acusativo: solo cambia el masculino",
+      "title_de": "Akkusativ: meinen",
+      "icon": "🎯",
+      "color": "purple",
+      "es": "Cuando la cosa es el <b>complemento directo</b> (lo que buscas, ves o tienes, → A1-21), pasa lo mismo que con einen: <mark>solo el masculino cambia y añade -en</mark>. Ich suche mein<b>en</b> Schlüssel. Femenino, neutro y plural se quedan igual: Ich suche meine Brille, mein Handy, meine Schlüssel. Fácil: si ya sabes «einen Kaffee», ya sabes «meinen Kaffee».",
+      "de": "Im Akkusativ ändert sich nur das Maskulinum: meinen, deinen, seinen, ihren, unseren, euren, Ihren.",
+      "formula": ["einen → *meinen* · *deinen* · *seinen*", "*ihren* · *unseren* · *euren* · *Ihren*"],
+      "examples": [
+        { "de": "Ich suche <der>meinen Schlüssel</der>.", "say": "iç <u>s</u>úujə máinən shlüsəl", "es": "Busco mi llave.", "icon": "🔑" },
+        { "de": "Jonas sucht <die>seine Brille</die>.", "say": "yóonas <u>s</u>uujt <u>s</u>áinə brílə", "es": "Jonas busca sus gafas.", "icon": "👓" },
+        { "de": "Kennst du <der>meinen Bruder</der>?", "say": "kenst du máinən brúuda?", "es": "¿Conoces a mi hermano?", "icon": "👦" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Ihr con mayúscula: de usted",
+      "title_de": "Ihr = höflich",
+      "icon": "🎩",
+      "color": "teal",
+      "es": "Igual que Sie (usted) se escribe con mayúscula, su posesivo también: <b>Ihr</b>, <b>Ihre</b>, <b>Ihren</b>. Lo oirás en todos los formularios: «Ihr Name? Ihre Adresse?». Al hablar no se nota, pero al escribir sí: <mark>ihr</mark> = de ella / de ellos; <mark>Ihr</mark> = de usted. Y no lo confundas con el pronombre <b>ihr</b> = vosotros (Habt <b>ihr</b> Zeit?).",
+      "de": "Sie → Ihr, Ihre, Ihren. Immer groß geschrieben.",
+      "formula": ["Sie → *Ihr* Name · *Ihre* Adresse"],
+      "examples": [
+        { "de": "Wie ist <der>Ihr Name</der>?", "say": "vii ist iia náamə?", "es": "¿Cuál es su nombre? (usted)", "icon": "📝" },
+        { "de": "Herr Weber, ist das <die>Ihre Tasse</die>?", "say": "her véeba, ist das íirə tásə?", "es": "Señor Weber, ¿es esta su taza?", "icon": "☕" },
+        { "de": "Frau Schmidt sucht <die>ihre Katze</die>.", "say": "frau shmit <u>s</u>uujt íirə kátsə", "es": "La señora Schmidt busca a su gata (de ella).", "icon": "🐈" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · unser y euer",
+      "title_de": "unser und euer",
+      "icon": "✂️",
+      "color": "green",
+      "es": "<b>unser</b> (nuestro) y <b>euer</b> (vuestro) acaban en -er, pero esa -er es parte de la palabra, no una terminación: unser Hund, unser<b>e</b> Katze, unser<b>en</b> Hund. Ahora, <b>euer</b> es un poco perezoso: cuando le añades algo, <mark>pierde la e del medio</mark>: <s>euere</s> → <b>eure</b>, <s>eueren</s> → <b>euren</b>. Suena: euer «óia», eure «óirə».",
+      "de": "unser → unsere, unseren. euer → eure, euren (ohne e).",
+      "formula": ["*unser* · *unsere* · *unseren*", "*euer* · *eure* · *euren*"],
+      "examples": [
+        { "de": "<die>Unsere Wohnung</die> ist klein.", "say": "ún<u>s</u>ərə vóonung ist klain", "es": "Nuestro piso es pequeño.", "icon": "🏢" },
+        { "de": "Ist das <der>euer Hund</der>?", "say": "ist das óia hunt?", "es": "¿Es vuestro este perro?", "icon": "🐕" },
+        { "de": "Wo ist <die>eure Küche</die>?", "say": "voo ist óirə küçə?", "es": "¿Dónde está vuestra cocina?", "icon": "🍳" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Todos los posesivos",
+      "title_de": "Alle Possessivartikel",
+      "icon": "🧭",
+      "head": ["Persona", "masc. · der", "fem. · die", "neutro · das", "plural", "acus. masc."],
+      "rows": [
+        ["ich · yo", "mein", "meine", "mein", "meine", "<em>meinen</em>"],
+        ["du · tú", "dein", "deine", "dein", "deine", "<em>deinen</em>"],
+        ["er · él", "sein", "seine", "sein", "seine", "<em>seinen</em>"],
+        ["sie · ella", "ihr", "ihre", "ihr", "ihre", "<em>ihren</em>"],
+        ["es · ello", "sein", "seine", "sein", "seine", "<em>seinen</em>"],
+        ["wir · nosotros", "unser", "unsere", "unser", "unsere", "<em>unseren</em>"],
+        ["ihr · vosotros", "euer", "eure", "euer", "eure", "<em>euren</em>"],
+        ["sie · ellos", "ihr", "ihre", "ihr", "ihre", "<em>ihren</em>"],
+        ["Sie · usted(es)", "Ihr", "Ihre", "Ihr", "Ihre", "<em>Ihren</em>"]
+      ],
+      "note": "Columnas, no filas: cada columna tiene la misma terminación (nada, -e, nada, -e, -en). Y en acusativo, femenino, neutro y plural no cambian.",
+      "note_de": "der/das: –, die/Plural: -e, Akkusativ maskulin: -en."
+    },
+    {
+      "t": "compare",
+      "title": "Un «su», cuatro palabras",
+      "title_de": "Ein „su“, vier Wörter",
+      "icon": "🪞",
+      "es": "En español, «su casa» puede ser de cualquiera. En alemán, no hay duda.",
+      "de": "sein, ihr, ihr, Ihr: Wem gehört es?",
+      "cols": [
+        { "head": "👨 de él", "color": "blue", "items": ["sein / seine", "Jonas und sein Auto", "también para es: das Kind und seine Mutter"] },
+        { "head": "👩 de ella", "color": "red", "items": ["ihr / ihre", "Lena und ihr Auto"] },
+        { "head": "👫 de ellos", "color": "green", "items": ["ihr / ihre", "die Schmidts und ihr Auto"] },
+        { "head": "🎩 de usted", "color": "purple", "items": ["Ihr / Ihre ¡mayúscula!", "Herr Weber, Ihr Auto!"] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "La familia",
+      "title_de": "Die Familie",
+      "icon": "👨‍👩‍👧‍👦",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Vater</der>, ¨-", "es": "el padre", "icon": "👨", "say": "deea fáata" },
+        { "de": "<die>die Mutter</die>, ¨-", "es": "la madre", "icon": "👩", "say": "dii múta" },
+        { "de": "<pl>die Eltern</pl> (Pl.)", "es": "los padres", "icon": "👫", "say": "dii éltan" },
+        { "de": "<der>der Bruder</der>, ¨-", "es": "el hermano", "icon": "👦", "say": "deea brúuda" },
+        { "de": "<die>die Schwester</die>, -n", "es": "la hermana", "icon": "👧", "say": "dii shvésta" },
+        { "de": "<pl>die Geschwister</pl> (Pl.)", "es": "los hermanos", "icon": "👫", "say": "dii gəshvísta" },
+        { "de": "<der>der Sohn</der>, ¨-e", "es": "el hijo", "icon": "👶", "say": "deea <u>s</u>oon" },
+        { "de": "<die>die Tochter</die>, ¨-", "es": "la hija", "icon": "👧", "say": "dii tójta" },
+        { "de": "<das>das Kind</das>, -er", "es": "el niño, el hijo", "icon": "🧒", "say": "das kint" },
+        { "de": "<der>der Mann</der>, ¨-er", "es": "el hombre, el marido", "icon": "🤵", "say": "deea man" },
+        { "de": "<die>die Frau</die>, -en", "es": "la mujer, la esposa", "icon": "👰", "say": "dii frau" },
+        { "de": "<die>die Oma</die> · <der>der Opa</der>", "es": "la abuela · el abuelo", "icon": "👵", "say": "dii óoma · deea óopa" }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Mis cosas (y las de Jonas, que siempre las pierde)",
+      "title_de": "Meine Sachen",
+      "icon": "🎒",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Schlüssel</der>, -", "es": "la llave", "icon": "🔑", "say": "deea shlüsəl" },
+        { "de": "<der>der Freund</der>, -e", "es": "el amigo, el novio", "icon": "🧑", "say": "deea froint" },
+        { "de": "<der>der Hund</der>, -e", "es": "el perro", "icon": "🐶", "say": "deea hunt" },
+        { "de": "<die>die Freundin</die>, -nen", "es": "la amiga, la novia", "icon": "👩", "say": "dii fróindin" },
+        { "de": "<die>die Katze</die>, -n", "es": "el gato, la gata", "icon": "🐱", "say": "dii kátsə" },
+        { "de": "<die>die Brille</die>, -n", "es": "las gafas", "icon": "👓", "say": "dii brílə" },
+        { "de": "<die>die Wohnung</die>, -en", "es": "el piso", "icon": "🏢", "say": "dii vóonung" },
+        { "de": "<das>das Handy</das>, -s", "es": "el móvil", "icon": "📱", "say": "das héndi" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Das ist <der>mein Mitbewohner</der> Jonas.", "say": "das ist main mítbəvoona yóonas", "es": "Este es mi compañero de piso, Jonas.", "icon": "🙋‍♂️" },
+        { "de": "<die>Meine Schwester</die> wohnt in Madrid.", "say": "máinə shvésta voont in madrít", "es": "Mi hermana vive en Madrid.", "icon": "🇪🇸" },
+        { "de": "Wie alt ist <der>dein Bruder</der>?", "say": "vii alt ist dain brúuda?", "es": "¿Cuántos años tiene tu hermano?", "icon": "🎂" },
+        { "de": "Sophie und <der>ihr Freund</der> wohnen in München.", "say": "<u>s</u>ofíi unt iia froint vóonən in münçən", "es": "Sophie y su novio viven en Múnich.", "icon": "💑" },
+        { "de": "Jonas sucht <das>sein Handy</das>. Schon wieder!", "say": "yóonas <u>s</u>uujt <u>s</u>ain héndi. shoon víida!", "es": "Jonas busca su móvil. ¡Otra vez!", "icon": "🙄" },
+        { "de": "Frau Schmidt: „Ist das <der>Ihr Müll</der>?“", "say": "ist das iia mül?", "es": "La señora Schmidt: «¿Es esta su basura?»", "icon": "🗑️" },
+        { "de": "<pl>Unsere Nachbarn</pl> sind sehr laut.", "say": "ún<u>s</u>ərə nájbaan <u>s</u>int <u>s</u>eea laut", "es": "Nuestros vecinos son muy ruidosos.", "icon": "🔊" },
+        { "de": "Ich liebe <die>meine Familie</die>.", "say": "iç líibə máinə famíiliə", "es": "Quiero a mi familia.", "icon": "❤️" },
+        { "de": "Habt ihr <das>euer Ticket</das>?", "say": "haapt iia óia tíket?", "es": "¿Tenéis vuestro billete?", "icon": "🎫" },
+        { "de": "Mehmet und <die>seine Frau</die> haben einen Späti.", "say": "méemet unt <u>s</u>áinə frau háabən áinən shpéeti", "es": "Mehmet y su mujer tienen un Späti.", "icon": "🏪" },
+        { "de": "Lena ruft <der>ihren Vater</der> an.", "say": "léena ruuft íirən fáata an", "es": "Lena llama a su padre.", "icon": "📞" },
+        { "de": "Herr Weber, <die>Ihre Tasse</die>!", "say": "her véeba, íirə tásə!", "es": "¡Señor Weber, su taza!", "icon": "☕" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        { "bad": "Lena und sein Bruder", "good": "Lena und <b>ihr</b> Bruder", "why": "La dueña es Lena (ella): ihr. Que Bruder sea masculino no importa.", "why_de": "Lena ist eine Frau → ihr." },
+        { "bad": "Jonas und ihre Katze", "good": "Jonas und <b>seine</b> Katze", "why": "El dueño es Jonas: sein. La -e es por die Katze.", "why_de": "Jonas ist ein Mann → seine Katze." },
+        { "bad": "Das ist meine Bruder.", "good": "Das ist <b>mein</b> Bruder.", "why": "der Bruder: masculino, sin -e. La -e es para die y el plural.", "why_de": "der Bruder → mein Bruder." },
+        { "bad": "Meine Kind ist fünf.", "good": "<b>Mein</b> Kind ist fünf.", "why": "das Kind: neutro, sin -e.", "why_de": "das Kind → mein Kind." },
+        { "bad": "Mein Eltern wohnen in Sevilla.", "good": "<b>Meine</b> Eltern wohnen in Sevilla.", "why": "Plural → -e: meine Eltern, meine Kinder.", "why_de": "Plural → meine." },
+        { "bad": "Ich suche mein Schlüssel.", "good": "Ich suche <b>meinen</b> Schlüssel.", "why": "Complemento directo masculino → -en, como einen.", "why_de": "Akkusativ maskulin: meinen." },
+        { "bad": "Wie ist ihr Name? (a usted)", "good": "Wie ist <b>Ihr</b> Name?", "why": "De usted = Ihr, con mayúscula.", "why_de": "Sie → Ihr, groß." },
+        { "bad": "Das ist euere Wohnung.", "good": "Das ist <b>eure</b> Wohnung.", "why": "euer pierde la e del medio: eure, euren.", "why_de": "euer → eure." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "El posesivo correcto en 3 preguntas",
+      "title_de": "In drei Fragen zum richtigen Wort",
+      "color": "orange",
+      "items": [
+        { "es": "<b>¿De quién es?</b> Elige la raíz: mein, dein, sein, ihr, unser, euer, Ihr. Si en español dices «su», pregúntate: ¿de él, de ella, de ellos o de usted?", "de": "Wem gehört es? Wähl den Stamm." },
+        { "es": "<b>¿Qué género tiene la cosa?</b> der / das → sin nada (mein). die o plural → <b>-e</b> (meine).", "de": "Welches Genus hat das Nomen?" },
+        { "es": "<b>¿Es complemento directo y masculino?</b> (busco, veo, tengo… un der) → <b>-en</b> (meinen). Si no, deja lo del paso 2.", "de": "Akkusativ und maskulin? → -en." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Fotos en la WG",
+      "title_de": "Fotos in der WG",
+      "lines": [
+        { "who": "Jonas", "de": "Schau mal, das sind <b>meine</b> Fotos aus Hamburg!", "say": "shau maal, das <u>s</u>int máinə fóotos aus hámburk!", "es": "¡Mira, estas son mis fotos de Hamburgo!" },
+        { "who": "Tú", "de": "Wer ist das? Ist das <b>deine</b> Schwester?", "say": "veea ist das? ist das dáinə shvésta?", "es": "¿Quién es? ¿Es tu hermana?" },
+        { "who": "Jonas", "de": "Ja, das ist <b>meine</b> Schwester Mia. Und das ist <b>ihr</b> Hund, Bruno.", "say": "yaa, das ist máinə shvésta míia. unt das ist iia hunt, brúuno", "es": "Sí, es mi hermana Mia. Y este es su perro, Bruno." },
+        { "who": "Tú", "de": "Süß! Und wer ist der Mann?", "say": "süüs! unt veea ist deea man?", "es": "¡Qué mono! ¿Y quién es el hombre?" },
+        { "who": "Jonas", "de": "Das ist <b>mein</b> Vater. Und das ist <b>sein</b> Auto. Er liebt es!", "say": "das ist main fáata. unt das ist <u>s</u>ain áuto. eea liipt es!", "es": "Es mi padre. Y ese es su coche. ¡Lo adora!" },
+        { "who": "Tú", "de": "Und <b>deine</b> Mutter?", "say": "unt dáinə múta?", "es": "¿Y tu madre?" },
+        { "who": "Jonas", "de": "Sie macht das Foto! … Sag mal, wo ist <b>mein</b> Handy?", "say": "<u>s</u>ii majt das fóoto! … <u>s</u>aak maal, voo ist main héndi?", "es": "¡Ella hace la foto! … Oye, ¿dónde está mi móvil?" },
+        { "who": "Tú", "de": "Hier ist <b>dein</b> Handy, Jonas! Wir sehen <b>deine</b> Fotos!", "say": "hiia ist dain héndi, yóonas! viia <u>s</u>éeən dáinə fóotos!", "es": "¡Aquí está tu móvil, Jonas! ¡Estamos viendo tus fotos!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Cabeza y cola",
+      "title_de": "Kopf und Schwanz",
+      "es": "Imagina el posesivo como un animalito 🦎: la <b>cabeza</b> mira al <b>dueño</b> (mein, sein, ihr…) y la <b>cola</b> mira a la <b>cosa</b> (–, -e, -en). Por eso Lena dice ihr Hund (cabeza: Lena; cola: der) y Jonas dice seine Katze (cabeza: Jonas; cola: die). Y si dudas con la cola, piensa en ein: <b>ein</b>, <b>eine</b>, <b>einen</b> → <b>mein</b>, <b>meine</b>, <b>meinen</b>.",
+      "de": "Der Kopf zeigt den Besitzer, die Endung zeigt das Nomen: wie bei ein."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿mein o meine?",
+      "title_de": "mein oder meine?",
+      "icon": "⭕",
+      "es": "Rodea la forma correcta. Piensa en el artículo de la cosa.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Das ist [mein|meine] Vater.", "a": "mein" },
+        { "q": "Das ist [mein|meine] Mutter.", "a": "meine" },
+        { "q": "Das sind [mein|meine] Eltern.", "a": "meine" },
+        { "q": "Das ist [dein|deine] Handy.", "a": "dein" },
+        { "q": "Wo ist [dein|deine] Brille?", "a": "deine" },
+        { "q": "[Unser|Unsere] Wohnung ist klein.", "a": "Unsere" },
+        { "q": "[Unser|Unsere] Zimmer ist groß.", "a": "Unser" },
+        { "q": "Ist das [euer|eure] Hund?", "a": "euer" },
+        { "q": "Sind das [euer|eure] Kinder?", "a": "eure" },
+        { "q": "Wie ist [Ihr|Ihre] Adresse?", "a": "Ihre" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿mein o meine?",
+      "title_de": "mein oder meine?",
+      "icon": "🗂️",
+      "es": "Escribe cada palabra en su columna. Si no sabes el género, mira el vocabulario.",
+      "de": "Sortiere die Nomen.",
+      "cats": [
+        { "name": "mein ___ (der / das)", "words": ["Vater", "Bruder", "Kind", "Handy", "Hund", "Schlüssel"] },
+        { "name": "meine ___ (die / plural)", "words": ["Mutter", "Schwester", "Eltern", "Katze", "Wohnung", "Kinder"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "¿Quién y de quién?",
+      "title_de": "Wer und wessen?",
+      "icon": "🔗",
+      "es": "Une cada persona con su posesivo.",
+      "de": "Verbinde.",
+      "pairs": [
+        ["ich", "mein"],
+        ["du", "dein"],
+        ["er", "sein"],
+        ["sie (ella)", "ihr"],
+        ["wir", "unser"],
+        ["ihr (vosotros)", "euer"],
+        ["Sie (usted)", "Ihr"],
+        ["es", "sein"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿sein o ihr?",
+      "title_de": "sein oder ihr?",
+      "icon": "🔍",
+      "es": "Mira quién es el dueño en cada frase. Escribe sein, seine, ihr o ihre.",
+      "de": "Schreib sein, seine, ihr oder ihre.",
+      "items": [
+        { "q": "Jonas sucht ___ Handy.", "a": "sein" },
+        { "q": "Lena liebt ___ Katze.", "a": "ihre" },
+        { "q": "Herr Weber und ___ Frau", "a": "seine" },
+        { "q": "Frau Schmidt und ___ Mann", "a": "ihr" },
+        { "q": "Das Kind und ___ Mutter", "a": "seine" },
+        { "q": "Sophie und ___ Freund", "a": "ihr" },
+        { "q": "Mehmet und ___ Kinder", "a": "seine" },
+        { "q": "Lena und Jonas: ___ Wohnung ist schön.", "a": "Ihre" },
+        { "q": "Mia und ___ Hund Bruno", "a": "ihr" },
+        { "q": "Jonas und ___ Vater", "a": "sein" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa las formas que faltan. Truco: mira la columna, no la fila.",
+      "de": "Ergänze die Formen.",
+      "head": ["Persona", "masc. · der", "fem. · die", "neutro · das", "plural", "acus. masc."],
+      "rows": [
+        ["ich", "mein", "?meine", "mein", "?meine", "?meinen"],
+        ["du", "dein", "deine", "?dein", "deine", "?deinen"],
+        ["er", "?sein", "seine", "sein", "?seine", "seinen"],
+        ["sie (ella)", "ihr", "?ihre", "ihr", "ihre", "?ihren"],
+        ["wir", "unser", "?unsere", "unser", "unsere", "?unseren"],
+        ["ihr", "euer", "?eure", "?euer", "eure", "?euren"],
+        ["Sie", "Ihr", "Ihre", "Ihr", "?Ihre", "?Ihren"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa con la forma correcta",
+      "title_de": "Ergänze die richtige Form",
+      "icon": "✏️",
+      "es": "Escribe el posesivo del paréntesis con su terminación. Cuidado con el acusativo masculino.",
+      "de": "Schreib die richtige Form.",
+      "items": [
+        { "q": "Ich suche ___ Schlüssel. (mein)", "a": "meinen" },
+        { "q": "Kennst du ___ Schwester? (mein)", "a": "meine" },
+        { "q": "Wir besuchen ___ Vater. (unser)", "a": "unseren" },
+        { "q": "Hast du ___ Handy? (dein)", "a": "dein" },
+        { "q": "Jonas sucht ___ Brille. (sein)", "a": "seine" },
+        { "q": "Lena liebt ___ Hund. (ihr)", "a": "ihren" },
+        { "q": "Habt ihr ___ Ticket? (euer)", "a": "euer" },
+        { "q": "Herr Weber, ich habe ___ Koffer. (Ihr)", "a": "Ihren" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Nominativo o acusativo?",
+      "title_de": "Nominativ oder Akkusativ?",
+      "icon": "🎯",
+      "es": "Rodea la forma correcta. ¿Es el sujeto o lo que busco, veo o tengo?",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Das ist [mein|meinen] Bruder.", "a": "mein" },
+        { "q": "Ich sehe [mein|meinen] Bruder.", "a": "meinen" },
+        { "q": "Wo ist [dein|deinen] Pullover?", "a": "dein" },
+        { "q": "Ich finde [dein|deinen] Pullover super.", "a": "deinen" },
+        { "q": "Lena ruft [ihr|ihren] Vater an.", "a": "ihren" },
+        { "q": "[Unser|Unseren] Nachbar ist sehr laut.", "a": "Unser" },
+        { "q": "Ich brauche [euer|euren] Auto.", "a": "euer" },
+        { "q": "Kennen Sie [Ihr|Ihren] Nachbarn?", "a": "Ihren" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cambia el dueño",
+      "title_de": "Wem gehört es jetzt?",
+      "icon": "🔁",
+      "es": "Reescribe la frase. Ahora el dueño es el del paréntesis.",
+      "de": "Schreib den Satz neu.",
+      "items": [
+        { "q": "Das ist mein Hund. (Lena)", "a": "Das ist ihr Hund." },
+        { "q": "Das ist meine Katze. (Jonas)", "a": "Das ist seine Katze." },
+        { "q": "Das ist mein Auto. (wir)", "a": "Das ist unser Auto." },
+        { "q": "Das sind meine Kinder. (Herr und Frau Schmidt)", "a": "Das sind ihre Kinder." },
+        { "q": "Ich suche meinen Schlüssel. (Jonas sucht…)", "a": "Jonas sucht seinen Schlüssel." },
+        { "q": "Ich liebe meine Wohnung. (Wir lieben…)", "a": "Wir lieben unsere Wohnung." },
+        { "q": "Hast du deinen Pass? (Habt ihr…?)", "a": "Habt ihr euren Pass?" },
+        { "q": "Ist das dein Platz? (usted)", "a": "Ist das Ihr Platz?" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La mayúscula te dice qué palabra va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "ist / Das / Bruder / mein", "a": "Das ist mein Bruder." },
+        { "q": "Schwester / Wo / deine / wohnt / ?", "a": "Wo wohnt deine Schwester?" },
+        { "q": "sucht / Handy / sein / Jonas", "a": "Jonas sucht sein Handy." },
+        { "q": "Name / ist / Wie / Ihr / ?", "a": "Wie ist Ihr Name?" },
+        { "q": "besuchen / unsere / Wir / Eltern", "a": "Wir besuchen unsere Eltern." },
+        { "q": "liebt / Hund / ihren / Lena", "a": "Lena liebt ihren Hund." },
+        { "q": "eure / ist / Küche / Wo / ?", "a": "Wo ist eure Küche?" },
+        { "q": "meinen / Ich / Schlüssel / suche", "a": "Ich suche meinen Schlüssel." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "La terminación del posesivo depende de la cosa poseída.", "a": true },
+        { "q": "«Lena und sein Hund» es correcto, porque Hund es masculino.", "a": false, "why": "la dueña es Lena: ihr Hund" },
+        { "q": "En plural se dice meine: meine Kinder.", "a": true },
+        { "q": "«De usted» se escribe ihr, con minúscula.", "a": false, "why": "Ihr, con mayúscula" },
+        { "q": "En acusativo solo cambia el masculino: meinen.", "a": true },
+        { "q": "Se dice «die meine Wohnung».", "a": false, "why": "sin artículo: meine Wohnung" },
+        { "q": "euer + -e = eure.", "a": true },
+        { "q": "«Das Kind und ihre Mutter» es lo correcto.", "a": false, "why": "das Kind es neutro → seine Mutter" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Das ist meine Bruder.", "a": "Das ist mein Bruder." },
+        { "q": "Lena und sein Freund wohnen in Köln.", "a": "Lena und ihr Freund wohnen in Köln." },
+        { "q": "Mein Eltern wohnen in Sevilla.", "a": "Meine Eltern wohnen in Sevilla." },
+        { "q": "Ich suche mein Schlüssel.", "a": "Ich suche meinen Schlüssel." },
+        { "q": "Jonas liebt ihre Katze. <i>(la gata es de Jonas)</i>", "a": "Jonas liebt seine Katze." },
+        { "q": "Herr Weber, ist das ihr Koffer?", "a": "Herr Weber, ist das Ihr Koffer?" },
+        { "q": "Das ist euere Wohnung.", "a": "Das ist eure Wohnung." },
+        { "q": "Unsere Zimmer ist klein.", "a": "Unser Zimmer ist klein." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Cuando veas «su», pregúntate de quién es.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Esta es mi hermana.", "a": "Das ist meine Schwester." },
+        { "q": "¿Dónde viven tus padres?", "a": "Wo wohnen deine Eltern?" },
+        { "q": "Jonas busca su llave.", "a": "Jonas sucht seinen Schlüssel." },
+        { "q": "Lena y su hermano", "a": "Lena und ihr Bruder" },
+        { "q": "Nuestro piso es pequeño.", "a": "Unsere Wohnung ist klein." },
+        { "q": "¿Es vuestro este perro?", "a": "Ist das euer Hund?" },
+        { "q": "¿Cuál es su nombre? <i>(usted)</i>", "a": "Wie ist Ihr Name?" },
+        { "q": "Conozco a su madre. <i>(de Sophie)</i>", "a": "Ich kenne ihre Mutter." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Sophie und ihre Familie",
+      "text": [
+        "Sophie wohnt in München. Ihre Wohnung ist klein, aber sehr schön. Ihr Freund heißt Paul. Er kocht sehr gut.",
+        "Die Eltern von Sophie wohnen in Hamburg. Ihr Vater ist Lehrer, ihre Mutter ist Ärztin. Sophie hat auch einen Bruder, Tim. Sein Hund heißt Max.",
+        "Am Samstag besucht Sophie ihre Eltern. Paul kommt auch mit. Er bringt seinen Kuchen mit!"
+      ],
+      "items": [
+        { "q": "El piso de Sophie es grande.", "tf": true, "a": false, "why": "Ihre Wohnung ist klein." },
+        { "q": "El novio de Sophie se llama Paul.", "tf": true, "a": true },
+        { "q": "La madre de Sophie es médica.", "tf": true, "a": true },
+        { "q": "¿Cómo se llama el perro de Tim?", "a": "Max (Sein Hund heißt Max)." },
+        { "q": "¿A quién visita Sophie el sábado?", "a": "A sus padres (ihre Eltern)." },
+        { "q": "«Er bringt seinen Kuchen mit»: ¿de quién es el pastel? ¿Por qué -en?", "a": "De Paul (sein = de él). -en porque der Kuchen es complemento directo." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de la familia",
+      "title_de": "Familien-Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Con cada una, di en voz alta «mein…» o «meine…».",
+      "de": "Finde die 10 Wörter.",
+      "words": ["vater", "mutter", "bruder", "schwester", "eltern", "sohn", "tochter", "kind", "oma", "opa"],
+      "clues": ["Vater · padre (mein)", "Mutter · madre (meine)", "Bruder · hermano (mein)", "Schwester · hermana (meine)", "Eltern · padres (meine)", "Sohn · hijo (mein)", "Tochter · hija (meine)", "Kind · niño, hijo (mein)", "Oma · abuela (meine)", "Opa · abuelo (mein)"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre ti y tu gente. Subraya los posesivos.",
+      "de": "Schreib über dich und deine Familie.",
+      "items": [
+        { "q": "Presenta a dos personas de tu familia (nombre y ciudad).", "lines": 2, "a": "Ej.: Meine Schwester heißt Ana. Sie wohnt in Valencia. Mein Vater heißt Luis." },
+        { "q": "Habla de un amigo y de una amiga y de sus cosas (sein / ihr).", "lines": 2, "a": "Ej.: Mein Freund Pablo hat einen Hund. Sein Hund heißt Toby. Meine Freundin Eva liebt ihre Katze." },
+        { "q": "¿Qué buscas siempre en casa? (acusativo)", "lines": 2, "a": "Ej.: Ich suche immer meinen Schlüssel, meine Brille und mein Handy." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé el posesivo de cada persona: mein, dein, sein, ihr, unser, euer, Ihr.", "de": "Ich kenne alle Possessivartikel." },
+    { "es": "Pongo la terminación como en ein: mein Vater, meine Mutter, mein Kind, meine Kinder.", "de": "Die Endungen sind wie bei ein." },
+    { "es": "Distingo sein (de él) e ihr (de ella, de ellos): Lena und ihr Bruder.", "de": "Ich unterscheide sein und ihr." },
+    { "es": "Uso el acusativo masculino: Ich suche meinen Schlüssel.", "de": "Akkusativ: meinen, seinen, ihren…" },
+    { "es": "Escribo Ihr con mayúscula para «usted» y sé que euer pierde la e: eure.", "de": "Ihr (höflich) und eure." },
+    { "es": "Presento a mi familia: Das ist meine Schwester. Mein Vater wohnt in…", "de": "Ich kann meine Familie vorstellen." }
+  ]
+}

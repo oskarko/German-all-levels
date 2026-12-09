@@ -1,0 +1,1443 @@
+{
+  "id": "A2-16",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "ADJETIVOS TRAS <em>DER</em>",
+  "file_title": "adjetivos tras der",
+  "subtitle": "Adjektive nach der, die, das · la declinación débil",
+  "icon": "🏷️",
+  "map": {
+    "center": "Tras <b>ist</b>, el adjetivo va desnudo (ist neu). Delante del sustantivo, tras der/die/das, lleva <mark>-e o -en</mark>.",
+    "listen": "die neue Wohnung",
+    "nodes": [
+      {
+        "title": "Tras sein: desnudo",
+        "icon": "🧍",
+        "color": "blue",
+        "rows": [
+          [
+            "<der>Der Tisch</der> ist neu.",
+            "masculino"
+          ],
+          [
+            "<die>Die Lampe</die> ist neu.",
+            "femenino"
+          ],
+          [
+            "<pl>Die Stühle</pl> sind neu.",
+            "plural"
+          ]
+        ],
+        "after": "¡Siempre igual!"
+      },
+      {
+        "title": "Delante: terminación",
+        "icon": "🏷️",
+        "color": "green",
+        "html": "Entre artículo y sustantivo, <mark>nunca desnudo</mark>: <das>das neu<b>e</b> Auto</das>, <der>den neu<b>en</b> Tisch</der>."
+      },
+      {
+        "title": "Las 5 -e",
+        "icon": "🖐️",
+        "color": "orange",
+        "items": [
+          "Nom.: <der>der neue</der>, <die>die neue</die>, <das>das neue</das>",
+          "Acus.: <die>die neue</die>, <das>das neue</das>"
+        ],
+        "after": "¡Solo 5 casillas!"
+      },
+      {
+        "title": "El resto: -en",
+        "icon": "🌊",
+        "color": "purple",
+        "items": [
+          "acus. masc.: <der>den neuen Tisch</der>",
+          "dativo: mit <der>dem neuen Chef</der>",
+          "plural: <pl>die neuen Stühle</pl>"
+        ]
+      },
+      {
+        "title": "Igual con…",
+        "icon": "👯",
+        "color": "teal",
+        "chips": [
+          "dieser",
+          "jeder",
+          "welcher",
+          "alle"
+        ],
+        "after": "<das>dieses neue Handy</das> · <pl>alle neuen Kollegen</pl>"
+      },
+      {
+        "title": "El truco del dibujo",
+        "icon": "✏️",
+        "color": "pink",
+        "html": "Pinta las 5 -e en la tabla: sale una <b>pieza de Tetris</b>. Todo lo demás es el mar de -en.",
+        "art": "🧩"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": [
+        "das neu Auto",
+        "Das Auto ist neue."
+      ],
+      "good": [
+        "<das>das neue Auto</das>",
+        "<das>Das Auto</das> ist neu."
+      ],
+      "note": "Delante del sustantivo, siempre con terminación. Tras sein, nunca."
+    },
+    "mini": {
+      "es": "Completa el adjetivo con -e o -en:",
+      "de": "Ergänze -e oder -en.",
+      "items": [
+        {
+          "q": "🍽️ der neu___ Tisch",
+          "a": "neue"
+        },
+        {
+          "q": "💡 mit der neu___ Lampe",
+          "a": "neuen"
+        },
+        {
+          "q": "🚗 Ich kaufe das neu___ Auto.",
+          "a": "neue"
+        },
+        {
+          "q": "🧥 Ich nehme den rot___ Mantel.",
+          "a": "roten"
+        },
+        {
+          "q": "🪑 die neu___ Stühle",
+          "a": "neuen"
+        }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es un adjetivo?",
+      "title_de": "Was ist ein Adjektiv?",
+      "icon": "🔎",
+      "es": "Un <b>adjetivo</b> dice cómo es algo: nuevo, grande, rojo. En español cambia con el género y el número: coche nuev<b>o</b>, casa nuev<b>a</b>, casas nuev<b>as</b>. En alemán lo que manda es <mark>dónde está</mark>. <b>Detrás</b>, después de sein (ser, estar), no cambia nunca: Das Auto ist neu. <b>Delante</b> del sustantivo, pegado a él, lleva terminación. Y tras der, die, das solo hay dos: <b>-e</b> o <b>-en</b>. ¡Con un truco para no fallar!",
+      "de": "Nach sein hat das Adjektiv keine Endung: Das Auto ist neu. Vor dem Nomen hat es eine Endung: das neue Auto. Nach der, die, das ist sie -e oder -en.",
+      "formula": [
+        "Das Auto ist + *neu*",
+        "das + *neue* + Auto"
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Tras sein: sin terminación",
+      "title_de": "Nach sein: keine Endung",
+      "icon": "🧍",
+      "color": "blue",
+      "es": "Cuando el adjetivo va después de <b>sein</b> (ser, estar), <b>werden</b> (ponerse, volverse) o <b>bleiben</b> (quedarse), va <mark>desnudo</mark>: sin terminación, sea masculino, femenino, neutro o plural. Se llama adjetivo <i>predicativo</i>: está al otro lado del verbo. ¡Más fácil que en español, donde tienes que elegir entre nuevo, nueva, nuevos y nuevas!",
+      "de": "Nach sein, werden und bleiben hat das Adjektiv keine Endung.",
+      "formula": [
+        "Der Tisch + ist + *neu*",
+        "Die Stühle + sind + *neu*"
+      ],
+      "examples": [
+        {
+          "de": "<der>Der Tisch</der> ist neu.",
+          "say": "deea tish ist noi",
+          "es": "La mesa es nueva.",
+          "icon": "🍽️"
+        },
+        {
+          "de": "<die>Die Lampe</die> ist neu.",
+          "say": "dii lámpə ist noi",
+          "es": "La lámpara es nueva.",
+          "icon": "💡"
+        },
+        {
+          "de": "<pl>Die Stühle</pl> sind neu.",
+          "say": "dii shtüülə <u>s</u>int noi",
+          "es": "Las sillas son nuevas.",
+          "icon": "🪑"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Delante: con terminación",
+      "title_de": "Vor dem Nomen: mit Endung",
+      "icon": "🏷️",
+      "color": "green",
+      "es": "Si el adjetivo va <b>entre el artículo y el sustantivo</b>, lleva terminación: <mark>nunca va desnudo</mark>. Es el adjetivo <i>atributivo</i>. Compara: Das Auto ist <b>neu</b> → <das>das neu<b>e</b> Auto</das>. Tras der, die, das la terminación es solo <b>-e</b> o <b>-en</b>. El artículo ya dice el género y el caso, así que el adjetivo se relaja y pone una terminación «floja». Por eso se llama <i>declinación débil</i>.",
+      "de": "Vor dem Nomen braucht das Adjektiv eine Endung. Nach der, die, das ist sie -e oder -en.",
+      "formula": [
+        "Das Auto ist neu → das + *neue* + Auto"
+      ],
+      "examples": [
+        {
+          "de": "<das>das neue Auto</das>",
+          "say": "das nóiə áuto",
+          "es": "el coche nuevo",
+          "icon": "🚗"
+        },
+        {
+          "de": "<der>der alte Laptop</der>",
+          "say": "deea áltə léptop",
+          "es": "el portátil viejo",
+          "icon": "💻"
+        },
+        {
+          "de": "<die>die kleine Küche</die>",
+          "say": "dii kláinə küçə",
+          "es": "la cocina pequeña",
+          "icon": "🍳"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · La regla de las 5 -e",
+      "title_de": "Die Regel der fünf -e",
+      "icon": "🖐️",
+      "color": "orange",
+      "es": "Dos palabros primero. El <b>nominativo</b> es el sujeto, quien hace la acción: «<i>La lámpara</i> es nueva». El <b>acusativo</b> es el complemento directo, lo que compras, ves o tienes: «Compro <i>la lámpara</i>» (→ A1-21). El adjetivo acaba en <b>-e</b> solo en <mark>5 casillas</mark>: los tres singulares del nominativo y el femenino y el neutro del acusativo. Truco: en singular, si el artículo es el mismo del diccionario (<der>der Tisch</der>, <die>die Lampe</die>, <das>das Auto</das>), pon -e.",
+      "de": "Nominativ Singular und Akkusativ feminin und neutral: -e. Das sind die fünf -e.",
+      "formula": [
+        "Nom.: der / die / das + *-e*",
+        "Acus.: die / das + *-e*"
+      ],
+      "examples": [
+        {
+          "de": "<der>Der neue Kollege</der> heißt Tim.",
+          "say": "deea nóiə koléeguə haist tim",
+          "es": "El compañero nuevo se llama Tim.",
+          "icon": "🧑‍💼"
+        },
+        {
+          "de": "<die>Die neue Wohnung</die> ist hell.",
+          "say": "dii nóiə vóonung ist hel",
+          "es": "El piso nuevo es luminoso.",
+          "icon": "🏠"
+        },
+        {
+          "de": "<das>Das kleine Zimmer</das> ist billig.",
+          "say": "das kláinə tsíma ist bíliç",
+          "es": "La habitación pequeña es barata.",
+          "icon": "🛏️"
+        },
+        {
+          "de": "Ich kaufe <die>die rote Jacke</die>.",
+          "say": "iç káufə dii róotə yákə",
+          "es": "Me compro la chaqueta roja.",
+          "icon": "🧥"
+        },
+        {
+          "de": "Ich nehme <das>das große Bier</das>.",
+          "say": "iç néemə das gróosə biia",
+          "es": "Me pido la cerveza grande.",
+          "icon": "🍺"
+        },
+        {
+          "de": "Wir suchen <das>das alte Foto</das>.",
+          "say": "viia <u>s</u>úujən das áltə fóoto",
+          "es": "Buscamos la foto antigua.",
+          "icon": "📷"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Todo lo demás: -en",
+      "title_de": "Sonst immer -en",
+      "icon": "🌊",
+      "color": "purple",
+      "es": "Fuera de esas 5 casillas, <mark>siempre -en</mark>. Son tres zonas. El <b>acusativo masculino</b>: si der cambia a den, el adjetivo también pone -n (<der>den neuen Tisch</der>). Todo el <b>dativo</b>, el caso que va tras mit, bei, von, zu… («con el jefe»): <der>mit dem neuen Chef</der> (→ A2-05). Y todo el <b>plural</b>: <pl>die neuen Stühle</pl>. Pista rápida: tras <b>den</b> y <b>dem</b>, siempre -en.",
+      "de": "Sonst immer -en: im Akkusativ maskulin, im Dativ und im Plural.",
+      "formula": [
+        "*den* + neuen + Tisch",
+        "mit + *dem / der* + neuen …",
+        "*die* + neuen + Stühle"
+      ],
+      "examples": [
+        {
+          "de": "Ich kaufe <der>den neuen Tisch</der>.",
+          "say": "iç káufə deen nóiən tish",
+          "es": "Me compro la mesa nueva.",
+          "icon": "🍽️"
+        },
+        {
+          "de": "Lena trinkt <der>den schwarzen Kaffee</der>.",
+          "say": "léena trinkt deen shvártsən káfe",
+          "es": "Lena se toma el café solo.",
+          "icon": "☕"
+        },
+        {
+          "de": "Ich fahre mit <das>dem alten Fahrrad</das>.",
+          "say": "iç fáarə mit deem áltən fáaraat",
+          "es": "Voy en la bici vieja.",
+          "icon": "🚲"
+        },
+        {
+          "de": "Jonas spricht mit <die>der neuen Nachbarin</die>.",
+          "say": "yóonas shpriçt mit deea nóiən nájbaarin",
+          "es": "Jonas habla con la vecina nueva.",
+          "icon": "👩"
+        },
+        {
+          "de": "<pl>Die neuen Kollegen</pl> sind nett.",
+          "say": "dii nóiən koléeguən <u>s</u>int net",
+          "es": "Los compañeros nuevos son majos.",
+          "icon": "👥"
+        },
+        {
+          "de": "Wo sind <pl>die kleinen Löffel</pl>?",
+          "say": "voo <u>s</u>int dii kláinən löfəl?",
+          "es": "¿Dónde están las cucharas pequeñas?",
+          "icon": "🥄"
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "La declinación débil: tras der, die, das",
+      "title_de": "Schwache Deklination nach der, die, das",
+      "icon": "📋",
+      "head": [
+        "Caso",
+        "Masculino",
+        "Femenino",
+        "Neutro",
+        "Plural"
+      ],
+      "rows": [
+        [
+          "Nominativo (sujeto)",
+          "<der>der <mark>neue</mark> Tisch</der>",
+          "<die>die <mark>neue</mark> Lampe</die>",
+          "<das>das <mark>neue</mark> Auto</das>",
+          "<pl>die neuen Stühle</pl>"
+        ],
+        [
+          "Acusativo (compl. directo)",
+          "<der>den neuen Tisch</der>",
+          "<die>die <mark>neue</mark> Lampe</die>",
+          "<das>das <mark>neue</mark> Auto</das>",
+          "<pl>die neuen Stühle</pl>"
+        ],
+        [
+          "Dativo (mit, bei, von…)",
+          "<der>dem neuen Tisch</der>",
+          "<die>der neuen Lampe</die>",
+          "<das>dem neuen Auto</das>",
+          "<pl>den neuen Stühlen</pl>"
+        ]
+      ],
+      "note": "Las 5 casillas subrayadas llevan -e; todas las demás, -en. El genitivo (des neuen Tisches) llega en → B1-07.",
+      "note_de": "Fünfmal -e, sonst immer -en."
+    },
+    {
+      "t": "table",
+      "title": "El dibujo: la pieza de Tetris",
+      "title_de": "Das Bild: ein Tetris-Stein",
+      "icon": "🧩",
+      "head": [
+        "",
+        "Masc.",
+        "Fem.",
+        "Neutro",
+        "Plural"
+      ],
+      "rows": [
+        [
+          "Nom.",
+          "<mark>-e</mark>",
+          "<mark>-e</mark>",
+          "<mark>-e</mark>",
+          "-en"
+        ],
+        [
+          "Acus.",
+          "-en",
+          "<mark>-e</mark>",
+          "<mark>-e</mark>",
+          "-en"
+        ],
+        [
+          "Dat.",
+          "-en",
+          "-en",
+          "-en",
+          "-en"
+        ]
+      ],
+      "note": "Arriba, tres -e; debajo, dos. El resto, mar de -en.",
+      "note_de": "Oben drei -e, darunter zwei."
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Igual con dieser y jeder",
+      "title_de": "auch dieser, jeder",
+      "icon": "👯",
+      "color": "teal",
+      "es": "<b>dieser</b> (este), <b>jeder</b> (cada) y <b>welcher</b> (¿cuál?) llevan la marca del artículo (dies<b>er</b>, dies<b>e</b>, dies<b>es</b>…), así que funcionan <mark>exactamente igual</mark> que der/die/das: -e o -en, con las mismas 5 casillas. Ojo: <b>jeder</b> solo va en singular. En plural usa <b>alle</b> (todos), que también pide -en.",
+      "de": "Nach dieser, jeder, welcher und alle ist die Endung wie nach der, die, das.",
+      "formula": [
+        "*dieser* + blaue + Pullover",
+        "*jedes* + neue + Handy",
+        "*alle* + neuen + Kollegen"
+      ],
+      "examples": [
+        {
+          "de": "<der>Dieser blaue Pullover</der> ist schön.",
+          "say": "díi<u>s</u>a bláuə pulóova ist shöön",
+          "es": "Este jersey azul es bonito.",
+          "icon": "🧶"
+        },
+        {
+          "de": "<das>Jedes neue Handy</das> ist teuer.",
+          "say": "yéedəs nóiə héndi ist tóia",
+          "es": "Cada móvil nuevo es caro.",
+          "icon": "📱"
+        },
+        {
+          "de": "<pl>Alle neuen Kollegen</pl> kommen heute.",
+          "say": "álə nóiən koléeguən kómən hóitə",
+          "es": "Todos los compañeros nuevos vienen hoy.",
+          "icon": "👥"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Adjetivos caprichosos",
+      "title_de": "Besondere Adjektive",
+      "icon": "🤪",
+      "color": "red",
+      "es": "Algunos cambian un poco al recibir terminación. Los acabados en <b>-el</b> pierden la e: dunkel → dunkle; y también teuer y sauer: teure, saure. <b>hoch</b> pierde la c: hohe. Los que ya acaban en <b>-e</b> no la duplican: leise → <die>die leise Musik</die>. Y unos colores prestados no cambian nunca: <b>lila</b> y <b>rosa</b> (<das>das lila Kleid</das>).",
+      "de": "teuer → teure, dunkel → dunkle, hoch → hohe. Lila und rosa bleiben gleich.",
+      "formula": [
+        "teuer → *teure*",
+        "dunkel → *dunkle*",
+        "hoch → *hohe*"
+      ],
+      "examples": [
+        {
+          "de": "<die>Die teure Jacke</die> ist schön.",
+          "say": "dii tóirə yákə ist shöön",
+          "es": "La chaqueta cara es bonita.",
+          "icon": "💸"
+        },
+        {
+          "de": "Ich nehme <das>das dunkle Bier</das>.",
+          "say": "iç néemə das dúnklə biia",
+          "es": "Me pido la cerveza negra.",
+          "icon": "🍺"
+        },
+        {
+          "de": "<das>Das hohe Haus</das> dort ist neu.",
+          "say": "das hóoə haus dort ist noi",
+          "es": "El edificio alto de allí es nuevo.",
+          "icon": "🏢"
+        }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¿Dos adjetivos? La misma terminación",
+      "es": "Si hay varios adjetivos seguidos, <mark>todos llevan la misma terminación</mark>: <der>der große, alte Tisch</der>, <pl>die neuen, bequemen Stühle</pl>. Y si ya se sabe de qué hablamos, el sustantivo puede desaparecer, pero el adjetivo conserva su terminación: «Welche Jacke? — <die>Die rote</die>.»",
+      "de": "Mehrere Adjektive haben dieselbe Endung: der große, alte Tisch. Welche Jacke? Die rote."
+    },
+    {
+      "t": "vocab",
+      "title": "Adjetivos para estrenar",
+      "title_de": "Adjektive für jeden Tag",
+      "icon": "🎨",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        {
+          "de": "neu",
+          "es": "nuevo",
+          "icon": "✨",
+          "say": "noi"
+        },
+        {
+          "de": "alt",
+          "es": "viejo, antiguo",
+          "icon": "🏚️",
+          "say": "alt"
+        },
+        {
+          "de": "groß",
+          "es": "grande",
+          "icon": "🐘",
+          "say": "groos"
+        },
+        {
+          "de": "klein",
+          "es": "pequeño",
+          "icon": "🐭",
+          "say": "klain"
+        },
+        {
+          "de": "teuer",
+          "es": "caro",
+          "icon": "💸",
+          "say": "tóia"
+        },
+        {
+          "de": "billig",
+          "es": "barato",
+          "icon": "🏷️",
+          "say": "bíliç"
+        },
+        {
+          "de": "schön",
+          "es": "bonito",
+          "icon": "🌸",
+          "say": "shöön"
+        },
+        {
+          "de": "hässlich",
+          "es": "feo",
+          "icon": "👹",
+          "say": "hésliç"
+        },
+        {
+          "de": "hell",
+          "es": "luminoso, claro",
+          "icon": "☀️",
+          "say": "hel"
+        },
+        {
+          "de": "dunkel",
+          "es": "oscuro",
+          "icon": "🌑",
+          "say": "dúnkəl"
+        },
+        {
+          "de": "bequem",
+          "es": "cómodo",
+          "icon": "🛋️",
+          "say": "bəkvéem"
+        },
+        {
+          "de": "gemütlich",
+          "es": "acogedor",
+          "icon": "🕯️",
+          "say": "gəmüütliç"
+        }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Desnudo o con terminación",
+      "title_de": "Ohne oder mit Endung",
+      "es": "La misma idea, dicha de dos maneras.",
+      "de": "Dieselbe Idee, zwei Formen.",
+      "cols": [
+        {
+          "head": "Tras sein: sin terminación",
+          "color": "blue",
+          "items": [
+            "<der>Der Tisch</der> ist neu.",
+            "<die>Die Lampe</die> ist neu.",
+            "<das>Das Auto</das> ist neu.",
+            "<pl>Die Stühle</pl> sind neu."
+          ]
+        },
+        {
+          "head": "Delante: -e / -en",
+          "color": "orange",
+          "items": [
+            "<der>der neue Tisch</der>",
+            "<die>die neue Lampe</die>",
+            "<das>das neue Auto</das>",
+            "<pl>die neuen Stühle</pl>"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {
+          "de": "<der>Der neue Chef</der> heißt Herr Weber.",
+          "say": "deea nóiə shef haist her véeba",
+          "es": "El jefe nuevo se llama señor Weber.",
+          "icon": "👔"
+        },
+        {
+          "de": "Lena findet <die>die neue Kaffeemaschine</die> super.",
+          "say": "léena fíndət dii nóiə káfemashiinə <u>s</u>úupa",
+          "es": "A Lena le encanta la cafetera nueva.",
+          "icon": "☕"
+        },
+        {
+          "de": "Jonas sucht <der>den grünen Schlüssel</der>. Wie immer!",
+          "say": "yóonas <u>s</u>uujt deen grüünən shlüsəl. vii íma!",
+          "es": "Jonas busca la llave verde. ¡Como siempre!",
+          "icon": "🔑"
+        },
+        {
+          "de": "<die>Die gelbe Tonne</die> ist nur für Verpackungen!",
+          "say": "dii guélbə tónə ist nuua füüa feapákung-ən!",
+          "es": "¡El contenedor amarillo es solo para envases!",
+          "icon": "🗑️"
+        },
+        {
+          "de": "<der>Der nächste Zug</der> hat Verspätung.",
+          "say": "deea néeçstə tsuuk hat feashpéetung",
+          "es": "El próximo tren lleva retraso.",
+          "icon": "🚆"
+        },
+        {
+          "de": "Ich nehme <das>das kleine Brötchen</das>, bitte.",
+          "say": "iç néemə das kláinə bröötçən, bítə",
+          "es": "Me llevo el panecillo pequeño, por favor.",
+          "icon": "🥐"
+        },
+        {
+          "de": "Wie viel kostet <die>die blaue Hose</die>?",
+          "say": "vii fiil kóstət dii bláuə hóo<u>s</u>ə?",
+          "es": "¿Cuánto cuesta el pantalón azul?",
+          "icon": "👖"
+        },
+        {
+          "de": "Wir wohnen in <die>der alten Wohnung</die>.",
+          "say": "viia vóonən in deea áltən vóonung",
+          "es": "Vivimos en el piso antiguo.",
+          "icon": "🏠"
+        },
+        {
+          "de": "Bei Mehmet esse ich <der>den großen Döner</der>.",
+          "say": "bai méhmet ésə iç deen gróosən dööna",
+          "es": "Donde Mehmet me como el döner grande.",
+          "icon": "🥙"
+        },
+        {
+          "de": "Sophie zeigt mir <die>die schöne Altstadt</die>.",
+          "say": "<u>s</u>ofíi tsaikt miia dii shöönə áltshtat",
+          "es": "Sophie me enseña el bonito casco antiguo.",
+          "icon": "🏰"
+        },
+        {
+          "de": "<pl>Die neuen Nachbarn</pl> sind sehr laut.",
+          "say": "dii nóiən nájbaan <u>s</u>int <u>s</u>eea laut",
+          "es": "Los vecinos nuevos hacen mucho ruido.",
+          "icon": "🔊"
+        },
+        {
+          "de": "Mit <der>diesem alten Laptop</der> kann ich nicht arbeiten!",
+          "say": "mit díi<u>s</u>əm áltən léptop kan iç niçt árbaitən!",
+          "es": "¡Con este portátil viejo no puedo trabajar!",
+          "icon": "💻"
+        },
+        {
+          "de": "Heute trage ich <das>das rote Kleid</das>.",
+          "say": "hóitə tráaguə iç das róotə klait",
+          "es": "Hoy me pongo el vestido rojo.",
+          "icon": "👗"
+        },
+        {
+          "de": "Gefällt dir <der>der neue Mantel</der>?",
+          "say": "gəfélt diia deea nóiə mántəl?",
+          "es": "¿Te gusta el abrigo nuevo?",
+          "icon": "🧥"
+        }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        {
+          "bad": "das neu Auto",
+          "good": "<das>das neue Auto</das>",
+          "why": "Delante del sustantivo el adjetivo nunca va desnudo.",
+          "why_de": "Vor dem Nomen braucht das Adjektiv eine Endung."
+        },
+        {
+          "bad": "Das Auto ist neue.",
+          "good": "<das>Das Auto</das> ist neu.",
+          "why": "Tras sein, sin terminación. La -e solo va delante del sustantivo.",
+          "why_de": "Nach sein keine Endung."
+        },
+        {
+          "bad": "die neue Stühle",
+          "good": "<pl>die neuen Stühle</pl>",
+          "why": "En plural, siempre -en, aunque el artículo sea die.",
+          "why_de": "Im Plural immer -en."
+        },
+        {
+          "bad": "Ich kaufe den neue Tisch.",
+          "good": "Ich kaufe <der>den neuen Tisch</der>.",
+          "why": "Si der cambia a den, el adjetivo también: -en.",
+          "why_de": "Nach den immer -en."
+        },
+        {
+          "bad": "mit der neue Lampe",
+          "good": "mit <die>der neuen Lampe</die>",
+          "why": "Tras mit va dativo, y en dativo siempre -en.",
+          "why_de": "Im Dativ immer -en."
+        },
+        {
+          "bad": "das neues Auto",
+          "good": "<das>das neue Auto</das>",
+          "why": "Tras das solo -e o -en. La -es es cosa de ein (→ A2-17).",
+          "why_de": "Nach das nur -e oder -en."
+        },
+        {
+          "bad": "die dunkele Jacke",
+          "good": "<die>die dunkle Jacke</die>",
+          "why": "dunkel pierde la e de -el: dunkle.",
+          "why_de": "dunkel → dunkle."
+        },
+        {
+          "bad": "das hoche Haus",
+          "good": "<das>das hohe Haus</das>",
+          "why": "hoch pierde la c delante de la terminación: hohe.",
+          "why_de": "hoch → hohe."
+        }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "La terminación en 5 preguntas",
+      "title_de": "Die Endung in fünf Fragen",
+      "color": "orange",
+      "items": [
+        {
+          "es": "¿El adjetivo va detrás de <b>sein, werden o bleiben</b>? Sin terminación. Fin.",
+          "de": "Nach sein, werden, bleiben: keine Endung."
+        },
+        {
+          "es": "¿Va delante del sustantivo, tras der/die/das, dieser o jeder? Entonces <b>-e o -en</b>.",
+          "de": "Vor dem Nomen: -e oder -en."
+        },
+        {
+          "es": "¿Es <b>plural</b>? <mark>-en</mark>. Ya está.",
+          "de": "Plural: -en."
+        },
+        {
+          "es": "¿Es singular y el artículo es el del diccionario (der Tisch, die Lampe, das Auto)? <mark>-e</mark>.",
+          "de": "Artikel wie im Wörterbuch: -e."
+        },
+        {
+          "es": "¿El artículo ha cambiado (den, dem, der para una palabra femenina)? <mark>-en</mark>.",
+          "de": "Artikel verändert: -en."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "De compras con Lena",
+      "title_de": "Shoppen mit Lena",
+      "lines": [
+        {
+          "who": "Lena",
+          "de": "Schau mal, <die>die rote Jacke</die>! Schön, oder?",
+          "say": "shau maal, dii róotə yákə! shöön, óoda?",
+          "es": "¡Mira, la chaqueta roja! Bonita, ¿no?"
+        },
+        {
+          "who": "Tú",
+          "de": "Ja, aber <die>die rote Jacke</die> ist sehr teuer.",
+          "say": "yaa, áaba dii róotə yákə ist <u>s</u>eea tóia",
+          "es": "Sí, pero la chaqueta roja es muy cara."
+        },
+        {
+          "who": "Lena",
+          "de": "Und <der>der schwarze Mantel</der> hier?",
+          "say": "unt deea shvártsə mántəl hiia?",
+          "es": "¿Y el abrigo negro de aquí?"
+        },
+        {
+          "who": "Tú",
+          "de": "Toll! Ich nehme <der>den schwarzen Mantel</der>.",
+          "say": "tol! iç néemə deen shvártsən mántəl",
+          "es": "¡Genial! Me llevo el abrigo negro."
+        },
+        {
+          "who": "Lena",
+          "de": "Und <pl>die grauen Schuhe</pl> passen zum neuen Mantel.",
+          "say": "unt dii gráuən shúuə pásən tsum nóiən mántəl",
+          "es": "Y los zapatos grises pegan con el abrigo nuevo."
+        },
+        {
+          "who": "Tú",
+          "de": "Perfekt! Wo ist <die>die Kasse</die>?",
+          "say": "perfékt! voo ist dii kásə?",
+          "es": "¡Perfecto! ¿Dónde está la caja?"
+        },
+        {
+          "who": "Lena",
+          "de": "Da drüben, neben <der>dem großen Spiegel</der>.",
+          "say": "daa drüübən, néebən deem gróosən shpíigəl",
+          "es": "Allí, al lado del espejo grande."
+        },
+        {
+          "who": "Tú",
+          "de": "Danke! Morgen trage ich <der>den neuen Mantel</der> ins Büro. 😎",
+          "say": "dánkə! mórguən tráaguə iç deen nóiən mántəl ins büróo",
+          "es": "¡Gracias! Mañana me pongo el abrigo nuevo para ir a la oficina."
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La pieza de Tetris",
+      "title_de": "Der Tetris-Stein",
+      "es": "Dibuja una tabla de 3 filas (Nom., Acus., Dat.) y 4 columnas (der, die, das, plural). Pinta de amarillo las 5 casillas de -e: arriba, las tres del singular; debajo, femenino y neutro. Te sale una <b>pieza de Tetris</b> 🧩 (o una pistola de agua 🔫 apuntando a la izquierda). Todo lo demás es el <mark>mar de -en</mark> 🌊. Dibújala tres veces en un papel y ya no se te olvida.",
+      "de": "Mal die Tabelle und färb die fünf -e gelb: Das ist ein Tetris-Stein. Der Rest ist -en."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Con o sin terminación?",
+      "title_de": "Mit oder ohne Endung?",
+      "icon": "⭕",
+      "es": "Rodea la forma correcta. ¿Va tras sein o delante del sustantivo?",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        {
+          "q": "Das Auto ist [neu|neue].",
+          "a": "neu"
+        },
+        {
+          "q": "das [neu|neue] Auto",
+          "a": "neue"
+        },
+        {
+          "q": "Der Kaffee ist [kalt|kalte].",
+          "a": "kalt"
+        },
+        {
+          "q": "der [kalt|kalte] Kaffee",
+          "a": "kalte"
+        },
+        {
+          "q": "Die Stühle sind [bequem|bequemen].",
+          "a": "bequem"
+        },
+        {
+          "q": "die [bequem|bequemen] Stühle",
+          "a": "bequemen"
+        },
+        {
+          "q": "Die Miete bleibt [billig|billige].",
+          "a": "billig"
+        },
+        {
+          "q": "Ich miete die [billig|billige] Wohnung.",
+          "a": "billige"
+        }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿-e o -en?",
+      "title_de": "-e oder -en?",
+      "icon": "🧩",
+      "es": "¿Qué terminación lleva el adjetivo en cada hueco? Escríbelo en su columna.",
+      "de": "Welche Endung hat das Adjektiv? Sortiere.",
+      "cats": [
+        {
+          "name": "-e",
+          "words": [
+            "der … Tisch (Nom.)",
+            "die … Lampe (Nom.)",
+            "das … Auto (Nom.)",
+            "die … Lampe (Acus.)",
+            "das … Auto (Acus.)",
+            "dieser … Mantel (Nom.)"
+          ]
+        },
+        {
+          "name": "-en",
+          "words": [
+            "den … Tisch (Acus.)",
+            "dem … Auto (Dat.)",
+            "der … Lampe (Dat.)",
+            "die … Stühle (Nom.)",
+            "die … Stühle (Acus.)",
+            "den … Stühlen (Dat.)"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une las dos mitades",
+      "title_de": "Verbinde die Satzteile",
+      "icon": "🔗",
+      "es": "Une cada principio con su final. Fíjate en el artículo.",
+      "de": "Verbinde Anfang und Ende.",
+      "pairs": [
+        [
+          "Ich kaufe den",
+          "neuen Laptop."
+        ],
+        [
+          "Das ist die",
+          "neue Kollegin."
+        ],
+        [
+          "Wir fahren mit dem",
+          "alten Auto."
+        ],
+        [
+          "Wo sind die",
+          "kleinen Löffel?"
+        ],
+        [
+          "Jonas sucht das",
+          "grüne Handy."
+        ],
+        [
+          "Hier kommt der",
+          "nächste Zug."
+        ],
+        [
+          "Ich spreche mit der",
+          "netten Nachbarin."
+        ],
+        [
+          "Lena trinkt dieses",
+          "kalte Wasser."
+        ]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Pon la terminación",
+      "title_de": "Ergänze die Endung",
+      "icon": "✏️",
+      "es": "Completa con -e o -en. Piensa: ¿qué caso es? ¿Singular o plural?",
+      "de": "Ergänze -e oder -en.",
+      "items": [
+        {
+          "q": "Der neu___ Kollege kommt aus Spanien.",
+          "a": "neue"
+        },
+        {
+          "q": "Ich trinke den heiß___ Tee.",
+          "a": "heißen"
+        },
+        {
+          "q": "Das klein___ Kind schläft.",
+          "a": "kleine"
+        },
+        {
+          "q": "Wir helfen der alt___ Nachbarin.",
+          "a": "alten"
+        },
+        {
+          "q": "Die rot___ Äpfel sind lecker.",
+          "a": "roten"
+        },
+        {
+          "q": "Ich lese das neu___ Buch.",
+          "a": "neue"
+        },
+        {
+          "q": "Lena spricht mit dem neu___ Chef.",
+          "a": "neuen"
+        },
+        {
+          "q": "Siehst du die schön___ Lampe?",
+          "a": "schöne"
+        },
+        {
+          "q": "Jonas verliert jeden neu___ Schlüssel.",
+          "a": "neuen"
+        },
+        {
+          "q": "Dieses alt___ Sofa ist bequem.",
+          "a": "alte"
+        }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla con rot",
+      "title_de": "Ergänze die Tabelle mit rot",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe artículo + rot + sustantivo en cada casilla vacía.",
+      "de": "Ergänze Artikel, Adjektiv und Nomen.",
+      "head": [
+        "Caso",
+        "der Mantel",
+        "die Jacke",
+        "das Kleid",
+        "die Schuhe (pl.)"
+      ],
+      "rows": [
+        [
+          "Nominativo",
+          "?der rote Mantel",
+          "die rote Jacke",
+          "?das rote Kleid",
+          "?die roten Schuhe"
+        ],
+        [
+          "Acusativo",
+          "?den roten Mantel",
+          "?die rote Jacke",
+          "das rote Kleid",
+          "?die roten Schuhe"
+        ],
+        [
+          "Dativo",
+          "?dem roten Mantel",
+          "?der roten Jacke",
+          "?dem roten Kleid",
+          "?den roten Schuhen"
+        ]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {
+          "q": "En «Das Auto ist neu», neu no lleva terminación.",
+          "a": true
+        },
+        {
+          "q": "Tras der, die, das, el adjetivo acaba en -e o en -en.",
+          "a": true
+        },
+        {
+          "q": "En plural se dice «die neue Stühle».",
+          "a": false,
+          "why": "en plural siempre -en: die neuen Stühle"
+        },
+        {
+          "q": "En dativo el adjetivo acaba siempre en -en.",
+          "a": true
+        },
+        {
+          "q": "«Ich kaufe den neue Tisch» es correcto.",
+          "a": false,
+          "why": "tras den, -en: den neuen Tisch"
+        },
+        {
+          "q": "jeder también se usa en plural.",
+          "a": false,
+          "why": "en plural se usa alle: alle neuen Kollegen"
+        },
+        {
+          "q": "teuer delante del sustantivo se escribe teure.",
+          "a": true
+        },
+        {
+          "q": "Con dos adjetivos, solo el último lleva terminación.",
+          "a": false,
+          "why": "los dos: der große, alte Tisch"
+        }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De la frase al grupo",
+      "title_de": "Vom Satz zur Wortgruppe",
+      "icon": "🔁",
+      "es": "Convierte la frase en artículo + adjetivo + sustantivo (como sujeto).",
+      "de": "Schreib Artikel + Adjektiv + Nomen.",
+      "items": [
+        {
+          "q": "Der Tisch ist neu.",
+          "a": "der neue Tisch"
+        },
+        {
+          "q": "Die Lampe ist alt.",
+          "a": "die alte Lampe"
+        },
+        {
+          "q": "Das Zimmer ist klein.",
+          "a": "das kleine Zimmer"
+        },
+        {
+          "q": "Die Schuhe sind teuer.",
+          "a": "die teuren Schuhe"
+        },
+        {
+          "q": "Der Abend ist dunkel.",
+          "a": "der dunkle Abend"
+        },
+        {
+          "q": "Das Haus ist hoch.",
+          "a": "das hohe Haus"
+        },
+        {
+          "q": "Die Kollegen sind nett.",
+          "a": "die netten Kollegen"
+        },
+        {
+          "q": "Die Musik ist leise.",
+          "a": "die leise Musik"
+        }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "Rodea la terminación",
+      "title_de": "Kreise die Endung ein",
+      "icon": "🎯",
+      "es": "Rodea la forma correcta del adjetivo.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        {
+          "q": "Ich nehme den [rote|roten] Mantel.",
+          "a": "roten"
+        },
+        {
+          "q": "Wir wohnen in der [kleine|kleinen] Wohnung.",
+          "a": "kleinen"
+        },
+        {
+          "q": "Die [neue|neuen] Nachbarin ist nett.",
+          "a": "neue"
+        },
+        {
+          "q": "Ich suche die [alte|alten] Fotos.",
+          "a": "alten"
+        },
+        {
+          "q": "Herr Weber fährt mit dem [neue|neuen] Auto.",
+          "a": "neuen"
+        },
+        {
+          "q": "Dieses [große|großen] Bier ist für dich.",
+          "a": "große"
+        },
+        {
+          "q": "Siehst du den [blaue|blauen] Bus?",
+          "a": "blauen"
+        },
+        {
+          "q": "Jedes [neue|neuen] Handy ist teuer.",
+          "a": "neue"
+        },
+        {
+          "q": "Gefällt dir das [dunkle|dunkele] Sofa?",
+          "a": "dunkle"
+        },
+        {
+          "q": "Die [hoche|hohe] Miete ist ein Problem.",
+          "a": "hohe"
+        }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Dieser y jeder",
+      "title_de": "dieser und jeder",
+      "icon": "👯",
+      "es": "Escribe la forma correcta de la palabra entre paréntesis. El adjetivo te da una pista.",
+      "de": "Ergänze dieser oder jeder in der richtigen Form.",
+      "items": [
+        {
+          "q": "____ neue Laptop ist super. <i>(dieser)</i>",
+          "a": "Dieser"
+        },
+        {
+          "q": "Ich nehme ____ rote Jacke. <i>(dieser)</i>",
+          "a": "diese"
+        },
+        {
+          "q": "____ kleine Kind bekommt ein Eis. <i>(jeder)</i>",
+          "a": "Jedes"
+        },
+        {
+          "q": "Wir trinken ____ guten Wein. <i>(dieser)</i>",
+          "a": "diesen"
+        },
+        {
+          "q": "Jonas vergisst ____ neuen Schlüssel. <i>(jeder)</i>",
+          "a": "jeden"
+        },
+        {
+          "q": "Ich arbeite mit ____ alten Computer. <i>(dieser)</i>",
+          "a": "diesem"
+        },
+        {
+          "q": "____ neue Kollegin bekommt einen Laptop. <i>(jeder)</i>",
+          "a": "Jede"
+        },
+        {
+          "q": "Kennst du ____ alten Fotos? <i>(dieser)</i>",
+          "a": "diese"
+        }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras y escribe la frase. La mayúscula te dice cuál va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        {
+          "q": "neue / Der / ist / nett / Kollege",
+          "a": "Der neue Kollege ist nett."
+        },
+        {
+          "q": "kaufe / roten / Ich / den / Mantel",
+          "a": "Ich kaufe den roten Mantel."
+        },
+        {
+          "q": "dem / mit / alten / Ich / Fahrrad / fahre",
+          "a": "Ich fahre mit dem alten Fahrrad."
+        },
+        {
+          "q": "die / Wo / Schlüssel / neuen / sind / ?",
+          "a": "Wo sind die neuen Schlüssel?"
+        },
+        {
+          "q": "kleine / Das / gemütlich / ist / Zimmer",
+          "a": "Das kleine Zimmer ist gemütlich."
+        },
+        {
+          "q": "Jacke / gefällt / Die / mir / schwarze",
+          "a": "Die schwarze Jacke gefällt mir."
+        },
+        {
+          "q": "dieses / Ich / große / nehme / Brötchen",
+          "a": "Ich nehme dieses große Brötchen."
+        }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        {
+          "q": "Das ist der neu Kollege.",
+          "a": "Das ist der neue Kollege."
+        },
+        {
+          "q": "Die Wohnung ist schöne.",
+          "a": "Die Wohnung ist schön."
+        },
+        {
+          "q": "Ich kaufe den alte Tisch.",
+          "a": "Ich kaufe den alten Tisch."
+        },
+        {
+          "q": "Die kleine Kinder spielen.",
+          "a": "Die kleinen Kinder spielen."
+        },
+        {
+          "q": "Wir sprechen mit dem neue Chef.",
+          "a": "Wir sprechen mit dem neuen Chef."
+        },
+        {
+          "q": "Die dunkele Jacke ist schön.",
+          "a": "Die dunkle Jacke ist schön."
+        },
+        {
+          "q": "Ich wohne in der große Wohnung.",
+          "a": "Ich wohne in der großen Wohnung."
+        },
+        {
+          "q": "Das neues Auto ist schnell.",
+          "a": "Das neue Auto ist schnell."
+        }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿sein o delante? ¿Qué caso? ¿Plural?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        {
+          "q": "El abrigo negro es caro.",
+          "a": "Der schwarze Mantel ist teuer."
+        },
+        {
+          "q": "Me compro la chaqueta roja.",
+          "a": "Ich kaufe die rote Jacke."
+        },
+        {
+          "q": "Vivo en el piso pequeño.",
+          "a": "Ich wohne in der kleinen Wohnung."
+        },
+        {
+          "q": "¿Te gusta el vestido nuevo?",
+          "a": "Gefällt dir das neue Kleid?"
+        },
+        {
+          "q": "Los compañeros nuevos son majos.",
+          "a": "Die neuen Kollegen sind nett."
+        },
+        {
+          "q": "Hablo con el jefe nuevo.",
+          "a": "Ich spreche mit dem neuen Chef."
+        },
+        {
+          "q": "Este portátil viejo está roto.",
+          "a": "Dieser alte Laptop ist kaputt."
+        },
+        {
+          "q": "Me tomo el café caliente.",
+          "a": "Ich trinke den heißen Kaffee."
+        }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht laut und beantworte die Fragen.",
+      "text_title": "Die neue WG-Küche",
+      "text": [
+        "Hallo Sophie! Die Küche in der WG ist jetzt neu! Der große Tisch ist aus Holz und die neuen Stühle sind sehr bequem.",
+        "Jonas liebt den modernen Kühlschrank. Aber er findet die neue Kaffeemaschine kompliziert und trinkt den kalten Kaffee von gestern. 🙄",
+        "Und die alten Möbel? Sie stehen noch im Keller. Mit dem kleinen Auto von Lena bringen wir sie am Samstag weg. Frau Schmidt ist schon nervös! Liebe Grüße!"
+      ],
+      "items": [
+        {
+          "q": "Las sillas nuevas son cómodas.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "Jonas entiende bien la cafetera nueva.",
+          "tf": true,
+          "a": false,
+          "why": "Er findet die neue Kaffeemaschine kompliziert."
+        },
+        {
+          "q": "Los muebles viejos están en el sótano.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "Copia un adjetivo sin terminación (tras sein).",
+          "a": "neu (Die Küche ist jetzt neu) · también bequem o nervös"
+        },
+        {
+          "q": "¿Por qué «den modernen Kühlschrank» lleva -en?",
+          "a": "Porque es acusativo masculino (der → den): -en."
+        },
+        {
+          "q": "¿Por qué «dem kleinen Auto» lleva -en?",
+          "a": "Porque va tras mit: es dativo, siempre -en."
+        },
+        {
+          "q": "Busca un adjetivo con -e en acusativo.",
+          "a": "die neue Kaffeemaschine"
+        }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de adjetivos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 10 adjetivos. Cuando encuentres uno, dilo con der: «der neue Tisch».",
+      "de": "Finde die 10 Adjektive.",
+      "words": [
+        "neu",
+        "alt",
+        "klein",
+        "teuer",
+        "billig",
+        "dunkel",
+        "schön",
+        "bequem",
+        "schwarz",
+        "gemütlich"
+      ],
+      "clues": [
+        "neu · nuevo",
+        "alt · viejo",
+        "klein · pequeño",
+        "teuer · caro",
+        "billig · barato",
+        "dunkel · oscuro",
+        "schön · bonito",
+        "bequem · cómodo",
+        "schwarz · negro",
+        "gemütlich · acogedor"
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases con adjetivos delante del sustantivo.",
+      "de": "Schreib Sätze mit Adjektiven.",
+      "items": [
+        {
+          "q": "Describe 3 cosas de tu casa: der/die/das + adjetivo + sustantivo.",
+          "lines": 2,
+          "a": "Ej.: Der große Tisch ist alt. Die kleine Lampe ist neu. Das rote Sofa ist bequem."
+        },
+        {
+          "q": "Estás de compras: escribe 2 frases con «Ich nehme…».",
+          "lines": 2,
+          "a": "Ej.: Ich nehme den schwarzen Mantel. Ich nehme die blaue Hose."
+        },
+        {
+          "q": "Escribe 2 frases con mit + dem/der + adjetivo.",
+          "lines": 2,
+          "a": "Ej.: Ich fahre mit dem alten Fahrrad. Ich spreche mit der neuen Kollegin."
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "es": "Tras sein, werden y bleiben dejo el adjetivo sin terminación: Das Auto ist neu.",
+      "de": "Nach sein: keine Endung."
+    },
+    {
+      "es": "Delante del sustantivo, el adjetivo siempre lleva terminación.",
+      "de": "Vor dem Nomen immer mit Endung."
+    },
+    {
+      "es": "Sé las 5 -e: nominativo singular y acusativo femenino y neutro.",
+      "de": "Ich kenne die fünf -e."
+    },
+    {
+      "es": "Uso -en en el acusativo masculino, en todo el dativo y en todo el plural.",
+      "de": "Sonst immer -en."
+    },
+    {
+      "es": "Hago lo mismo tras dieser, jeder, welcher y alle.",
+      "de": "Genauso nach dieser, jeder, welcher und alle."
+    },
+    {
+      "es": "Escribo bien teure, dunkle y hohe.",
+      "de": "teuer → teure, dunkel → dunkle, hoch → hohe."
+    }
+  ]
+}

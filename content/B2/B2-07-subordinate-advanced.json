@@ -1,0 +1,553 @@
+{
+  "id": "B2-07",
+  "level": "B2",
+  "kind": "grammar",
+  "title": "OBWOHL, INDEM, SODASS…",
+  "file_title": "obwohl indem sodass",
+  "subtitle": "Nebensätze für Fortgeschrittene · aunque, haciendo, de modo que…",
+  "icon": "🔗",
+  "map": {
+    "center": "Todas estas conjunciones mandan el <b>verbo al final</b>: obwohl, sodass, indem, falls, als ob… ¡Y siempre con coma!",
+    "listen": "obwohl",
+    "nodes": [
+      { "title": "Contra lo esperado", "icon": "🙃", "color": "red", "rows": [["obwohl", "aunque (es así)"], ["auch wenn", "aunque (sea así)"]], "after": "Obwohl es regnet, joggt Lena." },
+      { "title": "Consecuencia", "icon": "😴", "color": "blue", "rows": [["sodass", "de modo que"], ["so … dass", "tan … que"]], "after": "Ich war <b>so</b> müde, <b>dass</b> ich einschlief." },
+      { "title": "¿Cómo? indem", "icon": "🔧", "color": "green", "rows": [["indem", "-ando / -iendo"]], "after": "Ich lerne Deutsch, <b>indem</b> ich Serien schaue.", "art": "📺" },
+      { "title": "Si acaso…", "icon": "☂️", "color": "purple", "rows": [["falls", "en caso de que"], ["sofern", "siempre que"], ["je nachdem", "según, depende"]] },
+      { "title": "Sin, en vez de, como si", "icon": "🎭", "color": "orange", "rows": [["ohne dass", "sin que"], ["anstatt dass", "en vez de que"], ["als ob / als wenn", "como si"]] },
+      { "title": "¿Uno o dos sujetos?", "icon": "🎯", "color": "teal", "html": "Uno → <b>um … zu</b>, <b>ohne … zu</b>, <b>statt … zu</b>.<br>Dos → <b>damit</b>, <b>ohne dass</b>, <b>anstatt dass</b>.", "art": "🎯" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Obwohl es regnet, <s>ich gehe</s> raus."],
+      "good": ["Obwohl es regnet, <b>gehe ich</b> raus."],
+      "note": "Si la subordinada va delante, la principal empieza por su verbo: verbo, coma, verbo."
+    },
+    "mini": {
+      "es": "Escribe la conjunción alemana:",
+      "de": "Schreib die Konjunktion.",
+      "items": [
+        { "q": "☔ aunque (llueve) → ____", "a": "obwohl" },
+        { "q": "🔧 haciendo (¿cómo?) → ____", "a": "indem" },
+        { "q": "☂️ en caso de que → ____", "a": "falls" },
+        { "q": "🎭 como si → ____", "a": "als ob (als wenn)" },
+        { "q": "🙈 sin que → ____", "a": "ohne dass" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Subordinadas de nivel B2",
+      "title_de": "Nebensätze für Fortgeschrittene",
+      "icon": "🔎",
+      "es": "Una <b>subordinada</b> es una frase que no se sostiene sola: «<i>aunque llueve</i>…» pide algo más. Ya conoces weil y dass (→ A2-13), wenn y als (→ B1-10). Ahora llegan las que dan <mark>matices</mark>: aunque, de modo que, haciendo, en caso de que, sin que, como si. La regla es la de siempre: <b>verbo conjugado al final</b> y <b>coma</b> antes. Con ellas tus correos y reuniones sonarán a B2 de verdad.",
+      "de": "Diese Konjunktionen leiten Nebensätze ein: Das konjugierte Verb steht am Ende, und vor der Konjunktion steht ein Komma.",
+      "formula": ["Ich gehe raus, + *obwohl* + es + *regnet*.", "*Obwohl* es *regnet*, + *gehe* + ich raus."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · obwohl = aunque",
+      "title_de": "obwohl: Gegensatz",
+      "icon": "🙃",
+      "color": "red",
+      "es": "<b>obwohl</b> <code>opvóol</code> presenta un hecho <mark>real</mark> que «debería» impedir lo otro, pero no lo impide. En textos formales verás <b>obgleich</b> <code>opgláiç</code> u <b>obschon</b> <code>opshóon</code>: significan lo mismo. Ojo al «aunque» español con subjuntivo (<i>aunque llueva mañana</i>, que no sabes si pasará): eso es <b>auch wenn</b> o <b>selbst wenn</b>. La versión con adverbio, trotzdem, está en → B1-19.",
+      "de": "obwohl = Gegensatz zu einer realen Tatsache. Formell: obgleich, obschon. Hypothetisch: auch wenn, selbst wenn.",
+      "formula": ["Hauptsatz + , + *obwohl* + … + *Verb*"],
+      "examples": [
+        { "de": "Obwohl es regnet, geht Lena joggen.", "say": "opvóol", "es": "Aunque llueve, Lena sale a correr.", "icon": "🌧️" },
+        { "de": "Ich gehe ins Büro, obwohl ich erkältet bin.", "es": "Voy a la oficina aunque estoy resfriado.", "icon": "🤧" },
+        { "de": "Auch wenn es morgen schneit, fahren wir los.", "es": "Aunque nieve mañana, salimos.", "icon": "❄️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · sodass y so … dass",
+      "title_de": "Folge: sodass, so … dass",
+      "icon": "😴",
+      "color": "blue",
+      "es": "Para el <b>resultado</b> de algo: <b>sodass</b> <code><u>s</u>odás</code> = «de modo que, así que». Va <mark>siempre detrás</mark> de la frase principal, nunca al principio. Si quieres subrayar <i>cuánto</i>, parte la conjunción: <b>so</b> + adjetivo en la principal y <b>dass</b> en la subordinada, como nuestro «tan… que». <i>También se puede escribir «so dass», separado.</i>",
+      "de": "sodass drückt eine Folge aus und steht immer nach dem Hauptsatz. Mit Betonung: so + Adjektiv …, dass …",
+      "formula": ["… , + *sodass* + … + Verb", "… *so* + müde, + *dass* + … + Verb"],
+      "examples": [
+        { "de": "Der Zug hatte Verspätung, sodass ich das Meeting verpasst habe.", "say": "<u>s</u>odás", "es": "El tren llevaba retraso, así que me perdí la reunión.", "icon": "🚆" },
+        { "de": "Ich war so müde, dass ich im Bus eingeschlafen bin.", "es": "Estaba tan cansado que me dormí en el autobús.", "icon": "😴" },
+        { "de": "Mehmets Döner ist so gut, dass immer eine Schlange vor dem Laden steht.", "es": "El döner de Mehmet está tan bueno que siempre hay cola delante del local.", "icon": "🥙" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · indem = haciendo",
+      "title_de": "indem: Art und Weise",
+      "icon": "🔧",
+      "color": "green",
+      "es": "<b>indem</b> <code>indéem</code> responde a <b>Wie?</b> (¿cómo?, ¿de qué manera?). Es nuestro <mark>gerundio</mark>: «aprendo <i>viendo</i> series». El alemán no puede decir <s>sehend Serien</s>: usa indem + frase entera. Si quieres insistir en el medio, la versión formal es <b>dadurch, dass</b> <code>dadúrç</code>. ⚠️ No lo confundas con <b>in dem</b> separado, que es «en el que»: das Haus, in dem ich wohne.",
+      "de": "indem beantwortet die Frage „Wie?“. Formeller: dadurch, dass … Nicht verwechseln mit „in dem“ (Relativsatz).",
+      "formula": ["Wie? → … , + *indem* + … + Verb", "*Dadurch*, + *dass* + … + Verb, …"],
+      "examples": [
+        { "de": "Man lernt eine Sprache am besten, indem man viel spricht.", "say": "indéem", "es": "Un idioma se aprende mejor hablando mucho.", "icon": "🗣️" },
+        { "de": "Lena hat das Problem gelöst, indem sie den Kunden angerufen hat.", "es": "Lena resolvió el problema llamando al cliente.", "icon": "📞" },
+        { "de": "Dadurch, dass wir früher anfangen, sind wir früher fertig.", "es": "Empezando antes, terminamos antes.", "icon": "⏰" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · falls y sofern",
+      "title_de": "Bedingung: falls, sofern",
+      "icon": "☂️",
+      "color": "purple",
+      "es": "<b>wenn</b> sirve para «si» y para «cuando». <b>falls</b> <code>fals</code> solo es condición: «<mark>en caso de que</mark>, por si». Nunca es tiempo: «cuando era niño» jamás lleva falls. <b>sofern</b> <code><u>s</u>oférn</code> es más formal: «siempre que, si es que». Lo verás mucho en contratos y en avisos de la empresa: <i>sofern nicht anders vereinbart</i> (salvo que se acuerde otra cosa).",
+      "de": "falls = nur Bedingung (nie temporal). sofern = formeller, „unter der Bedingung, dass“.",
+      "formula": ["*Falls* + … + Verb, + Verb + …", "*Sofern* + … + Verb, + Verb + …"],
+      "examples": [
+        { "de": "Falls du Hilfe brauchst, ruf mich an.", "say": "fals", "es": "Si necesitas ayuda, llámame.", "icon": "🆘" },
+        { "de": "Nimm einen Schirm mit, falls es später regnet.", "es": "Llévate un paraguas por si llueve luego.", "icon": "☂️" },
+        { "de": "Sofern nichts dazwischenkommt, landen wir um 18 Uhr.", "say": "<u>s</u>oférn", "es": "Si no surge nada, aterrizamos a las 18:00.", "icon": "🛬" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · je nachdem = depende",
+      "title_de": "je nachdem, ob / wie / wann …",
+      "icon": "⚖️",
+      "color": "teal",
+      "es": "<b>je nachdem</b> <code>yee naajdéem</code> = «según, dependiendo de». Detrás va casi siempre una palabra interrogativa o ob: <mark>je nachdem, wie / wann / was / ob…</mark>, y el verbo al final. Sola es la respuesta perfecta y muy alemana: «Kommst du mit? — <b>Je nachdem.</b>» (Depende). Versión corta con sustantivo: <b>je nach</b> + dativo: je nach Wetter. <i>No es el je … desto de → B1-16.</i>",
+      "de": "je nachdem, ob/wie/wann … = es hängt davon ab. Allein: „Je nachdem.“ Kurz: je nach + Dativ.",
+      "formula": ["*Je nachdem*, + wie + … + Verb, + Verb + …", "*je nach* + Dativ"],
+      "examples": [
+        { "de": "Je nachdem, wie das Wetter ist, grillen wir im Park oder wir gehen ins Kino.", "say": "yee naajdéem", "es": "Según el tiempo que haga, hacemos barbacoa en el parque o vamos al cine.", "icon": "🌤️" },
+        { "de": "Kommst du mit? — Je nachdem, wann ich mit der Arbeit fertig bin.", "es": "¿Te vienes? — Depende de cuándo termine el trabajo.", "icon": "💻" },
+        { "de": "Je nachdem, ob Herr Weber zustimmt, starten wir im Mai oder im Juni.", "es": "Según si el señor Weber da el visto bueno, empezamos en mayo o en junio.", "icon": "👔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · ohne dass · anstatt dass",
+      "title_de": "ohne dass, (an)statt dass",
+      "icon": "🙈",
+      "color": "orange",
+      "es": "<b>ohne dass</b> = «sin que»; <b>(an)statt dass</b> <code>anshtát das</code> = «en vez de que». Se usan cuando hay <mark>dos sujetos distintos</mark>. Con uno solo, mejor ohne … zu y statt … zu (→ B1-12). Trampa española: decimos «sin que yo <i>lo viera</i>», con subjuntivo, pero el alemán usa el <b>indicativo</b> normal: ohne dass ich es <b>gesehen habe</b>. Y la negación desaparece: «sin que <i>nadie</i> lo note» = ohne dass es <b>jemand</b> merkt.",
+      "de": "ohne dass / anstatt dass bei zwei verschiedenen Subjekten, mit Indikativ. Bei gleichem Subjekt: ohne … zu, statt … zu.",
+      "formula": ["… , + *ohne dass* + otro sujeto + … + Verb", "… , + *ohne* + … + *zu* + Infinitiv (mismo sujeto)"],
+      "examples": [
+        { "de": "Jonas hat meinen Joghurt gegessen, ohne dass ich es gemerkt habe.", "es": "Jonas se comió mi yogur sin que yo me diera cuenta.", "icon": "🥛" },
+        { "de": "Jonas hat meinen Joghurt gegessen, ohne zu fragen.", "es": "Jonas se comió mi yogur sin preguntar.", "icon": "🤷" },
+        { "de": "Ich mache die ganze Arbeit, anstatt dass mein Kollege mir hilft.", "say": "anshtát das", "es": "Hago yo todo el trabajo en vez de que me ayude mi compañero.", "icon": "😤" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · als ob / als wenn = como si",
+      "title_de": "als ob, als wenn, als + Verb",
+      "icon": "🎭",
+      "color": "pink",
+      "es": "Para algo que <b>parece</b> pero no es: <b>als ob</b> o <b>als wenn</b> + Konjunktiv II (wäre, hätte, würde…, → B1-11). Hay una tercera forma, muy elegante: solo <b>als</b> y el verbo <mark>justo detrás</mark>, sin ob: als <b>wäre</b> er krank. Va con verbos como so tun (hacer como si), aussehen, klingen, sich anfühlen. <i>Hablando oirás también el indicativo (als ob er krank ist). Para el pasado (als ob er … gewesen wäre) → B2-03.</i>",
+      "de": "als ob / als wenn + Verb am Ende (Konjunktiv II). Oder: als + Verb direkt danach (als wäre er krank).",
+      "formula": ["… , + *als ob* + er krank + *wäre*", "… , + *als* + *wäre* + er krank"],
+      "examples": [
+        { "de": "Jonas tut so, als ob er krank wäre.", "say": "als op", "es": "Jonas hace como si estuviera enfermo.", "icon": "🤒" },
+        { "de": "Du siehst aus, als wärst du total müde.", "es": "Tienes cara de estar muerto de sueño.", "icon": "🥱" },
+        { "de": "Herr Weber redet, als wenn er alles wüsste.", "es": "El señor Weber habla como si lo supiera todo.", "icon": "🧐" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · damit o um … zu",
+      "title_de": "damit oder um … zu?",
+      "icon": "🎯",
+      "color": "yellow",
+      "es": "Las dos expresan <b>para qué</b> (→ B1-12). La pregunta clave: <mark>¿cuántos sujetos hay?</mark> Uno → <b>um … zu</b> (más corto y elegante). Dos → solo <b>damit</b> <code>damít</code>. Y un fallo muy de B2: meter sollen o wollen dentro de damit. La finalidad ya va en la conjunción, así que sobra: <s>damit er pünktlich kommen soll</s> → damit er pünktlich kommt. Können sí cabe: damit wir uns vorbereiten können.",
+      "de": "Gleiches Subjekt: um … zu. Verschiedene Subjekte: damit. Im damit-Satz kein „sollen“ oder „wollen“.",
+      "formula": ["ich … , + *um* + … + *zu* + Infinitiv", "ich … , + *damit* + du + … + Verb"],
+      "examples": [
+        { "de": "Ich spare, um mir ein Auto zu kaufen.", "es": "Ahorro para comprarme un coche.", "icon": "🚗" },
+        { "de": "Ich spreche langsam, damit Sophie alles versteht.", "say": "damít", "es": "Hablo despacio para que Sophie lo entienda todo.", "icon": "🐢" },
+        { "de": "Herr Weber schickt die Unterlagen, damit wir uns vorbereiten können.", "es": "El señor Weber manda la documentación para que podamos prepararnos.", "icon": "📎" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "Delante o detrás: el baile de los verbos",
+      "es": "Casi todas pueden ir <b>delante</b>. Entonces la subordinada ocupa la posición 1 y la principal arranca con su <mark>verbo</mark>: <i>Obwohl ich müde bin, <b>arbeite</b> ich weiter.</i> Es el truco «verbo, coma, verbo». Excepciones: <b>sodass</b> y <b>so … dass</b> van siempre detrás. Hablando oirás «obwohl» con el verbo en segunda posición tras una pausa (<i>Ich komm mit. Obwohl – ich hab eigentlich keine Zeit.</i>): es una corrección coloquial, como «aunque, bueno…». Por escrito, nunca.",
+      "de": "Steht der Nebensatz vorne, beginnt der Hauptsatz mit dem Verb: Verb, Komma, Verb. sodass steht immer hinten."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las conjunciones de un vistazo",
+      "title_de": "Die Konjunktionen auf einen Blick",
+      "icon": "🧭",
+      "head": ["Conjunción", "Expresa", "En español", "Ejemplo"],
+      "rows": [
+        ["obwohl (obgleich, obschon)", "concesión real", "aunque", "Obwohl es regnet, joggt Lena."],
+        ["auch wenn, selbst wenn", "concesión posible", "aunque + subjuntivo, incluso si", "Auch wenn es schneit, fahren wir."],
+        ["sodass · so … dass", "consecuencia", "de modo que · tan … que", "Ich war so müde, dass ich einschlief."],
+        ["indem (dadurch, dass)", "modo, medio", "-ando / -iendo", "…, indem man viel spricht."],
+        ["falls", "condición posible", "en caso de que, por si", "Falls du Hilfe brauchst, …"],
+        ["sofern", "condición (formal)", "siempre que, si es que", "Sofern nichts dazwischenkommt, …"],
+        ["je nachdem (wie, ob…)", "dependencia", "según, depende de", "Je nachdem, wann ich fertig bin."],
+        ["ohne dass", "falta (2 sujetos)", "sin que", "…, ohne dass ich es gemerkt habe."],
+        ["(an)statt dass", "sustitución (2 sujetos)", "en vez de que", "…, anstatt dass er mir hilft."],
+        ["als ob, als wenn · als + V", "comparación irreal", "como si", "…, als ob er krank wäre."],
+        ["damit", "finalidad (2 sujetos)", "para que", "…, damit Sophie alles versteht."],
+        ["um … zu", "finalidad (1 sujeto)", "para + infinitivo", "…, um ein Auto zu kaufen."]
+      ],
+      "note": "Todas: coma delante y verbo conjugado al final. Um … zu es la única con infinitivo.",
+      "note_de": "Immer Komma und Verb am Ende. Nur um … zu hat einen Infinitiv."
+    },
+    {
+      "t": "compare",
+      "title": "¿Uno o dos sujetos?",
+      "title_de": "Ein Subjekt oder zwei?",
+      "es": "Con el mismo sujeto, el alemán prefiere el infinitivo con zu. Con sujetos distintos, no hay más remedio: frase con dass o damit.",
+      "de": "Gleiches Subjekt → zu + Infinitiv. Verschiedene Subjekte → dass / damit.",
+      "cols": [
+        { "head": "1 sujeto → zu", "color": "green", "items": ["Ich lerne, <b>um</b> fit <b>zu</b> bleiben.", "Er geht, <b>ohne</b> Tschüss <b>zu</b> sagen.", "<b>Statt</b> auf<b>zu</b>räumen, schläft Jonas."] },
+        { "head": "2 sujetos → dass / damit", "color": "orange", "items": ["Ich erkläre es, <b>damit</b> du es verstehst.", "Er geht, <b>ohne dass</b> wir es merken.", "<b>Anstatt dass</b> Jonas aufräumt, mache ich es."] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Obwohl Jonas Vegetarier ist, isst er manchmal Döner bei Mehmet.", "es": "Aunque Jonas es vegetariano, a veces come döner en lo de Mehmet.", "icon": "🥙" },
+        { "de": "Der Drucker war kaputt, sodass wir alles per Mail geschickt haben.", "es": "La impresora estaba rota, así que lo mandamos todo por correo.", "icon": "🖨️" },
+        { "de": "Lena überzeugt den Kunden, indem sie ihm Zahlen zeigt.", "es": "Lena convence al cliente enseñándole cifras.", "icon": "📊" },
+        { "de": "Falls Sie Fragen haben, melden Sie sich bitte bei mir.", "es": "Si tiene alguna pregunta, póngase en contacto conmigo.", "icon": "📧" },
+        { "de": "Frau Schmidt schaut mich an, als ob ich den Müll falsch getrennt hätte.", "es": "Frau Schmidt me mira como si hubiera separado mal la basura.", "icon": "🗑️" },
+        { "de": "Je nachdem, wie lange das Meeting dauert, esse ich in der Kantine oder zu Hause.", "es": "Según lo que dure la reunión, como en la cantina o en casa.", "icon": "🍽️" },
+        { "de": "Die Party war so laut, dass die Nachbarn die Polizei gerufen haben.", "es": "La fiesta era tan ruidosa que los vecinos llamaron a la policía.", "icon": "🚓" },
+        { "de": "Sophie verbessert ihr Spanisch, indem sie mit mir Tandem macht.", "es": "Sophie mejora su español haciendo tándem conmigo.", "icon": "🤝" },
+        { "de": "Ich stelle zwei Wecker, damit Jonas morgen pünktlich aufsteht.", "es": "Pongo dos despertadores para que Jonas se levante puntual mañana.", "icon": "⏰" },
+        { "de": "Der Vertrag verlängert sich automatisch, sofern er nicht gekündigt wird.", "say": "fealéngat", "es": "El contrato se prorroga automáticamente, siempre que no se rescinda.", "icon": "📄" },
+        { "de": "Anstatt dass wir alle warten, fängt Lena schon mal an.", "es": "En vez de esperar todos, Lena va empezando.", "icon": "▶️" },
+        { "de": "Es fühlt sich an, als wäre heute schon Freitag.", "es": "Parece que hoy ya es viernes.", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "title": "¡Caza al Verbo Viajero!",
+      "title_de": "Typische Fehler",
+      "items": [
+        { "bad": "Obwohl es regnet, ich gehe raus.", "good": "Obwohl es regnet, <b>gehe ich</b> raus.", "why": "La subordinada ocupa la posición 1: después va el verbo de la principal.", "why_de": "Nebensatz vorne → Verb, Komma, Verb." },
+        { "bad": "Obwohl es regnet, trotzdem gehe ich raus.", "good": "Obwohl es regnet, gehe ich raus.", "why": "Mezcla de dos estructuras. O obwohl o trotzdem (→ B1-19).", "why_de": "obwohl oder trotzdem, nicht beides vorne." },
+        { "bad": "…, damit Sophie mich verstehen soll.", "good": "…, damit Sophie mich <b>versteht</b>.", "why": "La finalidad ya está en damit: sobra sollen.", "why_de": "Im damit-Satz kein sollen/wollen." },
+        { "bad": "Ich lerne, damit ich Deutsch spreche.", "good": "Ich lerne, <b>um</b> Deutsch <b>zu</b> sprechen.", "why": "Mismo sujeto (ich … ich): mejor um … zu.", "why_de": "Gleiches Subjekt → um … zu." },
+        { "bad": "Falls ich ein Kind war, …", "good": "<b>Als</b> ich ein Kind war, …", "why": "falls es solo condición, nunca tiempo.", "why_de": "falls ist nie temporal." },
+        { "bad": "…, in dem ich viel lese.", "good": "…, <b>indem</b> ich viel lese.", "why": "«Haciendo» se escribe junto. Separado es «en el que».", "why_de": "indem (wie?) ≠ in dem (Relativsatz)." },
+        { "bad": "…, ohne dass niemand es merkt.", "good": "…, ohne dass es <b>jemand</b> merkt.", "why": "ohne ya niega: no hay doble negación en alemán.", "why_de": "Keine doppelte Verneinung nach ohne." },
+        { "bad": "Sodass ich müde war, bin ich gegangen.", "good": "Ich war müde, <b>sodass</b> ich gegangen bin.", "why": "sodass nunca va al principio: la consecuencia va detrás.", "why_de": "sodass steht immer hinten." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo elegir la conjunción",
+      "title_de": "So wählst du die Konjunktion",
+      "color": "orange",
+      "items": [
+        { "es": "Piensa la frase en español y busca la palabra clave: <b>aunque</b>, <b>así que</b>, <b>-ando</b>, <b>por si</b>, <b>sin que</b>, <b>como si</b>, <b>para que</b>.", "de": "Finde das Schlüsselwort auf Spanisch." },
+        { "es": "¿«Aunque» con algo real? <b>obwohl</b>. ¿Con algo hipotético? <b>auch wenn</b>.", "de": "Real → obwohl, hypothetisch → auch wenn." },
+        { "es": "¿Para, sin, en vez de? Cuenta los <mark>sujetos</mark>: uno → zu, dos → damit / dass.", "de": "Zähl die Subjekte." },
+        { "es": "Escribe la coma, la conjunción y manda el <b>verbo conjugado al final</b>.", "de": "Komma, Konjunktion, Verb ans Ende." },
+        { "es": "¿La subordinada va delante? La principal empieza por su verbo: <b>verbo, coma, verbo</b>.", "de": "Nebensatz vorne → Hauptsatz beginnt mit dem Verb." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "La presentación del lunes",
+      "title_de": "Die Präsentation am Montag",
+      "lines": [
+        { "who": "Herr Weber", "de": "Die Präsentation ist am Montag. Schaffen Sie das, obwohl Lena im Urlaub ist?", "es": "La presentación es el lunes. ¿Le da tiempo aunque Lena esté de vacaciones?" },
+        { "who": "Tú", "de": "Ja, sofern ich die Zahlen bis Freitag bekomme.", "es": "Sí, siempre que me lleguen las cifras antes del viernes." },
+        { "who": "Herr Weber", "de": "Ich schicke sie Ihnen heute, damit Sie genug Zeit haben.", "es": "Se las mando hoy para que tenga tiempo suficiente." },
+        { "who": "Tú", "de": "Danke. Falls etwas fehlt, rufe ich Sie an.", "es": "Gracias. Si falta algo, le llamo." },
+        { "who": "Herr Weber", "de": "Und bitte kurz. Letztes Mal hat Jonas so lange geredet, dass zwei Kunden eingeschlafen sind.", "es": "Y breve, por favor. La última vez Jonas habló tanto que dos clientes se durmieron." },
+        { "who": "Tú", "de": "Keine Sorge. Ich halte es kurz, indem ich nur fünf Folien zeige.", "say": "fóoliən", "es": "Tranquilo. Lo haré corto enseñando solo cinco diapositivas." },
+        { "who": "Herr Weber", "de": "Perfekt. Und tun Sie so, als ob Sie das jeden Tag machen würden!", "es": "Perfecto. ¡Y haga como si lo hiciera todos los días!" },
+        { "who": "Tú", "de": "Je nachdem, wie viel Kaffee ich vorher trinke. ☕", "es": "Depende de cuánto café me tome antes." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "¿Hay un «que»? Verbo al final",
+      "title_de": "Ein „que“? Verb ans Ende!",
+      "es": "Fíjate en el español: aunque, de modo <b>que</b>, en caso de <b>que</b>, sin <b>que</b>, en vez de <b>que</b>, para <b>que</b>… Casi todas llevan un <mark>«que»</mark> escondido. Ese «que» es una alarma 🚨: en alemán, el verbo se va al final de la frase. Las dos que no lo llevan (haciendo = indem, como si = als ob) también lo mandan al final. En resumen: <b>todas</b> las de este mapa expulsan al verbo.",
+      "de": "Spanisches „que“ = deutsches Verb am Ende. Alle Konjunktionen hier schicken das Verb ans Ende."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Rodea la conjunción",
+      "title_de": "Kreise die Konjunktion ein",
+      "icon": "⭕",
+      "es": "Lee la frase entera y rodea la conjunción que tiene sentido.",
+      "de": "Lies den ganzen Satz und kreise die passende Konjunktion ein.",
+      "items": [
+        { "q": "Lena geht joggen, [obwohl|falls|indem] es in Strömen regnet.", "a": "obwohl" },
+        { "q": "Ich war so müde, [dass|damit|ob] ich im Bus eingeschlafen bin.", "a": "dass" },
+        { "q": "Man lernt Vokabeln, [indem|sodass|falls] man sie jeden Tag wiederholt.", "a": "indem" },
+        { "q": "Nimm einen Schirm mit, [falls|obwohl|indem] es später regnet.", "a": "falls" },
+        { "q": "Jonas ist gegangen, [ohne dass|damit|indem] wir es gemerkt haben.", "a": "ohne dass" },
+        { "q": "Er tut so, [als ob|obwohl|sofern] er nichts wüsste.", "a": "als ob" },
+        { "q": "Ich spreche langsam, [damit|um|als ob] Sophie alles versteht.", "a": "damit" },
+        { "q": "[Je nachdem|Obwohl|Damit], wie viel Zeit ich habe, koche ich selbst oder ich bestelle Pizza.", "a": "Je nachdem" },
+        { "q": "Ich mache alles allein, [anstatt dass|ohne zu|um] mir jemand hilft.", "a": "anstatt dass" },
+        { "q": "[Sofern|Als ob|Indem] nichts dazwischenkommt, landen wir um 18 Uhr.", "a": "Sofern" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une las dos mitades",
+      "title_de": "Verbinde die Satzhälften",
+      "icon": "🔗",
+      "es": "Une cada principio con su final lógico.",
+      "de": "Verbinde die Satzhälften.",
+      "pairs": [
+        ["Obwohl Jonas Vegetarier ist,", "isst er manchmal Döner."],
+        ["Der Drucker war kaputt,", "sodass wir alles per Mail geschickt haben."],
+        ["Lena überzeugt den Kunden,", "indem sie ihm Zahlen zeigt."],
+        ["Ruf mich an,", "falls du dich verläufst."],
+        ["Frau Schmidt schaut mich an,", "als ob ich ein Verbrecher wäre."],
+        ["Ich stelle zwei Wecker,", "damit Jonas pünktlich aufsteht."],
+        ["Jonas hat eine Party gemacht,", "ohne dass Frau Schmidt etwas wusste."],
+        ["Je nachdem, wie lange das Meeting dauert,", "esse ich in der Kantine oder zu Hause."]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Qué expresa?",
+      "title_de": "Was drückt die Konjunktion aus?",
+      "icon": "🗂️",
+      "es": "Escribe cada conjunción en su columna.",
+      "de": "Sortiere die Konjunktionen.",
+      "cats": [
+        { "name": "🙃 aunque", "words": ["obwohl", "obgleich", "obschon", "auch wenn"] },
+        { "name": "😴 consecuencia", "words": ["sodass", "so … dass"] },
+        { "name": "🔧 modo (¿cómo?)", "words": ["indem", "dadurch, dass"] },
+        { "name": "☂️ condición", "words": ["falls", "sofern"] }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa con la conjunción",
+      "title_de": "Ergänze die Konjunktion",
+      "icon": "✏️",
+      "es": "Usa cada conjunción del banco una vez. Las pistas en español te ayudan.",
+      "de": "Benutze jede Konjunktion einmal.",
+      "bank": ["obwohl", "sodass", "indem", "falls", "sofern", "ohne dass", "anstatt dass", "als ob", "damit", "je nachdem"],
+      "items": [
+        { "q": "Lena hat den Job bekommen, ___ sie kaum Erfahrung hatte.", "a": "obwohl" },
+        { "q": "Es hat die ganze Nacht geschneit, ___ heute keine Busse fahren.", "a": "sodass" },
+        { "q": "Sophie verbessert ihr Spanisch, ___ sie mit mir Tandem macht.", "a": "indem" },
+        { "q": "___ Sie Fragen haben, melden Sie sich bei mir.", "a": "Falls", "hint": "en caso de que" },
+        { "q": "Der Vertrag verlängert sich, ___ er nicht gekündigt wird.", "a": "sofern", "hint": "siempre que" },
+        { "q": "Jonas hat die Milch ausgetrunken, ___ ich es gemerkt habe.", "a": "ohne dass", "hint": "sin que" },
+        { "q": "___ Jonas putzt, putze immer ich.", "a": "Anstatt dass" },
+        { "q": "Herr Weber tut so, ___ er von nichts wüsste.", "a": "als ob" },
+        { "q": "Ich schicke dir die Adresse, ___ du den Weg findest.", "a": "damit", "hint": "para que" },
+        { "q": "___, wie das Wetter ist, fahren wir an den See.", "a": "Je nachdem" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa los huecos: la conjunción, lo que expresa o su traducción.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Conjunción", "¿Qué expresa?", "En español"],
+      "rows": [
+        ["obwohl", "?concesión (hecho real)", "?aunque"],
+        ["sodass", "consecuencia", "?de modo que, así que"],
+        ["?indem", "modo, medio (¿cómo?)", "-ando / -iendo"],
+        ["falls", "?condición posible", "en caso de que, por si"],
+        ["?ohne dass", "falta algo (2 sujetos)", "sin que"],
+        ["anstatt dass", "?sustitución (2 sujetos)", "?en vez de que"],
+        ["?als ob / als wenn", "comparación irreal", "como si"],
+        ["damit", "?finalidad (2 sujetos)", "para que"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Tras obwohl, el verbo conjugado va al final.", "a": true },
+        { "q": "Sodass puede ir al principio de la frase.", "a": false, "why": "va siempre detrás de la principal" },
+        { "q": "Indem responde a la pregunta Wie? (¿cómo?).", "a": true },
+        { "q": "Falls también sirve para «cuando» (tiempo).", "a": false, "why": "solo es condición; para tiempo, wenn o als" },
+        { "q": "Tras ohne dass se usa subjuntivo, como en español.", "a": false, "why": "indicativo: ohne dass ich es gemerkt habe" },
+        { "q": "Con un solo sujeto, mejor um … zu que damit.", "a": true },
+        { "q": "En «als wäre er krank» el verbo va justo detrás de als.", "a": true },
+        { "q": "En una frase con damit se suele usar sollen o wollen.", "a": false, "why": "damit ya expresa la finalidad" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿um … zu o damit?",
+      "title_de": "um … zu oder damit?",
+      "icon": "🎯",
+      "es": "Cuenta los sujetos y rodea la opción correcta.",
+      "de": "Zähl die Subjekte und kreise ein.",
+      "items": [
+        { "q": "Ich lerne Deutsch, [um|damit] in Berlin zu arbeiten.", "a": "um" },
+        { "q": "Ich erkläre es noch mal, [um|damit] es alle verstehen.", "a": "damit" },
+        { "q": "Lena steht früh auf, [um|damit] joggen zu gehen.", "a": "um" },
+        { "q": "Herr Weber schickt die Agenda, [um|damit] wir uns vorbereiten können.", "a": "damit" },
+        { "q": "Jonas kauft einen Wecker, [um|damit] pünktlich zu sein.", "a": "um" },
+        { "q": "Frau Schmidt hängt einen Plan auf, [um|damit] alle den Müll richtig trennen.", "a": "damit" },
+        { "q": "Ich nehme ein Taxi, [um|damit] den Zug nicht zu verpassen.", "a": "um" },
+        { "q": "Mehmet öffnet früher, [um|damit] die Bauarbeiter frühstücken können.", "a": "damit" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Une las dos frases",
+      "title_de": "Verbinde die Sätze",
+      "icon": "🔁",
+      "es": "Une las dos frases con la conjunción del paréntesis. Cuidado con el verbo.",
+      "de": "Verbinde die Sätze mit der Konjunktion in Klammern.",
+      "items": [
+        { "q": "Es regnet. Lena geht joggen. (obwohl)", "a": "Obwohl es regnet, geht Lena joggen. / Lena geht joggen, obwohl es regnet." },
+        { "q": "Der Zug hatte Verspätung. Ich habe den Anschluss verpasst. (sodass)", "a": "Der Zug hatte Verspätung, sodass ich den Anschluss verpasst habe." },
+        { "q": "Ich verbessere mein Deutsch. Ich schaue Serien. (indem)", "a": "Ich verbessere mein Deutsch, indem ich Serien schaue." },
+        { "q": "Vielleicht kommt das Paket heute. Nimm es bitte an. (falls)", "a": "Falls das Paket heute kommt, nimm es bitte an." },
+        { "q": "Jonas hat die Wohnung verlassen. Niemand hat ihn gesehen. (ohne dass)", "a": "Jonas hat die Wohnung verlassen, ohne dass ihn jemand gesehen hat." },
+        { "q": "Er ist nicht der Chef. Aber er tut so. (als ob)", "a": "Er tut so, als ob er der Chef wäre." },
+        { "q": "Ich spreche laut. Die Oma soll mich hören. (damit)", "a": "Ich spreche laut, damit die Oma mich hört." },
+        { "q": "Der Chef war sehr wütend. Er hat geschrien. (so … dass)", "a": "Der Chef war so wütend, dass er geschrien hat." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Quita el ob",
+      "title_de": "als ob → als + Verb",
+      "icon": "🎭",
+      "es": "Escribe la frase con <b>als</b> y el verbo justo detrás.",
+      "de": "Schreib den Satz mit „als“ und dem Verb direkt danach.",
+      "items": [
+        { "q": "Er tut so, als ob er krank wäre.", "a": "Er tut so, als wäre er krank." },
+        { "q": "Du siehst aus, als ob du müde wärst.", "a": "Du siehst aus, als wärst du müde." },
+        { "q": "Es klingt, als ob jemand an der Tür wäre.", "a": "Es klingt, als wäre jemand an der Tür." },
+        { "q": "Sie lacht, als ob sie alles wüsste.", "a": "Sie lacht, als wüsste sie alles." },
+        { "q": "Mehmet redet, als ob er mein Vater wäre.", "a": "Mehmet redet, als wäre er mein Vater." },
+        { "q": "Es sieht aus, als ob es gleich regnen würde.", "a": "Es sieht aus, als würde es gleich regnen." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La mayúscula te dice cuál va primero. No olvides la coma.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "arbeite / Obwohl / müde / ich / weiter / bin / ich", "a": "Obwohl ich müde bin, arbeite ich weiter." },
+        { "q": "so / Ich / dass / war / eingeschlafen / müde / ich / bin", "a": "Ich war so müde, dass ich eingeschlafen bin." },
+        { "q": "indem / man / lernt / spricht / Man / viel / Deutsch", "a": "Man lernt Deutsch, indem man viel spricht." },
+        { "q": "falls / Ruf / an / du / mich / brauchst / Hilfe", "a": "Ruf mich an, falls du Hilfe brauchst." },
+        { "q": "als / tut / Er / wäre / so / krank / er / ob", "a": "Er tut so, als ob er krank wäre." },
+        { "q": "Ich / langsam / spreche / damit / versteht / Sophie / alles", "a": "Ich spreche langsam, damit Sophie alles versteht." },
+        { "q": "ist / Jonas / gegangen / ohne / dass / es / gemerkt / wir / haben", "a": "Jonas ist gegangen, ohne dass wir es gemerkt haben." },
+        { "q": "Je / nachdem / wie / ist / das / Wetter / grillen / wir", "a": "Je nachdem, wie das Wetter ist, grillen wir." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Obwohl es regnet, ich gehe spazieren.", "a": "Obwohl es regnet, gehe ich spazieren." },
+        { "q": "Ich spreche langsam, damit Sophie mich verstehen soll.", "a": "Ich spreche langsam, damit Sophie mich versteht." },
+        { "q": "Er ist gegangen, ohne dass ich habe es gemerkt.", "a": "Er ist gegangen, ohne dass ich es gemerkt habe." },
+        { "q": "Du siehst aus, als ob du bist müde.", "a": "Du siehst aus, als ob du müde wärst. (Hablando, también: … müde bist.)" },
+        { "q": "Ich lerne Vokabeln, in dem ich Karteikarten benutze.", "a": "Ich lerne Vokabeln, indem ich Karteikarten benutze." },
+        { "q": "Falls ich ein Kind war, habe ich viel gespielt.", "a": "Als ich ein Kind war, habe ich viel gespielt." },
+        { "q": "Ich mache Sport, um dass ich fit bleibe.", "a": "Ich mache Sport, damit ich fit bleibe. (Mejor: …, um fit zu bleiben.)" },
+        { "q": "Er hat es gemacht, ohne dass niemand ihm geholfen hat.", "a": "Er hat es gemacht, ohne dass ihm jemand geholfen hat." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, busca la palabra clave en español.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Aunque estoy cansado, voy a la fiesta.", "a": "Obwohl ich müde bin, gehe ich auf die Party." },
+        { "q": "Aprendo alemán viendo series.", "a": "Ich lerne Deutsch, indem ich Serien schaue." },
+        { "q": "Si llegas tarde, escríbeme. <i>(en caso de que)</i>", "a": "Falls du zu spät kommst, schreib mir." },
+        { "q": "Jonas se comió mi pizza sin que yo lo viera.", "a": "Jonas hat meine Pizza gegessen, ohne dass ich es gesehen habe." },
+        { "q": "Hablas como si fueras alemán.", "a": "Du sprichst, als ob du Deutscher wärst. (Una mujer: Deutsche.)" },
+        { "q": "Te lo explico para que lo entiendas.", "a": "Ich erkläre es dir, damit du es verstehst." },
+        { "q": "Hacía tanto calor que no pudimos dormir.", "a": "Es war so heiß, dass wir nicht schlafen konnten." },
+        { "q": "Depende de lo que diga el jefe.", "a": "Je nachdem, was der Chef sagt." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el correo. Marca V o F y contesta en español.",
+      "de": "Lies die E-Mail und beantworte die Fragen.",
+      "text_title": "Ein Jahr in Berlin",
+      "text": [
+        "Liebe Sophie, seit einem Jahr arbeite ich jetzt in Berlin, und obwohl am Anfang alles schwierig war, fühle ich mich inzwischen fast wie zu Hause.",
+        "Mein Deutsch habe ich vor allem verbessert, indem ich jeden Mittag mit Lena und den Kollegen in der Kantine gegessen habe. Am Anfang haben sie so schnell gesprochen, dass ich kaum etwas verstanden habe. Heute tue ich manchmal so, als ob ich Berliner wäre – bis ich den Mund aufmache. 😄",
+        "In der WG ist es lustig, aber chaotisch: Letzte Woche hat Jonas eine Party organisiert, ohne dass Frau Schmidt etwas davon wusste. Jetzt helfen wir alle beim Hausputz, damit sie sich wieder beruhigt.",
+        "Im Mai komme ich nach München, falls Herr Weber mir Urlaub gibt. Je nachdem, wie lange ich bleiben kann, fahren wir vielleicht auch in die Berge. Bis bald!"
+      ],
+      "items": [
+        { "q": "Al principio todo fue fácil.", "tf": true, "a": false, "why": "obwohl am Anfang alles schwierig war" },
+        { "q": "¿Cómo mejoró su alemán?", "a": "Comiendo cada mediodía con Lena y los compañeros en la cantina (indem …)." },
+        { "q": "Al principio lo entendía casi todo.", "tf": true, "a": false, "why": "so schnell …, dass ich kaum etwas verstanden habe" },
+        { "q": "¿Sabía Frau Schmidt lo de la fiesta?", "a": "No: «ohne dass Frau Schmidt etwas davon wusste»." },
+        { "q": "¿Para qué ayudan todos a limpiar?", "a": "Para que Frau Schmidt se calme (damit sie sich wieder beruhigt)." },
+        { "q": "El viaje a Múnich es seguro.", "tf": true, "a": false, "why": "falls Herr Weber mir Urlaub gibt" },
+        { "q": "¿De qué depende la excursión a la montaña?", "a": "De cuánto tiempo pueda quedarse (je nachdem, wie lange …)." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre tu vida o tu trabajo. Usa la conjunción que se pide.",
+      "de": "Schreib über dein Leben oder deine Arbeit.",
+      "items": [
+        { "q": "¿Cómo aprendes alemán? Dos frases con indem.", "lines": 2, "a": "Ej.: Ich lerne Deutsch, indem ich Podcasts höre. Ich lerne Wörter, indem ich sie aufschreibe." },
+        { "q": "Algo que haces aunque no te apetece (obwohl) y una consecuencia (so … dass).", "lines": 2, "a": "Ej.: Ich gehe ins Fitnessstudio, obwohl ich keine Lust habe. Gestern war ich so müde, dass ich um neun ins Bett gegangen bin." },
+        { "q": "Un correo corto a tu jefe con falls y damit.", "lines": 2, "a": "Ej.: Falls Sie noch Fragen haben, rufen Sie mich an. Ich schicke Ihnen den Bericht heute, damit Sie ihn vor dem Meeting lesen können." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Digo «aunque» con obwohl (real) y con auch wenn (hipotético).", "de": "Ich kann obwohl und auch wenn benutzen." },
+    { "es": "Expreso consecuencias con sodass y so … dass.", "de": "Ich kann Folgen mit sodass und so … dass ausdrücken." },
+    { "es": "Explico cómo hago algo con indem.", "de": "Ich kann mit indem sagen, wie ich etwas mache." },
+    { "es": "Pongo condiciones con falls, sofern y je nachdem.", "de": "Ich kann Bedingungen mit falls, sofern und je nachdem formulieren." },
+    { "es": "Elijo entre zu y dass/damit contando los sujetos.", "de": "Ich wähle zwischen zu und dass/damit." },
+    { "es": "Digo «como si» con als ob, als wenn y als + verbo.", "de": "Ich kann „als ob“ und „als + Verb“ benutzen." },
+    { "es": "Si la subordinada va delante, aplico «verbo, coma, verbo».", "de": "Nebensatz vorne → Verb, Komma, Verb." }
+  ]
+}

@@ -1,0 +1,893 @@
+{
+  "id": "A1-02",
+  "level": "A1",
+  "kind": "sound",
+  "title": "VOCALES <em>LARGAS</em> Y CORTAS",
+  "file_title": "Vocales largas y cortas",
+  "subtitle": "Lange und kurze Vokale · cuánto dura la vocal",
+  "icon": "⏳",
+  "map": {
+    "center": "En alemán, <b>cuánto dura</b> una vocal cambia la palabra: <b>Staat</b> 🏛️ no es <b>Stadt</b> 🏙️. ¡Y la ortografía te avisa!",
+    "listen": "Stadt",
+    "nodes": [
+      {
+        "title": "Doble vocal = larga",
+        "icon": "🍵",
+        "color": "green",
+        "rows": [
+          ["Tee", "<code>tee</code>"],
+          ["Boot", "<code>boot</code>"],
+          ["Haare", "<code>háarə</code>"]
+        ],
+        "after": "aa · ee · oo"
+      },
+      {
+        "title": "h muda o ie = larga",
+        "icon": "⏰",
+        "color": "blue",
+        "rows": [
+          ["fahren", "<code>fáarən</code>"],
+          ["Uhr", "<code>uua</code>"],
+          ["Liebe", "<code>líibə</code>"]
+        ],
+        "after": "la h tras vocal no suena: alarga"
+      },
+      {
+        "title": "Doble consonante = corta",
+        "icon": "✂️",
+        "color": "red",
+        "rows": [
+          ["Mitte", "<code>mítə</code>"],
+          ["Bett", "<code>bet</code>"],
+          ["Zucker", "<code>tsúka</code>"]
+        ],
+        "after": "mm · nn · tt · ss · ck · tz…"
+      },
+      {
+        "title": "Una consonante = larga",
+        "icon": "🌬️",
+        "color": "purple",
+        "rows": [
+          ["Name", "<code>náamə</code>"],
+          ["Tag (Tage)", "<code>taak</code>"]
+        ],
+        "after": "duda: busca el plural"
+      },
+      {
+        "title": "La e sin acento: ə",
+        "icon": "😶",
+        "color": "orange",
+        "rows": [
+          ["bitte", "<code>bítə</code>"],
+          ["haben", "<code>háabən</code>"]
+        ],
+        "after": "la e final <b>siempre</b> suena"
+      },
+      {
+        "title": "¡Cambia el sentido!",
+        "icon": "⚠️",
+        "color": "pink",
+        "rows": [
+          ["Staat 🏛️ · Stadt 🏙️", "<code>shtaat · shtat</code>"],
+          ["Ofen 🔥 · offen 🚪", "<code>óofən · ófən</code>"]
+        ]
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["bitte → «bit»", "Name → «nam»"],
+      "good": ["<code>bítə</code>", "<code>náamə</code>"],
+      "note": "La e del final nunca es muda: suena como una ə suave, la vocal del «eh…» cuando dudas."
+    },
+    "mini": {
+      "es": "Escribe cómo suena:",
+      "de": "Schreib, wie es klingt.",
+      "items": [
+        { "q": "🍵 Tee → ____", "a": "tee" },
+        { "q": "🛏️ Bett → ____", "a": "bet" },
+        { "q": "📛 Name → ____", "a": "náamə" },
+        { "q": "🍺 Bier → ____", "a": "biia" },
+        { "q": "🏙️ Stadt → ____", "a": "shtat" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Larga o corta?",
+      "title_de": "Lang oder kurz?",
+      "icon": "🔎",
+      "es": "En español todas las vocales duran lo mismo. En alemán, la vocal fuerte de cada palabra es <b>larga</b> o <b>corta</b>, y eso cambia el significado: <b>Miete</b> <code>míitə</code> es «alquiler», pero <b>Mitte</b> <code>mítə</code> es «centro». <mark>La buena noticia: casi siempre lo dice la ortografía.</mark> En la figurada, la vocal larga va doble: <code>aa ee ii oo uu</code>. Y la e sin acento se escribe <code>ə</code>.",
+      "de": "Im Deutschen ist der betonte Vokal lang oder kurz. Das ändert die Bedeutung: Miete oder Mitte.",
+      "formula": [
+        "vocal larga → *doble* en la figurada (Tee → tee)",
+        "vocal corta → *simple* (Bett → bet)"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {
+          "part": "jaw",
+          "es": "Vocal <b>larga</b>: mantén la boca quieta el doble de tiempo, como si cantaras: <code>taak</code>. Vocal <b>corta</b>: rápida y seca, y enseguida la consonante: <code>man</code>.",
+          "de": "Lange Vokale hält man länger, kurze Vokale sind schnell."
+        },
+        {
+          "part": "tongue",
+          "es": "La larga es más <b>tensa</b>; la corta, más <b>relajada</b>. En Miete la i es tensa, con sonrisa; en Mitte, la lengua baja un poquito y la i suena casi hacia la e.",
+          "de": "Lange Vokale sind gespannt, kurze Vokale ungespannt."
+        },
+        {
+          "part": "lips",
+          "es": "En Ofen (larga) los labios están <b>muy redondos</b>; en offen (corta) se abren y se relajan, más hacia la o de «sol».",
+          "de": "Beim langen o sind die Lippen runder als beim kurzen o."
+        },
+        {
+          "part": "ear",
+          "es": "Escucha el final: en las cortas la <b>consonante corta</b> la vocal de golpe (<code>bet</code>); en las largas, la vocal se estira antes de llegar (<code>beet</code>).",
+          "de": "Bei kurzen Vokalen kommt der Konsonant sofort."
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · La vocal fuerte: larga o corta",
+      "title_de": "Der betonte Vokal",
+      "icon": "⏳",
+      "es": "Solo importa la vocal de la <b>sílaba fuerte</b>. Hay dos tipos: la larga, que dura como dos vocales españolas, y la corta, más breve y relajada. Las demás sílabas suelen ser cortas o una <code>ə</code>.",
+      "de": "Wichtig ist der Vokal in der betonten Silbe: lang oder kurz.",
+      "formula": [
+        "Tag → t*aa*k (larga)",
+        "Tasse → t*á*sə (corta)"
+      ],
+      "examples": [
+        { "de": "der Tag", "say": "deea taak", "es": "el día", "icon": "☀️" },
+        { "de": "die Tasse", "say": "dii tásə", "es": "la taza", "icon": "☕" },
+        { "de": "der Name", "say": "deea náamə", "es": "el nombre", "icon": "📛" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Vocal doble: aa, ee, oo",
+      "title_de": "Doppelvokal",
+      "icon": "🍵",
+      "es": "Si ves la vocal <b>escrita dos veces</b> (aa, ee, oo), es larga. Fácil. <i>No existen «ii» ni «uu» escritas: la i larga se escribe ie, y la u larga va sola o con h (gut, Uhr).</i>",
+      "de": "aa, ee und oo sind immer lang.",
+      "formula": [
+        "T + *ee* → tee",
+        "B + *oo* + t → boot"
+      ],
+      "examples": [
+        { "de": "der Tee", "say": "deea tee", "es": "el té", "icon": "🍵" },
+        { "de": "der Zoo", "say": "deea tsoo", "es": "el zoo", "icon": "🦒" },
+        { "de": "das Boot", "say": "das boot", "es": "el barco", "icon": "⛵" },
+        { "de": "der See", "say": "deea <u>s</u>ee", "es": "el lago", "icon": "🏞️" },
+        { "de": "das Meer", "say": "das meea", "es": "el mar", "icon": "🌊" },
+        { "de": "die Haare", "say": "dii háarə", "es": "el pelo", "icon": "💇" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · h muda e ie: larga",
+      "title_de": "Dehnungs-h und ie",
+      "icon": "⏰",
+      "es": "Una <b>h detrás de vocal</b> no suena: solo avisa de que la vocal es larga (fahren = <code>fáarən</code>). <i>Al principio de sílaba sí suena: Haus = <code>haus</code> (→ A1-08).</i> Y <b>ie</b> no es «ie» como en «pie»: es una <code>ii</code> larga. <mark>La e de ie no se pronuncia.</mark>",
+      "de": "Das h nach einem Vokal hört man nicht: Es macht den Vokal lang. ie spricht man wie ein langes i.",
+      "formula": [
+        "f + *ah* + ren → fáarən",
+        "L + *ie* + be → líibə"
+      ],
+      "examples": [
+        { "de": "fahren", "say": "fáarən", "es": "ir (en vehículo)", "icon": "🚗" },
+        { "de": "die Uhr", "say": "dii uua", "es": "el reloj", "icon": "⏰" },
+        { "de": "der Sohn", "say": "deea <u>s</u>oon", "es": "el hijo", "icon": "👦" },
+        { "de": "die Zahl", "say": "dii tsaal", "es": "el número", "icon": "🔢" },
+        { "de": "das Bier", "say": "das biia", "es": "la cerveza", "icon": "🍺" },
+        { "de": "die Liebe", "say": "dii líibə", "es": "el amor", "icon": "❤️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Una sola consonante: larga",
+      "title_de": "Ein Konsonant: lang",
+      "icon": "🌬️",
+      "es": "Vocal fuerte + <b>una sola consonante</b> + vocal = larga: Name, haben, lesen. ¿Y si la consonante va al final (Tag, gut)? <mark>Truco: busca el plural o una forma más larga.</mark> Tag → Tage: una sola g entre vocales, así que larga. Hund → Hunde: dos consonantes, corta.",
+      "de": "Ein Konsonant nach dem Vokal: meistens lang. Test: Tag → Tage.",
+      "formula": [
+        "Tag → Ta*g*e → larga: taak",
+        "gut → gu*t*e → larga: guut"
+      ],
+      "examples": [
+        { "de": "haben", "say": "háabən", "es": "tener", "icon": "🤲" },
+        { "de": "lesen", "say": "lée<u>s</u>ən", "es": "leer", "icon": "📖" },
+        { "de": "gut", "say": "guut", "es": "bien, bueno", "icon": "👍" },
+        { "de": "das Brot", "say": "das broot", "es": "el pan", "icon": "🍞" },
+        { "de": "der Vater", "say": "deea fáata", "es": "el padre", "icon": "👨" },
+        { "de": "der Weg", "say": "deea veek", "es": "el camino", "icon": "🛤️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Doble consonante o ck: corta",
+      "title_de": "Doppelkonsonant: kurz",
+      "icon": "✂️",
+      "es": "Si detrás de la vocal hay <b>consonante doble</b> (mm, nn, tt, ll, ss, ff…) o <b>ck</b> o <b>tz</b>, la vocal es <b>corta</b>. La doble consonante <mark>no se pronuncia doble</mark>: solo avisa. Mitte = <code>mítə</code>, nunca «mit-te». <i>ss frente a ß: Wasser (corta) y Straße (larga), en → A1-07.</i>",
+      "de": "Nach Doppelkonsonanten, ck und tz ist der Vokal kurz.",
+      "formula": [
+        "M + *i* + tt + e → mítə",
+        "Z + *u* + ck + er → tsúka"
+      ],
+      "examples": [
+        { "de": "die Mitte", "say": "dii mítə", "es": "el centro, la mitad", "icon": "🎯" },
+        { "de": "das Bett", "say": "das bet", "es": "la cama", "icon": "🛏️" },
+        { "de": "kommen", "say": "kómən", "es": "venir", "icon": "🚶" },
+        { "de": "der Mann", "say": "deea man", "es": "el hombre", "icon": "👨" },
+        { "de": "die Sonne", "say": "dii <u>s</u>ónə", "es": "el sol", "icon": "☀️" },
+        { "de": "der Zucker", "say": "deea tsúka", "es": "el azúcar", "icon": "🍬" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Dos consonantes distintas: corta",
+      "title_de": "Zwei Konsonanten: meist kurz",
+      "icon": "🧱",
+      "es": "Con <b>dos consonantes distintas</b> detrás (nd, nk, st, rst…), casi siempre corta: Kind, Hand. Las <b>palabras pequeñas</b> también son cortas: an, in, mit, das, es, um, ob. <i>Excepciones que hay que aprender: Mond, Obst, Erde (largas).</i>",
+      "de": "Vor zwei Konsonanten ist der Vokal meistens kurz. Ausnahmen: Mond, Obst.",
+      "formula": [
+        "K + *i* + nd → kint",
+        "excepción: M + *oo* + nd → moont"
+      ],
+      "examples": [
+        { "de": "das Kind", "say": "das kint", "es": "el niño", "icon": "🧒" },
+        { "de": "die Hand", "say": "dii hant", "es": "la mano", "icon": "✋" },
+        { "de": "der Hund", "say": "deea hunt", "es": "el perro", "icon": "🐶" },
+        { "de": "mit", "say": "mit", "es": "con", "icon": "🤝" },
+        { "de": "der Mond (¡larga!)", "say": "deea moont", "es": "la luna", "icon": "🌙" },
+        { "de": "das Obst (¡larga!)", "say": "das oopst", "es": "la fruta", "icon": "🍎" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · La e sin acento: ə",
+      "title_de": "Das unbetonte e: Schwa",
+      "icon": "😶",
+      "es": "La e de una sílaba <b>sin acento</b> (be-, ge-, -e, -en, -el) se relaja en <code>ə</code>, el «eh…» flojito que haces cuando dudas. <mark>La e del final siempre suena</mark>: bitte, Name, danke. <i>-en se escribe <code>ən</code>; lo que pasa al hablar rápido, en → A2-03. Y -er final suena <code>a</code> (→ A1-05).</i>",
+      "de": "Das unbetonte e ist ein Schwa. Am Wortende spricht man es immer.",
+      "formula": [
+        "bitt + *e* → bítə",
+        "*ge* + sagt → gə<u>s</u>áakt"
+      ],
+      "examples": [
+        { "de": "bitte", "say": "bítə", "es": "por favor", "icon": "🙏" },
+        { "de": "danke", "say": "dánkə", "es": "gracias", "icon": "😊" },
+        { "de": "gehen", "say": "guéeən", "es": "ir (a pie)", "icon": "🚶" },
+        { "de": "besuchen", "say": "bə<u>s</u>úujən", "es": "visitar", "icon": "🏡" },
+        { "de": "gesagt", "say": "gə<u>s</u>áakt", "es": "dicho", "icon": "💬" },
+        { "de": "der Apfel", "say": "deea ápfəl", "es": "la manzana", "icon": "🍎" }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {
+          "de": "Tee",
+          "ipa": "teː",
+          "say": "tee",
+          "es": "té",
+          "icon": "🍵",
+          "anchor": "<b>té</b> 🍵, estirado",
+          "tip": "Di «té» y alárgalo, como si soplaras la taza: teee."
+        },
+        {
+          "de": "Boot",
+          "ipa": "boːt",
+          "say": "boot",
+          "es": "barco",
+          "icon": "⛵",
+          "anchor": "<b>bo</b>te 🚤",
+          "tip": "Casi: «bote» sin la e final y con la o larga y redonda: boot."
+        },
+        {
+          "de": "Sohn",
+          "ipa": "zoːn",
+          "say": "<u>s</u>oon",
+          "es": "hijo",
+          "icon": "👦",
+          "anchor": "<b>son</b> 🎶",
+          "tip": "Como «son», pero con la s zumbando (abeja) y la o larga. La h no suena."
+        },
+        {
+          "de": "Tag",
+          "ipa": "taːk",
+          "say": "taak",
+          "es": "día",
+          "icon": "☀️",
+          "anchor": "<b>ta</b>co 🌮",
+          "tip": "Casi: «ta» con la a larga y una k seca al final, sin o: taak. «Guten Tag!»."
+        },
+        {
+          "de": "vier",
+          "ipa": "fiːɐ̯",
+          "say": "fiia",
+          "es": "cuatro",
+          "icon": "4️⃣",
+          "anchor": "<b>fía</b> (de fiar) 🤝",
+          "tip": "Di «fía» alargando la i y con la a muy floja: fiia. ¡Sin r!"
+        },
+        {
+          "de": "Bier",
+          "ipa": "biːɐ̯",
+          "say": "biia",
+          "es": "cerveza",
+          "icon": "🍺",
+          "anchor": "<s>bíerr</s> 🍺 → <b>biia</b>",
+          "tip": "Ancla de aviso: ie = ii y la r final es una a suave. «Bíerr» suena a turista."
+        },
+        {
+          "de": "Name",
+          "ipa": "ˈnaːmə",
+          "say": "náamə",
+          "es": "nombre",
+          "icon": "📛",
+          "anchor": "<s>nam</s> → <b>náa</b>-mə",
+          "tip": "Ancla de aviso: la e final suena. A larga y una ə flojita: NÁA-mə."
+        },
+        {
+          "de": "Mann",
+          "ipa": "man",
+          "say": "man",
+          "es": "hombre",
+          "icon": "👨",
+          "anchor": "<b>man</b>ta 🧣",
+          "tip": "«Manta» sin el final: man. Corta y seca, aunque lleve dos n."
+        },
+        {
+          "de": "Kamm",
+          "ipa": "kam",
+          "say": "kam",
+          "es": "peine",
+          "icon": "🪮",
+          "anchor": "<b>cam</b>po ⛺",
+          "tip": "«Cam» de «campo», corto. Con a larga (<code>kaam</code>) dirías kam, «vino»."
+        },
+        {
+          "de": "Bett",
+          "ipa": "bɛt",
+          "say": "bet",
+          "es": "cama",
+          "icon": "🛏️",
+          "anchor": "<b>bet</b>ún 👞",
+          "tip": "Quédate con «bet» de «betún», corto y seco."
+        },
+        {
+          "de": "Mitte",
+          "ipa": "ˈmɪtə",
+          "say": "mítə",
+          "es": "centro",
+          "icon": "🎯",
+          "anchor": "<b>mit</b>ad ½",
+          "tip": "¡Hasta significa casi lo mismo! «Mit» corto, con la i un pelín relajada, y una ə: MÍ-tə."
+        },
+        {
+          "de": "Wasser",
+          "ipa": "ˈvasɐ",
+          "say": "vása",
+          "es": "agua",
+          "icon": "💧",
+          "anchor": "<b>vas</b>o 🥛",
+          "tip": "Agua en un vaso: «vas» corto (v con dientes) y una a floja sin r: VÁ-sa."
+        },
+        {
+          "de": "Zucker",
+          "ipa": "ˈtsʊkɐ",
+          "say": "tsúka",
+          "es": "azúcar",
+          "icon": "🍬",
+          "anchor": "a<b>zúca</b>r 🍬",
+          "tip": "«Azúcar» sin la a- ni la -r, y con ts al principio: TSÚ-ka."
+        },
+        {
+          "de": "Butter",
+          "ipa": "ˈbʊtɐ",
+          "say": "búta",
+          "es": "mantequilla",
+          "icon": "🧈",
+          "anchor": "<b>but</b>aca 🪑",
+          "tip": "«But» de «butaca», corto, y una a floja: BÚ-ta. Nada de r."
+        }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        { "q": "Stadt", "es": "ciudad" },
+        { "q": "Staat", "es": "estado" },
+        { "q": "Mitte", "es": "centro" },
+        { "q": "Miete", "es": "alquiler" },
+        { "q": "bitte", "es": "por favor" },
+        { "q": "Name", "es": "nombre" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "¿Cómo sé si es larga o corta?",
+      "title_de": "Lang oder kurz? So erkennst du es",
+      "icon": "🧭",
+      "head": ["Señal en la palabra", "Vocal", "Ejemplos", "Se dice"],
+      "rows": [
+        ["vocal doble: aa, ee, oo", "larga", "Saal, Tee, Boot", "<code><u>s</u>aal, tee, boot</code>"],
+        ["vocal + h", "larga", "fahren, Uhr, Sohn", "<code>fáarən, uua, <u>s</u>oon</code>"],
+        ["ie", "larga (ii)", "Liebe, vier", "<code>líibə, fiia</code>"],
+        ["vocal + 1 consonante (+ vocal)", "larga", "Name, Tag (Tage), gut", "<code>náamə, taak, guut</code>"],
+        ["vocal + ß", "larga", "Straße, groß", "<code>shtráasə, groos</code>"],
+        ["consonante doble", "corta", "Mann, Bett, Wasser", "<code>man, bet, vása</code>"],
+        ["ck, tz", "corta", "Zucker, Katze", "<code>tsúka, kátsə</code>"],
+        ["2 consonantes distintas", "corta (casi siempre)", "Kind, Hand", "<code>kint, hant</code>"],
+        ["palabras pequeñas", "corta", "an, in, mit, das, es", "<code>an, in, mit, das, es</code>"],
+        ["e sin acento", "ə", "bitte, haben, gesagt", "<code>bítə, háabən, gə<u>s</u>áakt</code>"]
+      ],
+      "note": "Regla rápida: <b>una consonante deja respirar a la vocal</b> (larga); <b>dos la aplastan</b> (corta). Ojo con las excepciones: Mond, Obst, Erde.",
+      "note_de": "Ein Konsonant: lang. Zwei Konsonanten: kurz."
+    },
+    {
+      "t": "pairs",
+      "title": "Parejas que cambian el sentido",
+      "title_de": "Minimalpaare",
+      "icon": "👯",
+      "items": [
+        {
+          "a": { "de": "Staat", "ipa": "ʃtaːt", "say": "shtaat", "es": "estado", "icon": "🏛️" },
+          "b": { "de": "Stadt", "ipa": "ʃtat", "say": "shtat", "es": "ciudad", "icon": "🏙️" },
+          "tip": "Stadt se escribe con dt, pero suena t, y la a es corta."
+        },
+        {
+          "a": { "de": "Miete", "ipa": "ˈmiːtə", "say": "míitə", "es": "alquiler", "icon": "💶" },
+          "b": { "de": "Mitte", "ipa": "ˈmɪtə", "say": "mítə", "es": "centro", "icon": "🎯" },
+          "tip": "Un piso en el centro: «Die Miete in der Mitte ist hoch»."
+        },
+        {
+          "a": { "de": "Ofen", "ipa": "ˈoːfn̩", "say": "óofən", "es": "horno", "icon": "🔥" },
+          "b": { "de": "offen", "ipa": "ˈɔfn̩", "say": "ófən", "es": "abierto", "icon": "🚪" },
+          "tip": "Larga y redonda para el horno; corta para la puerta abierta."
+        },
+        {
+          "a": { "de": "Beet", "ipa": "beːt", "say": "beet", "es": "bancal (de flores)", "icon": "🌷" },
+          "b": { "de": "Bett", "ipa": "bɛt", "say": "bet", "es": "cama", "icon": "🛏️" },
+          "tip": "Si alargas la e, duermes entre flores."
+        },
+        {
+          "a": { "de": "bieten", "ipa": "ˈbiːtn̩", "say": "bíitən", "es": "ofrecer", "icon": "🎁" },
+          "b": { "de": "bitten", "ipa": "ˈbɪtn̩", "say": "bítən", "es": "pedir", "icon": "🙏" },
+          "tip": "ie larga para dar, tt corta para pedir."
+        },
+        {
+          "a": { "de": "Hüte", "ipa": "ˈhyːtə", "say": "hüütə", "es": "sombreros", "icon": "🎩" },
+          "b": { "de": "Hütte", "ipa": "ˈhʏtə", "say": "hütə", "es": "cabaña", "icon": "🛖" },
+          "tip": "También con ü (→ A1-03): una t, larga; dos t, corta."
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Die Miete ist hoch.", "say": "dii míitə ist hooj", "es": "El alquiler es alto.", "icon": "💶" },
+        { "de": "Die Stadt ist schön.", "say": "dii shtat ist shöön", "es": "La ciudad es bonita.", "icon": "🏙️" },
+        { "de": "Der Ofen ist offen.", "say": "deea óofən ist ófən", "es": "El horno está abierto.", "icon": "🔥" },
+        { "de": "Ich trinke Tee mit Zucker.", "say": "iç trínkə tee mit tsúka", "es": "Bebo té con azúcar.", "icon": "🍵" },
+        { "de": "Das Boot ist im Wasser.", "say": "das boot ist im vása", "es": "El barco está en el agua.", "icon": "⛵" },
+        { "de": "Wir fahren an den See.", "say": "viia fáarən an deen <u>s</u>ee", "es": "Vamos al lago.", "icon": "🏞️" },
+        { "de": "Mein Sohn hat einen Hund.", "say": "main <u>s</u>oon hat áinən hunt", "es": "Mi hijo tiene un perro.", "icon": "🐶" },
+        { "de": "Wie viel Uhr ist es?", "say": "vii fiil uua ist es?", "es": "¿Qué hora es?", "icon": "⏰" },
+        { "de": "Danke schön! Bitte schön!", "say": "dánkə shöön! bítə shöön!", "es": "¡Muchas gracias! ¡De nada!", "icon": "🙏" },
+        { "de": "Jonas kommt nicht mit.", "say": "yóonas komt niçt mit", "es": "Jonas no viene.", "icon": "🤷" },
+        { "de": "Lena isst einen Apfel.", "say": "léena ist áinən ápfəl", "es": "Lena se come una manzana.", "icon": "🍎" },
+        { "de": "Das Bett ist zu kurz.", "say": "das bet ist tsuu kurts", "es": "La cama es demasiado corta.", "icon": "🛏️" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        {
+          "bad": "bitte → «bit»",
+          "good": "<code>bítə</code>",
+          "why": "La e final nunca es muda: suena ə.",
+          "why_de": "Das e am Ende spricht man immer."
+        },
+        {
+          "bad": "Name → «nam»",
+          "good": "<code>náamə</code>",
+          "why": "A larga (una sola m) y e final que suena.",
+          "why_de": "Langes a und Schwa am Ende."
+        },
+        {
+          "bad": "Stadt → <code>shtaat</code>",
+          "good": "<code>shtat</code>",
+          "why": "Con a larga dices Staat, «estado». Ciudad es corta.",
+          "why_de": "Stadt hat ein kurzes a."
+        },
+        {
+          "bad": "Miete → <code>mítə</code>",
+          "good": "<code>míitə</code>",
+          "why": "ie es i larga. Con i corta dices Mitte, «centro».",
+          "why_de": "ie ist ein langes i."
+        },
+        {
+          "bad": "Bier → «bíerr»",
+          "good": "<code>biia</code>",
+          "why": "ie = ii, sin e. Y la r final es una a floja.",
+          "why_de": "ie spricht man wie i, das r am Ende wie a."
+        },
+        {
+          "bad": "Mann → <code>maan</code>",
+          "good": "<code>man</code>",
+          "why": "nn = vocal corta. Las dos n no se alargan ni se dicen dos veces.",
+          "why_de": "Nach nn ist der Vokal kurz."
+        },
+        {
+          "bad": "fahren → «fajren»",
+          "good": "<code>fáarən</code>",
+          "why": "La h tras vocal no suena: solo alarga la a.",
+          "why_de": "Das Dehnungs-h hört man nicht."
+        },
+        {
+          "bad": "Mitte → «mit-te» (dos t)",
+          "good": "<code>mítə</code>",
+          "why": "La doble consonante solo avisa de que la vocal es corta: una sola t.",
+          "why_de": "Doppelkonsonanten spricht man einfach."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "La casera y el horno",
+      "title_de": "Die Vermieterin und der Ofen",
+      "lines": [
+        { "who": "Frau Schmidt", "de": "Guten Morgen, Jonas! Die Miete, bitte.", "say": "gúutən mórgən, yóonas! dii míitə, bítə", "es": "¡Buenos días, Jonas! El alquiler, por favor." },
+        { "who": "Jonas", "de": "Die Miete? Heute?", "say": "dii míitə? hóitə?", "es": "¿El alquiler? ¿Hoy?" },
+        { "who": "Frau Schmidt", "de": "Ja, heute! Und der Ofen ist offen.", "say": "yaa, hóitə! unt deea óofən ist ófən", "es": "¡Sí, hoy! Y el horno está abierto." },
+        { "who": "Jonas", "de": "Oh! Der Kuchen!", "say": "oo! deea kúujən!", "es": "¡Oh! ¡El pastel!" },
+        { "who": "Frau Schmidt", "de": "Und das Wasser im Bad läuft.", "say": "unt das vása im baat loift", "es": "Y el agua del baño está corriendo." },
+        { "who": "Jonas", "de": "Danke, Frau Schmidt! Bitte kommen Sie rein.", "say": "dánkə, frau shmit! bítə kómən <u>s</u>ii rain", "es": "¡Gracias, señora Schmidt! Pase, por favor." },
+        { "who": "Frau Schmidt", "de": "Nein, danke. Die Miete, bitte!", "say": "nain, dánkə. dii míitə, bítə!", "es": "No, gracias. ¡El alquiler, por favor!" }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas",
+      "title_de": "Zungenbrecher",
+      "items": [
+        {
+          "de": "Die Miete in der Mitte der Stadt ist teuer.",
+          "say": "dii míitə in deea mítə deea shtat ist tóia",
+          "es": "El alquiler en el centro de la ciudad es caro."
+        },
+        {
+          "de": "Der Staat baut eine Stadt am See.",
+          "say": "deea shtaat baut áinə shtat am <u>s</u>ee",
+          "es": "El estado construye una ciudad junto al lago."
+        },
+        {
+          "de": "Ofen zu, Fenster offen, Bett gemacht!",
+          "say": "óofən tsuu, fénsta ófən, bet gəmájt!",
+          "es": "¡Horno cerrado, ventana abierta, cama hecha!"
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Respira o aplasta",
+      "title_de": "Atmen oder quetschen",
+      "es": "Imagina que la vocal necesita aire. <b>Una consonante</b> detrás (o una h, o la vocal doble) la deja respirar: se estira, <code>taak</code>. <b>Dos consonantes</b> la aplastan: sale corta, <code>man</code>. Y si dudas con una palabra corta como Tag, busca el plural: <b>Tage</b>. Respira.",
+      "de": "Ein Konsonant: Der Vokal atmet (lang). Zwei Konsonanten: Er wird gequetscht (kurz)."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Larga o corta?",
+      "title_de": "Lang oder kurz?",
+      "icon": "🔍",
+      "es": "Mira la ortografía y rodea si la vocal fuerte es larga o corta.",
+      "de": "Kreise ein: lang oder kurz?",
+      "items": [
+        { "q": "Tee → [larga|corta]", "a": "larga" },
+        { "q": "Bett → [larga|corta]", "a": "corta" },
+        { "q": "Sohn → [larga|corta]", "a": "larga" },
+        { "q": "Mitte → [larga|corta]", "a": "corta" },
+        { "q": "Liebe → [larga|corta]", "a": "larga" },
+        { "q": "Wasser → [larga|corta]", "a": "corta" },
+        { "q": "Name → [larga|corta]", "a": "larga" },
+        { "q": "Zucker → [larga|corta]", "a": "corta" },
+        { "q": "Uhr → [larga|corta]", "a": "larga" },
+        { "q": "Stadt → [larga|corta]", "a": "corta" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Clasifica",
+      "title_de": "Ordne zu",
+      "icon": "🗂️",
+      "es": "Di cada palabra en voz alta y escríbela en su columna.",
+      "de": "Sag jedes Wort laut und schreib es in die richtige Spalte.",
+      "cats": [
+        { "name": "⏳ larga", "words": ["Boot", "See", "fahren", "Zahl", "Bier", "gut", "Brot", "Straße"] },
+        { "name": "✂️ corta", "words": ["Mann", "kommen", "Sonne", "Kind", "Hund", "Katze", "Butter", "mit"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une cada palabra con su significado",
+      "title_de": "Verbinde Wort und Bedeutung",
+      "icon": "🔗",
+      "es": "Cuidado: las parejas se parecen mucho. Fíjate en la vocal.",
+      "de": "Verbinde jedes Wort mit seiner Bedeutung.",
+      "pairs": [
+        ["Staat", "estado"],
+        ["Stadt", "ciudad"],
+        ["Miete", "alquiler"],
+        ["Mitte", "centro"],
+        ["Ofen", "horno"],
+        ["offen", "abierto"],
+        ["Beet", "bancal"],
+        ["Bett", "cama"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Escribe cómo suena",
+      "title_de": "Schreib, wie es klingt",
+      "icon": "✍️",
+      "es": "Escribe la figurada. Vocal larga = doble (aa, ee, ii, oo, uu); e sin acento = ə; tilde en la sílaba fuerte.",
+      "de": "Schreib die Aussprache auf.",
+      "items": [
+        { "q": "⛵ Boot → ____", "a": "boot" },
+        { "q": "🪮 Kamm → ____", "a": "kam" },
+        { "q": "❤️ Liebe → ____", "a": "líibə" },
+        { "q": "🛏️ Bett → ____", "a": "bet" },
+        { "q": "🚗 fahren → ____", "a": "fáarən" },
+        { "q": "🎯 Mitte → ____", "a": "mítə" },
+        { "q": "💶 Miete → ____", "a": "míitə" },
+        { "q": "🍬 Zucker → ____", "a": "tsúka" },
+        { "q": "☀️ Tag → ____", "a": "taak" },
+        { "q": "🙏 bitte → ____", "a": "bítə" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Completa los huecos. En «Vocal» escribe larga o corta.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Alemán", "Español", "Vocal", "Suena"],
+      "rows": [
+        ["Tee", "té", "?larga", "?tee"],
+        ["Mann", "?hombre", "corta", "?man"],
+        ["?Uhr", "reloj", "?larga", "uua"],
+        ["Sonne", "?sol", "?corta", "<u>s</u>ónə"],
+        ["Ofen", "?horno", "?larga", "óofən"],
+        ["offen", "abierto", "?corta", "?ófən"],
+        ["?Brot", "pan", "larga", "broot"],
+        ["Hund", "?perro", "?corta", "hunt"]
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte. Pista: be- y ge- nunca llevan el acento; son una ə.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        { "syl": ["bit", "te"], "s": 0, "es": "por favor" },
+        { "syl": ["ha", "ben"], "s": 0, "es": "tener" },
+        { "syl": ["be", "su", "chen"], "s": 1, "es": "visitar" },
+        { "syl": ["ge", "sagt"], "s": 1, "es": "dicho" },
+        { "syl": ["Was", "ser"], "s": 0, "es": "agua" },
+        { "syl": ["Zu", "cker"], "s": 0, "es": "azúcar" },
+        { "syl": ["Ap", "fel"], "s": 0, "es": "manzana" },
+        { "syl": ["ver", "ges", "sen"], "s": 1, "es": "olvidar" },
+        { "syl": ["Ge", "mü", "se"], "s": 1, "es": "verdura" },
+        { "syl": ["be", "kom", "men"], "s": 1, "es": "recibir" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Una vocal escrita doble (aa, ee, oo) es larga.", "a": true },
+        { "q": "La h de «fahren» se pronuncia.", "a": false, "why": "no suena: alarga la a, <code>fáarən</code>" },
+        { "q": "«ie» se pronuncia como en «pie».", "a": false, "why": "es una i larga: Bier = <code>biia</code>" },
+        { "q": "Tras consonante doble, la vocal es corta.", "a": true },
+        { "q": "La e final de «bitte» es muda.", "a": false, "why": "siempre suena: <code>bítə</code>" },
+        { "q": "Staat y Stadt significan lo mismo.", "a": false, "why": "Staat = estado, Stadt = ciudad" },
+        { "q": "ck funciona como una consonante doble.", "a": true },
+        { "q": "En «Mond» la o es larga, aunque detrás haya dos consonantes.", "a": true },
+        { "q": "La consonante doble se pronuncia dos veces, como en «innato».", "a": false, "why": "se dice una sola vez; solo marca vocal corta" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "El truco del plural",
+      "title_de": "Der Plural-Trick",
+      "icon": "🔁",
+      "es": "Mira el plural entre paréntesis y escribe si la vocal es larga o corta y cómo suena el singular.",
+      "de": "Schau auf den Plural: lang oder kurz?",
+      "items": [
+        { "q": "Tag (plural: Tage)", "a": "larga · <code>taak</code>" },
+        { "q": "Hund (plural: Hunde)", "a": "corta · <code>hunt</code>" },
+        { "q": "Brot (plural: Brote)", "a": "larga · <code>broot</code>" },
+        { "q": "Bett (plural: Betten)", "a": "corta · <code>bet</code>" },
+        { "q": "Weg (plural: Wege)", "a": "larga · <code>veek</code>" },
+        { "q": "Kind (plural: Kinder)", "a": "corta · <code>kint</code>" },
+        { "q": "Zug (plural: Züge)", "a": "larga · <code>tsuuk</code>" },
+        { "q": "Fisch (plural: Fische)", "a": "corta · <code>fish</code>" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in die richtige Reihenfolge",
+      "icon": "🧱",
+      "es": "Ordena las fichas. Después lee la frase en voz alta, cuidando las vocales largas y cortas.",
+      "de": "Ordne die Wörter und lies den Satz laut.",
+      "items": [
+        { "q": "ist / Die / hoch / Miete", "a": "Die Miete ist hoch." },
+        { "q": "Ofen / ist / Der / offen", "a": "Der Ofen ist offen." },
+        { "q": "trinke / Tee / Ich / Zucker / mit", "a": "Ich trinke Tee mit Zucker." },
+        { "q": "ist / schön / Stadt / Die", "a": "Die Stadt ist schön." },
+        { "q": "fahren / an / Wir / See / den", "a": "Wir fahren an den See." },
+        { "q": "Uhr / viel / ist / Wie / es / ?", "a": "Wie viel Uhr ist es?" },
+        { "q": "Boot / im / ist / Das / Wasser", "a": "Das Boot ist im Wasser." },
+        { "q": "hat / Sohn / Mein / Hund / einen", "a": "Mein Sohn hat einen Hund." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la pronunciación",
+      "title_de": "Korrigiere die Aussprache",
+      "icon": "🩹",
+      "es": "Cada figurada tiene un fallo de duración o de ə. Escríbela bien.",
+      "de": "Jede Aussprache hat einen Fehler. Korrigiere sie.",
+      "items": [
+        { "q": "bitte → <code>bit</code>", "a": "bítə" },
+        { "q": "Name → <code>nam</code>", "a": "náamə" },
+        { "q": "Stadt (ciudad) → <code>shtaat</code>", "a": "shtat" },
+        { "q": "Miete → <code>mítə</code>", "a": "míitə" },
+        { "q": "Bier → <code>bíer</code>", "a": "biia" },
+        { "q": "Mann → <code>maan</code>", "a": "man" },
+        { "q": "Tee → <code>te</code>", "a": "tee" },
+        { "q": "Boot → <code>bot</code>", "a": "boot" },
+        { "q": "Zucker → <code>tsúuka</code>", "a": "tsúka" }
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "Escribe la palabra",
+      "title_de": "Schreib das Wort",
+      "icon": "🧩",
+      "es": "Ordena las letras. Ojo a la señal de larga o corta: ¿doble vocal, h, ie o doble consonante?",
+      "de": "Schreib das Wort.",
+      "items": [
+        { "q": "🛏️ cama", "a": "Bett" },
+        { "q": "🍵 té", "a": "Tee" },
+        { "q": "🏙️ ciudad", "a": "Stadt" },
+        { "q": "💶 alquiler", "a": "Miete" },
+        { "q": "⛵ barco", "a": "Boot" },
+        { "q": "🔥 horno", "a": "Ofen" },
+        { "q": "🍺 cerveza", "a": "Bier" },
+        { "q": "⏰ reloj", "a": "Uhr" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán (los sustantivos, con su artículo). Después dilo en voz alta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        { "q": "el alquiler", "a": "die Miete (<code>dii míitə</code>)" },
+        { "q": "la ciudad", "a": "die Stadt (<code>dii shtat</code>)" },
+        { "q": "abierto", "a": "offen (<code>ófən</code>)" },
+        { "q": "el horno", "a": "der Ofen (<code>deea óofən</code>)" },
+        { "q": "la cama", "a": "das Bett (<code>das bet</code>)" },
+        { "q": "el té", "a": "der Tee (<code>deea tee</code>)" },
+        { "q": "el azúcar", "a": "der Zucker (<code>deea tsúka</code>)" },
+        { "q": "el agua", "a": "das Wasser (<code>das vása</code>)" },
+        { "q": "por favor", "a": "bitte (<code>bítə</code>)" }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada línea 3 veces (despacio, normal, rápido) y marca una casilla cada vez. Exagera las largas.",
+      "de": "Lies jede Zeile dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        { "q": "Staat, Stadt", "say": "shtaat, shtat" },
+        { "q": "Miete, Mitte", "say": "míitə, mítə" },
+        { "q": "Ofen, offen", "say": "óofən, ófən" },
+        { "q": "Beet, Bett", "say": "beet, bet" },
+        { "q": "bieten, bitten", "say": "bíitən, bítən" },
+        { "q": "Der Ofen ist offen.", "say": "deea óofən ist ófən" },
+        { "q": "Die Miete ist hoch.", "say": "dii míitə ist hooj" },
+        { "q": "Danke schön! Bitte schön!", "say": "dánkə shöön! bítə shöön!" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Lena sucht eine Wohnung",
+      "text": [
+        "Lena sucht eine Wohnung in Berlin. Die Wohnung in der Mitte ist schön, aber die Miete ist hoch: 1200 Euro!",
+        "Die Wohnung am See ist billig. Sie hat ein Bett, einen Ofen und viel Sonne. Lena nimmt die Wohnung am See."
+      ],
+      "items": [
+        { "q": "¿Qué problema tiene el piso del centro?", "a": "El alquiler es alto: 1200 euros." },
+        { "q": "¿Qué tiene el piso del lago?", "a": "Una cama, un horno y mucho sol." },
+        { "q": "¿Qué piso elige Lena?", "a": "El del lago (am See)." },
+        { "q": "La Miete del piso del centro es barata.", "tf": true, "a": false, "why": "es alta: 1200 euros" },
+        { "q": "En «Wohnung» la o es larga.", "tf": true, "a": true, "why": "la h tras la o la alarga" },
+        { "q": "En «Bett» la e es larga.", "tf": true, "a": false, "why": "tt: corta, <code>bet</code>" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de vocales",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 palabras. Cuando encuentres una, dila y decide: ¿larga o corta?",
+      "de": "Finde 10 Wörter.",
+      "words": ["Tee", "Boot", "Bett", "Mitte", "Miete", "Stadt", "Staat", "Ofen", "Sohn", "Zucker"],
+      "clues": ["Tee · té", "Boot · barco", "Bett · cama", "Mitte · centro", "Miete · alquiler", "Stadt · ciudad", "Staat · estado", "Ofen · horno", "Sohn · hijo", "Zucker · azúcar"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe 3 frases con palabras de esta ficha. Léelas en voz alta y grábate.",
+      "de": "Schreib drei Sätze und nimm dich auf.",
+      "items": [
+        { "q": "Una frase con una pareja: Miete/Mitte, Ofen/offen o Staat/Stadt.", "lines": 2, "a": "Ej.: Die Miete in der Mitte ist hoch." },
+        { "q": "Una frase sobre lo que bebes (Tee, Wasser, Bier…).", "lines": 2, "a": "Ej.: Ich trinke Tee mit Zucker." },
+        { "q": "Una frase con bitte o danke.", "lines": 2, "a": "Ej.: Ein Wasser, bitte!" }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé que la vocal fuerte alemana es larga o corta, y que eso cambia la palabra.", "de": "Ich weiß: Vokale sind lang oder kurz." },
+    { "es": "Reconozco las largas: aa, ee, oo, ie, vocal + h y una sola consonante.", "de": "Ich erkenne lange Vokale." },
+    { "es": "Reconozco las cortas: consonante doble, ck, tz y dos consonantes.", "de": "Ich erkenne kurze Vokale." },
+    { "es": "Pronuncio siempre la e final: <code>bítə</code>, <code>náamə</code>.", "de": "Ich spreche das e am Ende." },
+    { "es": "No confundo Staat y Stadt, ni Miete y Mitte.", "de": "Ich verwechsle Staat und Stadt nicht." },
+    { "es": "Uso el truco del plural: Tag → Tage.", "de": "Ich kenne den Plural-Trick." }
+  ]
+}

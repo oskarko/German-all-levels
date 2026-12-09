@@ -1,0 +1,581 @@
+{
+  "id": "A1-28",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "EL <em>IMPERATIVO</em>",
+  "file_title": "el imperativo",
+  "subtitle": "Der Imperativ · dar órdenes, pedir y aconsejar",
+  "icon": "📣",
+  "map": {
+    "center": "Para pedir, ordenar o aconsejar, el <b>verbo va primero</b>. Hay tres formas: <b>du</b>, <b>ihr</b> y <b>Sie</b>.",
+    "listen": "Komm doch mit",
+    "nodes": [
+      { "title": "du: tijeretazo", "icon": "✂️", "color": "green", "rows": [["du kommst", "→ Komm!"], ["du machst", "→ Mach!"], ["du arbeitest", "→ Arbeite!"]], "after": "Fuera du y fuera -st" },
+      { "title": "ihr: igual, sin ihr", "icon": "👥", "color": "blue", "rows": [["ihr kommt", "→ Kommt!"], ["ihr nehmt", "→ Nehmt!"]], "after": "¡La más fácil!" },
+      { "title": "Sie: verbo + Sie", "icon": "🎩", "color": "purple", "rows": [["Kommen Sie!", "¡Venga!"], ["Nehmen Sie Platz!", "¡Siéntese!"]], "after": "Sie nunca se cae" },
+      { "title": "La i se queda", "icon": "🔤", "color": "orange", "rows": [["nehmen", "Nimm!"], ["essen", "Iss!"], ["fahren", "Fahr! <i>(sin ä)</i>"]] },
+      { "title": "Rebeldes y separables", "icon": "🦹", "color": "red", "rows": [["sein", "Sei! Seid! Seien Sie!"], ["aufstehen", "Steh auf!"]], "after": "El prefijo, al final" },
+      { "title": "Más suave", "icon": "🙏", "color": "pink", "chips": ["bitte", "mal", "doch"], "after": "Komm doch mit! 😊", "art": "🕊️" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Du komm!", "Sie kommen!"],
+      "good": ["<b>Komm!</b>", "<b>Kommen Sie!</b>"],
+      "note": "Con du, el du desaparece. Con Sie, el verbo va delante y Sie detrás."
+    },
+    "mini": {
+      "es": "Escribe la orden para du:",
+      "de": "Schreib den Imperativ mit du.",
+      "items": [
+        { "q": "🚪 kommen → ___!", "a": "Komm" },
+        { "q": "🚌 nehmen → ___!", "a": "Nimm" },
+        { "q": "🍝 essen → ___!", "a": "Iss" },
+        { "q": "🚗 fahren → ___!", "a": "Fahr" },
+        { "q": "😇 sein → ___!", "a": "Sei" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el imperativo?",
+      "title_de": "Was ist der Imperativ?",
+      "icon": "🔎",
+      "es": "El <b>imperativo</b> es la forma del verbo para <b>pedir, ordenar o aconsejar</b>: «¡ven!», «¡venid!», «¡pase usted!». Lo usarás a todas horas: en la oficina, con tu compañero de piso, en recetas y en carteles. En alemán tiene <mark>tres formas</mark>, una para cada «tú»: <b>du</b> (un amigo), <b>ihr</b> (varios amigos) y <b>Sie</b> (usted o ustedes). Y una regla de oro: <mark>el verbo va el primero</mark>.",
+      "de": "Mit dem Imperativ bittest du, gibst Befehle oder Tipps. Es gibt drei Formen: du, ihr und Sie. Das Verb steht am Anfang.",
+      "formula": ["*Komm!* → ¡Ven! (du)", "*Kommt!* → ¡Venid! (ihr)", "*Kommen Sie!* → ¡Venga! (Sie)"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Sie: infinitivo + Sie",
+      "title_de": "Sie-Form: Infinitiv + Sie",
+      "icon": "🎩",
+      "color": "purple",
+      "es": "La más fácil para el trabajo: coge el <b>infinitivo</b> (el verbo tal cual sale en el diccionario: kommen, warten) y pon <mark>Sie detrás</mark>. Es como una pregunta sin interrogación: «Kommen Sie?» = ¿viene usted?; «Kommen Sie!» = ¡venga usted! Vale para una persona (usted) y para varias (ustedes). Úsala con Herr Weber, en el Bürgeramt y con desconocidos.",
+      "de": "Sie-Form: Infinitiv + Sie. Für eine Person oder für viele Personen.",
+      "formula": ["*Kommen* + Sie + herein!", "*Warten* + Sie + bitte!"],
+      "examples": [
+        { "de": "Kommen Sie herein!", "say": "kómən <u>s</u>ii heráin!", "es": "¡Pase usted!", "icon": "🚪" },
+        { "de": "Nehmen Sie Platz!", "say": "néemən <u>s</u>ii plats!", "es": "¡Siéntese!", "icon": "🪑" },
+        { "de": "Warten Sie bitte hier!", "say": "vártən <u>s</u>ii bítə hiia!", "es": "¡Espere aquí, por favor!", "icon": "⏳" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · du: quita du y quita -st",
+      "title_de": "du-Form: ohne du und ohne -st",
+      "icon": "✂️",
+      "color": "green",
+      "es": "Para un amigo, usa la tijera: conjuga con du (du kommst), <mark>tacha du y tacha -st</mark>: <s>du</s> komm<s>st</s> → <b>Komm!</b> Si la raíz acaba en <b>-t</b> o <b>-d</b> (arbeiten, warten, antworten), añade una <b>-e</b> para poder pronunciarlo: <b>Arbeite! Warte!</b> <i>«Komme!», con -e, existe, pero suena a libro antiguo.</i>",
+      "de": "du-Form: du kommst → Komm! Verben auf -t oder -d: Arbeite! Warte!",
+      "formula": ["<s>du</s> komm<s>st</s> → *Komm!*", "du arbeitest → *Arbeite!*"],
+      "examples": [
+        { "de": "Komm her!", "say": "kom heea!", "es": "¡Ven aquí!", "icon": "👋" },
+        { "de": "Mach schnell!", "say": "maj shnel!", "es": "¡Date prisa!", "icon": "⚡" },
+        { "de": "Trink mehr Wasser!", "say": "trink meea vása!", "es": "¡Bebe más agua!", "icon": "💧" },
+        { "de": "Frag Lena!", "say": "fraak léena!", "es": "¡Pregúntale a Lena!", "icon": "🙋‍♀️" },
+        { "de": "Warte mal!", "say": "vártə maal!", "es": "¡Espera un momento!", "icon": "✋" },
+        { "de": "Arbeite nicht so viel!", "say": "árbaitə niçt <u>s</u>oo fiil!", "es": "¡No trabajes tanto!", "icon": "😵" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · La i se queda, los puntitos se van",
+      "title_de": "e → i bleibt, ä fällt weg",
+      "icon": "🔤",
+      "color": "orange",
+      "es": "¿Recuerdas los verbos que cambian de vocal con du (→ A1-22)? Si la <b>e</b> cambia a <b>i / ie</b>, <mark>el cambio se queda</mark>: du nimmst → <b>Nimm!</b>, du isst → <b>Iss!</b>, du liest → <b>Lies!</b>. Pero si la <b>a</b> se pone puntitos (<b>ä</b>), <mark>los puntitos se caen</mark>: du fährst → <b>Fahr!</b>, du schläfst → <b>Schlaf!</b> Truco: la i es valiente y se queda; los puntitos se asustan y huyen 💨.",
+      "de": "e → i/ie bleibt: Nimm! Iss! Lies! Aber a → ä nicht: Fahr! Schlaf!",
+      "formula": ["du *nimmst* → *Nimm!*", "du f*ä*hrst → F*a*hr!"],
+      "examples": [
+        { "de": "Nimm den Bus!", "say": "nim deen bus!", "es": "¡Coge el autobús!", "icon": "🚌" },
+        { "de": "Iss etwas!", "say": "is étvas!", "es": "¡Come algo!", "icon": "🍝" },
+        { "de": "Sprich lauter, bitte!", "say": "shpriç láuta, bítə!", "es": "¡Habla más alto, por favor!", "icon": "📢" },
+        { "de": "Lies den Text!", "say": "liis deen tekst!", "es": "¡Lee el texto!", "icon": "📄" },
+        { "de": "Fahr langsam!", "say": "faar láng<u>s</u>aam!", "es": "¡Conduce despacio!", "icon": "🚗" },
+        { "de": "Schlaf gut!", "say": "shlaaf guut!", "es": "¡Que duermas bien!", "icon": "😴" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · ihr: la forma de ihr, sin ihr",
+      "title_de": "ihr-Form: ohne ihr",
+      "icon": "👥",
+      "color": "blue",
+      "es": "Para <b>varios amigos</b> (vosotros): conjuga con ihr y <mark>quita ihr</mark>. Nada más. ihr kommt → <b>Kommt!</b>, ihr nehmt → <b>Nehmt!</b>, ihr wartet → <b>Wartet!</b> Aquí no hay cambios de vocal raros: es la forma normal de ihr.",
+      "de": "ihr-Form: ihr kommt → Kommt! Ohne ihr, sonst gleich.",
+      "formula": ["<s>ihr</s> kommt → *Kommt!*", "<s>ihr</s> wartet → *Wartet!*"],
+      "examples": [
+        { "de": "Kommt rein!", "say": "komt rain!", "es": "¡Pasad!", "icon": "🏠" },
+        { "de": "Wartet hier!", "say": "vártət hiia!", "es": "¡Esperad aquí!", "icon": "📍" },
+        { "de": "Macht die Musik leiser!", "say": "majt dii mu<u>s</u>íik lái<u>s</u>a!", "es": "¡Bajad la música!", "icon": "🔉" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Los rebeldes: sein y haben",
+      "title_de": "sein und haben",
+      "icon": "🦹",
+      "color": "red",
+      "es": "<b>sein</b> (ser, estar) va por libre y hay que aprenderlo de memoria: <mark>Sei! Seid! Seien Sie!</mark> Ojo: no es «Bist!» ni «Sind Sie!». <b>haben</b> es casi normal: <b>Hab!</b> (du), <b>Habt!</b> (ihr), <b>Haben Sie!</b> Lo oirás en frases hechas: Hab keine Angst! (¡no tengas miedo!), Haben Sie Geduld! (¡tenga paciencia!).",
+      "de": "sein: Sei! Seid! Seien Sie! haben: Hab! Habt! Haben Sie!",
+      "formula": ["sein → *Sei!* · *Seid!* · *Seien Sie!*", "haben → *Hab!* · *Habt!* · *Haben Sie!*"],
+      "examples": [
+        { "de": "Sei pünktlich!", "say": "<u>s</u>ai pünktliç!", "es": "¡Sé puntual!", "icon": "⏰" },
+        { "de": "Seid bitte leise!", "say": "<u>s</u>ait bítə lái<u>s</u>ə!", "es": "¡Estad callados, por favor!", "icon": "🤫" },
+        { "de": "Seien Sie vorsichtig!", "say": "<u>s</u>áiən <u>s</u>ii fóoa<u>s</u>içtiç!", "es": "¡Tenga cuidado!", "icon": "⚠️" },
+        { "de": "Hab keine Angst!", "say": "haap káinə angst!", "es": "¡No tengas miedo!", "icon": "🫂" },
+        { "de": "Haben Sie Geduld!", "say": "háabən <u>s</u>ii gədúlt!", "es": "¡Tenga paciencia!", "icon": "🧘" },
+        { "de": "Habt Spaß!", "say": "haapt shpaas!", "es": "¡Pasadlo bien!", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Separables: el prefijo, al final",
+      "title_de": "Trennbare Verben: Präfix ans Ende",
+      "icon": "🧲",
+      "color": "teal",
+      "es": "Los verbos separables (→ A1-23) también se parten en el imperativo: el verbo va <b>primero</b> y el prefijo se escapa <mark>al final</mark>. aufstehen → <b>Steh auf!</b>, zumachen → <b>Mach das Fenster zu!</b>, anfangen → <b>Fangen Sie an!</b> Nunca <s>Aufsteh!</s>: el prefijo siempre huye.",
+      "de": "Trennbare Verben: Das Präfix steht am Ende. Steh auf! Mach das Fenster zu!",
+      "formula": ["auf|stehen → *Steh* … *auf!*", "an|rufen → *Ruf* mich *an!*"],
+      "examples": [
+        { "de": "Steh auf!", "say": "shtee auf!", "es": "¡Levántate!", "icon": "⏰" },
+        { "de": "Mach das Fenster zu!", "say": "maj das fénsta tsuu!", "es": "¡Cierra la ventana!", "icon": "🪟" },
+        { "de": "Ruf mich an!", "say": "ruuf miç an!", "es": "¡Llámame!", "icon": "📞" },
+        { "de": "Fangen Sie an!", "say": "fáng-ən <u>s</u>ii an!", "es": "¡Empiece!", "icon": "🏁" },
+        { "de": "Kommt mit!", "say": "komt mit!", "es": "¡Venid con nosotros!", "icon": "🚶" },
+        { "de": "Kauf bitte Milch ein!", "say": "kauf bítə milç ain!", "es": "¡Compra leche, por favor!", "icon": "🥛" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · bitte, mal, doch: más suave",
+      "title_de": "bitte, mal, doch: freundlicher",
+      "icon": "🙏",
+      "color": "pink",
+      "es": "Una orden pelada puede sonar a sargento 💂. Para suavizarla: <b>bitte</b> (por favor), <b>mal</b> (≈ «anda», «un momento») y <b>doch</b> (≈ «venga», para animar). Van detrás del verbo (o de Sie), hacia el principio de la frase: Komm <b>doch</b> mit! Hilf mir <b>mal</b>! <i>Estas palabritas tienen más trucos (→ B2-02), y para pedir con mucha cortesía está Könnten Sie…? (→ A2-19).</i>",
+      "de": "bitte, mal und doch machen den Imperativ freundlicher: Komm doch mit! Hilf mir mal!",
+      "formula": ["Komm + *doch* + mit!", "Hilf + mir + *mal*, *bitte*!"],
+      "examples": [
+        { "de": "Hilf mir mal, bitte!", "say": "hilf miia maal, bítə!", "es": "¡Échame una mano, porfa!", "icon": "🤝" },
+        { "de": "Komm doch mit!", "say": "kom doj mit!", "es": "¡Venga, vente!", "icon": "😊" },
+        { "de": "Schauen Sie mal!", "say": "sháuən <u>s</u>ii maal!", "es": "¡Mire!", "icon": "👀" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Recetas y carteles: el infinitivo",
+      "title_de": "Rezepte und Schilder: Infinitiv",
+      "icon": "🍳",
+      "color": "yellow",
+      "es": "En <b>recetas</b>, <b>carteles</b> y avisos por megafonía, el alemán a menudo ni conjuga: pone el <mark>infinitivo al final</mark>, sin persona. Es como nuestro «No fumar» o «Pelar las patatas». Las recetas también usan la forma de Sie: «Schneiden Sie die Zwiebeln».",
+      "de": "In Rezepten und auf Schildern steht oft der Infinitiv: Zwiebeln schneiden. Bitte nicht rauchen.",
+      "formula": ["Zwiebeln + *schneiden*.", "Bitte + nicht + *rauchen*."],
+      "examples": [
+        { "de": "Zwiebeln schneiden.", "say": "tsvíibəln shnáidən", "es": "Cortar las cebollas.", "icon": "🧅" },
+        { "de": "Bitte nicht rauchen!", "say": "bítə niçt ráujən!", "es": "¡No fumar, por favor!", "icon": "🚭" },
+        { "de": "Einsteigen, bitte!", "say": "áinshtaigən, bítə!", "es": "¡Suban al tren, por favor!", "icon": "🚆" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¡Bonus! «Gehen wir!»",
+      "es": "Para incluirte tú también («¡vamos!», «¡empecemos!») usa la forma de wir con el verbo delante: <b>Gehen wir!</b> (¡Vámonos!), <b>Fangen wir an!</b> (¡Empecemos!). Y para negar cualquier imperativo, basta con <b>nicht</b> o <b>kein</b> (→ A1-18): Komm nicht zu spät! Sin cambiar el verbo, no como en español («ven» → «no vengas»).",
+      "de": "wir-Form: Gehen wir! Fangen wir an! Verneinung mit nicht: Komm nicht zu spät!"
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "El imperativo de un vistazo",
+      "title_de": "Der Imperativ auf einen Blick",
+      "icon": "🧭",
+      "head": ["Infinitivo", "du (tú)", "ihr (vosotros)", "Sie (usted/es)"],
+      "rows": [
+        ["kommen", "Komm!", "Kommt!", "Kommen Sie!"],
+        ["machen", "Mach!", "Macht!", "Machen Sie!"],
+        ["warten", "Warte!", "Wartet!", "Warten Sie!"],
+        ["arbeiten", "Arbeite!", "Arbeitet!", "Arbeiten Sie!"],
+        ["nehmen", "<em>Nimm!</em>", "Nehmt!", "Nehmen Sie!"],
+        ["essen", "<em>Iss!</em>", "Esst!", "Essen Sie!"],
+        ["lesen", "<em>Lies!</em>", "Lest!", "Lesen Sie!"],
+        ["sprechen", "<em>Sprich!</em>", "Sprecht!", "Sprechen Sie!"],
+        ["fahren", "Fahr! <i>(sin ä)</i>", "Fahrt!", "Fahren Sie!"],
+        ["sein", "<em>Sei!</em>", "<em>Seid!</em>", "<em>Seien Sie!</em>"],
+        ["haben", "Hab!", "Habt!", "Haben Sie!"],
+        ["aufstehen", "Steh auf!", "Steht auf!", "Stehen Sie auf!"]
+      ],
+      "note": "En rojo, lo que hay que aprender de memoria.",
+      "note_de": "Rot = besonders aufpassen."
+    },
+    {
+      "t": "vocab",
+      "title": "Verbos para dar instrucciones",
+      "title_de": "Verben für Anweisungen",
+      "icon": "🧰",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "aufstehen", "es": "levantarse · Steh auf!", "icon": "🛏️", "say": "áufshteeən" },
+        { "de": "aufmachen", "es": "abrir · Mach auf!", "icon": "📂", "say": "áufmajən" },
+        { "de": "zumachen", "es": "cerrar · Mach zu!", "icon": "🚪", "say": "tsúumajən" },
+        { "de": "anrufen", "es": "llamar · Ruf an!", "icon": "📞", "say": "ánruufən" },
+        { "de": "mitkommen", "es": "venir con · Komm mit!", "icon": "🚶", "say": "mítkomən" },
+        { "de": "einkaufen", "es": "hacer la compra · Kauf ein!", "icon": "🛒", "say": "áinkaufən" },
+        { "de": "helfen", "es": "ayudar · Hilf!", "icon": "🤝", "say": "hélfən" },
+        { "de": "vergessen", "es": "olvidar · Vergiss!", "icon": "🤦", "say": "feaguésən" },
+        { "de": "schneiden", "es": "cortar · Schneide!", "icon": "🔪", "say": "shnáidən" },
+        { "de": "mischen", "es": "mezclar · Misch!", "icon": "🥣", "say": "míshən" },
+        { "de": "trennen", "es": "separar · Trenn!", "icon": "♻️", "say": "trénən" },
+        { "de": "warten", "es": "esperar · Warte!", "icon": "⏳", "say": "vártən" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Español frente a alemán",
+      "title_de": "Spanisch und Deutsch",
+      "es": "En español la orden negativa cambia el verbo («ven» → «no vengas»). En alemán, no: solo se añade <b>nicht</b>.",
+      "de": "Im Deutschen bleibt das Verb gleich: Komm! → Komm nicht!",
+      "cols": [
+        { "head": "🇪🇸 Español", "color": "red", "items": ["¡Ven!", "¡Venid!", "¡Venga! / ¡Vengan!", "¡No vengas!", "¡Levántate!", "¡Vamos!"] },
+        { "head": "🇩🇪 Deutsch", "color": "blue", "items": ["Komm!", "Kommt!", "Kommen Sie!", "Komm <b>nicht</b>!", "Steh auf!", "Gehen wir!"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Kommen Sie bitte in mein Büro!", "say": "kómən <u>s</u>ii bítə in main büróo!", "es": "¡Venga a mi despacho, por favor!", "icon": "👔" },
+        { "de": "Jonas, mach bitte die Tür zu!", "say": "yóonas, maj bítə dii tüüa tsuu!", "es": "¡Jonas, cierra la puerta, por favor!", "icon": "🚪" },
+        { "de": "Trennen Sie den Müll!", "say": "trénən <u>s</u>ii deen mül!", "es": "¡Separe la basura!", "icon": "🗑️" },
+        { "de": "Lena, gib mir mal den Kuli!", "say": "léena, guiip miia maal deen kúuli!", "es": "¡Lena, pásame el boli!", "icon": "🖊️" },
+        { "de": "Kinder, seid bitte leise!", "say": "kínda, <u>s</u>ait bítə lái<u>s</u>ə!", "es": "¡Niños, estad callados, por favor!", "icon": "🤫" },
+        { "de": "Nimm noch einen Döner!", "say": "nim noj áinən dööna!", "es": "¡Cómete otro döner!", "icon": "🥙" },
+        { "de": "Sprich bitte langsam!", "say": "shpriç bítə láng<u>s</u>aam!", "es": "¡Habla despacio, por favor!", "icon": "🐢" },
+        { "de": "Ruf mich morgen an!", "say": "ruuf miç mórgən an!", "es": "¡Llámame mañana!", "icon": "📱" },
+        { "de": "Fahren Sie hier rechts!", "say": "fáarən <u>s</u>ii hiia reçts!", "es": "¡Gire aquí a la derecha!", "icon": "➡️" },
+        { "de": "Sei nicht so nervös!", "say": "<u>s</u>ai niçt <u>s</u>oo nervöös!", "es": "¡No estés tan nervioso!", "icon": "😬" },
+        { "de": "Vergiss den Schlüssel nicht!", "say": "feaguís deen shlüsəl niçt!", "es": "¡No olvides la llave!", "icon": "🔑" },
+        { "de": "Kommt doch am Samstag mit!", "say": "komt doj am <u>s</u>ámstaak mit!", "es": "¡Venga, veníos el sábado!", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "items": [
+        { "bad": "Du komm!", "good": "<b>Komm!</b>", "why": "Con du, el pronombre desaparece. Solo queda el verbo.", "why_de": "Im Imperativ mit du gibt es kein du." },
+        { "bad": "Sie kommen, bitte!", "good": "<b>Kommen Sie</b> bitte!", "why": "Eso es una afirmación. En la orden, el verbo va primero y Sie detrás.", "why_de": "Das Verb steht vor Sie." },
+        { "bad": "Kommst!", "good": "<b>Komm!</b>", "why": "Hay que quitar también la -st.", "why_de": "Ohne -st." },
+        { "bad": "Nehm den Bus!", "good": "<b>Nimm</b> den Bus!", "why": "e → i se queda: du nimmst → Nimm!", "why_de": "e → i bleibt im Imperativ." },
+        { "bad": "Fähr langsam!", "good": "<b>Fahr</b> langsam!", "why": "Los puntitos de ä se caen en el imperativo.", "why_de": "a → ä fällt im Imperativ weg." },
+        { "bad": "Bist ruhig!", "good": "<b>Sei</b> ruhig!", "why": "sein es rebelde: Sei! Seid! Seien Sie!", "why_de": "sein: Sei! Seid! Seien Sie!" },
+        { "bad": "Aufsteh!", "good": "<b>Steh auf!</b>", "why": "El prefijo separable se escapa al final.", "why_de": "Das Präfix steht am Ende." },
+        { "bad": "Arbeit nicht so viel!", "good": "<b>Arbeite</b> nicht so viel!", "why": "Raíz en -t: añade -e. (Arbeit, sin -e, es «el trabajo».)", "why_de": "Stamm auf -t: Arbeite!" }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo construir una orden",
+      "title_de": "So baust du einen Imperativ",
+      "color": "orange",
+      "items": [
+        { "es": "¿A quién hablas? Un amigo → <b>du</b>; varios amigos → <b>ihr</b>; usted o ustedes → <b>Sie</b>.", "de": "Wer? du, ihr oder Sie?" },
+        { "es": "<b>du</b>: conjuga (du nimmst), tacha du y -st → Nimm! Si hay ä, quítale los puntitos. Si acaba en -t/-d, añade -e.", "de": "du: du nimmst → Nimm!" },
+        { "es": "<b>ihr</b>: conjuga (ihr nehmt) y tacha ihr → Nehmt!", "de": "ihr: ihr nehmt → Nehmt!" },
+        { "es": "<b>Sie</b>: infinitivo + Sie → Nehmen Sie!", "de": "Sie: Nehmen Sie!" },
+        { "es": "Verbo <mark>primero</mark>, prefijo separable al final, y un toque de <b>bitte</b>, <b>mal</b> o <b>doch</b>.", "de": "Verb zuerst, Präfix ans Ende, dazu bitte, mal oder doch." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Tortilla en la WG",
+      "title_de": "Tortilla in der WG",
+      "lines": [
+        { "who": "Tú", "de": "Jonas, hilf mir mal! Wir machen eine Tortilla.", "say": "yóonas, hilf miia maal! viia májən áinə tortíya", "es": "¡Jonas, échame una mano! Vamos a hacer una tortilla." },
+        { "who": "Jonas", "de": "Okay! Was mache ich?", "say": "okéi! vas májə iç?", "es": "¡Vale! ¿Qué hago?" },
+        { "who": "Tú", "de": "Schneide die Kartoffeln. Und nimm das große Messer!", "say": "shnáidə dii kartófəln. unt nim das gróosə mésa!", "es": "Corta las patatas. ¡Y coge el cuchillo grande!" },
+        { "who": "Jonas", "de": "Und die Eier?", "say": "unt dii áia?", "es": "¿Y los huevos?" },
+        { "who": "Tú", "de": "Schlag die Eier auf und misch sie gut. Warte, iss die Kartoffeln nicht!", "say": "shlaak dii áia auf unt mish <u>s</u>ii guut. vártə, is dii kartófəln niçt!", "es": "Casca los huevos y bátelos bien. ¡Espera, no te comas las patatas!" },
+        { "who": "Jonas", "de": "Sorry! Sie sind so lecker…", "say": "sóri! <u>s</u>ii <u>s</u>int <u>s</u>oo léka…", "es": "¡Perdón! Están tan ricas…" },
+        { "who": "Frau Schmidt", "de": "Hallo, ihr zwei! Bringt heute den Müll raus, bitte!", "say": "hálo, iia tsvai! bringt hóitə deen mül raus, bítə!", "es": "¡Hola, vosotros dos! ¡Sacad hoy la basura, por favor!" },
+        { "who": "Jonas", "de": "Ja, Frau Schmidt! Sofort!", "say": "yaa, frau shmit! <u>s</u>ofórt!", "es": "¡Sí, señora Schmidt! ¡Ahora mismo!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Las tijeras del du",
+      "title_de": "Die du-Schere",
+      "es": "Para el imperativo de du, imagina unas <b>tijeras</b> ✂️: cortan el <b>du</b> de delante y la <b>-st</b> de detrás. <s>du</s> nimm<s>st</s> → Nimm! Con el corte, la <b>i</b> se queda tan tranquila (es valiente), pero los <b>puntitos</b> de la ä se asustan y salen volando: du fährst → Fahr! Y si te quedas en blanco con Herr Weber, la forma de Sie nunca falla: infinitivo + Sie.",
+      "de": "Die du-Schere: du nimmst → Nimm! du fährst → Fahr! Im Zweifel: Infinitiv + Sie."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Rodea la forma correcta",
+      "title_de": "Kreise die richtige Form ein",
+      "icon": "⭕",
+      "es": "¿A quién habla? Rodea el imperativo correcto.",
+      "de": "Kreise den richtigen Imperativ ein.",
+      "items": [
+        { "q": "Jonas, [komm|kommst|kommen] her!", "a": "komm" },
+        { "q": "Herr Weber, [nimm|nehmen Sie|Sie nehmen] Platz!", "a": "nehmen Sie" },
+        { "q": "Kinder, [sei|seid|seien] leise!", "a": "seid" },
+        { "q": "Lena, [nehm|nimm|nimmst] den Bus!", "a": "nimm" },
+        { "q": "[Fahr|Fähr|Fährst] nicht so schnell, Jonas!", "a": "Fahr" },
+        { "q": "[Bist|Sei|Seid] ruhig, Jonas!", "a": "Sei" },
+        { "q": "[Aufsteh|Steh auf|Stehst auf], es ist acht!", "a": "Steh auf" },
+        { "q": "[Arbeit|Arbeite|Arbeitest] nicht so viel!", "a": "Arbeite" },
+        { "q": "Frau Schmidt, [warte|wartet|warten Sie] bitte!", "a": "warten Sie" },
+        { "q": "Sophie, [lies|les|liest] den Text!", "a": "lies" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Para du, ihr o Sie?",
+      "title_de": "Für du, ihr oder Sie?",
+      "icon": "🗂️",
+      "es": "Escribe cada orden en su columna.",
+      "de": "Schreib jeden Imperativ in die richtige Spalte.",
+      "cats": [
+        { "name": "👤 du", "words": ["Komm!", "Nimm!", "Sei!", "Steh auf!", "Lies!"] },
+        { "name": "👥 ihr", "words": ["Kommt!", "Nehmt!", "Seid!", "Steht auf!", "Lest!"] },
+        { "name": "🎩 Sie", "words": ["Kommen Sie!", "Nehmen Sie!", "Seien Sie!", "Stehen Sie auf!", "Lesen Sie!"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une español y alemán",
+      "title_de": "Verbinde Spanisch und Deutsch",
+      "icon": "🔗",
+      "es": "Une cada orden con su traducción.",
+      "de": "Verbinde die Sätze.",
+      "pairs": [
+        ["¡Ven!", "Komm!"],
+        ["¡Venid!", "Kommt!"],
+        ["¡Venga usted!", "Kommen Sie!"],
+        ["¡Come!", "Iss!"],
+        ["¡Lee!", "Lies!"],
+        ["¡Levántate!", "Steh auf!"],
+        ["¡Sé puntual!", "Sei pünktlich!"],
+        ["¡No tengas miedo!", "Hab keine Angst!"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Las tijeras del du",
+      "title_de": "Die du-Schere",
+      "icon": "✂️",
+      "es": "Escribe el imperativo de du del verbo entre paréntesis.",
+      "de": "Schreib den Imperativ mit du.",
+      "items": [
+        { "q": "___ mir das Salz!", "a": "Gib", "hint": "geben" },
+        { "q": "___ schnell!", "a": "Komm", "hint": "kommen" },
+        { "q": "___ die Hausaufgaben!", "a": "Mach", "hint": "machen" },
+        { "q": "___ hier!", "a": "Warte", "hint": "warten" },
+        { "q": "___ den Bus!", "a": "Nimm", "hint": "nehmen" },
+        { "q": "___ nicht so viel!", "a": "Iss", "hint": "essen" },
+        { "q": "___ nicht so schnell!", "a": "Fahr", "hint": "fahren" },
+        { "q": "___ das Buch!", "a": "Lies", "hint": "lesen" },
+        { "q": "___ Deutsch mit mir!", "a": "Sprich", "hint": "sprechen" },
+        { "q": "___ ruhig!", "a": "Sei", "hint": "sein" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe las formas que faltan.",
+      "de": "Ergänze die Formen.",
+      "head": ["Infinitivo", "du", "ihr", "Sie"],
+      "rows": [
+        ["trinken", "?Trink!", "?Trinkt!", "?Trinken Sie!"],
+        ["helfen", "?Hilf!", "Helft!", "?Helfen Sie!"],
+        ["schlafen", "?Schlaf!", "?Schlaft!", "Schlafen Sie!"],
+        ["antworten", "?Antworte!", "?Antwortet!", "Antworten Sie!"],
+        ["sein", "?Sei!", "?Seid!", "?Seien Sie!"],
+        ["anrufen", "?Ruf an!", "Ruft an!", "?Rufen Sie an!"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El prefijo fugitivo",
+      "title_de": "Das Präfix läuft weg",
+      "icon": "🧲",
+      "es": "Completa con el imperativo del verbo separable. La persona va entre paréntesis.",
+      "de": "Ergänze den Imperativ. Das Präfix steht am Ende.",
+      "items": [
+        { "q": "___ jetzt ___!", "a": "Steh … auf", "hint": "aufstehen · du" },
+        { "q": "___ das Fenster ___!", "a": "Mach … zu", "hint": "zumachen · du" },
+        { "q": "____ Sie mich morgen ___!", "a": "Rufen … an", "hint": "anrufen · Sie" },
+        { "q": "___ doch ___!", "a": "Kommt … mit", "hint": "mitkommen · ihr" },
+        { "q": "___ bitte Milch ___!", "a": "Kauf … ein", "hint": "einkaufen · du" },
+        { "q": "____ Sie bitte ___!", "a": "Fangen … an", "hint": "anfangen · Sie" },
+        { "q": "___ die Tür ___!", "a": "Macht … auf", "hint": "aufmachen · ihr" },
+        { "q": "___ den Müll ___!", "a": "Bring … raus", "hint": "rausbringen · du" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De frase a orden",
+      "title_de": "Vom Satz zum Imperativ",
+      "icon": "🔁",
+      "es": "Convierte la frase en una orden para du.",
+      "de": "Mach aus dem Satz einen Imperativ mit du.",
+      "items": [
+        { "q": "Du arbeitest nicht so viel.", "a": "Arbeite nicht so viel!" },
+        { "q": "Du nimmst den Schirm.", "a": "Nimm den Schirm!" },
+        { "q": "Du fährst langsam.", "a": "Fahr langsam!" },
+        { "q": "Du liest den Text.", "a": "Lies den Text!" },
+        { "q": "Du bist pünktlich.", "a": "Sei pünktlich!" },
+        { "q": "Du stehst früh auf.", "a": "Steh früh auf!" },
+        { "q": "Du hilfst Jonas.", "a": "Hilf Jonas!" },
+        { "q": "Du isst Gemüse.", "a": "Iss Gemüse!" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Ahora, con el jefe",
+      "title_de": "Jetzt mit dem Chef",
+      "icon": "🎩",
+      "es": "Pasa la orden de du a Sie, para hablar con Herr Weber.",
+      "de": "Schreib den Imperativ mit Sie.",
+      "items": [
+        { "q": "Komm herein!", "a": "Kommen Sie herein!" },
+        { "q": "Nimm Platz!", "a": "Nehmen Sie Platz!" },
+        { "q": "Warte hier!", "a": "Warten Sie hier!" },
+        { "q": "Sei pünktlich!", "a": "Seien Sie pünktlich!" },
+        { "q": "Gib mir das Formular!", "a": "Geben Sie mir das Formular!" },
+        { "q": "Sprich langsam!", "a": "Sprechen Sie langsam!" },
+        { "q": "Ruf mich an!", "a": "Rufen Sie mich an!" },
+        { "q": "Hab Geduld!", "a": "Haben Sie Geduld!" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la orden",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. La mayúscula te dice cuál va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "Sie / Platz / Nehmen / bitte", "a": "Nehmen Sie bitte Platz!" },
+        { "q": "auf / Steh / jetzt", "a": "Steh jetzt auf!" },
+        { "q": "Fenster / das / zu / Mach", "a": "Mach das Fenster zu!" },
+        { "q": "mich / an / Ruf / morgen", "a": "Ruf mich morgen an!" },
+        { "q": "doch / mit / Komm", "a": "Komm doch mit!" },
+        { "q": "leise / Seid / bitte", "a": "Seid bitte leise!" },
+        { "q": "Sie / den / Trennen / Müll", "a": "Trennen Sie den Müll!" },
+        { "q": "keine / Hab / Angst", "a": "Hab keine Angst!" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada orden tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Du komm her!", "a": "Komm her!" },
+        { "q": "Nehm den Bus!", "a": "Nimm den Bus!" },
+        { "q": "Fähr nicht so schnell!", "a": "Fahr nicht so schnell!" },
+        { "q": "Kommen herein, Frau Schmidt!", "a": "Kommen Sie herein, Frau Schmidt!" },
+        { "q": "Bist ruhig, Jonas!", "a": "Sei ruhig, Jonas!" },
+        { "q": "Aufsteh, es ist acht!", "a": "Steh auf, es ist acht!" },
+        { "q": "Les das Buch!", "a": "Lies das Buch!" },
+        { "q": "Seid pünktlich, Herr Weber!", "a": "Seien Sie pünktlich, Herr Weber!" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Con Sie, el verbo va primero y Sie detrás.", "a": true },
+        { "q": "«Nimm!» viene de nehmen.", "a": true },
+        { "q": "«Fähr langsam!» es correcto.", "a": false, "why": "los puntitos se van: Fahr langsam!" },
+        { "q": "Con du se dice «Du komm!».", "a": false, "why": "sin du: Komm!" },
+        { "q": "El imperativo de sein para du es «Sei!».", "a": true },
+        { "q": "En los separables, el prefijo va al final: Steh auf!", "a": true },
+        { "q": "En recetas y carteles se usa mucho el infinitivo.", "a": true },
+        { "q": "En «Komm mal her!», mal significa «una vez».", "a": false, "why": "aquí solo suaviza: «anda, ven»" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿du, ihr o Sie?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "¡Ven, Jonas!", "a": "Komm, Jonas!" },
+        { "q": "Pase usted, por favor.", "a": "Kommen Sie bitte herein!" },
+        { "q": "¡Niños, sed puntuales!", "a": "Kinder, seid pünktlich!" },
+        { "q": "¡Come algo!", "a": "Iss etwas!" },
+        { "q": "¡Llámame mañana!", "a": "Ruf mich morgen an!" },
+        { "q": "¡No tengas miedo!", "a": "Hab keine Angst!" },
+        { "q": "¡Hable más despacio, por favor!", "a": "Sprechen Sie bitte langsamer!" },
+        { "q": "¡Ayúdame, por favor!", "a": "Hilf mir bitte!" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee la nota que Frau Schmidt ha pegado en el portal. Después marca V o F y contesta.",
+      "de": "Lies den Zettel von Frau Schmidt und beantworte die Fragen.",
+      "text_title": "Frau Schmidts Zettel 🗑️",
+      "text": [
+        "Liebe Mieterinnen und Mieter, bitte lesen Sie den Zettel genau!",
+        "Trennen Sie den Müll: Papier in die blaue Tonne, Glas in den Container. Bringen Sie den Müll nicht in der Nacht raus!",
+        "Jonas, mach bitte die Haustür zu! Und Kinder, seid nach 22 Uhr leise!",
+        "Nicht im Hof rauchen. Danke! Ihre Frau Schmidt"
+      ],
+      "items": [
+        { "q": "Frau Schmidt trata de usted a los inquilinos.", "tf": true, "a": true },
+        { "q": "El papel va al contenedor de vidrio.", "tf": true, "a": false, "why": "Papier in die blaue Tonne" },
+        { "q": "Se puede sacar la basura por la noche.", "tf": true, "a": false, "why": "nicht in der Nacht" },
+        { "q": "¿Qué tiene que hacer Jonas?", "a": "Cerrar la puerta de casa (Mach die Haustür zu!)." },
+        { "q": "Copia del texto el imperativo de ihr.", "a": "seid (leise)" },
+        { "q": "¿Qué forma es «Nicht im Hof rauchen»?", "a": "El infinitivo de los carteles: «No fumar en el patio»." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe órdenes e instrucciones de tu vida.",
+      "de": "Schreib Imperative aus deinem Leben.",
+      "items": [
+        { "q": "Escribe 3 órdenes para tu compañero de piso (du).", "lines": 2, "a": "Ej.: Mach bitte die Tür zu! Kauf Milch ein! Sei leise!" },
+        { "q": "Escribe 2 instrucciones educadas para un cliente (Sie).", "lines": 2, "a": "Ej.: Nehmen Sie bitte Platz! Warten Sie einen Moment!" },
+        { "q": "Escribe tu receta favorita en 3 pasos, con infinitivos.", "lines": 2, "a": "Ej.: Kartoffeln schneiden. Eier mischen. Alles braten." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Doy órdenes con Sie: Kommen Sie! Nehmen Sie Platz!", "de": "Ich bilde den Imperativ mit Sie." },
+    { "es": "Uso las tijeras del du: du kommst → Komm!", "de": "Ich bilde den Imperativ mit du." },
+    { "es": "Sé que la i se queda (Nimm!) y los puntitos se van (Fahr!).", "de": "Ich kenne Nimm!, Iss! und Fahr!." },
+    { "es": "Doy órdenes a varios amigos: Kommt! Seid leise!", "de": "Ich bilde den Imperativ mit ihr." },
+    { "es": "Coloco el prefijo al final: Steh auf! Ruf mich an!", "de": "Ich trenne die Verben: Steh auf!" },
+    { "es": "Suavizo con bitte, mal y doch, y entiendo recetas y carteles.", "de": "Ich sage bitte, mal und doch und verstehe Schilder." }
+  ]
+}

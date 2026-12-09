@@ -1,0 +1,1372 @@
+{
+  "id": "B1-15",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "LA N-DEKLINATION",
+  "file_title": "N-Deklination",
+  "subtitle": "N-Deklination · los masculinos débiles",
+  "icon": "🦯",
+  "map": {
+    "center": "Algunos masculinos son «débiles»: llevan <b>-n</b> en todo menos en el nominativo singular. <der>der Kollege</der> → <der>den Kollegen</der>.",
+    "listen": "den Kollegen",
+    "nodes": [
+      {
+        "title": "¿Quiénes son?",
+        "icon": "🔎",
+        "color": "blue",
+        "items": [
+          "solo masculinos (<der>der</der>)",
+          "casi siempre <b>personas</b> o <b>animales</b>",
+          "<b>-n</b> en acusativo, dativo, genitivo y plural"
+        ]
+      },
+      {
+        "title": "Toda la tabla",
+        "icon": "📋",
+        "color": "purple",
+        "rows": [
+          [
+            "nom.",
+            "<der>der Kollege</der>"
+          ],
+          [
+            "ac.",
+            "<der>den Kollegen</der>"
+          ],
+          [
+            "dat.",
+            "<der>dem Kollegen</der>"
+          ],
+          [
+            "gen.",
+            "<der>des Kollegen</der>"
+          ]
+        ]
+      },
+      {
+        "title": "Pista 1: en -e",
+        "icon": "👔",
+        "color": "green",
+        "chips": [
+          "Kollege",
+          "Kunde",
+          "Junge",
+          "Neffe",
+          "Löwe",
+          "Franzose"
+        ],
+        "after": "masculinos en <b>-e</b>: personas y animales"
+      },
+      {
+        "title": "Pista 2: extranjeros",
+        "icon": "🎓",
+        "color": "orange",
+        "chips": [
+          "-ent",
+          "-ant",
+          "-ist",
+          "-at",
+          "-oge",
+          "-graf"
+        ],
+        "after": "<der>der Student</der> → <der>den Studenten</der>"
+      },
+      {
+        "title": "Sin pista",
+        "icon": "🧠",
+        "color": "pink",
+        "rows": [
+          [
+            "Mensch",
+            "→ Mensch<b>en</b>"
+          ],
+          [
+            "Herr",
+            "→ Herr<b>n</b>"
+          ],
+          [
+            "Nachbar",
+            "→ Nachbar<b>n</b>"
+          ]
+        ],
+        "after": "y Name → des Name<b>ns</b>"
+      },
+      {
+        "title": "En cartas",
+        "icon": "✉️",
+        "color": "teal",
+        "html": "Sehr geehrter <b>Herr</b> Weber, …<br>Ich habe mit <b>Herrn</b> Weber gesprochen.",
+        "art": "📮"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": [
+        "Ich frage den Kollege."
+      ],
+      "good": [
+        "Ich frage <der>den Kollegen</der>."
+      ],
+      "note": "Fuera del nominativo singular, el débil necesita su -n: en acusativo, dativo, genitivo y plural."
+    },
+    "mini": {
+      "es": "Escribe la forma correcta:",
+      "de": "Schreib die richtige Form.",
+      "items": [
+        {
+          "q": "👔 Ich frage den ___ (Kollege).",
+          "a": "Kollegen"
+        },
+        {
+          "q": "🎓 mit dem ___ (Student)",
+          "a": "Studenten"
+        },
+        {
+          "q": "🎩 Ich rufe ___ Weber an. (Herr)",
+          "a": "Herrn"
+        },
+        {
+          "q": "🏷️ die Bedeutung des ___ (Name)",
+          "a": "Namens"
+        },
+        {
+          "q": "😊 Der ___ ist nett. (Kollege)",
+          "a": "Kollege"
+        }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es la N-Deklination?",
+      "title_de": "Was ist die N-Deklination?",
+      "icon": "🔎",
+      "es": "En alemán el artículo cambia según el <b>caso</b>, el papel de la palabra en la frase: sujeto (nominativo: <i>el colega</i> llega), complemento directo (acusativo: veo <i>al colega</i>, → A1-21), indirecto (dativo: le doy algo <i>al colega</i>, → A2-05) o poseedor (genitivo: el coche <i>del colega</i>, → B1-07). Casi siempre cambia solo el artículo. Pero un grupito de masculinos, los <mark>débiles</mark>, cambia también el sustantivo: se le pega una <b>-n</b> en todo menos en el nominativo singular.",
+      "de": "Schwache Maskulina bekommen in allen Formen ein -n oder -en, nur nicht im Nominativ Singular.",
+      "formula": [
+        "*der* Kollege → la única forma sin -n",
+        "*den / dem / des* Kolleg*en*",
+        "*die* Kolleg*en* (plural)"
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · -n en todas partes… menos en una",
+      "title_de": "Überall -n, nur nicht im Nominativ",
+      "icon": "🦯",
+      "color": "blue",
+      "es": "Un masculino débil tiene <mark>una sola forma sin -n</mark>: el nominativo singular, cuando es el sujeto. En todas las demás (acusativo, dativo, genitivo y todo el plural) lleva <b>-n</b> si acaba en -e y <b>-en</b> si acaba en consonante. Y ojo: en el genitivo <em>no</em> se añade la -s de los masculinos normales. Es des Kollegen, nunca <s>des Kollegens</s>.",
+      "de": "Akkusativ, Dativ, Genitiv und Plural: immer -n oder -en. Im Genitiv kein -s.",
+      "formula": [
+        "der Kolleg*e* → den / dem / des Kolleg*en*",
+        "der Student → den / dem / des Student*en*"
+      ],
+      "examples": [
+        {
+          "de": "<der>Der Kollege</der> ist neu.",
+          "es": "El colega es nuevo.",
+          "icon": "🆕"
+        },
+        {
+          "de": "Kennst du <der>den neuen Kollegen</der>?",
+          "es": "¿Conoces al colega nuevo?",
+          "icon": "🤝"
+        },
+        {
+          "de": "Ich gehe mit <der>dem Kollegen</der> in die Kantine.",
+          "es": "Voy al comedor con el colega.",
+          "icon": "🍽️"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Pista 1: masculinos en -e",
+      "title_de": "Maskulina auf -e",
+      "icon": "👔",
+      "color": "green",
+      "es": "La pista más fiable: un sustantivo <der>der</der> que acaba en <b>-e</b> y es una <mark>persona o un animal</mark> es débil casi seguro. <der>Der Kollege</der>, <der>der Kunde</der> (el cliente), <der>der Junge</der> (el chico), <der>der Neffe</der> (el sobrino), <der>der Zeuge</der> (el testigo), <der>der Löwe</der> (el león), <der>der Affe</der> (el mono)… Y muchas <b>nacionalidades</b>: <der>der Franzose</der>, <der>der Russe</der>, <der>der Türke</der>. <i>Las cosas en -e no cuentan: der Käse es normal (den Käse). Y der Deutsche va como adjetivo, → B1-08.</i>",
+      "de": "Maskuline Nomen auf -e für Personen und Tiere sind fast immer schwach: der Kollege, der Kunde, der Löwe.",
+      "formula": [
+        "*der* + persona/animal + *-e* → débil"
+      ],
+      "examples": [
+        {
+          "de": "Herr Weber ruft <der>den Kunden</der> an.",
+          "es": "El señor Weber llama al cliente.",
+          "icon": "📞"
+        },
+        {
+          "de": "Das Eis ist für <der>den Jungen</der>.",
+          "es": "El helado es para el chico.",
+          "icon": "🍦"
+        },
+        {
+          "de": "Im Zoo fotografieren alle <der>den Löwen</der>.",
+          "es": "En el zoo todos le hacen fotos al león.",
+          "icon": "🦁"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Pista 2: palabras extranjeras",
+      "title_de": "Fremdwörter auf -ent, -ant, -ist …",
+      "icon": "🎓",
+      "color": "orange",
+      "es": "Los masculinos de origen latino o griego con estas terminaciones son débiles, y casi siempre son <b>profesiones o personas</b>: <b>-ent</b> (<der>der Student</der>, <der>der Patient</der>), <b>-ant</b> (<der>der Praktikant</der>), <b>-ist</b> (<der>der Polizist</der>, <der>der Tourist</der>), <b>-at</b> (<der>der Kandidat</der>), <b>-oge</b> (<der>der Psychologe</der>) y <b>-graf</b> (<der>der Fotograf</der>). Truco español: si en español acaba en <mark>-ente, -ante, -ista, -ólogo o -ógrafo</mark>, sospecha. <i>Ojo: der Moment y der Kontinent son cosas y son normales.</i>",
+      "de": "Fremdwörter auf -ent, -ant, -ist, -at, -oge und -graf (meist Personen) sind schwach.",
+      "formula": [
+        "estudiante → der Student → den Student*en*",
+        "periodista → der Journalist → dem Journalist*en*"
+      ],
+      "examples": [
+        {
+          "de": "Wir haben <der>einen Praktikanten</der> im Team.",
+          "es": "Tenemos un becario en el equipo.",
+          "icon": "🧑‍💻"
+        },
+        {
+          "de": "Die Ärztin spricht mit <der>dem Patienten</der>.",
+          "es": "La médica habla con el paciente.",
+          "icon": "🩺"
+        },
+        {
+          "de": "Kannst du <der>den Polizisten</der> fragen?",
+          "es": "¿Puedes preguntarle al policía?",
+          "icon": "👮"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Sin pista: Mensch, Herr, Nachbar…",
+      "title_de": "Ohne Endung: Mensch, Herr, Nachbar",
+      "icon": "🧠",
+      "color": "pink",
+      "es": "Unos pocos débiles no tienen pista y van de memoria: <der>der Mensch</der> (el ser humano), <der>der Nachbar</der> (el vecino), <der>der Bauer</der> (el agricultor), <der>der Bär</der> (el oso), <der>der Held</der> (el héroe), <der>der Prinz</der> (el príncipe). La estrella es <der>der Herr</der> (el señor): en singular lleva solo <b>-n</b> (<b>Herrn</b>) y en plural <b>-en</b> (<pl>die Herren</pl>). Es el débil que más vas a usar: delante de cada apellido, en cada reunión y en cada email.",
+      "de": "Einige schwache Nomen muss man lernen: der Mensch, der Nachbar, der Bär. Der Herr: Singular Herrn, Plural Herren.",
+      "formula": [
+        "der Herr → den / dem / des Herr*n*",
+        "Plural → die Herr*en*"
+      ],
+      "examples": [
+        {
+          "de": "Frau Schmidt ärgert sich über <der>den Nachbarn</der>.",
+          "es": "La señora Schmidt se enfada con el vecino.",
+          "icon": "🗑️"
+        },
+        {
+          "de": "Ich habe einen Termin bei <der>Herrn</der> Weber.",
+          "es": "Tengo cita con el señor Weber.",
+          "icon": "📅"
+        },
+        {
+          "de": "Sehr geehrte Damen und <pl>Herren</pl>, …",
+          "es": "Estimados señores y señoras: …",
+          "icon": "✉️"
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "La N-Deklination de un vistazo",
+      "title_de": "Die N-Deklination auf einen Blick",
+      "icon": "📋",
+      "head": [
+        "Caso",
+        "Kollege (-e)",
+        "Student (-ent)",
+        "Herr (suelto)",
+        "Name (-ns)"
+      ],
+      "rows": [
+        [
+          "Nominativ",
+          "<der>der Kollege</der>",
+          "<der>der Student</der>",
+          "<der>der Herr</der>",
+          "<der>der Name</der>"
+        ],
+        [
+          "Akkusativ",
+          "<der>den Kollege<em>n</em></der>",
+          "<der>den Student<em>en</em></der>",
+          "<der>den Herr<em>n</em></der>",
+          "<der>den Name<em>n</em></der>"
+        ],
+        [
+          "Dativ",
+          "<der>dem Kollege<em>n</em></der>",
+          "<der>dem Student<em>en</em></der>",
+          "<der>dem Herr<em>n</em></der>",
+          "<der>dem Name<em>n</em></der>"
+        ],
+        [
+          "Genitiv",
+          "<der>des Kollege<em>n</em></der>",
+          "<der>des Student<em>en</em></der>",
+          "<der>des Herr<em>n</em></der>",
+          "<der>des Name<em>ns</em></der>"
+        ],
+        [
+          "Plural",
+          "<pl>die Kollege<em>n</em></pl>",
+          "<pl>die Student<em>en</em></pl>",
+          "<pl>die Herr<em>en</em></pl>",
+          "<pl>die Name<em>n</em></pl>"
+        ]
+      ],
+      "note": "Una forma sin -n (arriba) y todo lo demás con -n. Compara con un masculino normal: den Lehrer, dem Lehrer, des Lehrers.",
+      "note_de": "Nur der Nominativ Singular hat kein -n."
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Name y su pandilla: -ns",
+      "title_de": "Der Name: Genitiv auf -ns",
+      "icon": "🏷️",
+      "color": "purple",
+      "es": "Un grupito de palabras abstractas va como los débiles, pero en el <b>genitivo</b> añade <mark>-ns</mark>: <der>der Name</der> → den Namen, dem Namen, <em>des Namens</em>. Igual van <der>der Buchstabe</der> (la letra), <der>der Gedanke</der> (el pensamiento), <der>der Glaube</der> (la fe) y <der>der Wille</der> (la voluntad). Y hay un neutro rebelde: <das>das Herz</das> (el corazón) → dem Herzen, des Herzens. <i>Von ganzem Herzen = de todo corazón.</i>",
+      "de": "Der Name, der Buchstabe, der Gedanke, der Glaube und der Wille haben im Genitiv -ns: des Namens.",
+      "formula": [
+        "der Name → den / dem Name*n*",
+        "Genitiv → des Name*ns*"
+      ],
+      "examples": [
+        {
+          "de": "Wie schreibt man <der>Ihren Namen</der>?",
+          "es": "¿Cómo se escribe su nombre?",
+          "icon": "✍️"
+        },
+        {
+          "de": "Die Bedeutung <der>des Namens</der> ist schön.",
+          "es": "El significado del nombre es bonito.",
+          "icon": "🏷️"
+        },
+        {
+          "de": "Ich danke dir von ganzem <das>Herzen</das>.",
+          "es": "Te lo agradezco de todo corazón.",
+          "icon": "❤️"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · En cartas y emails",
+      "title_de": "Herr oder Herrn im Brief?",
+      "icon": "✉️",
+      "color": "teal",
+      "es": "Aquí <b>Herr</b> te la juega. En el saludo va en nominativo, <mark>sin -n</mark>: <b>Sehr geehrter Herr Weber,</b> (Estimado señor Weber:). En cuanto Herr es complemento, lleva <b>-n</b>: Ich habe mit <b>Herrn</b> Weber gesprochen. En el sobre o en la dirección se escribe <b>Herrn Max Weber</b>, porque se sobreentiende «an» (para) + acusativo. Con mujeres no cambia nada: <b>Sehr geehrte Frau Schmidt</b>, mit Frau Schmidt, an Frau Schmidt.",
+      "de": "In der Anrede: Sehr geehrter Herr Weber. Sonst: mit Herrn Weber, an Herrn Weber.",
+      "formula": [
+        "Sehr geehrter + *Herr* + Weber,",
+        "mit / für / an + *Herrn* + Weber"
+      ],
+      "examples": [
+        {
+          "de": "Sehr geehrter <der>Herr</der> Weber, …",
+          "es": "Estimado señor Weber: …",
+          "icon": "✉️"
+        },
+        {
+          "de": "Bitte grüßen Sie <der>Herrn</der> Weber von mir.",
+          "es": "Salude al señor Weber de mi parte, por favor.",
+          "icon": "👋"
+        },
+        {
+          "de": "<der>Herrn</der> Max Weber · Hauptstraße 5 · 10115 Berlin",
+          "es": "(en el sobre) Sr. D. Max Weber · …",
+          "icon": "📮"
+        }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¿Y con ein, kein o mein?",
+      "es": "La -n no depende del artículo, sino del caso: <der>einen Kollegen</der>, <der>keinem Kunden</der>, <der>meines Neffen</der>. Sin artículo, igual: Ich frage <b>Herrn</b> Weber. <i>En la calle oirás a veces «Ich kenne den Student» o «mit dem Kunde». Es coloquial y suena descuidado. En un email, en el trabajo y en el examen, siempre con -n.</i>",
+      "de": "Auch mit ein, kein und mein: einen Kollegen, keinem Kunden. Ohne -n klingt es umgangssprachlich."
+    },
+    {
+      "t": "compare",
+      "title": "¿Normal o débil?",
+      "title_de": "Normal oder schwach?",
+      "es": "El masculino normal solo cambia el artículo (y en genitivo añade -s). El débil cambia el artículo y se pega la -n.",
+      "de": "Normale Maskulina: nur der Artikel ändert sich. Schwache: Artikel + -n.",
+      "cols": [
+        {
+          "head": "💪 Normal: der Lehrer",
+          "color": "blue",
+          "items": [
+            "<der>der Lehrer</der>",
+            "<der>den Lehrer</der>",
+            "<der>dem Lehrer</der>",
+            "<der>des Lehrer<em>s</em></der>",
+            "<pl>die Lehrer</pl>"
+          ]
+        },
+        {
+          "head": "🦯 Débil: der Kollege",
+          "color": "orange",
+          "items": [
+            "<der>der Kollege</der>",
+            "<der>den Kollege<em>n</em></der>",
+            "<der>dem Kollege<em>n</em></der>",
+            "<der>des Kollege<em>n</em></der>",
+            "<pl>die Kollege<em>n</em></pl>"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Los débiles que más vas a usar",
+      "title_de": "Die wichtigsten schwachen Nomen",
+      "icon": "🧑‍🤝‍🧑",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        {
+          "de": "<der>der Kollege</der>, -n",
+          "es": "el colega, el compañero",
+          "icon": "👔",
+          "say": "deea koléeguə"
+        },
+        {
+          "de": "<der>der Kunde</der>, -n",
+          "es": "el cliente",
+          "icon": "🛒",
+          "say": "deea kúndə"
+        },
+        {
+          "de": "<der>der Junge</der>, -n",
+          "es": "el chico",
+          "icon": "👦",
+          "say": "deea yúng-ə"
+        },
+        {
+          "de": "<der>der Neffe</der>, -n",
+          "es": "el sobrino",
+          "icon": "🧒",
+          "say": "deea néfə"
+        },
+        {
+          "de": "<der>der Student</der>, -en",
+          "es": "el estudiante",
+          "icon": "🎓",
+          "say": "deea shtudént"
+        },
+        {
+          "de": "<der>der Praktikant</der>, -en",
+          "es": "el becario",
+          "icon": "🧑‍💻",
+          "say": "deea praktikánt"
+        },
+        {
+          "de": "<der>der Polizist</der>, -en",
+          "es": "el policía",
+          "icon": "👮",
+          "say": "deea politsíst"
+        },
+        {
+          "de": "<der>der Psychologe</der>, -n",
+          "es": "el psicólogo",
+          "icon": "🧠",
+          "say": "deea psüçolóoguə"
+        },
+        {
+          "de": "<der>der Mensch</der>, -en",
+          "es": "el ser humano",
+          "icon": "🧍",
+          "say": "deea mensh"
+        },
+        {
+          "de": "<der>der Nachbar</der>, -n",
+          "es": "el vecino",
+          "icon": "🏘️",
+          "say": "deea nájbaa"
+        },
+        {
+          "de": "<der>der Herr</der>, -en",
+          "es": "el señor (sing.: Herrn)",
+          "icon": "🎩",
+          "say": "deea her"
+        },
+        {
+          "de": "<der>der Name</der>, -n",
+          "es": "el nombre (gen.: Namens)",
+          "icon": "🏷️",
+          "say": "deea náamə"
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {
+          "de": "Lena stellt mir <der>den neuen Praktikanten</der> vor.",
+          "es": "Lena me presenta al nuevo becario.",
+          "icon": "🤝"
+        },
+        {
+          "de": "Der Chef ist mit <der>dem Kunden</der> zufrieden.",
+          "es": "El jefe está contento con el cliente.",
+          "icon": "😊"
+        },
+        {
+          "de": "Jonas hat <der>dem Nachbarn</der> den Schlüssel gegeben.",
+          "es": "Jonas le ha dado la llave al vecino.",
+          "icon": "🔑"
+        },
+        {
+          "de": "Das ist das Büro <der>des Präsidenten</der>.",
+          "es": "Este es el despacho del presidente.",
+          "icon": "🏛️"
+        },
+        {
+          "de": "Ich kenne <der>keinen Menschen</der> in dieser Stadt.",
+          "es": "No conozco a nadie en esta ciudad.",
+          "icon": "🏙️"
+        },
+        {
+          "de": "Mehmet fragt <der>den Touristen</der>: „Mit Zwiebeln?“",
+          "es": "Mehmet le pregunta al turista: «¿Con cebolla?»",
+          "icon": "🥙"
+        },
+        {
+          "de": "Wie ist <der>der Name</der> <der>des Patienten</der>?",
+          "es": "¿Cómo se llama el paciente?",
+          "icon": "🩺"
+        },
+        {
+          "de": "Sophie hilft <der>dem Studenten</der> aus Spanien.",
+          "es": "Sophie ayuda al estudiante de España.",
+          "icon": "📚"
+        },
+        {
+          "de": "Herr Weber hat <der>einen Neffen</der> in Madrid.",
+          "es": "El señor Weber tiene un sobrino en Madrid.",
+          "icon": "🇪🇸"
+        },
+        {
+          "de": "Wir brauchen <der>einen Fotografen</der> für die Hochzeit.",
+          "es": "Necesitamos un fotógrafo para la boda.",
+          "icon": "📸"
+        },
+        {
+          "de": "Wie im <i>Tatort</i>: Die Polizei sucht <der>den Zeugen</der>.",
+          "es": "Como en Tatort: la policía busca al testigo.",
+          "icon": "🕵️"
+        },
+        {
+          "de": "Das Kind hat Angst vor <der>dem Bären</der>.",
+          "es": "El niño tiene miedo del oso.",
+          "icon": "🐻"
+        }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        {
+          "bad": "Ich frage den Kollege.",
+          "good": "Ich frage <der>den Kollegen</der>.",
+          "why": "Kollege es débil: en acusativo necesita su -n.",
+          "why_de": "Kollege ist schwach: im Akkusativ mit -n."
+        },
+        {
+          "bad": "Der Kollegen ist sehr nett.",
+          "good": "<der>Der Kollege</der> ist sehr nett.",
+          "why": "Es el sujeto (nominativo singular): la única forma sin -n.",
+          "why_de": "Im Nominativ Singular gibt es kein -n."
+        },
+        {
+          "bad": "Ich habe mit Herr Weber gesprochen.",
+          "good": "Ich habe mit <der>Herrn</der> Weber gesprochen.",
+          "why": "mit pide dativo, y Herr pasa a Herrn.",
+          "why_de": "mit + Dativ: Herrn."
+        },
+        {
+          "bad": "Sehr geehrter Herrn Weber,",
+          "good": "Sehr geehrter <der>Herr</der> Weber,",
+          "why": "El saludo va en nominativo: sin -n.",
+          "why_de": "In der Anrede steht der Nominativ."
+        },
+        {
+          "bad": "bei Herren Weber",
+          "good": "bei <der>Herrn</der> Weber",
+          "why": "Herren es el plural (señores). Un solo señor: Herrn.",
+          "why_de": "Singular Herrn, Plural Herren."
+        },
+        {
+          "bad": "das Auto des Studentens",
+          "good": "das Auto <der>des Studenten</der>",
+          "why": "Los débiles no llevan -s en genitivo.",
+          "why_de": "Schwache Nomen: Genitiv ohne -s."
+        },
+        {
+          "bad": "die Bedeutung des Namen",
+          "good": "die Bedeutung <der>des Namens</der>",
+          "why": "Name es de la pandilla -ns.",
+          "why_de": "Name: Genitiv des Namens."
+        },
+        {
+          "bad": "Ich rufe den Chefen an.",
+          "good": "Ich rufe <der>den Chef</der> an.",
+          "why": "Chef es un masculino normal: no le pegues -en a todo.",
+          "why_de": "Chef ist nicht schwach."
+        }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "El test del débil",
+      "title_de": "Der Test: schwach oder nicht?",
+      "color": "orange",
+      "items": [
+        {
+          "es": "¿Es <der>der</der>? Si es die o das, <b>no es débil</b> (salvo el rebelde das Herz).",
+          "de": "Ist das Nomen maskulin?"
+        },
+        {
+          "es": "¿Es una <b>persona o un animal</b>? Si es una cosa (der Tisch, der Moment), casi seguro es normal.",
+          "de": "Ist es eine Person oder ein Tier?"
+        },
+        {
+          "es": "¿Acaba en <b>-e, -ent, -ant, -ist, -at, -oge o -graf</b>? Entonces es débil.",
+          "de": "Endet es auf -e, -ent, -ant, -ist, -at, -oge oder -graf?"
+        },
+        {
+          "es": "¿No hay pista? Repasa la lista corta: <b>Mensch, Herr, Nachbar, Bauer, Bär, Held, Prinz</b>.",
+          "de": "Keine Endung? Lerne die kurze Liste."
+        },
+        {
+          "es": "¿Dudas? Mira el diccionario: si el genitivo es <mark>-en</mark> y no -s (Kollege, <i>des Kollegen</i>), es débil.",
+          "de": "Im Wörterbuch: Genitiv auf -en = schwach."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "El becario nuevo",
+      "title_de": "Der neue Praktikant",
+      "lines": [
+        {
+          "who": "Lena",
+          "de": "Hast du schon <der>den neuen Praktikanten</der> kennengelernt?",
+          "es": "¿Ya has conocido al becario nuevo?"
+        },
+        {
+          "who": "Tú",
+          "de": "Nein, noch nicht. Wie heißt er?",
+          "es": "No, todavía no. ¿Cómo se llama?"
+        },
+        {
+          "who": "Lena",
+          "de": "Paul. Er sitzt neben <der>dem Kollegen</der> aus Wien.",
+          "es": "Paul. Se sienta al lado del colega de Viena."
+        },
+        {
+          "who": "Tú",
+          "de": "Ah, <der>der Junge</der> mit der Brille!",
+          "es": "¡Ah, el chico de las gafas!"
+        },
+        {
+          "who": "Lena",
+          "de": "Genau. Morgen trefft ihr zusammen <der>einen wichtigen Kunden</der>: <der>Herrn</der> Schuster.",
+          "es": "Exacto. Mañana os reunís con un cliente importante: el señor Schuster."
+        },
+        {
+          "who": "Tú",
+          "de": "Dann schreibe ich <der>Herrn</der> Schuster heute eine E-Mail.",
+          "es": "Entonces hoy le escribo un email al señor Schuster."
+        },
+        {
+          "who": "Lena",
+          "de": "Gut. Aber Vorsicht mit der Anrede!",
+          "es": "Bien. ¡Pero cuidado con el saludo!"
+        },
+        {
+          "who": "Tú",
+          "de": "Ich weiß: „Sehr geehrter <der>Herr</der> Schuster“, ohne -n! 😅",
+          "es": "Ya lo sé: «Estimado señor Schuster», ¡sin -n!"
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La muleta del débil",
+      "title_de": "Die Krücke der Schwachen",
+      "es": "Imagina a los débiles como un señor mayor y frágil (¡un <b>Herr</b>!). Solo se tiene en pie sin ayuda cuando es el protagonista de la frase, el sujeto. En cuanto pasa a cualquier otro papel, necesita su <mark>muleta -n</mark> 🦯: den Kollegen, dem Kunden, des Studenten. Y apréndete su lema: «<b>Der Mensch braucht den Menschen</b>» (el ser humano necesita al ser humano). La primera vez, sin muleta; la segunda, con ella.",
+      "de": "Der Mensch braucht den Menschen: Subjekt ohne -n, sonst mit -n."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "classify",
+      "title": "¿Débil o normal?",
+      "title_de": "Schwach oder normal?",
+      "icon": "🦯",
+      "es": "Pasa el test del débil y escribe cada sustantivo en su columna.",
+      "de": "Schwach oder normal? Sortiere die Nomen.",
+      "cats": [
+        {
+          "name": "🦯 débil (-n)",
+          "words": [
+            "Kollege",
+            "Kunde",
+            "Student",
+            "Mensch",
+            "Polizist",
+            "Löwe",
+            "Präsident",
+            "Junge"
+          ]
+        },
+        {
+          "name": "💪 normal",
+          "words": [
+            "Lehrer",
+            "Tisch",
+            "Freund",
+            "Chef",
+            "Arzt",
+            "Vater",
+            "Moment",
+            "Käse"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada débil con su traducción.",
+      "de": "Verbinde die Wörter.",
+      "pairs": [
+        [
+          "<der>der Praktikant</der>",
+          "el becario"
+        ],
+        [
+          "<der>der Kunde</der>",
+          "el cliente"
+        ],
+        [
+          "<der>der Neffe</der>",
+          "el sobrino"
+        ],
+        [
+          "<der>der Zeuge</der>",
+          "el testigo"
+        ],
+        [
+          "<der>der Nachbar</der>",
+          "el vecino"
+        ],
+        [
+          "<der>der Mensch</der>",
+          "el ser humano"
+        ],
+        [
+          "<der>der Bär</der>",
+          "el oso"
+        ],
+        [
+          "<der>der Fotograf</der>",
+          "el fotógrafo"
+        ]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "Rodea la forma correcta",
+      "title_de": "Kreise die richtige Form ein",
+      "icon": "⭕",
+      "es": "¿Con -n o sin -n? Piensa primero: ¿es el sujeto?",
+      "de": "Mit -n oder ohne -n?",
+      "items": [
+        {
+          "q": "Ich kenne den [Kollege|Kollegen] nicht.",
+          "a": "Kollegen"
+        },
+        {
+          "q": "[Der Kunde|Der Kunden] wartet schon.",
+          "a": "Der Kunde"
+        },
+        {
+          "q": "Wir helfen dem [Student|Studenten].",
+          "a": "Studenten"
+        },
+        {
+          "q": "Das ist das Handy des [Jungen|Junges].",
+          "a": "Jungen"
+        },
+        {
+          "q": "Der Arzt untersucht den [Patient|Patienten].",
+          "a": "Patienten"
+        },
+        {
+          "q": "Kennst du [den Mensch|den Menschen] auf dem Foto?",
+          "a": "den Menschen"
+        },
+        {
+          "q": "Wie ist Ihr [Name|Namen]?",
+          "a": "Name"
+        },
+        {
+          "q": "Ich habe den [Name|Namen] vergessen.",
+          "a": "Namen"
+        },
+        {
+          "q": "Wir rufen den [Chef|Chefen] an.",
+          "a": "Chef"
+        },
+        {
+          "q": "Der [Polizist|Polizisten] ist sehr freundlich.",
+          "a": "Polizist"
+        }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Herr o Herrn?",
+      "title_de": "Herr oder Herrn?",
+      "icon": "🎩",
+      "es": "Rodea la forma correcta. Pista: en el saludo, Herr; como complemento, Herrn; en plural, Herren.",
+      "de": "Herr, Herrn oder Herren?",
+      "items": [
+        {
+          "q": "Sehr geehrter [Herr|Herrn] Weber,",
+          "a": "Herr"
+        },
+        {
+          "q": "Ich danke [Herr|Herrn] Weber für die Hilfe.",
+          "a": "Herrn"
+        },
+        {
+          "q": "[Herr|Herrn] Weber kommt um neun.",
+          "a": "Herr"
+        },
+        {
+          "q": "Bitte rufen Sie [Herr|Herrn] Weber an.",
+          "a": "Herrn"
+        },
+        {
+          "q": "Sehr geehrte Damen und [Herrn|Herren],",
+          "a": "Herren"
+        },
+        {
+          "q": "Das ist das Büro von [Herr|Herrn] Weber.",
+          "a": "Herrn"
+        },
+        {
+          "q": "Guten Morgen, [Herr|Herrn] Weber!",
+          "a": "Herr"
+        },
+        {
+          "q": "Wir warten auf [Herr|Herrn] Weber.",
+          "a": "Herrn"
+        }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {
+          "q": "Todos los masculinos llevan -n en acusativo.",
+          "a": false,
+          "why": "solo los débiles: den Tisch, den Lehrer"
+        },
+        {
+          "q": "En genitivo, los débiles no añaden -s: des Kollegen.",
+          "a": true
+        },
+        {
+          "q": "El genitivo de der Name es des Namens.",
+          "a": true
+        },
+        {
+          "q": "En «Sehr geehrter Herr Weber» falta una -n.",
+          "a": false,
+          "why": "el saludo va en nominativo: Herr"
+        },
+        {
+          "q": "das Mädchen es débil porque es una persona.",
+          "a": false,
+          "why": "solo hay masculinos débiles (más el raro das Herz)"
+        },
+        {
+          "q": "El plural de der Herr es die Herren.",
+          "a": true
+        },
+        {
+          "q": "der Moment es débil porque acaba en -ent.",
+          "a": false,
+          "why": "es una cosa: den Moment, des Moments"
+        },
+        {
+          "q": "Con ein y kein también va la -n: einen Kunden, keinem Kunden.",
+          "a": true
+        }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Ponle la muleta (o no)",
+      "title_de": "Mit oder ohne -n?",
+      "icon": "✏️",
+      "es": "Escribe la forma correcta de la palabra entre paréntesis.",
+      "de": "Schreib die richtige Form.",
+      "items": [
+        {
+          "q": "Ich sehe den ___ im Treppenhaus. (Nachbar)",
+          "a": "Nachbarn"
+        },
+        {
+          "q": "Der Chef gibt dem ___ die Rechnung. (Kunde)",
+          "a": "Kunden"
+        },
+        {
+          "q": "Das ist das Fahrrad des ___. (Junge)",
+          "a": "Jungen"
+        },
+        {
+          "q": "Wir brauchen einen neuen ___. (Praktikant)",
+          "a": "Praktikanten"
+        },
+        {
+          "q": "Der ___ hilft dem Touristen. (Polizist)",
+          "a": "Polizist"
+        },
+        {
+          "q": "Hast du mit dem ___ gesprochen? (Psychologe)",
+          "a": "Psychologen"
+        },
+        {
+          "q": "Ich habe keinen ___ gesehen. (Mensch)",
+          "a": "Menschen"
+        },
+        {
+          "q": "Im Zoo fotografieren alle den ___. (Löwe)",
+          "a": "Löwen"
+        },
+        {
+          "q": "Kennst du den Namen des ___? (Präsident)",
+          "a": "Präsidenten"
+        },
+        {
+          "q": "Die ___ kommen aus Frankreich. (Tourist, plural)",
+          "a": "Touristen"
+        }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa la declinación con artículo y sustantivo.",
+      "de": "Ergänze Artikel und Nomen.",
+      "head": [
+        "Caso",
+        "Neffe",
+        "Polizist",
+        "Herr",
+        "Name"
+      ],
+      "rows": [
+        [
+          "Nominativ",
+          "der Neffe",
+          "der Polizist",
+          "?der Herr",
+          "der Name"
+        ],
+        [
+          "Akkusativ",
+          "?den Neffen",
+          "?den Polizisten",
+          "den Herrn",
+          "?den Namen"
+        ],
+        [
+          "Dativ",
+          "?dem Neffen",
+          "dem Polizisten",
+          "?dem Herrn",
+          "?dem Namen"
+        ],
+        [
+          "Genitiv",
+          "?des Neffen",
+          "?des Polizisten",
+          "?des Herrn",
+          "?des Namens"
+        ],
+        [
+          "Plural",
+          "die Neffen",
+          "?die Polizisten",
+          "?die Herren",
+          "die Namen"
+        ]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Con un, ningún, mi…",
+      "title_de": "Mit ein, kein, mein …",
+      "icon": "🧩",
+      "es": "Traduce lo que está entre paréntesis: artículo + sustantivo en el caso correcto.",
+      "de": "Ergänze Artikel und Nomen.",
+      "items": [
+        {
+          "q": "Ich habe ___. (un sobrino)",
+          "a": "einen Neffen"
+        },
+        {
+          "q": "Sie wohnt mit ___ zusammen. (un estudiante)",
+          "a": "einem Studenten"
+        },
+        {
+          "q": "Das ist die Tasche ___. (de un cliente)",
+          "a": "eines Kunden"
+        },
+        {
+          "q": "Im Wald haben wir ___ gesehen. (ningún oso)",
+          "a": "keinen Bären"
+        },
+        {
+          "q": "Ich gehe oft mit ___ essen. (mi colega)",
+          "a": "meinem Kollegen"
+        },
+        {
+          "q": "Kennst du ___? (mi vecino)",
+          "a": "meinen Nachbarn"
+        },
+        {
+          "q": "Lena spricht mit ___. (un periodista)",
+          "a": "einem Journalisten"
+        },
+        {
+          "q": "Das ist das Büro ___. (de nuestro psicólogo)",
+          "a": "unseres Psychologen"
+        }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Del sujeto al complemento",
+      "title_de": "Vom Subjekt zum Objekt",
+      "icon": "🔁",
+      "es": "Completa la segunda frase con la persona de la primera. Ojo al caso que pide el verbo o la preposición.",
+      "de": "Schreib den zweiten Satz zu Ende.",
+      "items": [
+        {
+          "q": "Der Kollege ist krank. → Ich rufe … an.",
+          "a": "Ich rufe den Kollegen an."
+        },
+        {
+          "q": "Der Kunde hat eine Frage. → Ich antworte …",
+          "a": "Ich antworte dem Kunden."
+        },
+        {
+          "q": "Der Student ist neu. → Wir begrüßen …",
+          "a": "Wir begrüßen den Studenten."
+        },
+        {
+          "q": "Der Nachbar ist laut. → Frau Schmidt beschwert sich über …",
+          "a": "Frau Schmidt beschwert sich über den Nachbarn."
+        },
+        {
+          "q": "Der Junge weint. → Die Mutter tröstet …",
+          "a": "Die Mutter tröstet den Jungen."
+        },
+        {
+          "q": "Herr Weber ist im Büro. → Ich suche …",
+          "a": "Ich suche Herrn Weber."
+        },
+        {
+          "q": "Der Polizist war sehr nett. → Wir danken …",
+          "a": "Wir danken dem Polizisten."
+        },
+        {
+          "q": "Der Fotograf kommt um zehn. → Wir warten auf …",
+          "a": "Wir warten auf den Fotografen."
+        }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras y escribe la frase.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        {
+          "q": "den / Ich / Kunden / an / rufe",
+          "a": "Ich rufe den Kunden an."
+        },
+        {
+          "q": "Herrn / mit / Weber / Lena / spricht",
+          "a": "Lena spricht mit Herrn Weber."
+        },
+        {
+          "q": "Studenten / hilft / dem / Sophie",
+          "a": "Sophie hilft dem Studenten."
+        },
+        {
+          "q": "des / Namen / Ich / Kollegen / weiß / nicht / den",
+          "a": "Ich weiß den Namen des Kollegen nicht."
+        },
+        {
+          "q": "Herr / geehrter / Sehr / Weber",
+          "a": "Sehr geehrter Herr Weber,"
+        },
+        {
+          "q": "Nachbarn / Jonas / den / kennt / nicht",
+          "a": "Jonas kennt den Nachbarn nicht."
+        },
+        {
+          "q": "Praktikanten / einen / neuen / wir / Haben / ?",
+          "a": "Haben wir einen neuen Praktikanten?"
+        }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        {
+          "q": "Ich kenne den Student aus Spanien.",
+          "a": "Ich kenne den Studenten aus Spanien."
+        },
+        {
+          "q": "Der Kollegen kommt morgen.",
+          "a": "Der Kollege kommt morgen."
+        },
+        {
+          "q": "Wir sprechen mit dem Kunde.",
+          "a": "Wir sprechen mit dem Kunden."
+        },
+        {
+          "q": "Ich habe einen Termin bei Herr Weber.",
+          "a": "Ich habe einen Termin bei Herrn Weber."
+        },
+        {
+          "q": "Das ist das Auto des Polizistens.",
+          "a": "Das ist das Auto des Polizisten."
+        },
+        {
+          "q": "Ich habe den Name vergessen.",
+          "a": "Ich habe den Namen vergessen."
+        },
+        {
+          "q": "Sehr geehrter Herrn Schuster,",
+          "a": "Sehr geehrter Herr Schuster,"
+        },
+        {
+          "q": "Ich rufe den Chefen an.",
+          "a": "Ich rufe den Chef an."
+        }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, pasa el test: ¿hay algún débil en la frase?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        {
+          "q": "Conozco al colega nuevo.",
+          "a": "Ich kenne den neuen Kollegen."
+        },
+        {
+          "q": "¿Has hablado con el cliente?",
+          "a": "Hast du mit dem Kunden gesprochen?"
+        },
+        {
+          "q": "Mañana tengo cita con el señor Weber.",
+          "a": "Morgen habe ich einen Termin bei Herrn Weber. (También: mit Herrn Weber.)"
+        },
+        {
+          "q": "El chico ayuda al vecino.",
+          "a": "Der Junge hilft dem Nachbarn."
+        },
+        {
+          "q": "¿Cuál es el nombre del estudiante?",
+          "a": "Wie ist der Name des Studenten?"
+        },
+        {
+          "q": "La policía busca a un testigo.",
+          "a": "Die Polizei sucht einen Zeugen."
+        },
+        {
+          "q": "Estimado señor Weber:",
+          "a": "Sehr geehrter Herr Weber,"
+        },
+        {
+          "q": "El ser humano necesita al ser humano.",
+          "a": "Der Mensch braucht den Menschen."
+        }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el email en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die E-Mail und beantworte die Fragen.",
+      "text_title": "Eine E-Mail an die Vermieterin",
+      "text": [
+        "Sehr geehrte Frau Schmidt, ich schreibe Ihnen wegen des Nachbarn im zweiten Stock. Seit einer Woche ist es nachts sehr laut. Gestern wollte ich mit dem Nachbarn sprechen, aber er hat die Tür nicht geöffnet.",
+        "Mein Mitbewohner Jonas hat mit dem Hausmeister gesprochen. Der Hausmeister kennt den Jungen: Er ist Student und feiert gern. Vielleicht können Sie mit dem Studenten sprechen?",
+        "Übrigens: Herr Weber, mein Chef, sucht einen Praktikanten. Vielleicht ist das etwas für den jungen Mann? 😉 Mit freundlichen Grüßen"
+      ],
+      "items": [
+        {
+          "q": "El vecino ruidoso vive en el segundo piso.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "El vecino abrió la puerta.",
+          "tf": true,
+          "a": false,
+          "why": "Er hat die Tür nicht geöffnet."
+        },
+        {
+          "q": "Jonas ha hablado con el conserje.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "Copia del texto tres formas débiles con -n.",
+          "a": "Tres de estas: des Nachbarn, dem Nachbarn, den Jungen, dem Studenten, einen Praktikanten."
+        },
+        {
+          "q": "¿Por qué el saludo es «Sehr geehrte» y no «Sehr geehrter»?",
+          "a": "Porque es para una mujer (Frau Schmidt). A un hombre: Sehr geehrter Herr…"
+        },
+        {
+          "q": "¿Qué busca Herr Weber?",
+          "a": "Un becario: einen Praktikanten."
+        },
+        {
+          "q": "¿Es débil der Hausmeister? ¿Cómo lo sabes?",
+          "a": "No: el texto dice «mit dem Hausmeister», sin -n. Acaba en -er, como der Lehrer."
+        }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de débiles",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, di su acusativo en voz alta: den Kollegen…",
+      "de": "Finde die 10 Nomen und sag den Akkusativ.",
+      "words": [
+        "Kollege",
+        "Kunde",
+        "Student",
+        "Mensch",
+        "Nachbar",
+        "Polizist",
+        "Neffe",
+        "Praktikant",
+        "Junge",
+        "Name"
+      ],
+      "clues": [
+        "der Kollege · el colega",
+        "der Kunde · el cliente",
+        "der Student · el estudiante",
+        "der Mensch · el ser humano",
+        "der Nachbar · el vecino",
+        "der Polizist · el policía",
+        "der Neffe · el sobrino",
+        "der Praktikant · el becario",
+        "der Junge · el chico",
+        "der Name · el nombre"
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases tuyas con masculinos débiles.",
+      "de": "Schreib eigene Sätze mit schwachen Nomen.",
+      "items": [
+        {
+          "q": "Escribe el saludo y la primera frase de un email formal a un hombre.",
+          "lines": 2,
+          "a": "Ej.: Sehr geehrter Herr Weber, ich habe eine Frage zu meinem Vertrag."
+        },
+        {
+          "q": "Escribe 2 frases sobre un compañero de trabajo con den Kollegen y dem Kollegen.",
+          "lines": 2,
+          "a": "Ej.: Ich mag den neuen Kollegen. Ich gehe oft mit dem Kollegen essen."
+        },
+        {
+          "q": "Habla de tu vecino usando Nachbar en tres casos distintos.",
+          "lines": 2,
+          "a": "Ej.: Der Nachbar ist nett. Ich grüße den Nachbarn jeden Tag. Ich helfe dem Nachbarn mit dem Einkauf."
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "es": "Sé que los débiles llevan -n en todo menos en el nominativo singular.",
+      "de": "Ich kenne die N-Deklination."
+    },
+    {
+      "es": "Reconozco las pistas: masculinos en -e (personas y animales) y en -ent, -ant, -ist, -at, -oge, -graf.",
+      "de": "Ich erkenne schwache Nomen an der Endung."
+    },
+    {
+      "es": "Me sé los sueltos: Mensch, Herr, Nachbar, Bauer, Bär, Held.",
+      "de": "Ich kenne Mensch, Herr, Nachbar …"
+    },
+    {
+      "es": "Distingo Herr (saludo), Herrn (complemento) y Herren (plural).",
+      "de": "Ich unterscheide Herr, Herrn und Herren."
+    },
+    {
+      "es": "Uso des Namens y no le pongo -s al genitivo de los débiles.",
+      "de": "Ich sage des Namens, aber des Kollegen."
+    },
+    {
+      "es": "Empiezo un email formal sin errores: Sehr geehrter Herr…",
+      "de": "Ich schreibe eine formelle Anrede richtig."
+    }
+  ]
+}

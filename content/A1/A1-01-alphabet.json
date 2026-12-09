@@ -1,0 +1,1898 @@
+{
+  "id": "A1-01",
+  "level": "A1",
+  "kind": "sound",
+  "title": "EL <em>ALFABETO</em>",
+  "file_title": "El alfabeto",
+  "subtitle": "Das Alphabet · las letras y cómo deletrear",
+  "icon": "🔤",
+  "map": {
+    "center": "Son <b>tus mismas letras</b> con otros nombres, más <b>Ä Ö Ü ß</b>. Apréndelos y podrás <b>deletrear</b> 📞.",
+    "listen": "Alphabet",
+    "nodes": [
+      {
+        "title": "Vocales largas",
+        "icon": "🅰️",
+        "color": "green",
+        "rows": [
+          [
+            "A · E · I",
+            "<code>aa · ee · ii</code>"
+          ],
+          [
+            "O · U",
+            "<code>oo · uu</code>"
+          ]
+        ],
+        "after": "como en español, pero <b>alargadas</b>"
+      },
+      {
+        "title": "Las 4 traidoras",
+        "icon": "🦹",
+        "color": "red",
+        "rows": [
+          [
+            "J",
+            "<code>yot</code>"
+          ],
+          [
+            "V",
+            "<code>fau</code>"
+          ],
+          [
+            "W",
+            "<code>vee</code>"
+          ],
+          [
+            "Z",
+            "<code>tset</code>"
+          ]
+        ]
+      },
+      {
+        "title": "Terminan en -ee",
+        "icon": "🐝",
+        "color": "blue",
+        "chips": [
+          "B",
+          "C",
+          "D",
+          "G",
+          "P",
+          "T",
+          "W"
+        ],
+        "after": "<code>bee tsee dee guee pee tee vee</code>"
+      },
+      {
+        "title": "Empiezan por e-",
+        "icon": "🔁",
+        "color": "purple",
+        "chips": [
+          "F",
+          "L",
+          "M",
+          "N",
+          "R",
+          "S"
+        ],
+        "after": "<code>ef el em en er es</code>, y X = <code>iks</code>"
+      },
+      {
+        "title": "Letras nuevas",
+        "icon": "✨",
+        "color": "orange",
+        "rows": [
+          [
+            "Ä · Ö · Ü",
+            "<code>ee · öö · üü</code>"
+          ],
+          [
+            "ß (Eszett)",
+            "<code>estsét</code>"
+          ]
+        ],
+        "after": "la ß <b>no es una B</b>: es una s fuerte"
+      },
+      {
+        "title": "Deletrear",
+        "icon": "📞",
+        "color": "teal",
+        "html": "«Wie schreibt man das?» → <b>M wie Martha</b>, <b>A wie Anton</b>… Un nombre por letra y nadie se equivoca.",
+        "art": "☎️"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": [
+        "J → «jota»",
+        "V → «uve»"
+      ],
+      "good": [
+        "<code>yot</code>",
+        "<code>fau</code>"
+      ],
+      "note": "Si deletreas «jota», el alemán escribe… nada. J es «yot» y V es «fau», como en «fauna»."
+    },
+    "mini": {
+      "es": "Escribe cómo se llama la letra:",
+      "de": "Wie heißt der Buchstabe?",
+      "items": [
+        {
+          "q": "🙋 J → ____",
+          "a": "yot"
+        },
+        {
+          "q": "🦁 V → ____",
+          "a": "fau"
+        },
+        {
+          "q": "🌊 W → ____",
+          "a": "vee"
+        },
+        {
+          "q": "🦓 Z → ____",
+          "a": "tset"
+        },
+        {
+          "q": "🏠 H → ____",
+          "a": "haa"
+        }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el alfabeto alemán?",
+      "title_de": "Was ist das deutsche Alphabet?",
+      "icon": "🔎",
+      "es": "Buena noticia: el alemán usa <b>tus mismas 26 letras</b> (sin la ñ) y añade solo cuatro: <b>Ä Ö Ü</b> y <b>ß</b>. La mala: muchas letras <b>se llaman distinto</b>. La J es <code>yot</code>, la V es <code>fau</code> y la W es <code>vee</code>. <mark>Los nombres te sirven para deletrear</mark>: tu nombre en el Bürgeramt, tu email al teléfono, una calle. Y, de regalo, aquí empiezas a leer alemán.",
+      "de": "Das deutsche Alphabet hat 26 Buchstaben und dazu Ä, Ö, Ü und ß. Viele Buchstaben heißen anders als auf Spanisch.",
+      "formula": [
+        "26 letras + *Ä Ö Ü ß* = 30",
+        "J = *yot* · V = *fau* · W = *vee* · Z = *tset*"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {
+          "part": "jaw",
+          "es": "Las vocales (A, E, I, O, U) se dicen <b>largas y tensas</b>: <code>aa</code>, <code>ee</code>, <code>ii</code>. Mantén la boca quieta un momento, sin hacer diptongo.",
+          "de": "Die Vokale A, E, I, O, U sind lang und gespannt."
+        },
+        {
+          "part": "teeth",
+          "es": "W = <code>vee</code>: los <b>dientes de arriba</b> tocan el labio de abajo y zumba. No es la «b» española.",
+          "de": "Beim W liegen die oberen Zähne auf der Unterlippe."
+        },
+        {
+          "part": "air",
+          "es": "H = <code>haa</code>: la h <b>suena</b>, es un soplo suave, como cuando echas vaho en un cristal. Ni muda ni jota.",
+          "de": "Das H ist ein Hauch: haa."
+        },
+        {
+          "part": "tongue",
+          "es": "Z = <code>tset</code>: la punta de la lengua hace una t pegada a una s, <code>ts</code>, como en «tse-tsé». Nunca la z de «zapato».",
+          "de": "Z spricht man ts: Zunge vorne, t und s zusammen."
+        },
+        {
+          "part": "lips",
+          "es": "Ü = <code>üü</code>: di «i» y, sin mover la lengua, pon <b>morritos de beso</b>. Lo verás a fondo en → A1-03.",
+          "de": "Für Ü: i sagen und die Lippen rund machen."
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Las vocales: largas",
+      "title_de": "Die Vokale: lang",
+      "icon": "🅰️",
+      "es": "Las cinco vocales se llaman <b>como en español, pero alargadas</b>: <code>aa ee ii oo uu</code>. Para deletrear sin errores se usa un nombre por letra: «A <b>wie</b> Anton» = «A <b>de</b> Antonio». <i>Wie = «como».</i>",
+      "de": "Die Vokale heißen A, E, I, O, U. Man spricht sie lang.",
+      "formula": [
+        "A + *wie* + Anton → «A de Antonio»"
+      ],
+      "examples": [
+        {
+          "de": "A wie Anton",
+          "say": "aa vii ántoon",
+          "es": "A de Antonio",
+          "icon": "🅰️"
+        },
+        {
+          "de": "E wie Emil",
+          "say": "ee vii éemiil",
+          "es": "E de Emilio",
+          "icon": "📧"
+        },
+        {
+          "de": "I wie Ida",
+          "say": "ii vii íida",
+          "es": "I de Ida",
+          "icon": "ℹ️"
+        },
+        {
+          "de": "O wie Otto",
+          "say": "oo vii óto",
+          "es": "O de Otto",
+          "icon": "⭕"
+        },
+        {
+          "de": "U wie Ulrich",
+          "say": "uu vii úlriç",
+          "es": "U de Ulrico",
+          "icon": "☂️"
+        },
+        {
+          "de": "die USA",
+          "say": "dii uu es áa",
+          "es": "EE. UU.",
+          "icon": "🇺🇸"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Las que terminan en -ee",
+      "title_de": "Buchstaben auf -e",
+      "icon": "🐝",
+      "es": "Siete letras se forman con la consonante + <code>ee</code> larga: <b>B</b> <code>bee</code>, <b>C</b> <code>tsee</code>, <b>D</b> <code>dee</code>, <b>G</b> <code>guee</code>, <b>P</b> <code>pee</code>, <b>T</b> <code>tee</code> y <b>W</b> <code>vee</code>. Ojo: la G se llama <code>guee</code>, como en «guerra», <mark>nunca con jota</mark>, y la C es <code>tsee</code>.",
+      "de": "B, C, D, G, P, T und W enden auf ein langes e.",
+      "formula": [
+        "B + *ee* → bee",
+        "G + *ee* → guee (¡no «ge» con jota!)"
+      ],
+      "examples": [
+        {
+          "de": "B wie Berta",
+          "say": "bee vii bérta",
+          "es": "B de Berta",
+          "icon": "🅱️"
+        },
+        {
+          "de": "C wie Cäsar",
+          "say": "tsee vii tsée<u>s</u>ar",
+          "es": "C de César",
+          "icon": "🏛️"
+        },
+        {
+          "de": "D wie Dora",
+          "say": "dee vii dóora",
+          "es": "D de Dora",
+          "icon": "👩"
+        },
+        {
+          "de": "G wie Gustav",
+          "say": "guee vii gústaf",
+          "es": "G de Gustavo",
+          "icon": "🎸"
+        },
+        {
+          "de": "P wie Paula",
+          "say": "pee vii páula",
+          "es": "P de Paula",
+          "icon": "👧"
+        },
+        {
+          "de": "T wie Theodor",
+          "say": "tee vii téeodooa",
+          "es": "T de Teodoro",
+          "icon": "🧸"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · La «efe» sin la última e",
+      "title_de": "Buchstaben mit e-",
+      "icon": "🔁",
+      "es": "Estas empiezan por <b>e</b> como en español, pero <mark>sin la vocal del final</mark>: <b>F</b> <code>ef</code> (no «efe»), <b>L</b> <code>el</code>, <b>M</b> <code>em</code>, <b>N</b> <code>en</code>, <b>R</b> <code>er</code>, <b>S</b> <code>es</code>. Y la X es <code>iks</code>. La r de <code>er</code> es suave, de garganta (→ A1-05).",
+      "de": "F, L, M, N, R und S beginnen mit e: ef, el, em, en, er, es. X heißt iks.",
+      "formula": [
+        "«efe» − e → *ef*",
+        "«equis» → *iks*"
+      ],
+      "examples": [
+        {
+          "de": "F wie Friedrich",
+          "say": "ef vii fríidriç",
+          "es": "F de Federico",
+          "icon": "👑"
+        },
+        {
+          "de": "L wie Ludwig",
+          "say": "el vii lúutviç",
+          "es": "L de Luis",
+          "icon": "🎹"
+        },
+        {
+          "de": "M wie Martha",
+          "say": "em vii márta",
+          "es": "M de Marta",
+          "icon": "👩‍🦰"
+        },
+        {
+          "de": "N wie Nordpol",
+          "say": "en vii nórtpool",
+          "es": "N de Polo Norte",
+          "icon": "🧭"
+        },
+        {
+          "de": "R wie Richard",
+          "say": "er vii ríçart",
+          "es": "R de Ricardo",
+          "icon": "🦁"
+        },
+        {
+          "de": "X wie Xanthippe",
+          "say": "iks vii ksantípə",
+          "es": "X de Jantipa",
+          "icon": "❌"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Las que te engañan",
+      "title_de": "Die Verräter",
+      "icon": "🦹",
+      "es": "<b>J</b> <code>yot</code>, <b>V</b> <code>fau</code>, <b>W</b> <code>vee</code>, <b>Z</b> <code>tset</code> y <b>Y</b> <code>üpsilon</code> no se parecen a sus nombres españoles. Más fáciles: <b>H</b> <code>haa</code>, <b>K</b> <code>kaa</code>, <b>Q</b> <code>kuu</code>. <i>Curiosidad: en Viktor la v suena v, porque el nombre es extranjero (→ A1-08).</i>",
+      "de": "J, V, W, Z und Y heißen ganz anders als auf Spanisch.",
+      "formula": [
+        "J = *yot* · V = *fau*",
+        "W = *vee* · Z = *tset* · Y = *üpsilon*"
+      ],
+      "examples": [
+        {
+          "de": "J wie Julius",
+          "say": "yot vii yúulius",
+          "es": "J de Julio",
+          "icon": "🏛️"
+        },
+        {
+          "de": "V wie Viktor",
+          "say": "fau vii víktooa",
+          "es": "V de Víctor",
+          "icon": "🏆"
+        },
+        {
+          "de": "W wie Wilhelm",
+          "say": "vee vii vílhelm",
+          "es": "W de Guillermo",
+          "icon": "🎩"
+        },
+        {
+          "de": "Y wie Ypsilon",
+          "say": "üpsilon vii üpsilon",
+          "es": "Y de… Y griega",
+          "icon": "🔤"
+        },
+        {
+          "de": "Z wie Zacharias",
+          "say": "tset vii tsajaríias",
+          "es": "Z de Zacarías",
+          "icon": "🦓"
+        },
+        {
+          "de": "Q wie Quelle",
+          "say": "kuu vii kvélə",
+          "es": "Q de «fuente»",
+          "icon": "⛲"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Ä, Ö, Ü y la ß",
+      "title_de": "Umlaute und Eszett",
+      "icon": "✨",
+      "es": "Los dos puntitos se llaman <b>Umlaut</b> <code>úmlaut</code>: Ä <code>ee</code>, Ö <code>öö</code>, Ü <code>üü</code> (→ A1-03). La <b>ß</b> se llama <b>Eszett</b> <code>estsét</code> o <b>scharfes S</b> <code>shárfəs es</code>: es una s fuerte, nunca va al principio de palabra y <mark>no es una B</mark>. En mayúsculas se escribe SS (STRASSE) o, desde 2017, con la nueva ẞ mayúscula; y en Suiza 🇨🇭 no se usa: siempre ss.",
+      "de": "Ä, Ö und Ü heißen Umlaute. Das ß heißt Eszett oder scharfes S.",
+      "formula": [
+        "Straße → *STRASSE* (en mayúsculas)"
+      ],
+      "examples": [
+        {
+          "de": "Ä wie Ärger",
+          "say": "ee vii érga",
+          "es": "Ä de «enfado»",
+          "icon": "😠"
+        },
+        {
+          "de": "Ö wie Ökonom",
+          "say": "öö vii ökonóom",
+          "es": "Ö de «economista»",
+          "icon": "📈"
+        },
+        {
+          "de": "Ü wie Übermut",
+          "say": "üü vii üübamuut",
+          "es": "Ü de «euforia»",
+          "icon": "🤪"
+        },
+        {
+          "de": "die Straße",
+          "say": "dii shtráasə",
+          "es": "la calle",
+          "icon": "🛣️"
+        },
+        {
+          "de": "groß",
+          "say": "groos",
+          "es": "grande",
+          "icon": "🐘"
+        },
+        {
+          "de": "Wie heißen Sie?",
+          "say": "vii háisən <u>s</u>ii?",
+          "es": "¿Cómo se llama usted?",
+          "icon": "🙋"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Deletrear: buchstabieren",
+      "title_de": "Buchstabieren",
+      "icon": "📞",
+      "es": "Al teléfono, la B y la P, o la M y la N, se confunden. Por eso los alemanes deletrean con nombres: «M wie Martha». La lista clásica es la de esta ficha. <i>Desde 2022 la norma oficial usa ciudades (A wie Aachen, B wie Berlin…), pero oirás sobre todo los nombres.</i> Estas frases te salvan:",
+      "de": "Am Telefon buchstabiert man mit Namen: M wie Martha. Seit 2022 gibt es auch eine Liste mit Städten.",
+      "formula": [
+        "Wie + *schreibt* + man + das?"
+      ],
+      "examples": [
+        {
+          "de": "Wie schreibt man das?",
+          "say": "vii shraipt man das?",
+          "es": "¿Cómo se escribe eso?",
+          "icon": "✍️"
+        },
+        {
+          "de": "Können Sie das bitte buchstabieren?",
+          "say": "könən <u>s</u>ii das bítə buujshtabíirən?",
+          "es": "¿Puede deletrearlo, por favor?",
+          "icon": "🔡"
+        },
+        {
+          "de": "Das schreibt man mit Doppel-S.",
+          "say": "das shraipt man mit dópəl-es",
+          "es": "Eso se escribe con doble s.",
+          "icon": "✌️"
+        },
+        {
+          "de": "Groß oder klein?",
+          "say": "groos óoda klain?",
+          "es": "¿Mayúscula o minúscula?",
+          "icon": "🔠"
+        },
+        {
+          "de": "Mit Bindestrich.",
+          "say": "mit bíndəshtriç",
+          "es": "Con guion.",
+          "icon": "➖"
+        },
+        {
+          "de": "Noch einmal, bitte.",
+          "say": "noj áinmaal, bítə",
+          "es": "Otra vez, por favor.",
+          "icon": "🔁"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Sustantivos con mayúscula",
+      "title_de": "Nomen schreibt man groß",
+      "icon": "🔠",
+      "es": "En alemán, <mark>todos los sustantivos</mark> (cosas, personas, ideas) <b>empiezan por mayúscula</b>, también en mitad de la frase: Kaffee, Hund, Liebe. Y <b>Sie</b> con mayúscula es «usted». La regla de oro: <b>el alemán se lee casi como se escribe… con sus reglas</b>. Las verás de una en una (→ A1-02 a A1-10).",
+      "de": "Alle Nomen schreibt man groß. Sie (formell) schreibt man auch groß.",
+      "formula": [
+        "Ich trinke + *K*affee",
+        "sie = ella · *S*ie = usted"
+      ],
+      "examples": [
+        {
+          "de": "Ich trinke Kaffee.",
+          "say": "iç trínkə káfe",
+          "es": "Bebo café.",
+          "icon": "☕"
+        },
+        {
+          "de": "Das Wetter ist schön.",
+          "say": "das véta ist shöön",
+          "es": "Hace buen tiempo.",
+          "icon": "☀️"
+        },
+        {
+          "de": "Kommen Sie morgen?",
+          "say": "kómən <u>s</u>ii mórgən?",
+          "es": "¿Viene usted mañana?",
+          "icon": "📅"
+        }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {
+          "de": "H",
+          "ipa": "haː",
+          "say": "haa",
+          "es": "la hache",
+          "icon": "🌫️",
+          "anchor": "vaho 🌫️ + <b>a</b>",
+          "tip": "Echa vaho en un cristal y di «a» larga: haa. Ni «ache» ni jota."
+        },
+        {
+          "de": "J",
+          "ipa": "jɔt",
+          "say": "yot",
+          "es": "la jota",
+          "icon": "🙋",
+          "anchor": "<b>yo</b> + t",
+          "tip": "Di «yo» y añade una t corta: yot. La letra más traicionera."
+        },
+        {
+          "de": "K",
+          "ipa": "kaː",
+          "say": "kaa",
+          "es": "la ka",
+          "icon": "🏠",
+          "anchor": "<b>ca</b>sa 🏠",
+          "tip": "Como en español, pero con la a más larga: kaa."
+        },
+        {
+          "de": "V",
+          "ipa": "faʊ̯",
+          "say": "fau",
+          "es": "la uve",
+          "icon": "🦁",
+          "anchor": "<b>fau</b>na 🦁",
+          "tip": "Di «fauna» y córtala: fau. Y de paso recuerda que la v alemana suena f: Vater = <code>fáata</code>."
+        },
+        {
+          "de": "W",
+          "ipa": "veː",
+          "say": "vee",
+          "es": "la uve doble",
+          "icon": "⛵",
+          "anchor": "<b>ve</b>la ⛵, con dientes",
+          "tip": "Casi: muerde suavemente el labio de abajo y haz zumbar la v. Alarga la e: vee."
+        },
+        {
+          "de": "Z",
+          "ipa": "tsɛt",
+          "say": "tset",
+          "es": "la zeta",
+          "icon": "🦟",
+          "anchor": "mosca <b>tse</b>-tsé 🦟 + t",
+          "tip": "La mosca tse-tsé y una t: tset. La z alemana siempre es ts."
+        },
+        {
+          "de": "C",
+          "ipa": "tseː",
+          "say": "tsee",
+          "es": "la ce",
+          "icon": "🦟",
+          "anchor": "<b>tsé</b>-tsé, alargada",
+          "tip": "Igual que la Z, pero sin t y con la e larga: tsee."
+        },
+        {
+          "de": "G",
+          "ipa": "ɡeː",
+          "say": "guee",
+          "es": "la ge",
+          "icon": "⚔️",
+          "anchor": "<b>gue</b>rra ⚔️",
+          "tip": "La g alemana nunca es jota. Di «gue» de «guerra» y alarga la e."
+        },
+        {
+          "de": "X",
+          "ipa": "ɪks",
+          "say": "iks",
+          "es": "la equis",
+          "icon": "🐱",
+          "anchor": "Fél<b>ix</b> 🐱",
+          "tip": "La x de Félix es ks. Quédate con el final: iks."
+        },
+        {
+          "de": "Q",
+          "ipa": "kuː",
+          "say": "kuu",
+          "es": "la cu",
+          "icon": "🐦",
+          "anchor": "<b>cu</b>co 🐦, alargado",
+          "tip": "Como en español, con la u larga: kuu."
+        },
+        {
+          "de": "R",
+          "ipa": "ɛʁ",
+          "say": "er",
+          "es": "la erre",
+          "icon": "🗣️",
+          "anchor": "<b>er</b>mita ⛪ + gárgaras",
+          "tip": "Casi: di «er», pero la r va al fondo de la garganta, suave, como unas gárgaras flojitas. Nunca «erre» vibrante."
+        },
+        {
+          "de": "Y",
+          "ipa": "ˈʏpsilɔn",
+          "say": "üpsilon",
+          "es": "la i griega",
+          "icon": "🔤",
+          "anchor": "<s>i griega</s> → <b>üpsilon</b>",
+          "tip": "Ancla de aviso: no hay «i griega». Di «i» con morritos de «u» y sigue: ü-psi-lon."
+        },
+        {
+          "de": "Ä",
+          "ipa": "ɛː",
+          "say": "ee",
+          "es": "la a con puntitos",
+          "icon": "🐶",
+          "anchor": "p<b>e</b>rro 🐶, alargada",
+          "tip": "La Ä suena como una e abierta y larga, no como una a: Äpfel = <code>épfəl</code>."
+        },
+        {
+          "de": "ß",
+          "ipa": "ɛsˈtsɛt",
+          "say": "estsét",
+          "es": "la s fuerte",
+          "icon": "🐍",
+          "anchor": "<b>es</b> + <b>tsé</b>-tsé + t",
+          "tip": "Es-tset, con la fuerza al final. Es el nombre de la letra; en las palabras suena una s normal."
+        }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        {
+          "q": "Alphabet",
+          "es": "alfabeto"
+        },
+        {
+          "q": "buchstabieren",
+          "es": "deletrear"
+        },
+        {
+          "q": "Wie schreibt man das",
+          "es": "¿cómo se escribe?"
+        },
+        {
+          "q": "Eszett",
+          "es": "la ß"
+        },
+        {
+          "q": "Umlaut",
+          "es": "los puntitos"
+        },
+        {
+          "q": "Ypsilon",
+          "es": "la y"
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "El alfabeto completo (A–O)",
+      "title_de": "Das Alphabet (A–O)",
+      "icon": "🔤",
+      "head": [
+        "Letra",
+        "Se llama",
+        "Para deletrear",
+        "Ojo"
+      ],
+      "rows": [
+        [
+          "A",
+          "<code>aa</code>",
+          "Anton",
+          "a larga"
+        ],
+        [
+          "B",
+          "<code>bee</code>",
+          "Berta",
+          ""
+        ],
+        [
+          "C",
+          "<code>tsee</code>",
+          "Cäsar",
+          "¡ts, no «ce»!"
+        ],
+        [
+          "D",
+          "<code>dee</code>",
+          "Dora",
+          ""
+        ],
+        [
+          "E",
+          "<code>ee</code>",
+          "Emil",
+          "e larga"
+        ],
+        [
+          "F",
+          "<code>ef</code>",
+          "Friedrich",
+          "sin la e final"
+        ],
+        [
+          "G",
+          "<code>guee</code>",
+          "Gustav",
+          "nunca jota"
+        ],
+        [
+          "H",
+          "<code>haa</code>",
+          "Heinrich",
+          "se oye: vaho"
+        ],
+        [
+          "I",
+          "<code>ii</code>",
+          "Ida",
+          "i larga"
+        ],
+        [
+          "J",
+          "<code>yot</code>",
+          "Julius",
+          "¡no «jota»!"
+        ],
+        [
+          "K",
+          "<code>kaa</code>",
+          "Kaufmann",
+          ""
+        ],
+        [
+          "L",
+          "<code>el</code>",
+          "Ludwig",
+          "sin la e final"
+        ],
+        [
+          "M",
+          "<code>em</code>",
+          "Martha",
+          "sin la e final"
+        ],
+        [
+          "N",
+          "<code>en</code>",
+          "Nordpol",
+          "sin la e final"
+        ],
+        [
+          "O",
+          "<code>oo</code>",
+          "Otto",
+          "o larga"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "El alfabeto completo (P–ß)",
+      "title_de": "Das Alphabet (P–ß)",
+      "icon": "🔤",
+      "head": [
+        "Letra",
+        "Se llama",
+        "Para deletrear",
+        "Ojo"
+      ],
+      "rows": [
+        [
+          "P",
+          "<code>pee</code>",
+          "Paula",
+          ""
+        ],
+        [
+          "Q",
+          "<code>kuu</code>",
+          "Quelle",
+          "siempre qu = <code>kv</code>"
+        ],
+        [
+          "R",
+          "<code>er</code>",
+          "Richard",
+          "r de garganta"
+        ],
+        [
+          "S",
+          "<code>es</code>",
+          "Samuel",
+          ""
+        ],
+        [
+          "T",
+          "<code>tee</code>",
+          "Theodor",
+          ""
+        ],
+        [
+          "U",
+          "<code>uu</code>",
+          "Ulrich",
+          "u larga"
+        ],
+        [
+          "V",
+          "<code>fau</code>",
+          "Viktor",
+          "¡no «uve»!"
+        ],
+        [
+          "W",
+          "<code>vee</code>",
+          "Wilhelm",
+          "¡no «uve doble»!"
+        ],
+        [
+          "X",
+          "<code>iks</code>",
+          "Xanthippe",
+          ""
+        ],
+        [
+          "Y",
+          "<code>üpsilon</code>",
+          "Ypsilon",
+          "¡no «i griega»!"
+        ],
+        [
+          "Z",
+          "<code>tset</code>",
+          "Zacharias",
+          "¡no «zeta»!"
+        ],
+        [
+          "Ä",
+          "<code>ee</code>",
+          "Ärger",
+          "e abierta"
+        ],
+        [
+          "Ö",
+          "<code>öö</code>",
+          "Ökonom",
+          "→ A1-03"
+        ],
+        [
+          "Ü",
+          "<code>üü</code>",
+          "Übermut",
+          "→ A1-03"
+        ],
+        [
+          "ß",
+          "<code>estsét</code>",
+          "Eszett",
+          "nunca al principio"
+        ]
+      ],
+      "note": "Para la combinación <b>Sch</b> se dice «Sch wie Schule». Si una palabra lleva ß, dilo: «mit Eszett».",
+      "note_de": "Sch buchstabiert man: Sch wie Schule."
+    },
+    {
+      "t": "examples",
+      "title": "Letras en la vida real",
+      "title_de": "Buchstaben im Alltag",
+      "items": [
+        {
+          "de": "Ich fahre mit der DB.",
+          "say": "iç fáarə mit deea dee bee",
+          "es": "Viajo con la Deutsche Bahn.",
+          "icon": "🚆"
+        },
+        {
+          "de": "Jonas hat einen VW.",
+          "say": "yóonas hat áinən fau vee",
+          "es": "Jonas tiene un Volkswagen.",
+          "icon": "🚗"
+        },
+        {
+          "de": "Ich wohne in einer WG.",
+          "say": "iç vóonə in áina vee guee",
+          "es": "Vivo en un piso compartido.",
+          "icon": "🏠"
+        },
+        {
+          "de": "Wo ist das WC?",
+          "say": "voo ist das vee tsee?",
+          "es": "¿Dónde está el baño?",
+          "icon": "🚻"
+        },
+        {
+          "de": "Der ICE hat Verspätung.",
+          "say": "deea ii tsee ee hat feashpéetung",
+          "es": "El tren de alta velocidad va con retraso.",
+          "icon": "🚄"
+        },
+        {
+          "de": "Ist das mit V oder mit W?",
+          "say": "ist das mit fau óoda mit vee?",
+          "es": "¿Eso va con V o con W?",
+          "icon": "🤔"
+        },
+        {
+          "de": "Mit C wie Cäsar.",
+          "say": "mit tsee vii tsée<u>s</u>ar",
+          "es": "Con C de César.",
+          "icon": "🏛️"
+        },
+        {
+          "de": "Meine E-Mail: lena@web.de",
+          "say": "máinə íimeel: léena et vep punkt dee ee",
+          "es": "Mi email: lena@web.de",
+          "icon": "📧"
+        },
+        {
+          "de": "Straße schreibt man mit ß.",
+          "say": "shtráasə shraipt man mit estsét",
+          "es": "«Straße» se escribe con ß.",
+          "icon": "🛣️"
+        },
+        {
+          "de": "Sophie schreibt man mit P-H.",
+          "say": "<u>s</u>ofíi shraipt man mit pee haa",
+          "es": "«Sophie» se escribe con P-H.",
+          "icon": "👩"
+        },
+        {
+          "de": "Alles klein, bitte.",
+          "say": "áləs klain, bítə",
+          "es": "Todo en minúscula, por favor.",
+          "icon": "🔡"
+        },
+        {
+          "de": "Mein Name ist Weber, mit W.",
+          "say": "main náamə ist véeba, mit vee",
+          "es": "Me apellido Weber, con W.",
+          "icon": "👔"
+        }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        {
+          "bad": "J → «jota»",
+          "good": "<code>yot</code>",
+          "why": "Un alemán no conoce la «jota». Es yot, como «yo» + t.",
+          "why_de": "J heißt Jot."
+        },
+        {
+          "bad": "V → «uve»",
+          "good": "<code>fau</code>",
+          "why": "La V se llama fau. Y W, que parece «uve doble», es vee.",
+          "why_de": "V heißt Vau, W heißt We."
+        },
+        {
+          "bad": "Z → «zeta»",
+          "good": "<code>tset</code>",
+          "why": "Ni zeta ni «ceta»: tset, con ts de mosca tse-tsé.",
+          "why_de": "Z heißt Zett."
+        },
+        {
+          "bad": "G → «ge» (con jota)",
+          "good": "<code>guee</code>",
+          "why": "La g alemana nunca es jota: gue de «guerra».",
+          "why_de": "G heißt Ge, wie in gut."
+        },
+        {
+          "bad": "H → «ache», muda",
+          "good": "<code>haa</code>",
+          "why": "Se llama haa y en Haus se oye: un soplo de vaho.",
+          "why_de": "H heißt Ha und man hört es."
+        },
+        {
+          "bad": "Y → «i griega»",
+          "good": "<code>üpsilon</code>",
+          "why": "En alemán es Ypsilon, con ü al principio.",
+          "why_de": "Y heißt Ypsilon."
+        },
+        {
+          "bad": "ß → «be»",
+          "good": "<code>estsét</code>",
+          "why": "Parece una B, pero es una s fuerte. Straße = <code>shtráasə</code>.",
+          "why_de": "ß ist kein B, sondern ein scharfes S."
+        },
+        {
+          "bad": "Ich trinke kaffee.",
+          "good": "Ich trinke <b>K</b>affee.",
+          "why": "Todos los sustantivos van con mayúscula.",
+          "why_de": "Nomen schreibt man groß."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "En el Bürgeramt",
+      "title_de": "Im Bürgeramt",
+      "lines": [
+        {
+          "who": "Beamtin",
+          "de": "Guten Tag! Ihr Name, bitte?",
+          "say": "gúutən taak! iia náamə, bítə?",
+          "es": "¡Buenos días! Su nombre, por favor."
+        },
+        {
+          "who": "Tú",
+          "de": "Ortega. Pablo Ortega.",
+          "say": "ortéga. páblo ortéga",
+          "es": "Ortega. Pablo Ortega."
+        },
+        {
+          "who": "Beamtin",
+          "de": "Wie schreibt man das?",
+          "say": "vii shraipt man das?",
+          "es": "¿Cómo se escribe?"
+        },
+        {
+          "who": "Tú",
+          "de": "O wie Otto, R wie Richard, T wie Theodor, E wie Emil, G wie Gustav, A wie Anton.",
+          "say": "oo vii óto, er vii ríçart, tee vii téeodooa, ee vii éemiil, guee vii gústaf, aa vii ántoon",
+          "es": "O de Otto, R de Ricardo, T de Teodoro, E de Emilio, G de Gustavo, A de Antonio."
+        },
+        {
+          "who": "Beamtin",
+          "de": "Danke. Und Ihre E-Mail-Adresse?",
+          "say": "dánkə. unt íirə íimeel-adrésə?",
+          "es": "Gracias. ¿Y su dirección de email?"
+        },
+        {
+          "who": "Tú",
+          "de": "pablo.ortega@gmx.de, alles klein.",
+          "say": "páblo punkt ortéga et guee em iks punkt dee ee, áləs klain",
+          "es": "pablo.ortega@gmx.de, todo en minúscula."
+        },
+        {
+          "who": "Beamtin",
+          "de": "Ortega mit G wie Gustav?",
+          "say": "ortéga mit guee vii gústaf?",
+          "es": "¿Ortega con G de Gustavo?"
+        },
+        {
+          "who": "Tú",
+          "de": "Ja, genau. Mit G, nicht mit J!",
+          "say": "yaa, gənáu. mit guee, niçt mit yot!",
+          "es": "Sí, exacto. ¡Con G, no con J!"
+        }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas",
+      "title_de": "Zungenbrecher",
+      "items": [
+        {
+          "de": "A, B, C, die Katze lief im Schnee.",
+          "say": "aa, bee, tsee, dii kátsə liif im shnee",
+          "es": "A, B, C, el gato corría por la nieve. (Canción infantil.)"
+        },
+        {
+          "de": "Jot, Ypsilon und Zett – das Alphabet ist nett!",
+          "say": "yot, üpsilon unt tset, das alfabéet ist net!",
+          "es": "Jot, Ypsilon y Zett: ¡el alfabeto es majo!"
+        },
+        {
+          "de": "Vau wie Vogel, We wie Wal – das ist doch ganz normal!",
+          "say": "fau vii fóogəl, vee vii vaal, das ist doj gants normáal!",
+          "es": "V de pájaro, W de ballena: ¡pues es lo normal!"
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Las cuatro traidoras",
+      "title_de": "Die vier Verräter",
+      "es": "Si solo recuerdas una cosa, que sea esta frase loca: «<b>Yo t</b>engo una <b>fau</b>na que <b>ve</b> moscas <b>tse</b>-tsé». Yot (J), fau (V), vee (W), tset (Z). Con esas cuatro, deletreas casi cualquier nombre sin que nadie te mire raro.",
+      "de": "J, V, W, Z: Jot, Vau, We, Zett."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Cómo se llama?",
+      "title_de": "Wie heißt der Buchstabe?",
+      "icon": "🔍",
+      "es": "Rodea el nombre alemán de cada letra.",
+      "de": "Kreise den deutschen Namen ein.",
+      "items": [
+        {
+          "q": "J → [yot|jota|ye]",
+          "a": "yot"
+        },
+        {
+          "q": "V → [uve|fau|vee]",
+          "a": "fau"
+        },
+        {
+          "q": "W → [uve doble|vau|vee]",
+          "a": "vee"
+        },
+        {
+          "q": "Z → [zeta|tset|tsee]",
+          "a": "tset"
+        },
+        {
+          "q": "H → [ache|haa|ja]",
+          "a": "haa"
+        },
+        {
+          "q": "G → [ge|guee|yee]",
+          "a": "guee"
+        },
+        {
+          "q": "Y → [i griega|yot|üpsilon]",
+          "a": "üpsilon"
+        },
+        {
+          "q": "C → [tsee|ce|kaa]",
+          "a": "tsee"
+        },
+        {
+          "q": "F → [efe|ef|fee]",
+          "a": "ef"
+        },
+        {
+          "q": "ß → [be|estsét|ese doble]",
+          "a": "estsét"
+        }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une letra y nombre",
+      "title_de": "Verbinde Buchstabe und Name",
+      "icon": "🔗",
+      "es": "Une cada letra con cómo se dice.",
+      "de": "Verbinde jeden Buchstaben mit seinem Namen.",
+      "pairs": [
+        [
+          "J",
+          "<code>yot</code>"
+        ],
+        [
+          "V",
+          "<code>fau</code>"
+        ],
+        [
+          "W",
+          "<code>vee</code>"
+        ],
+        [
+          "Z",
+          "<code>tset</code>"
+        ],
+        [
+          "X",
+          "<code>iks</code>"
+        ],
+        [
+          "Q",
+          "<code>kuu</code>"
+        ],
+        [
+          "R",
+          "<code>er</code>"
+        ],
+        [
+          "Ü",
+          "<code>üü</code>"
+        ]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Clasifica las letras",
+      "title_de": "Ordne die Buchstaben zu",
+      "icon": "🗂️",
+      "es": "Di cada letra en voz alta y escríbela en su columna.",
+      "de": "Sag jeden Buchstaben laut und schreib ihn in die richtige Spalte.",
+      "cats": [
+        {
+          "name": "🐝 termina en -ee (bee)",
+          "words": [
+            "B",
+            "C",
+            "D",
+            "G",
+            "P",
+            "T",
+            "W"
+          ]
+        },
+        {
+          "name": "🔁 empieza por e- (ef)",
+          "words": [
+            "F",
+            "L",
+            "M",
+            "N",
+            "R",
+            "S"
+          ]
+        },
+        {
+          "name": "🦹 otras",
+          "words": [
+            "H",
+            "J",
+            "K",
+            "Q",
+            "V",
+            "Z"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa el deletreo",
+      "title_de": "Ergänze das Buchstabieralphabet",
+      "icon": "✍️",
+      "es": "Escribe el nombre que se usa para deletrear cada letra (lista clásica de la ficha).",
+      "de": "Ergänze den Namen.",
+      "items": [
+        {
+          "q": "📞 A wie ____",
+          "a": "Anton"
+        },
+        {
+          "q": "📞 D wie ____",
+          "a": "Dora"
+        },
+        {
+          "q": "📞 G wie ____",
+          "a": "Gustav"
+        },
+        {
+          "q": "📞 J wie ____",
+          "a": "Julius"
+        },
+        {
+          "q": "📞 M wie ____",
+          "a": "Martha"
+        },
+        {
+          "q": "📞 N wie ____",
+          "a": "Nordpol"
+        },
+        {
+          "q": "📞 O wie ____",
+          "a": "Otto"
+        },
+        {
+          "q": "📞 R wie ____",
+          "a": "Richard"
+        },
+        {
+          "q": "📞 W wie ____",
+          "a": "Wilhelm"
+        },
+        {
+          "q": "📞 Z wie ____",
+          "a": "Zacharias"
+        }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Rellena los huecos: la letra, cómo se llama y su nombre para deletrear.",
+      "de": "Ergänze die Lücken.",
+      "head": [
+        "Letra",
+        "Se llama",
+        "Para deletrear"
+      ],
+      "rows": [
+        [
+          "B",
+          "?bee",
+          "Berta"
+        ],
+        [
+          "F",
+          "?ef",
+          "?Friedrich"
+        ],
+        [
+          "?K",
+          "kaa",
+          "Kaufmann"
+        ],
+        [
+          "Q",
+          "?kuu",
+          "Quelle"
+        ],
+        [
+          "?V",
+          "fau",
+          "Viktor"
+        ],
+        [
+          "J",
+          "yot",
+          "?Julius"
+        ],
+        [
+          "Z",
+          "?tset",
+          "?Zacharias"
+        ],
+        [
+          "?Ö",
+          "öö",
+          "Ökonom"
+        ]
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte. Pista: casi siempre es la primera, pero hay nombres extranjeros traviesos.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        {
+          "syl": [
+            "An",
+            "ton"
+          ],
+          "s": 0,
+          "es": "Antonio"
+        },
+        {
+          "syl": [
+            "Ber",
+            "ta"
+          ],
+          "s": 0,
+          "es": "Berta"
+        },
+        {
+          "syl": [
+            "Gus",
+            "tav"
+          ],
+          "s": 0,
+          "es": "Gustavo"
+        },
+        {
+          "syl": [
+            "Yp",
+            "si",
+            "lon"
+          ],
+          "s": 0,
+          "es": "i griega"
+        },
+        {
+          "syl": [
+            "The",
+            "o",
+            "dor"
+          ],
+          "s": 0,
+          "es": "Teodoro"
+        },
+        {
+          "syl": [
+            "Xan",
+            "thip",
+            "pe"
+          ],
+          "s": 1,
+          "es": "Jantipa"
+        },
+        {
+          "syl": [
+            "Za",
+            "cha",
+            "ri",
+            "as"
+          ],
+          "s": 2,
+          "es": "Zacarías"
+        },
+        {
+          "syl": [
+            "Ö",
+            "ko",
+            "nom"
+          ],
+          "s": 2,
+          "es": "economista"
+        },
+        {
+          "syl": [
+            "Al",
+            "pha",
+            "bet"
+          ],
+          "s": 2,
+          "es": "alfabeto"
+        },
+        {
+          "syl": [
+            "Es",
+            "zett"
+          ],
+          "s": 1,
+          "es": "la ß"
+        }
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "¿Qué palabra es?",
+      "title_de": "Welches Wort ist das?",
+      "icon": "🧩",
+      "es": "Te deletrean una palabra. Lee los nombres de las letras y escríbela (los sustantivos, con mayúscula).",
+      "de": "Hör zu und schreib das Wort.",
+      "items": [
+        {
+          "q": "🍺 <code>bee ii ee er</code>",
+          "a": "Bier"
+        },
+        {
+          "q": "🏠 <code>haa aa uu es</code>",
+          "a": "Haus"
+        },
+        {
+          "q": "👍 <code>yot aa</code>",
+          "a": "ja"
+        },
+        {
+          "q": "🚆 <code>tset uu guee</code>",
+          "a": "Zug"
+        },
+        {
+          "q": "👨 <code>fau aa tee ee er</code>",
+          "a": "Vater"
+        },
+        {
+          "q": "🍷 <code>vee ee ii en</code>",
+          "a": "Wein"
+        },
+        {
+          "q": "🥛 <code>em ii el tsee haa</code>",
+          "a": "Milch"
+        },
+        {
+          "q": "🛣️ <code>es tee er aa estsét ee</code>",
+          "a": "Straße"
+        }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {
+          "q": "La J alemana se llama «jota».",
+          "a": false,
+          "why": "se llama <code>yot</code>"
+        },
+        {
+          "q": "La V se llama <code>fau</code>, como el principio de «fauna».",
+          "a": true
+        },
+        {
+          "q": "La W se llama <code>vee</code>.",
+          "a": true
+        },
+        {
+          "q": "La h alemana es muda, como en español.",
+          "a": false,
+          "why": "se oye, como un vaho: Haus = <code>haus</code>"
+        },
+        {
+          "q": "La ß también se llama «scharfes S».",
+          "a": true
+        },
+        {
+          "q": "Una palabra alemana puede empezar por ß.",
+          "a": false,
+          "why": "la ß nunca va al principio"
+        },
+        {
+          "q": "En alemán, todos los sustantivos se escriben con mayúscula.",
+          "a": true
+        },
+        {
+          "q": "«Sie» con mayúscula significa «usted».",
+          "a": true
+        },
+        {
+          "q": "En Suiza se escribe «Strasse», con ss.",
+          "a": true
+        },
+        {
+          "q": "La G alemana suena como la jota delante de e e i.",
+          "a": false,
+          "why": "ante e/i suena como en «guerra»: gelb = <code>guelp</code>"
+        }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Deletrea los nombres",
+      "title_de": "Buchstabiere die Namen",
+      "icon": "🔡",
+      "es": "Escribe cómo se deletrea cada nombre, letra a letra (con la figurada).",
+      "de": "Buchstabiere die Namen.",
+      "items": [
+        {
+          "q": "Lena",
+          "a": "<code>el ee en aa</code>"
+        },
+        {
+          "q": "Max",
+          "a": "<code>em aa iks</code>"
+        },
+        {
+          "q": "Jonas",
+          "a": "<code>yot oo en aa es</code>"
+        },
+        {
+          "q": "Weber",
+          "a": "<code>vee ee bee ee er</code>"
+        },
+        {
+          "q": "Sophie",
+          "a": "<code>es oo pee haa ii ee</code>"
+        },
+        {
+          "q": "Mehmet",
+          "a": "<code>em ee haa em ee tee</code>"
+        },
+        {
+          "q": "Schmidt",
+          "a": "<code>es tsee haa em ii dee tee</code>"
+        },
+        {
+          "q": "tu nombre",
+          "a": "Respuesta libre"
+        }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in die richtige Reihenfolge",
+      "icon": "🧱",
+      "es": "Ordena las fichas para formar frases útiles al deletrear.",
+      "de": "Ordne die Wörter.",
+      "items": [
+        {
+          "q": "schreibt / Wie / das / man / ?",
+          "a": "Wie schreibt man das?"
+        },
+        {
+          "q": "Sie / das / Können / buchstabieren / ?",
+          "a": "Können Sie das buchstabieren?"
+        },
+        {
+          "q": "man / mit / Das / schreibt / Doppel-S",
+          "a": "Das schreibt man mit Doppel-S."
+        },
+        {
+          "q": "Ihr / Wie / Name / ist / ?",
+          "a": "Wie ist Ihr Name?"
+        },
+        {
+          "q": "Nachname / ist / Ortega / Mein",
+          "a": "Mein Nachname ist Ortega."
+        },
+        {
+          "q": "das / mit / Ist / V / ?",
+          "a": "Ist das mit V?"
+        },
+        {
+          "q": "Ihre / Wie / E-Mail-Adresse / ist / ?",
+          "a": "Wie ist Ihre E-Mail-Adresse?"
+        },
+        {
+          "q": "wie / Gustav / G",
+          "a": "G wie Gustav."
+        }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige las mayúsculas",
+      "title_de": "Korrigiere den Fehler",
+      "icon": "🩹",
+      "es": "Cada frase tiene un error de mayúscula, minúscula o ß. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Korrigiere ihn.",
+      "items": [
+        {
+          "q": "Ich trinke kaffee.",
+          "a": "Ich trinke Kaffee."
+        },
+        {
+          "q": "Der Zug Hat Verspätung.",
+          "a": "Der Zug hat Verspätung."
+        },
+        {
+          "q": "Herr Weber, kommen sie morgen?",
+          "a": "Herr Weber, kommen Sie morgen?"
+        },
+        {
+          "q": "Das Wetter ist Schön.",
+          "a": "Das Wetter ist schön."
+        },
+        {
+          "q": "Jonas hat einen hund.",
+          "a": "Jonas hat einen Hund."
+        },
+        {
+          "q": "Mehmet macht einen Döner mit käse.",
+          "a": "Mehmet macht einen Döner mit Käse."
+        },
+        {
+          "q": "Lena Kommt aus Berlin.",
+          "a": "Lena kommt aus Berlin."
+        },
+        {
+          "q": "Meine Adresse ist Hauptstrasse 5.",
+          "a": "Meine Adresse ist Hauptstraße 5."
+        }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán. Después dilo en voz alta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        {
+          "q": "¿Cómo se escribe eso?",
+          "a": "Wie schreibt man das? (<code>vii shraipt man das</code>)"
+        },
+        {
+          "q": "¿Puede deletrearlo, por favor?",
+          "a": "Können Sie das bitte buchstabieren? (<code>könən <u>s</u>ii das bítə buujshtabíirən</code>)"
+        },
+        {
+          "q": "Otra vez, por favor.",
+          "a": "Noch einmal, bitte. (<code>noj áinmaal, bítə</code>)"
+        },
+        {
+          "q": "¿Mayúscula o minúscula?",
+          "a": "Groß oder klein? (<code>groos óoda klain</code>)"
+        },
+        {
+          "q": "Todo en minúscula.",
+          "a": "Alles klein. (<code>áləs klain</code>)"
+        },
+        {
+          "q": "Con doble s.",
+          "a": "Mit Doppel-S. (<code>mit dópəl-es</code>)"
+        },
+        {
+          "q": "el alfabeto",
+          "a": "das Alphabet (<code>das alfabéet</code>)"
+        },
+        {
+          "q": "la letra",
+          "a": "der Buchstabe (<code>deea búujshtaabə</code>)"
+        }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee las siglas",
+      "title_de": "Lies die Abkürzungen",
+      "icon": "📣",
+      "es": "Lee cada sigla letra a letra, 3 veces (despacio, normal, rápido), y marca una casilla cada vez.",
+      "de": "Lies jede Abkürzung dreimal.",
+      "items": [
+        {
+          "q": "DB (Deutsche Bahn)",
+          "say": "dee bee"
+        },
+        {
+          "q": "VW (Volkswagen)",
+          "say": "fau vee"
+        },
+        {
+          "q": "BMW",
+          "say": "bee em vee"
+        },
+        {
+          "q": "WG (piso compartido)",
+          "say": "vee guee"
+        },
+        {
+          "q": "WC",
+          "say": "vee tsee"
+        },
+        {
+          "q": "ICE (tren rápido)",
+          "say": "ii tsee ee"
+        },
+        {
+          "q": "ZDF (tele)",
+          "say": "tset dee ef"
+        },
+        {
+          "q": "USA",
+          "say": "uu es aa"
+        },
+        {
+          "q": "LKW (camión)",
+          "say": "el kaa vee"
+        },
+        {
+          "q": "EU",
+          "say": "ee uu"
+        }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de nombres",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 nombres del alfabeto para deletrear. Dilos en voz alta: «A wie Anton».",
+      "de": "Finde 10 Namen aus dem Buchstabieralphabet.",
+      "words": [
+        "Anton",
+        "Berta",
+        "Dora",
+        "Emil",
+        "Otto",
+        "Paula",
+        "Ida",
+        "Gustav",
+        "Martha",
+        "Ludwig"
+      ],
+      "clues": [
+        "Anton · A",
+        "Berta · B",
+        "Dora · D",
+        "Emil · E",
+        "Otto · O",
+        "Paula · P",
+        "Ida · I",
+        "Gustav · G",
+        "Martha · M",
+        "Ludwig · L"
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Pizza für Jonas",
+      "text": [
+        "Jonas ruft beim Pizza-Service an. „Ihr Name, bitte?“ – „Becker.“ – „Wie schreibt man das?“",
+        "„B wie Berta, E wie Emil, C wie Cäsar, K wie Kaufmann, E wie Emil, R wie Richard.“ – „Und die Adresse?“ – „Lindenstraße 8. Straße mit Eszett!“"
+      ],
+      "items": [
+        {
+          "q": "¿Cómo se apellida Jonas?",
+          "a": "Becker."
+        },
+        {
+          "q": "¿Qué letra deletrea Jonas con «Kaufmann»?",
+          "a": "La K (<code>kaa</code>)."
+        },
+        {
+          "q": "¿Qué letra deletrea con «Cäsar» y cómo se llama?",
+          "a": "La C, <code>tsee</code>."
+        },
+        {
+          "q": "¿En qué calle vive Jonas?",
+          "a": "En la Lindenstraße, número 8."
+        },
+        {
+          "q": "Jonas deletrea su apellido con nombres.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "Lindenstraße se escribe con ss.",
+          "tf": true,
+          "a": false,
+          "why": "con ß (Eszett)"
+        }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe y di en voz alta. Grábate y compara con los QR.",
+      "de": "Schreib es und sag es laut.",
+      "items": [
+        {
+          "q": "Deletrea tu apellido con nombres: «O wie Otto…».",
+          "lines": 2,
+          "a": "Ej.: G wie Gustav, A wie Anton, R wie Richard, C wie Cäsar, I wie Ida, A wie Anton."
+        },
+        {
+          "q": "Di tu email letra a letra (@ = at, . = Punkt).",
+          "lines": 2,
+          "a": "Ej.: lena punkt krause at web punkt de."
+        },
+        {
+          "q": "Escribe tu calle y di si lleva ß, Umlaut o Doppel-S.",
+          "lines": 2,
+          "a": "Ej.: Hauptstraße, mit Eszett."
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "es": "Sé decir el alfabeto alemán de la A a la ß.",
+      "de": "Ich kann das Alphabet aufsagen."
+    },
+    {
+      "es": "No me engañan J, V, W y Z: <code>yot, fau, vee, tset</code>.",
+      "de": "Ich kenne Jot, Vau, We und Zett."
+    },
+    {
+      "es": "Sé deletrear mi nombre con «A wie Anton».",
+      "de": "Ich kann meinen Namen buchstabieren."
+    },
+    {
+      "es": "Sé preguntar: «Wie schreibt man das?».",
+      "de": "Ich kann fragen: Wie schreibt man das?"
+    },
+    {
+      "es": "Sé qué son Ä, Ö, Ü y ß, y cómo se llaman.",
+      "de": "Ich kenne die Umlaute und das ß."
+    },
+    {
+      "es": "Escribo todos los sustantivos con mayúscula.",
+      "de": "Ich schreibe Nomen groß."
+    }
+  ]
+}

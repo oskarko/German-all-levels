@@ -1,0 +1,889 @@
+{
+  "id": "A2-01",
+  "level": "A2",
+  "kind": "sound",
+  "title": "MONTÓN DE <em>CONSONANTES</em>",
+  "file_title": "Montones de consonantes",
+  "subtitle": "Konsonantenhäufungen · cuando se juntan cuatro o cinco",
+  "icon": "🚂",
+  "map": {
+    "center": "El alemán junta <b>4 o 5 consonantes</b> sin vocal en medio: <b>Herbst</b> = <code>herpst</code>, ¡una sola sílaba! 🚂",
+    "listen": "Herbst",
+    "nodes": [
+      {
+        "title": "Sin «e» delante",
+        "icon": "🚫",
+        "color": "red",
+        "rows": [
+          ["Spanien", "<code>shpáaniən</code>"],
+          ["Stress", "<code>shtres</code>"]
+        ],
+        "after": "nunca <s>es</s>-: empieza por <code>sh</code>"
+      },
+      {
+        "title": "Sin «e» al final",
+        "icon": "✂️",
+        "color": "blue",
+        "rows": [
+          ["Herbst", "<code>herpst</code>"],
+          ["Obst", "<code>oopst</code>"],
+          ["jetzt", "<code>yetst</code>"]
+        ],
+        "after": "corta en seco"
+      },
+      {
+        "title": "Todo suena",
+        "icon": "🔔",
+        "color": "green",
+        "rows": [
+          ["Knie", "<code>knii</code>"],
+          ["zwölf", "<code>tsvölf</code>"]
+        ],
+        "after": "ni comas letras ni metas vocales"
+      },
+      {
+        "title": "pf · ts · tsch",
+        "icon": "💥",
+        "color": "orange",
+        "rows": [
+          ["Kopf", "<code>kopf</code>"],
+          ["Deutsch", "<code>doich</code>"]
+        ],
+        "after": "cada uno, <b>un solo golpe</b>"
+      },
+      {
+        "title": "Fábrica de montones",
+        "icon": "🏭",
+        "color": "purple",
+        "items": [
+          "du <b>sprichst</b> → <code>çst</code>",
+          "du <b>kämpfst</b> → <code>mpfst</code>",
+          "am <b>schnellsten</b> → <code>lst</code>"
+        ]
+      },
+      {
+        "title": "Truco: desde el final",
+        "icon": "🔙",
+        "color": "yellow",
+        "html": "<code>st</code> → <code>pst</code> → <code>rpst</code> → <code>herpst</code>. Construye el tren desde la cola.",
+        "art": "🚂"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Herbst → <code>hérbeste</code>"],
+      "good": ["<code>herpst</code> (1 sílaba)"],
+      "note": "El español mete vocales para descansar. El alemán no: los vagones van enganchados."
+    },
+    "mini": {
+      "es": "Escribe cómo suena:",
+      "de": "Schreib, wie es klingt.",
+      "items": [
+        { "q": "🍂 Herbst → ____", "a": "herpst" },
+        { "q": "🍎 Obst → ____", "a": "oopst" },
+        { "q": "⏰ jetzt → ____", "a": "yetst" },
+        { "q": "🙅 nichts → ____", "a": "niçts" },
+        { "q": "😱 Angst → ____", "a": "angst" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es un montón de consonantes?",
+      "title_de": "Was ist eine Konsonantenhäufung?",
+      "icon": "🔎",
+      "es": "En español las sílabas son amables: casi siempre consonante + vocal (ca-sa, pe-rro). El alemán engancha <b>tres, cuatro y hasta cinco consonantes</b> seguidas: <b>Herbst</b> (otoño) es <mark>una sola sílaba</mark>. Tu cerebro español querrá meter vocales para descansar (<s>es</s>Spanien, Herbst<s>e</s>). Aquí verás dónde se forman los montones, cómo encadenarlos y un truco infalible: construir la palabra <b>desde el final</b>.",
+      "de": "Im Deutschen stehen oft drei, vier oder fünf Konsonanten zusammen: Herbst hat nur eine Silbe. Sprich sie ohne zusätzliche Vokale.",
+      "formula": [
+        "Herbst → *herpst* (1 sílaba)",
+        "s + consonante → sin *e* delante",
+        "consonante final → sin *e* detrás"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {
+          "part": "jaw",
+          "es": "<b>No abras la boca</b> entre consonante y consonante: si la mandíbula baja, se cuela una vocal. Mantenla casi quieta durante todo el montón.",
+          "de": "Kiefer ruhig halten, sonst kommt ein Vokal dazwischen."
+        },
+        {
+          "part": "tongue",
+          "es": "La lengua <b>salta de sitio en sitio</b> sin pararse: en <b>Herbst</b>, de la r de garganta a los labios (p), a los dientes (s) y a la t. Despacio primero; luego acelera.",
+          "de": "Die Zunge springt ohne Pause von Laut zu Laut."
+        },
+        {
+          "part": "lips",
+          "es": "En <b>pf</b> los labios hacen dos cosas casi a la vez: se cierran para la p y sueltan el aire mordiendo el labio de abajo, como en la f. Un solo golpe: <code>pf</code>.",
+          "de": "Bei pf: Lippen zu, dann sofort f."
+        },
+        {
+          "part": "voice",
+          "es": "Al final de palabra las consonantes van <b>sin voz</b>: b suena p, d suena t, g suena k (Herbst = <code>herpst</code>). Sin voz es más fácil: solo aire.",
+          "de": "Am Wortende sind die Konsonanten stimmlos: b klingt wie p."
+        },
+        {
+          "part": "air",
+          "es": "El aire sale <b>sin cortes</b>, de un tirón, como al soplar una vela. Un montón = un solo soplido.",
+          "de": "Ein Konsonantenblock = ein Atemzug."
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Sin «e» delante",
+      "title_de": "Kein e am Anfang",
+      "icon": "🚫",
+      "es": "En español ninguna palabra empieza por s + consonante; por eso decimos <b>es</b>pañol, <b>es</b>trés, <b>es</b>quí. En alemán sí: <b>Spanien</b>, <b>Stress</b>, <b>Schnee</b>. <mark>Arranca directamente por la consonante.</mark> Recuerda que st- y sp- al principio suenan <code>sht</code> y <code>shp</code> (→ A1-07). Truco: empieza con un «¡shhh!» de biblioteca y engancha el resto.",
+      "de": "Kein e vor s + Konsonant: Spanien, nicht Espanien.",
+      "formula": [
+        "Spanien → *shp*áaniən (no «es-»)",
+        "Stress → *sht*res (no «estrés»)"
+      ],
+      "examples": [
+        { "de": "Spanien", "say": "shpáaniən", "es": "España", "icon": "🇪🇸" },
+        { "de": "<der>der Stress</der>", "say": "deea shtres", "es": "el estrés", "icon": "😫" },
+        { "de": "<der>der Sport</der>", "say": "deea shport", "es": "el deporte", "icon": "⚽" },
+        { "de": "<der>der Schnee</der>", "say": "deea shnee", "es": "la nieve", "icon": "❄️" },
+        { "de": "<die>die Stadt</die>", "say": "dii shtat", "es": "la ciudad", "icon": "🏙️" },
+        { "de": "<der>der Schrank</der>", "say": "deea shrank", "es": "el armario", "icon": "🚪" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Sin «e» al final",
+      "title_de": "Kein e am Ende",
+      "icon": "✂️",
+      "es": "El español casi nunca acaba en dos consonantes, así que el cerebro añade una vocal de apoyo: <s>Herbste</s>, <s>Obste</s>. En alemán, el montón final se dice <mark>entero y se corta en seco</mark>. Ayuda saber que al final la b suena p y la d suena t (Herbst = <code>herpst</code>). Y que ch + ts suena <code>çts</code>: nichts = <code>niçts</code>.",
+      "de": "Am Wortende kein e anhängen: Herbst, Obst, Angst, jetzt, nichts.",
+      "formula": [
+        "Herb + st → *herpst*",
+        "nicht + s → *niçts*"
+      ],
+      "examples": [
+        { "de": "<der>der Herbst</der>", "say": "deea herpst", "es": "el otoño", "icon": "🍂" },
+        { "de": "<das>das Obst</das>", "say": "das oopst", "es": "la fruta", "icon": "🍎" },
+        { "de": "<die>die Angst</die>", "say": "dii angst", "es": "el miedo", "icon": "😱" },
+        { "de": "jetzt", "say": "yetst", "es": "ahora", "icon": "⏰" },
+        { "de": "nichts", "say": "niçts", "es": "nada", "icon": "🫙" },
+        { "de": "<die>die Kunst</die>", "say": "dii kunst", "es": "el arte", "icon": "🎨" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Al principio: todo suena",
+      "title_de": "Am Anfang: alles klingt",
+      "icon": "🔔",
+      "es": "Hay grupos iniciales que en español no existen: <b>kn</b> (Knie), <b>pfl</b> (Pflanze), <b>schw</b> (Schwester), <b>zw</b> (zwei = <code>tsvai</code>). Dos peligros: <em>comerte</em> una letra (decir «nii» por Knie) o <em>meter</em> una vocal («kanii»). <mark>Todas suenan y van pegadas.</mark> La k de Knie se oye, igual que en «técnico».",
+      "de": "Kn, pfl, schw, zw: Alle Laute sprechen, ohne Vokal dazwischen.",
+      "formula": [
+        "k + n + ie → *kn*ii",
+        "ts + v + ei → *tsv*ai"
+      ],
+      "examples": [
+        { "de": "<das>das Knie</das>", "say": "das knii", "es": "la rodilla", "icon": "🦵" },
+        { "de": "<die>die Pflanze</die>", "say": "dii pflántsə", "es": "la planta", "icon": "🪴" },
+        { "de": "<die>die Schwester</die>", "say": "dii shvésta", "es": "la hermana", "icon": "👩" },
+        { "de": "zwei", "say": "tsvai", "es": "dos", "icon": "2️⃣" },
+        { "de": "zwölf", "say": "tsvölf", "es": "doce", "icon": "🕛" },
+        { "de": "schreiben", "say": "shráibən", "es": "escribir", "icon": "✍️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · pf, ts y tsch: un solo golpe",
+      "title_de": "pf, ts, tsch: ein Schlag",
+      "icon": "💥",
+      "es": "<b>pf</b>, <b>z/tz</b> (<code>ts</code>) y <b>tsch</b> (<code>ch</code>) son <mark>un solo sonido</mark> aunque se escriban con varias letras: no digas «pe-fe» ni «te-se». Lo difícil llega cuando se juntan con más: Kopf + Schmerzen = <b>Kopfschmerzen</b> (<code>pfshm</code>), o la ciruela <b>Zwetschge</b> (<code>tsv</code> + <code>chg</code>), el terror de los extranjeros. Ve despacio, golpe a golpe.",
+      "de": "pf, ts und tsch sind jeweils ein Laut. Schwierig wird es in Kombinationen: Kopfschmerzen, Zwetschge.",
+      "formula": [
+        "Kopf + Schmerzen → kó*pfshm*ertsən",
+        "Deutsch + Land → dói*chl*ant"
+      ],
+      "examples": [
+        { "de": "<der>der Kopf</der>", "say": "deea kopf", "es": "la cabeza", "icon": "🧠" },
+        { "de": "<der>der Apfel</der>", "say": "deea ápfəl", "es": "la manzana", "icon": "🍎" },
+        { "de": "<das>das Pferd</das>", "say": "das pfeeat", "es": "el caballo", "icon": "🐴" },
+        { "de": "Deutschland", "say": "dóichlant", "es": "Alemania", "icon": "🇩🇪" },
+        { "de": "<pl>die Kopfschmerzen</pl>", "say": "dii kópfshmertsən", "es": "el dolor de cabeza", "icon": "🤕" },
+        { "de": "<die>die Zwetschge</die>", "say": "dii tsvéchgə", "es": "la ciruela", "icon": "🫐" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · El «du» fabrica montones",
+      "title_de": "Die du-Form macht Konsonantenberge",
+      "icon": "🏭",
+      "es": "Con <b>du</b> (tú) el verbo acaba en <b>-st</b>, y eso pega consonantes a las que ya había: helfen → du <b>hilfst</b> (<code>lfst</code>), kämpfen → du <b>kämpfst</b> (<code>mpfst</code>: ¡cinco!), sprechen → du <b>sprichst</b> (<code>çst</code>). Pasa lo mismo con los superlativos: am <b>schnellsten</b>. <i>Buena noticia: si la raíz acaba en t o d, el alemán mete él solito una e: du arbeitest, du findest.</i>",
+      "de": "In der du-Form und im Superlativ entstehen lange Konsonantengruppen: du hilfst, du kämpfst, am schnellsten.",
+      "formula": [
+        "hilf + *st* → du hilfst",
+        "kämpf + *st* → du kämpfst"
+      ],
+      "examples": [
+        { "de": "du sprichst", "say": "du shpriçst", "es": "tú hablas", "icon": "🗣️" },
+        { "de": "du hilfst", "say": "du hilfst", "es": "tú ayudas", "icon": "🤝" },
+        { "de": "du kämpfst", "say": "du kempfst", "es": "tú luchas", "icon": "🥊" },
+        { "de": "du wäschst", "say": "du veshst", "es": "tú lavas", "icon": "🧼" },
+        { "de": "am schnellsten", "say": "am shnélstən", "es": "lo más rápido", "icon": "🏎️" },
+        { "de": "du denkst", "say": "du denkst", "es": "tú piensas", "icon": "🤔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · st y sp en medio",
+      "title_de": "st und sp in der Wortmitte",
+      "icon": "🧩",
+      "es": "Al principio, st- y sp- suenan <code>sht</code>, <code>shp</code> (→ A1-07). En medio de una palabra suenan <code>st</code>, <code>sp</code>, como en español: Fenster, Kiste, Wespe. <mark>Excepción: cuando empieza una pieza nueva</mark> (tras un prefijo o en una palabra compuesta) vuelve el <code>sh</code>: ver + stehen = <b>verstehen</b> (<code>feashtéeən</code>), Bahn + Steig = <b>Bahnsteig</b>. Pregúntate: ¿aquí empieza una palabra?",
+      "de": "In der Wortmitte: st, sp. Am Anfang eines Wortteils: scht, schp (verstehen, Bahnsteig).",
+      "formula": [
+        "Fen*st*er → fé*nst*a",
+        "ver + *St*ehen → fea*sht*éeən"
+      ],
+      "examples": [
+        { "de": "<das>das Fenster</das>", "say": "das fénsta", "es": "la ventana", "icon": "🪟" },
+        { "de": "<die>die Kiste</die>", "say": "dii kístə", "es": "la caja", "icon": "📦" },
+        { "de": "<die>die Wespe</die>", "say": "dii véspə", "es": "la avispa", "icon": "🐝" },
+        { "de": "verstehen", "say": "feashtéeən", "es": "entender", "icon": "💡" },
+        { "de": "<der>der Bahnsteig</der>", "say": "deea báanshtaik", "es": "el andén", "icon": "🚉" },
+        { "de": "<das>das Beispiel</das>", "say": "das báishpiil", "es": "el ejemplo", "icon": "📝" }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {
+          "de": "Obst",
+          "ipa": "oːpst",
+          "say": "oopst",
+          "es": "fruta",
+          "icon": "🍎",
+          "anchor": "<b>obst</b>áculo 🚧",
+          "tip": "Di «obstáculo» y córtalo tras la t, alargando la o: oopst. La b suena p."
+        },
+        {
+          "de": "Angst",
+          "ipa": "aŋst",
+          "say": "angst",
+          "es": "miedo",
+          "icon": "😱",
+          "anchor": "<b>ang</b>ustia 😰 + st",
+          "tip": "Angst y angustia son primas. «Ang» (sin pronunciar la g) y pega «st» sin vocal."
+        },
+        {
+          "de": "Herbst",
+          "ipa": "hɛʁpst",
+          "say": "herpst",
+          "es": "otoño",
+          "icon": "🍂",
+          "anchor": "her + a<b>bst</b>racto 🎨",
+          "tip": "La «bst» de abstracto, pero con la b como p. Un solo golpe, sin «e» final."
+        },
+        {
+          "de": "Kunst",
+          "ipa": "kʊnst",
+          "say": "kunst",
+          "es": "arte",
+          "icon": "🎨",
+          "anchor": "<b>cons</b>tante + t",
+          "tip": "Casi: di «const» de constante y cambia la o por u: kunst."
+        },
+        {
+          "de": "Strumpf",
+          "ipa": "ʃtʁʊmpf",
+          "say": "shtrumpf",
+          "es": "media, calcetín",
+          "icon": "🧦",
+          "anchor": "¡<b>sh</b>! 🤫 + <b>trom</b>pa (con u) + f",
+          "tip": "Empieza con el «¡sh!» de silencio, di «trom» de trompa con u y termina en pf: shtrumpf. La f final, mordiendo el labio."
+        },
+        {
+          "de": "Pfingsten",
+          "ipa": "ˈpfɪŋstn̩",
+          "say": "pfíngstən",
+          "es": "Pentecostés",
+          "icon": "🕊️",
+          "anchor": "¡<b>pff</b>! 😒 + ingsten",
+          "tip": "Empieza con el «¡pff!» de fastidio y sigue sin pausa: pf-íngstən."
+        },
+        {
+          "de": "Kopf",
+          "ipa": "kɔpf",
+          "say": "kopf",
+          "es": "cabeza",
+          "icon": "🧠",
+          "anchor": "<b>cop</b>a 🏆 + f",
+          "tip": "Di «copa» sin la a y muerde el labio: kopf. La p y la f, casi a la vez."
+        },
+        {
+          "de": "zwölf",
+          "ipa": "tsvœlf",
+          "say": "tsvölf",
+          "es": "doce",
+          "icon": "🕛",
+          "anchor": "pi<b>zz</b>a 🍕 + völf",
+          "tip": "La «ts» de pizza, una v de verdad (dientes en el labio) y ö: tsvölf. ¡Doce pizzas!"
+        },
+        {
+          "de": "Knie",
+          "ipa": "kniː",
+          "say": "knii",
+          "es": "rodilla",
+          "icon": "🦵",
+          "anchor": "té<b>cni</b>co 🔧",
+          "tip": "La «cni» de técnico, con la i larga: knii. Si te comes la k, nadie te entiende."
+        },
+        {
+          "de": "Spanien",
+          "ipa": "ˈʃpaːni̯ən",
+          "say": "shpáaniən",
+          "es": "España",
+          "icon": "🇪🇸",
+          "anchor": "<s>es</s>paña → <b>shp</b>áaniən",
+          "tip": "Ancla de aviso: sin la «es» de España. Empieza con «shp» y la a larga."
+        },
+        {
+          "de": "Stress",
+          "ipa": "ʃtʁɛs",
+          "say": "shtres",
+          "es": "estrés",
+          "icon": "😫",
+          "anchor": "<s>es</s>trés → <b>shtres</b>",
+          "tip": "Ancla de aviso: la misma palabra, sin «e» delante y con sh: shtres."
+        },
+        {
+          "de": "Wespe",
+          "ipa": "ˈvɛspə",
+          "say": "véspə",
+          "es": "avispa",
+          "icon": "🐝",
+          "anchor": "<b>Vesp</b>a 🛵",
+          "tip": "Vespa significa «avispa» en italiano. sp en medio = sp. La v, con los dientes en el labio."
+        },
+        {
+          "de": "Kiste",
+          "ipa": "ˈkɪstə",
+          "say": "kístə",
+          "es": "caja",
+          "icon": "📦",
+          "anchor": "<b>quist</b>e 😬",
+          "tip": "Una caja, no un quiste. st en medio = st normal, y la e final, ə relajada."
+        },
+        {
+          "de": "nichts",
+          "ipa": "nɪçts",
+          "say": "niçts",
+          "es": "nada",
+          "icon": "🫙",
+          "anchor": "<b>ni</b> + bufido 🐱 + pi<b>zz</b>a",
+          "tip": "«Ni», el soplido de gato de ich y la «ts» de pizza: niçts."
+        }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        { "q": "Herbst", "es": "otoño" },
+        { "q": "jetzt", "es": "ahora" },
+        { "q": "nichts", "es": "nada" },
+        { "q": "Angst", "es": "miedo" },
+        { "q": "Pfingsten", "es": "Pentecostés" },
+        { "q": "Kopfschmerzen", "es": "dolor de cabeza" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Dónde se esconden los montones",
+      "title_de": "Wo die Konsonantenberge stecken",
+      "icon": "🗺️",
+      "head": ["Dónde", "Grupo", "Se dice", "Ejemplos"],
+      "rows": [
+        ["al principio", "schl, schm, schn, schr, schw", "<code>shl</code>, <code>shm</code>, <code>shn</code>, <code>shr</code>, <code>shv</code>", "Schlüssel, schmecken, Schnee, Schrank, Schwester"],
+        ["al principio", "str, spr", "<code>shtr</code>, <code>shpr</code>", "Straße, Strand, sprechen, Sprache"],
+        ["al principio", "kn, pfl, zw", "<code>kn</code>, <code>pfl</code>, <code>tsv</code>", "Knie, Pflanze, zwei, zwölf"],
+        ["al final", "-st, -nst, -ngst", "<code>st</code>, <code>nst</code>, <code>ngst</code>", "Gast, Kunst, Angst"],
+        ["al final", "-bst, -rbst", "<code>pst</code>, <code>rpst</code>", "Obst, selbst, Herbst"],
+        ["al final", "-tzt, -chts", "<code>tst</code>, <code>çts</code>", "jetzt, nichts, rechts"],
+        ["al final", "-pf, -mpf", "<code>pf</code>, <code>mpf</code>", "Kopf, Kampf, Strumpf"],
+        ["verbo con du", "-lfst, -mpfst, -chst", "<code>lfst</code>, <code>mpfst</code>, <code>çst</code>", "du hilfst, du kämpfst, du sprichst"],
+        ["en medio", "st, sp", "<code>st</code>, <code>sp</code>", "Fenster, Kiste, Wespe"],
+        ["pieza nueva", "St-, Sp-", "<code>sht</code>, <code>shp</code>", "verstehen, Bahnsteig, Beispiel"]
+      ],
+      "note": "La regla de oro: <b>ninguna vocal que no esté escrita</b>. Si la e no aparece, no la digas.",
+      "note_de": "Goldene Regel: Sprich keinen Vokal, der nicht geschrieben ist."
+    },
+    {
+      "t": "pairs",
+      "title": "Una consonante lo cambia todo",
+      "title_de": "Ein Konsonant ändert alles",
+      "icon": "👯",
+      "items": [
+        {
+          "a": { "de": "nicht", "ipa": "nɪçt", "say": "niçt", "es": "no", "icon": "🙅" },
+          "b": { "de": "nichts", "ipa": "nɪçts", "say": "niçts", "es": "nada", "icon": "🫙" },
+          "tip": "«Ich weiß nicht» = no lo sé; «Ich weiß nichts» = no sé nada."
+        },
+        {
+          "a": { "de": "recht", "ipa": "ʁɛçt", "say": "reçt", "es": "razón (Du hast recht)", "icon": "✅" },
+          "b": { "de": "rechts", "ipa": "ʁɛçts", "say": "reçts", "es": "a la derecha", "icon": "➡️" },
+          "tip": "«Du hast recht» = tienes razón. Con una s más, giras a la derecha."
+        },
+        {
+          "a": { "de": "Durst", "ipa": "dʊʁst", "say": "durst", "es": "sed", "icon": "🥤" },
+          "b": { "de": "Wurst", "ipa": "vʊʁst", "say": "vurst", "es": "salchicha", "icon": "🌭" },
+          "tip": "«Ich habe Durst» = tengo sed. «Ich habe Wurst» = tengo salchicha."
+        },
+        {
+          "a": { "de": "Katze", "ipa": "ˈkatsə", "say": "kátsə", "es": "gato", "icon": "🐱" },
+          "b": { "de": "Kasse", "ipa": "ˈkasə", "say": "kásə", "es": "caja (para pagar)", "icon": "🧾" },
+          "tip": "Sin la t, en el súper vas a pagar al gato."
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Im <der>Herbst</der> esse ich viel <das>Obst</das>.", "say": "im herpst ésə iç fiil oopst", "es": "En otoño como mucha fruta.", "icon": "🍂" },
+        { "de": "Ich habe jetzt keine Zeit.", "say": "iç háabə yetst káinə tsait", "es": "Ahora no tengo tiempo.", "icon": "⏰" },
+        { "de": "Das macht nichts!", "say": "das majt niçts", "es": "¡No pasa nada!", "icon": "👌" },
+        { "de": "Ich habe <pl>Kopfschmerzen</pl>.", "say": "iç háabə kópfshmertsən", "es": "Me duele la cabeza.", "icon": "🤕" },
+        { "de": "Sprichst du Deutsch?", "say": "shpriçst du doich?", "es": "¿Hablas alemán?", "icon": "🗣️" },
+        { "de": "Hilfst du mir?", "say": "hilfst du miia?", "es": "¿Me ayudas?", "icon": "🤝" },
+        { "de": "Hast du Angst?", "say": "hast du angst?", "es": "¿Tienes miedo?", "icon": "😱" },
+        { "de": "Wo sind meine <pl>Strümpfe</pl>?", "say": "voo <u>s</u>int máinə shtrümpfə?", "es": "¿Dónde están mis calcetines?", "icon": "🧦" },
+        { "de": "Ich muss jetzt zum <der>Arzt</der>.", "say": "iç mus yetst tsum aatst", "es": "Ahora tengo que ir al médico.", "icon": "🩺" },
+        { "de": "Der Zug fährt von Gleis zwölf.", "say": "deea tsuuk feeat fon glais tsvölf", "es": "El tren sale del andén doce.", "icon": "🚆" },
+        { "de": "Zu Pfingsten fahren wir nach Spanien.", "say": "tsu pfíngstən fáarən viia naaj shpáaniən", "es": "En Pentecostés vamos a España.", "icon": "🕊️" },
+        { "de": "Am liebsten esse ich <die>Wurst</die> mit <der>Senf</der>.", "say": "am líipstən ésə iç vurst mit <u>s</u>enf", "es": "Lo que más me gusta es la salchicha con mostaza.", "icon": "🌭" },
+        { "de": "Verstehst du das?", "say": "feashtéest du das?", "es": "¿Entiendes esto?", "icon": "💡" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        {
+          "bad": "Spanien → <code>espáaniən</code>",
+          "good": "<code>shpáaniən</code>",
+          "why": "Nada de «e» delante de s + consonante. Arranca con «shp».",
+          "why_de": "Kein e vor sp."
+        },
+        {
+          "bad": "Herbst → <code>hérbeste</code>",
+          "good": "<code>herpst</code>",
+          "why": "Una sola sílaba: ni vocal en medio ni al final. Y la b suena p.",
+          "why_de": "Herbst hat eine Silbe."
+        },
+        {
+          "bad": "Knie → <code>nii</code>",
+          "good": "<code>knii</code>",
+          "why": "La k suena, como en «técnico».",
+          "why_de": "Das k spricht man mit."
+        },
+        {
+          "bad": "Pferd → <code>feeat</code>",
+          "good": "<code>pfeeat</code>",
+          "why": "Sin la p dices «fährt» (conduce). pf = p y f casi a la vez.",
+          "why_de": "Ohne p klingt es wie „fährt“."
+        },
+        {
+          "bad": "jetzt → <code>yes</code>",
+          "good": "<code>yetst</code>",
+          "why": "En español se comen las consonantes finales; en alemán suena todo: t + s + t.",
+          "why_de": "Alle Konsonanten am Ende sprechen."
+        },
+        {
+          "bad": "nichts → <code>nis</code>",
+          "good": "<code>niçts</code>",
+          "why": "Tres sonidos tras la i: el soplido ç, la t y la s.",
+          "why_de": "nichts = ç + t + s."
+        },
+        {
+          "bad": "Kopf → <code>kof</code>",
+          "good": "<code>kopf</code>",
+          "why": "Sin la p suena a otra cosa. Labios cerrados un instante y luego f.",
+          "why_de": "Das p in pf nicht vergessen."
+        },
+        {
+          "bad": "Strumpf → <code>estrúmpefe</code>",
+          "good": "<code>shtrumpf</code>",
+          "why": "Tres trampas en una: «e» delante, s en vez de sh y vocales que no están escritas.",
+          "why_de": "Kein e am Anfang, kein e am Ende."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Me duele todo",
+      "title_de": "Mir tut alles weh",
+      "lines": [
+        { "who": "Lena", "de": "Hey! Du siehst nicht gut aus. Was ist los?", "say": "hei! du <u>s</u>iist niçt guut aus. vas ist loos?", "es": "¡Eh! No tienes buena cara. ¿Qué pasa?" },
+        { "who": "Tú", "de": "Ich habe Kopfschmerzen und Halsschmerzen.", "say": "iç háabə kópfshmertsən unt hálsshmertsən", "es": "Me duele la cabeza y la garganta." },
+        { "who": "Lena", "de": "Typisch Herbst! Geh jetzt zum Arzt.", "say": "tüüpish herpst! guee yetst tsum aatst", "es": "¡Típico del otoño! Vete al médico ya." },
+        { "who": "Tú", "de": "Jetzt? Aber ich habe noch nichts gemacht!", "say": "yetst? áaba iç háabə noj niçts gəmájt!", "es": "¿Ahora? ¡Pero si todavía no he hecho nada!" },
+        { "who": "Lena", "de": "Das macht nichts. Ich sage es Herrn Weber.", "say": "das majt niçts. iç <u>s</u>áagə es hern véeba", "es": "No pasa nada. Se lo digo al señor Weber." },
+        { "who": "Herr Weber", "de": "Gute Besserung! Und trinken Sie viel Tee.", "say": "gúutə bésərung! unt trínkən <u>s</u>ii fiil tee", "es": "¡Que se mejore! Y beba mucho té." },
+        { "who": "Tú", "de": "Danke! Zwölf Tassen Tee, versprochen!", "say": "dánkə! tsvölf tásən tee, feashprójən!", "es": "¡Gracias! Doce tazas de té, prometido." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Construye el montón desde el final",
+      "title_de": "Bau das Wort von hinten auf",
+      "items": [
+        { "es": "Empieza por <b>la cola</b>: de Herbst, di solo <code>st</code>.", "de": "Fang hinten an: nur st." },
+        { "es": "Añade una consonante por delante: <code>pst</code>. Luego otra: <code>rpst</code>. Sin vocales en medio.", "de": "Dann pst, dann rpst." },
+        { "es": "Ahora la palabra entera: <code>herpst</code>. Repite 3 veces, cada vez más rápido.", "de": "Jetzt das ganze Wort, dreimal, immer schneller." },
+        { "es": "Haz lo mismo con el principio: <code>r</code> → <code>tr</code> → <code>shtr</code> → <code>shtrumpf</code>.", "de": "Am Anfang genauso: r, tr, schtr, Strumpf." },
+        { "es": "Mano en la barbilla: si baja entre consonantes, se te ha colado una vocal. Grábate y compara con los QR.", "de": "Hand ans Kinn, aufnehmen und vergleichen." }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas",
+      "title_de": "Zungenbrecher",
+      "items": [
+        {
+          "de": "Fischers Fritz fischt frische Fische, frische Fische fischt Fischers Fritz.",
+          "say": "físhas frits fisht fríshə físhə, fríshə físhə fisht físhas frits",
+          "es": "Fritz, el del pescador, pesca peces frescos."
+        },
+        {
+          "de": "Zwischen zwei Zwetschgenzweigen sitzen zwei zwitschernde Schwalben.",
+          "say": "tsvíshən tsvai tsvéchgəntsvaigən <u>s</u>ítsən tsvai tsvíchandə shválbən",
+          "es": "Entre dos ramas de ciruelo hay dos golondrinas que pían."
+        },
+        {
+          "de": "Blaukraut bleibt Blaukraut und Brautkleid bleibt Brautkleid.",
+          "say": "bláukraut blaipt bláukraut unt bráutklait blaipt bráutklait",
+          "es": "La lombarda sigue siendo lombarda y el vestido de novia, vestido de novia."
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El tren de consonantes",
+      "title_de": "Der Konsonantenzug",
+      "es": "Imagina cada consonante como un vagón 🚃. En alemán van <b>enganchados</b>, sin vagón-vocal entre medias. Si te atascas, monta el tren <b>desde la cola</b>: <code>st</code> → <code>pst</code> → <code>rpst</code> → <code>herpst</code>. Y recuerda: <mark>una sílaba alemana puede llevar cinco vagones</mark>, pero solo una locomotora: la vocal.",
+      "de": "Konsonanten sind Waggons: Sie hängen direkt zusammen. Bau das Wort von hinten auf."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Cuántas sílabas?",
+      "title_de": "Wie viele Silben?",
+      "icon": "🔢",
+      "es": "Cuenta las vocales que suenan (no las consonantes) y rodea el número de sílabas.",
+      "de": "Wie viele Silben hat das Wort? Kreise ein.",
+      "items": [
+        { "q": "Herbst → [1|2|3]", "a": "1" },
+        { "q": "Obst → [1|2|3]", "a": "1" },
+        { "q": "Pfingsten → [1|2|3]", "a": "2" },
+        { "q": "Kopfschmerzen → [1|2|3]", "a": "3" },
+        { "q": "jetzt → [1|2|3]", "a": "1" },
+        { "q": "Deutschland → [1|2|3]", "a": "2" },
+        { "q": "Strümpfe → [1|2|3]", "a": "2" },
+        { "q": "zwölf → [1|2|3]", "a": "1" },
+        { "q": "Fenster → [1|2|3]", "a": "2" },
+        { "q": "schnellsten → [1|2|3]", "a": "2" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿sht o st?",
+      "title_de": "scht oder st?",
+      "icon": "🗂️",
+      "es": "¿La st o sp está al principio de una pieza (<code>sht</code>, <code>shp</code>) o en medio / al final (<code>st</code>, <code>sp</code>)? Di cada palabra y escríbela en su columna.",
+      "de": "Sag jedes Wort laut und ordne es zu.",
+      "cats": [
+        { "name": "🤫 sht / shp", "words": ["Stadt", "Sport", "verstehen", "Bahnsteig", "Spanien", "Aussprache", "Frühstück", "Beispiel"] },
+        { "name": "🐍 st / sp", "words": ["Fenster", "Kiste", "Wespe", "Herbst", "Obst", "erste", "Gast", "Liste"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une palabra y sonido",
+      "title_de": "Verbinde Wort und Klang",
+      "icon": "🔗",
+      "es": "Une cada palabra con su pronunciación figurada.",
+      "de": "Verbinde jedes Wort mit seiner Aussprache.",
+      "pairs": [
+        ["Herbst", "<code>herpst</code>"],
+        ["Obst", "<code>oopst</code>"],
+        ["jetzt", "<code>yetst</code>"],
+        ["nichts", "<code>niçts</code>"],
+        ["Kopf", "<code>kopf</code>"],
+        ["zwölf", "<code>tsvölf</code>"],
+        ["Strumpf", "<code>shtrumpf</code>"],
+        ["Angst", "<code>angst</code>"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Escribe cómo suena",
+      "title_de": "Schreib, wie es klingt",
+      "icon": "✍️",
+      "es": "Escribe la pronunciación figurada. Sin vocales de más: solo las que están escritas.",
+      "de": "Schreib die Aussprache auf.",
+      "items": [
+        { "q": "🎨 Kunst → ____", "a": "kunst" },
+        { "q": "🕊️ Pfingsten → ____", "a": "pfíngstən" },
+        { "q": "🇩🇪 Deutschland → ____", "a": "dóichlant" },
+        { "q": "🤝 du hilfst → ____", "a": "du hilfst" },
+        { "q": "🚪 Schrank → ____", "a": "shrank" },
+        { "q": "🐴 Pferd → ____", "a": "pfeeat" },
+        { "q": "🦵 Knie → ____", "a": "knii" },
+        { "q": "🏎️ am schnellsten → ____", "a": "am shnélstən" },
+        { "q": "🫐 Zwetschge → ____", "a": "tsvéchgə" },
+        { "q": "🐝 Wespe → ____", "a": "véspə" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Cuál suena alemán?",
+      "title_de": "Was klingt deutsch?",
+      "icon": "👂",
+      "es": "Rodea la pronunciación correcta. Las otras tienen vocales de más o letras perdidas.",
+      "de": "Kreise die richtige Aussprache ein.",
+      "items": [
+        { "q": "Herbst → [hérbest|herpst]", "a": "herpst" },
+        { "q": "Spanien → [espáaniən|shpáaniən]", "a": "shpáaniən" },
+        { "q": "Knie → [nii|knii|kanii]", "a": "knii" },
+        { "q": "Pferd → [feeat|pfeeat|péfeeat]", "a": "pfeeat" },
+        { "q": "jetzt → [yes|yetst|yétsete]", "a": "yetst" },
+        { "q": "Obst → [oopst|óbeste]", "a": "oopst" },
+        { "q": "Stress → [estrés|shtres]", "a": "shtres" },
+        { "q": "zwölf → [tsvölf|sólef|tsuvölf]", "a": "tsvölf" },
+        { "q": "Kopf → [kof|kopf|kópef]", "a": "kopf" },
+        { "q": "nichts → [nis|niçts|níjtes]", "a": "niçts" }
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte. Pista: en los compuestos manda la primera pieza; ver- y ge- nunca son fuertes.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        { "syl": ["Kopf", "schmer", "zen"], "s": 0, "es": "dolor de cabeza" },
+        { "syl": ["Pfings", "ten"], "s": 0, "es": "Pentecostés" },
+        { "syl": ["Deutsch", "land"], "s": 0, "es": "Alemania" },
+        { "syl": ["Bahn", "steig"], "s": 0, "es": "andén" },
+        { "syl": ["ver", "ste", "hen"], "s": 1, "es": "entender" },
+        { "syl": ["Früh", "stück"], "s": 0, "es": "desayuno" },
+        { "syl": ["Bei", "spiel"], "s": 0, "es": "ejemplo" },
+        { "syl": ["Aus", "spra", "che"], "s": 0, "es": "pronunciación" },
+        { "syl": ["Zwetsch", "ge"], "s": 0, "es": "ciruela" },
+        { "syl": ["Ge", "schenk"], "s": 1, "es": "regalo" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Completa los huecos. En la última columna escribe el montón final tal como suena.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Alemán", "Español", "Suena", "Montón final"],
+      "rows": [
+        ["Herbst", "otoño", "?herpst", "?rpst"],
+        ["Obst", "?fruta", "oopst", "?pst"],
+        ["?Angst", "miedo", "angst", "ngst"],
+        ["jetzt", "?ahora", "?yetst", "tst"],
+        ["Kunst", "arte", "?kunst", "?nst"],
+        ["?nichts", "nada", "niçts", "?çts"],
+        ["Kopf", "?cabeza", "?kopf", "pf"],
+        ["Strumpf", "media", "?shtrumpf", "?mpf"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En alemán una palabra puede tener cinco consonantes seguidas.", "a": true },
+        { "q": "«Herbst» tiene dos sílabas.", "a": false, "why": "una sola: <code>herpst</code>" },
+        { "q": "Delante de «Spanien» hay que decir una «e» de apoyo.", "a": false, "why": "nada de e: <code>shpáaniən</code>" },
+        { "q": "En «Knie» la k se pronuncia.", "a": true },
+        { "q": "pf son dos sonidos con una vocal en medio: «pe-fe».", "a": false, "why": "un solo golpe: <code>pf</code>" },
+        { "q": "En «Fenster», st suena como en español.", "a": true },
+        { "q": "En «verstehen», st suena <code>sht</code> porque ahí empieza la pieza stehen.", "a": true },
+        { "q": "«nicht» y «nichts» significan lo mismo.", "a": false, "why": "nicht = no; nichts = nada" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Del infinitivo al «du»",
+      "title_de": "Vom Infinitiv zur du-Form",
+      "icon": "🏭",
+      "es": "Escribe la forma con du y cómo suena. ¡Cuidado con los cambios de vocal (e → i, a → ä)!",
+      "de": "Schreib die du-Form und die Aussprache.",
+      "items": [
+        { "q": "helfen (ayudar) → du …", "a": "du hilfst (<code>du hilfst</code>)" },
+        { "q": "sprechen (hablar) → du …", "a": "du sprichst (<code>du shpriçst</code>)" },
+        { "q": "kämpfen (luchar) → du …", "a": "du kämpfst (<code>du kempfst</code>)" },
+        { "q": "waschen (lavar) → du …", "a": "du wäschst (<code>du veshst</code>)" },
+        { "q": "trinken (beber) → du …", "a": "du trinkst (<code>du trinkst</code>)" },
+        { "q": "denken (pensar) → du …", "a": "du denkst (<code>du denkst</code>)" },
+        { "q": "schimpfen (regañar, quejarse) → du …", "a": "du schimpfst (<code>du shimpfst</code>)" },
+        { "q": "tanzen (bailar) → du …", "a": "du tanzt (<code>du tantst</code>)" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la pronunciación",
+      "title_de": "Korrigiere die Aussprache",
+      "icon": "🩹",
+      "es": "Cada pronunciación figurada tiene un fallo de hispanohablante. Escríbela bien.",
+      "de": "Jede Aussprache hat einen Fehler. Korrigiere sie.",
+      "items": [
+        { "q": "Spanien → <code>espáaniən</code>", "a": "shpáaniən" },
+        { "q": "Herbst → <code>hérbəst</code>", "a": "herpst" },
+        { "q": "Knie → <code>nii</code>", "a": "knii" },
+        { "q": "Pferd → <code>feeat</code>", "a": "pfeeat" },
+        { "q": "jetzt → <code>yes</code>", "a": "yetst" },
+        { "q": "Strumpf → <code>estrúmpəf</code>", "a": "shtrumpf" },
+        { "q": "Fenster → <code>fénshta</code>", "a": "fénsta (st en medio = st)" },
+        { "q": "verstehen → <code>feastéeən</code>", "a": "feashtéeən (empieza la pieza stehen)" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras, escribe la frase y léela sin meter vocales.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "nichts / Ich / jetzt / esse", "a": "Ich esse jetzt nichts." },
+        { "q": "du / Sprichst / Deutsch / ?", "a": "Sprichst du Deutsch?" },
+        { "q": "Kopfschmerzen / habe / Ich", "a": "Ich habe Kopfschmerzen." },
+        { "q": "ist / Herbst / es / Im / kalt", "a": "Im Herbst ist es kalt." },
+        { "q": "mir / du / Hilfst / ?", "a": "Hilfst du mir?" },
+        { "q": "macht / Das / nichts", "a": "Das macht nichts." },
+        { "q": "zum / jetzt / muss / Ich / Arzt", "a": "Ich muss jetzt zum Arzt." }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada línea 3 veces (despacio, normal, rápido) y marca una casilla cada vez. Mano en la barbilla: ¡que no baje!",
+      "de": "Lies jede Zeile dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        { "q": "Herbst, Obst, Angst", "say": "herpst, oopst, angst" },
+        { "q": "jetzt oder nie", "say": "yetst óoda nii" },
+        { "q": "Ich weiß nichts.", "say": "iç vais niçts" },
+        { "q": "Sprichst du Deutsch?", "say": "shpriçst du doich?" },
+        { "q": "zwölf Zwetschgen", "say": "tsvölf tsvéchgən" },
+        { "q": "Ich habe Kopfschmerzen.", "say": "iç háabə kópfshmertsən" },
+        { "q": "Verstehst du das?", "say": "feashtéest du das?" },
+        { "q": "Fischers Fritz fischt frische Fische.", "say": "físhas frits fisht fríshə físhə" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán (los sustantivos, con su artículo). Después dilo en voz alta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        { "q": "el otoño", "a": "<der>der Herbst</der> (<code>deea herpst</code>)" },
+        { "q": "la fruta", "a": "<das>das Obst</das> (<code>das oopst</code>)" },
+        { "q": "ahora", "a": "jetzt (<code>yetst</code>)" },
+        { "q": "nada", "a": "nichts (<code>niçts</code>)" },
+        { "q": "doce", "a": "zwölf (<code>tsvölf</code>)" },
+        { "q": "el miedo", "a": "<die>die Angst</die> (<code>dii angst</code>)" },
+        { "q": "¿Hablas alemán?", "a": "Sprichst du Deutsch? (<code>shpriçst du doich</code>)" },
+        { "q": "Me duele la cabeza.", "a": "Ich habe Kopfschmerzen. (<code>iç háabə kópfshmertsən</code>)" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y caza los montones",
+      "title_de": "Lies und finde die Konsonantenberge",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta, sin meter vocales. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Herbst in Berlin",
+      "text": [
+        "Im Herbst ist Berlin grau und kalt. Lena hat Kopfschmerzen und geht zum Arzt. Der Arzt sagt: „Trinken Sie viel Tee und essen Sie Obst!“",
+        "Jonas hilft ihr: Er kauft zwölf Äpfel und zwei Kilo Zwetschgen. Lena lacht: „Jetzt habe ich keine Angst mehr vor dem Herbst!“"
+      ],
+      "items": [
+        { "q": "¿Qué le pasa a Lena?", "a": "Le duele la cabeza (Kopfschmerzen)." },
+        { "q": "¿Cuántas manzanas compra Jonas?", "a": "Zwölf (<code>tsvölf</code>): doce." },
+        { "q": "Copia 3 palabras del texto con un montón de consonantes al final.", "a": "Herbst, Obst, Arzt, jetzt, Angst (tres cualesquiera; también valen hilft o kauft)." },
+        { "q": "Lena va al médico.", "tf": true, "a": true },
+        { "q": "El médico le dice que coma salchicha.", "tf": true, "a": false, "why": "le dice Obst (fruta)" },
+        { "q": "En «Zwetschgen» hay que decir una e entre ts y v.", "tf": true, "a": false, "why": "todo pegado: <code>tsvéchgən</code>" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de montones",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cada vez que encuentres una, dila en voz alta sin meter vocales.",
+      "de": "Finde die 10 Wörter und sag sie laut.",
+      "words": ["Herbst", "Obst", "Angst", "jetzt", "nichts", "Kopf", "Strumpf", "zwölf", "Kunst", "Pfingsten"],
+      "clues": [
+        "Herbst · otoño",
+        "Obst · fruta",
+        "Angst · miedo",
+        "jetzt · ahora",
+        "nichts · nada",
+        "Kopf · cabeza",
+        "Strumpf · media, calcetín",
+        "zwölf · doce",
+        "Kunst · arte",
+        "Pfingsten · Pentecostés"
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe 3 frases con palabras de esta ficha. Léelas en voz alta y grábate: ¿se ha colado alguna vocal?",
+      "de": "Schreib drei Sätze und nimm dich auf.",
+      "items": [
+        { "q": "Di qué te duele (Kopfschmerzen, Halsschmerzen…).", "lines": 2, "a": "Ej.: Ich habe Kopfschmerzen und Halsschmerzen." },
+        { "q": "¿Qué haces en otoño? Usa Herbst y Obst.", "lines": 2, "a": "Ej.: Im Herbst esse ich viel Obst." },
+        { "q": "Pregunta algo a un amigo con du + -st (sprichst, hilfst…).", "lines": 2, "a": "Ej.: Hilfst du mir jetzt?" }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "No meto «e» delante de s + consonante: <code>shpáaniən</code>, <code>shtres</code>.", "de": "Ich sage Spanien ohne e am Anfang." },
+    { "es": "Digo los montones finales sin vocal: <code>herpst</code>, <code>oopst</code>, <code>yetst</code>.", "de": "Ich spreche Herbst, Obst und jetzt ohne Extra-Vokal." },
+    { "es": "Pronuncio todas las letras de kn, pfl y zw: <code>knii</code>, <code>tsvölf</code>.", "de": "Ich spreche kn, pfl und zw richtig." },
+    { "es": "Hago pf y tsch de un solo golpe: <code>kopf</code>, <code>doich</code>.", "de": "pf und tsch sind für mich ein Laut." },
+    { "es": "Sé cuándo st en medio suena st (Fenster) y cuándo sht (verstehen).", "de": "Ich weiß, wann st wie st oder scht klingt." },
+    { "es": "Construyo las palabras difíciles desde el final.", "de": "Schwierige Wörter baue ich von hinten auf." }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "id": "A1-18",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "NICHT O KEIN",
+  "file_title": "Nicht o kein",
+  "subtitle": "nicht oder kein? · las dos maneras de decir «no»",
+  "icon": "🙅",
+  "map": {
+    "center": "¿Niegas un sustantivo con <b>ein</b> o sin artículo? → <b>kein</b>. ¿Todo lo demás? → <b>nicht</b>.",
+    "listen": "Nein, das ist nicht mein Problem.",
+    "nodes": [
+      { "title": "kein + sustantivo", "icon": "🚫", "color": "red", "items": ["ein Hund → <der>kein Hund</der>", "Zeit → <die>keine Zeit</die>", "Kinder → <pl>keine Kinder</pl>"] },
+      { "title": "nicht + verbo", "icon": "😴", "color": "blue", "items": ["Jonas kocht <b>nicht</b>.", "Ich verstehe das <b>nicht</b>.", "<i>nicht va al final</i>"] },
+      { "title": "nicht + adjetivo", "icon": "💶", "color": "green", "items": ["Das ist <b>nicht</b> teuer.", "Ich bin <b>nicht</b> müde.", "<i>nicht va delante</i>"] },
+      { "title": "nicht + der / nombre", "icon": "👤", "color": "purple", "items": ["Das ist <b>nicht</b> <der>der Chef</der>.", "Das ist <b>nicht</b> Jonas.", "Ich wohne <b>nicht</b> in Berlin."] },
+      { "title": "nein = no (solo)", "icon": "🙅", "color": "orange", "items": ["Kommst du? – <b>Nein</b>.", "<b>Nein</b>, danke!", "<i>no niega dentro de la frase</i>"] },
+      { "title": "doch = ¡que sí!", "icon": "💪", "color": "teal", "items": ["Kommst du nicht?", "– <b>Doch!</b> = ¡Sí, sí voy!", "<i>sí a una pregunta negativa</i>"], "art": "😤" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich habe nicht Zeit.", "Ich nicht verstehe."],
+      "good": ["Ich habe <die>keine Zeit</die>.", "Ich verstehe <b>nicht</b>."],
+      "note": "«No tengo tiempo» → keine Zeit. Y nicht no va delante del verbo como el «no» español."
+    },
+    "mini": {
+      "es": "¿nicht o kein?",
+      "de": "nicht oder kein?",
+      "items": [
+        { "q": "🐕 Das ist ___ Hund.", "a": "kein" },
+        { "q": "💶 Das ist ___ teuer.", "a": "nicht" },
+        { "q": "😴 Jonas arbeitet ___.", "a": "nicht" },
+        { "q": "⏰ Ich habe ___ Zeit.", "a": "keine" },
+        { "q": "👔 Das ist ___ der Chef.", "a": "nicht" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Tres palabras para un solo «no»",
+      "title_de": "Drei Wörter für Nein",
+      "icon": "🔎",
+      "es": "En español todo se niega con <b>no</b>: «<i>no</i>, gracias», «<i>no</i> trabajo», «<i>no</i> tengo coche». El alemán reparte ese trabajo entre tres palabras: <b>nein</b> (la respuesta suelta), <b>kein</b> (para sustantivos, → A1-17) y <b>nicht</b> (para todo lo demás). Y tiene un cuarto comodín, <b>doch</b>, para llevar la contraria. <mark>La gran pregunta es siempre: ¿nicht o kein?</mark>",
+      "de": "Auf Deutsch gibt es nein, nicht und kein. Und doch für ein Ja nach einer negativen Frage.",
+      "formula": ["*nein* = no (respuesta)", "*kein* + sustantivo", "*nicht* = no (todo lo demás)", "*doch* = ¡que sí!"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · kein: sustantivo con ein o sin artículo",
+      "title_de": "kein: Nomen mit ein oder ohne Artikel",
+      "icon": "🚫",
+      "color": "red",
+      "es": "Si en la frase positiva hay <b>ein / eine</b> o el sustantivo va <b>sin artículo</b>, la negación es <mark>kein / keine</mark>: el ein se convierte en kein. Es una sola palabra que hace de «no» y de artículo a la vez. <i>Piensa en «ningún»: «no tengo tiempo» = «tengo ningún tiempo» → keine Zeit.</i>",
+      "de": "ein → kein. Ohne Artikel → kein.",
+      "formula": ["*ein* Auto → *kein* Auto", "Zeit → *keine* Zeit", "Kinder → *keine* Kinder"],
+      "examples": [
+        { "de": "Ich habe <das>kein Auto</das>.", "say": "iç háabə kain áuto", "es": "No tengo coche.", "icon": "🚗" },
+        { "de": "Ich habe <die>keine Zeit</die>.", "say": "iç háabə káinə tsait", "es": "No tengo tiempo.", "icon": "⏰" },
+        { "de": "Lena trinkt <das>kein Bier</das>.", "say": "léena trinkt kain biia", "es": "Lena no bebe cerveza.", "icon": "🍺" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · nicht: todo lo demás",
+      "title_de": "nicht: alles andere",
+      "icon": "✋",
+      "color": "blue",
+      "es": "<b>nicht</b> niega <mark>verbos, adjetivos, lugares, nombres propios y sustantivos con der/die/das</mark> (o con mein, dein…, → A1-25). Si el sustantivo ya tiene su artículo determinado, no puedes «convertirlo» en kein: lo dejas como está y añades nicht. <i>der Chef → nicht der Chef; ein Chef → kein Chef.</i>",
+      "de": "nicht negiert Verben, Adjektive, Orte, Namen und Nomen mit der, die, das.",
+      "formula": ["Das ist *nicht* teuer.", "Das ist *nicht* der Chef.", "Das ist *nicht* Jonas."],
+      "examples": [
+        { "de": "Die Wohnung ist <b>nicht</b> teuer.", "say": "dii vóonung ist niçt tóia", "es": "El piso no es caro.", "icon": "💶" },
+        { "de": "Das ist <b>nicht</b> <der>der Chef</der>.", "say": "das ist niçt deea shef", "es": "Ese no es el jefe.", "icon": "👔" },
+        { "de": "Das ist <b>nicht</b> Jonas, das ist Mehmet!", "say": "das ist niçt yóonas, das ist méemet!", "es": "¡Ese no es Jonas, es Mehmet!", "icon": "👀" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · ¿Dónde va nicht?",
+      "title_de": "Wo steht nicht?",
+      "icon": "📍",
+      "color": "green",
+      "es": "El «no» español va delante del verbo (<i>no</i> trabajo). El alemán es al revés: <mark>si niegas el verbo, nicht va al final de la frase</mark>, detrás del verbo y de palabras como das, heute o es: Ich arbeite heute <b>nicht</b>. Pero <b>nicht va delante</b> de un adjetivo (nicht teuer), de un lugar (nicht in Berlin) o de la palabra concreta que niegas. Las posiciones finas están en → A2-20.",
+      "de": "Verb verneinen: nicht am Ende. Sonst: nicht vor dem Adjektiv, vor dem Ort oder vor dem Wort.",
+      "formula": ["Ich arbeite heute *nicht*.", "Ich bin *nicht* müde.", "Ich wohne *nicht* in Berlin."],
+      "examples": [
+        { "de": "Jonas arbeitet heute <b>nicht</b>.", "say": "yóonas árbaitət hóitə niçt", "es": "Jonas no trabaja hoy.", "icon": "🛋️" },
+        { "de": "Ich verstehe das <b>nicht</b>.", "say": "iç feashtéeə das niçt", "es": "No lo entiendo.", "icon": "🤯" },
+        { "de": "Sophie wohnt <b>nicht</b> in Berlin.", "say": "<u>s</u>ofíi voont niçt in berlíin", "es": "Sophie no vive en Berlín.", "icon": "🏔️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · nein: la respuesta suelta",
+      "title_de": "nein: die Antwort",
+      "icon": "🙅",
+      "color": "orange",
+      "es": "<b>nein</b> es el «no» que <mark>contesta a una pregunta</mark> o rechaza algo. Va solo o al principio, separado por una coma: «Nein, danke». Nunca niega dentro de la frase: «Ich <s>nein</s> komme» no existe. <i>Si el español te pide dos «no» («No, no tengo tiempo»), el alemán te da dos palabras distintas: Nein, ich habe keine Zeit.</i>",
+      "de": "nein ist die Antwort auf eine Frage. Es steht allein oder am Anfang.",
+      "formula": ["Kommst du? – *Nein.*", "*Nein*, ich habe *keine* Zeit."],
+      "examples": [
+        { "de": "Kaffee? – <b>Nein</b>, danke!", "say": "káfe? nain, dánkə!", "es": "¿Café? – ¡No, gracias!", "icon": "☕" },
+        { "de": "<b>Nein</b>, ich komme <b>nicht</b>.", "say": "nain, iç kómə niçt", "es": "No, no voy.", "icon": "🏠" },
+        { "de": "<b>Nein</b>, ich habe <b>kein</b> Geld.", "say": "nain, iç háabə kain guelt", "es": "No, no tengo dinero.", "icon": "💸" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · doch: ¡que sí!",
+      "title_de": "doch: Ja nach einer negativen Frage",
+      "icon": "💪",
+      "color": "teal",
+      "es": "Si alguien te pregunta en <b>negativo</b> («¿No vienes?») y la respuesta es <b>sí</b>, en alemán no dices ja, sino <mark>doch</mark>. Es un «¡sí, claro que sí!» que corrige al otro. También sirve para llevar la contraria a una frase negativa: «Das ist nicht mein Problem.» – «<b>Doch!</b>» Si la respuesta es «no», usas nein, como siempre. Lo repasarás con las preguntas en → A1-19.",
+      "de": "Frage mit nicht oder kein, Antwort positiv: doch. Antwort negativ: nein.",
+      "formula": ["Kommst du nicht? – *Doch!* (sí voy)", "Kommst du nicht? – *Nein.* (no voy)"],
+      "examples": [
+        { "de": "Kommst du nicht? – <b>Doch</b>, ich komme!", "say": "komst du niçt? doj, iç kómə!", "es": "¿No vienes? – ¡Sí, sí que voy!", "icon": "🏃" },
+        { "de": "Hast du keine Zeit? – <b>Doch</b>!", "say": "hast du káinə tsait? doj!", "es": "¿No tienes tiempo? – ¡Claro que sí!", "icon": "⏰" },
+        { "de": "Bist du nicht müde? – <b>Nein</b>, gar nicht.", "say": "bist du niçt müüdə? nain, gaa niçt", "es": "¿No estás cansado? – No, nada.", "icon": "⚡" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · La prueba del ein",
+      "title_de": "Der ein-Test",
+      "icon": "🧪",
+      "color": "purple",
+      "es": "¿Dudas? Haz la prueba. Mira la frase <b>positiva</b>. ¿Hay un sustantivo con <b>ein</b> o sin artículo justo donde quieres el «no»? → <mark>cámbialo por kein</mark>. ¿Hay der/die/das, un nombre, un adjetivo o solo un verbo? → <mark>nicht</mark>. <i>Así: «Das ist ein Problem» → kein Problem. «Das ist das Problem» → nicht das Problem.</i>",
+      "de": "Positiver Satz mit ein oder ohne Artikel? → kein. Sonst → nicht.",
+      "formula": ["*ein* Problem → *kein* Problem", "*das* Problem → *nicht* das Problem"],
+      "examples": [
+        { "de": "Das ist <das>kein Problem</das>.", "say": "das ist kain probléem", "es": "No es ningún problema.", "icon": "👍" },
+        { "de": "Das ist <b>nicht</b> <das>das Problem</das>.", "say": "das ist niçt das probléem", "es": "Ese no es el problema.", "icon": "🤔" },
+        { "de": "Das ist <b>nicht</b> mein Problem.", "say": "das ist niçt main probléem", "es": "No es mi problema.", "icon": "🤷" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "¿Qué niego y con qué?",
+      "title_de": "Was verneine ich womit?",
+      "icon": "🧭",
+      "head": ["Lo que niegas", "Palabra", "Ejemplo", "Español"],
+      "rows": [
+        ["sustantivo con ein", "<b>kein / keine</b>", "Das ist <der>kein Hund</der>.", "No es un perro."],
+        ["sustantivo sin artículo", "<b>kein / keine</b>", "Ich habe <die>keine Zeit</die>.", "No tengo tiempo."],
+        ["plural", "<b>keine</b>", "Das sind <pl>keine Äpfel</pl>.", "No son manzanas."],
+        ["verbo", "<b>nicht</b> (al final)", "Jonas kocht nicht.", "Jonas no cocina."],
+        ["adjetivo", "<b>nicht</b> + adjetivo", "Das ist nicht teuer.", "No es caro."],
+        ["sustantivo con der/die/das", "<b>nicht</b> + der…", "Das ist nicht <der>der Chef</der>.", "Ese no es el jefe."],
+        ["nombre propio", "<b>nicht</b> + nombre", "Das ist nicht Jonas.", "Ese no es Jonas."],
+        ["lugar", "<b>nicht</b> + lugar", "Ich wohne nicht in Berlin.", "No vivo en Berlín."],
+        ["respuesta «no»", "<b>nein</b>", "Nein, danke.", "No, gracias."],
+        ["«sí» a una pregunta negativa", "<b>doch</b>", "Kommst du nicht? – Doch!", "¿No vienes? – ¡Que sí!"]
+      ],
+      "note": "Regla de bolsillo: <b>kein</b> = no + un/ningún + sustantivo. <b>nicht</b> = no + todo lo demás.",
+      "note_de": "kein vor Nomen mit ein oder ohne Artikel. nicht für alles andere."
+    },
+    {
+      "t": "compare",
+      "title": "nein, nicht, kein",
+      "title_de": "nein, nicht, kein",
+      "icon": "🔍",
+      "es": "Tres «no» con tres trabajos distintos.",
+      "de": "Drei Wörter, drei Aufgaben.",
+      "cols": [
+        { "head": "🙅 nein", "color": "orange", "items": ["contesta: Kommst du? – Nein.", "va solo o al principio", "= «no» de respuesta"] },
+        { "head": "✋ nicht", "color": "blue", "items": ["Ich komme nicht.", "Das ist nicht gut.", "= «no» dentro de la frase"] },
+        { "head": "🚫 kein", "color": "red", "items": ["Ich habe kein Auto.", "Das sind keine Kinder.", "= «no» + (un) sustantivo"] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Palabras para quejarse (con estilo)",
+      "title_de": "Wörter zum Meckern",
+      "icon": "😤",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "teuer", "es": "caro", "icon": "💶", "say": "tóia" },
+        { "de": "billig", "es": "barato", "icon": "🪙", "say": "bíliç" },
+        { "de": "müde", "es": "cansado", "icon": "😴", "say": "müüdə" },
+        { "de": "krank", "es": "enfermo", "icon": "🤒", "say": "krank" },
+        { "de": "arbeiten", "es": "trabajar", "icon": "💼", "say": "árbaitən" },
+        { "de": "kochen", "es": "cocinar", "icon": "🍳", "say": "kójən" },
+        { "de": "rauchen", "es": "fumar", "icon": "🚬", "say": "ráujən" },
+        { "de": "verstehen", "es": "entender", "icon": "🤯", "say": "feashtéeən" },
+        { "de": "<die>die Zeit</die>, -en", "es": "el tiempo", "icon": "⏰", "say": "dii tsait" },
+        { "de": "<das>das Geld</das> (sin pl.)", "es": "el dinero", "icon": "💸", "say": "das guelt" },
+        { "de": "<die>die Lust</die> (sin pl.)", "es": "las ganas", "icon": "🙃", "say": "dii lust" },
+        { "de": "<die>die Ahnung</die>, -en", "es": "la idea (de algo)", "icon": "🤷", "say": "dii áanung" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "Frases de supervivencia",
+      "es": "Con nicht y kein ya puedes sobrevivir en Alemania: <b>Ich verstehe das nicht.</b> (No lo entiendo) · <b>Keine Ahnung!</b> (¡Ni idea!) · <b>Kein Problem!</b> (¡No hay problema!) · <b>Ich habe keine Lust.</b> (No me apetece) · <b>Nicht schlecht!</b> (¡No está mal!) · <b>Gar nicht!</b> (¡Para nada!). <mark>Apréndelas como bloques, sin pensar.</mark>",
+      "de": "Ich verstehe das nicht. Keine Ahnung! Kein Problem! Ich habe keine Lust. Nicht schlecht! Gar nicht!"
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Keine Ahnung!", "say": "káinə áanung!", "es": "¡Ni idea!", "icon": "🤷" },
+        { "de": "Ich rauche nicht.", "say": "iç ráujə niçt", "es": "No fumo.", "icon": "🚭" },
+        { "de": "Das ist nicht schlecht!", "say": "das ist niçt shleçt!", "es": "¡No está mal!", "icon": "👌" },
+        { "de": "Ich habe keine Lust.", "say": "iç háabə káinə lust", "es": "No me apetece.", "icon": "🙃" },
+        { "de": "Herr Weber ist heute nicht im Büro.", "say": "her véeba ist hóitə niçt im büróo", "es": "El señor Weber no está hoy en la oficina.", "icon": "👔" },
+        { "de": "Der Zug kommt nicht. Typisch!", "say": "deea tsuuk komt niçt. túupish!", "es": "El tren no llega. ¡Típico!", "icon": "🚆" },
+        { "de": "Mehmet, das ist kein Döner, das ist eine Pizza!", "say": "méemet, das ist kain dööna, das ist áinə pítsa!", "es": "Mehmet, ¡esto no es un kebab, es una pizza!", "icon": "🍕" },
+        { "de": "Ich bin nicht krank, ich bin nur müde.", "say": "iç bin niçt krank, iç bin nuua müüdə", "es": "No estoy enfermo, solo cansado.", "icon": "😴" },
+        { "de": "Frau Schmidt ist nicht sehr nett.", "say": "frau shmit ist niçt <u>s</u>eea net", "es": "La señora Schmidt no es muy maja.", "icon": "🗑️" },
+        { "de": "Wir haben keine Milch. Jonas!", "say": "viia háabən káinə milç. yóonas!", "es": "No tenemos leche. ¡Jonas!", "icon": "🥛" },
+        { "de": "Das ist nicht mein Handy.", "say": "das ist niçt main héndi", "es": "Este no es mi móvil.", "icon": "📱" },
+        { "de": "Ist das nicht Sophie? – Doch!", "say": "ist das niçt <u>s</u>ofíi? doj!", "es": "¿Esa no es Sophie? – ¡Sí, es ella!", "icon": "👋" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "Ich habe nicht Zeit.", "good": "Ich habe <die>keine Zeit</die>.", "why": "Sustantivo sin artículo → kein. Es la trampa número uno de los hispanohablantes.", "why_de": "Nomen ohne Artikel: keine Zeit." },
+        { "bad": "Das ist nicht ein Hund.", "good": "Das ist <der>kein Hund</der>.", "why": "nicht + ein se funde en una sola palabra: kein.", "why_de": "nicht + ein = kein." },
+        { "bad": "Ich nicht verstehe.", "good": "Ich verstehe das nicht.", "why": "nicht no va delante del verbo como el «no» español. Si niegas el verbo, va al final.", "why_de": "nicht steht nicht vor dem Verb." },
+        { "bad": "Das ist kein teuer.", "good": "Das ist <b>nicht</b> teuer.", "why": "teuer es un adjetivo, no un sustantivo: nicht.", "why_de": "Adjektiv: nicht." },
+        { "bad": "Das ist kein Jonas.", "good": "Das ist <b>nicht</b> Jonas.", "why": "Los nombres propios se niegan con nicht.", "why_de": "Name: nicht." },
+        { "bad": "Kommst du nicht? – Ja!", "good": "Kommst du nicht? – <b>Doch!</b>", "why": "«Sí» a una pregunta negativa es doch. Ja aquí suena raro y confunde.", "why_de": "Positive Antwort auf eine negative Frage: doch." },
+        { "bad": "Ich nein komme.", "good": "Nein, ich komme nicht.", "why": "nein solo contesta: va suelto o al principio. Dentro de la frase, nicht.", "why_de": "nein steht allein." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "¿nicht o kein? En cuatro pasos",
+      "title_de": "nicht oder kein? In vier Schritten",
+      "color": "red",
+      "items": [
+        { "es": "Escribe primero la frase en <b>positivo</b>: Ich habe Zeit. / Das ist der Chef.", "de": "Schreib den Satz zuerst positiv." },
+        { "es": "¿Quieres negar un sustantivo con <b>ein</b> o <b>sin artículo</b>? → cámbialo por <b>kein / keine</b>: Ich habe <b>keine</b> Zeit.", "de": "ein oder kein Artikel: kein." },
+        { "es": "¿Es otra cosa (verbo, adjetivo, der/die/das, nombre, lugar)? → <b>nicht</b>: Das ist <b>nicht</b> der Chef.", "de": "Sonst: nicht." },
+        { "es": "Coloca nicht: <b>delante</b> de lo que niegas o, si niegas el verbo, <b>al final</b>. Y si te preguntan en negativo y es que sí: <b>doch</b>.", "de": "nicht vor dem Wort oder am Ende. Ja nach negativer Frage: doch." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Jonas no tiene ganas",
+      "title_de": "Jonas hat keine Lust",
+      "lines": [
+        { "who": "Tú", "de": "Jonas, kochst du heute?", "say": "yóonas, kojst du hóitə?", "es": "Jonas, ¿cocinas tú hoy?" },
+        { "who": "Jonas", "de": "Nein, ich koche heute nicht. Ich habe keine Zeit.", "say": "nain, iç kójə hóitə niçt. iç háabə káinə tsait", "es": "No, hoy no cocino. No tengo tiempo." },
+        { "who": "Tú", "de": "Keine Zeit? Du arbeitest heute nicht!", "say": "káinə tsait? du árbaitəst hóitə niçt!", "es": "¿Que no tienes tiempo? ¡Hoy no trabajas!" },
+        { "who": "Jonas", "de": "Doch! Ich arbeite… im Bett. 😴", "say": "doj! iç árbaitə… im bet", "es": "¡Que sí! Trabajo… en la cama." },
+        { "who": "Tú", "de": "Und der Müll? Frau Schmidt ist nicht glücklich.", "say": "unt deea mül? frau shmit ist niçt glükliç", "es": "¿Y la basura? La señora Schmidt no está contenta." },
+        { "who": "Jonas", "de": "Das ist nicht mein Problem.", "say": "das ist niçt main probléem", "es": "Ese no es mi problema." },
+        { "who": "Frau Schmidt", "de": "Doch, junger Mann! Das ist Ihr Problem! 🗑️", "say": "doj, yúnga man! das ist iia probléem!", "es": "¡Sí que lo es, jovencito! ¡Es su problema!" },
+        { "who": "Jonas", "de": "Okay, okay… Kein Problem, Frau Schmidt!", "say": "okéi, okéi… kain probléem, frau shmit!", "es": "Vale, vale… ¡Ningún problema, señora Schmidt!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Truco: kein se come al ein",
+      "title_de": "kein frisst ein",
+      "es": "Imagina a <b>kein</b> como un Pac-Man 🟡 que solo come <b>ein</b> y sustantivos sueltos: «ein Auto» → ¡ñam! → «kein Auto». Si encuentra un <b>der/die/das</b>, un nombre o un adjetivo, no puede comérselo y llama a su primo <b>nicht</b>, que se pone delante… o se va al final de la frase a echarse la siesta. Y <b>doch</b> es tu amigo cabezota: cuando alguien dice «no», él grita «¡que sí!».",
+      "de": "kein frisst ein. Bei der, die, das, Namen und Adjektiven kommt nicht."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿nicht o kein?",
+      "title_de": "nicht oder kein?",
+      "icon": "⭕",
+      "es": "Rodea la palabra correcta.",
+      "de": "Kreise das richtige Wort ein.",
+      "items": [
+        { "q": "Das ist [nicht|kein] Hund.", "a": "kein" },
+        { "q": "Das ist [nicht|kein] teuer.", "a": "nicht" },
+        { "q": "Jonas kocht [nicht|kein].", "a": "nicht" },
+        { "q": "Ich habe [nicht|kein] Auto.", "a": "kein" },
+        { "q": "Das ist [nicht|kein] Jonas.", "a": "nicht" },
+        { "q": "Das ist [nicht|kein] der Chef.", "a": "nicht" },
+        { "q": "Lena trinkt [nicht|kein] Bier.", "a": "kein" },
+        { "q": "Ich bin [nicht|kein] müde.", "a": "nicht" },
+        { "q": "Sophie wohnt [nicht|kein] in Berlin.", "a": "nicht" },
+        { "q": "Das ist [nicht|kein] Problem.", "a": "kein" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Con nicht o con kein?",
+      "title_de": "Mit nicht oder mit kein?",
+      "icon": "🗂️",
+      "es": "¿Cómo niegas cada palabra o grupo? Escríbelo en su columna.",
+      "de": "Sortiere: nicht oder kein?",
+      "cats": [
+        { "name": "nicht", "words": ["teuer", "müde", "Jonas", "der Chef", "in Berlin", "arbeiten"] },
+        { "name": "kein / keine", "words": ["ein Auto", "Zeit", "Geld", "eine Idee", "Kinder", "Lust"] }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa",
+      "title_de": "Ergänze",
+      "icon": "✏️",
+      "es": "Completa con nicht, kein, keine, nein o doch.",
+      "de": "Ergänze nicht, kein, keine, nein oder doch.",
+      "bank": ["nicht", "kein", "keine", "nein", "doch"],
+      "items": [
+        { "q": "⏰ Ich habe ___ Zeit.", "a": "keine" },
+        { "q": "🚗 Jonas hat ___ Auto.", "a": "kein" },
+        { "q": "💶 Die Wohnung ist ___ teuer.", "a": "nicht" },
+        { "q": "🤯 Ich verstehe das ___.", "a": "nicht" },
+        { "q": "☕ Kaffee? – ___, danke!", "a": "Nein" },
+        { "q": "🏃 Kommst du nicht? – ___, ich komme!", "a": "Doch" },
+        { "q": "🍎 Das sind ___ Äpfel.", "a": "keine" },
+        { "q": "👀 Das ist ___ Mehmet.", "a": "nicht" },
+        { "q": "🙅 Das ist ___ Problem.", "a": "kein" },
+        { "q": "😴 Bist du müde? – ___, gar nicht.", "a": "Nein" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Dilo en negativo",
+      "title_de": "Verneine den Satz",
+      "icon": "🙅",
+      "es": "Niega la frase con nicht o kein.",
+      "de": "Verneine mit nicht oder kein.",
+      "items": [
+        { "q": "Jonas arbeitet heute.", "a": "Jonas arbeitet heute nicht." },
+        { "q": "Ich habe Zeit.", "a": "Ich habe keine Zeit." },
+        { "q": "Das ist ein Hund.", "a": "Das ist kein Hund." },
+        { "q": "Die Wohnung ist teuer.", "a": "Die Wohnung ist nicht teuer." },
+        { "q": "Das ist der Chef.", "a": "Das ist nicht der Chef." },
+        { "q": "Ich verstehe das.", "a": "Ich verstehe das nicht." },
+        { "q": "Wir haben Kinder.", "a": "Wir haben keine Kinder." },
+        { "q": "Sophie wohnt in Berlin.", "a": "Sophie wohnt nicht in Berlin." }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe la frase negativa y la palabra que has usado.",
+      "de": "Schreib den negativen Satz.",
+      "head": ["Positivo", "Negativo", "¿Con qué?"],
+      "rows": [
+        ["Ich rauche.", "?Ich rauche nicht.", "?nicht"],
+        ["Das ist eine Katze.", "?Das ist keine Katze.", "?keine"],
+        ["Ich bin krank.", "?Ich bin nicht krank.", "?nicht"],
+        ["Lena hat Geld.", "?Lena hat kein Geld.", "?kein"],
+        ["Das ist Frau Schmidt.", "?Das ist nicht Frau Schmidt.", "?nicht"],
+        ["Das sind Brötchen.", "?Das sind keine Brötchen.", "?keine"]
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. ¡Ojo con la posición de nicht!",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "nicht / heute / arbeite / Ich", "a": "Ich arbeite heute nicht." },
+        { "q": "das / verstehe / nicht / Ich", "a": "Ich verstehe das nicht." },
+        { "q": "teuer / ist / nicht / Das", "a": "Das ist nicht teuer." },
+        { "q": "keine / habe / Ich / Lust", "a": "Ich habe keine Lust." },
+        { "q": "Zug / Der / nicht / kommt", "a": "Der Zug kommt nicht." },
+        { "q": "nicht / in / wohne / Ich / Berlin", "a": "Ich wohne nicht in Berlin." },
+        { "q": "Problem / mein / nicht / ist / Das", "a": "Das ist nicht mein Problem." }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿ja, nein o doch?",
+      "title_de": "ja, nein oder doch?",
+      "icon": "💬",
+      "es": "Lee la pregunta y la respuesta. Rodea la palabra que encaja.",
+      "de": "Kreise die richtige Antwort ein.",
+      "items": [
+        { "q": "Kommst du? – [Ja|Doch], ich komme.", "a": "Ja" },
+        { "q": "Kommst du nicht? – [Ja|Doch], ich komme!", "a": "Doch" },
+        { "q": "Kommst du nicht? – [Nein|Doch], ich komme nicht.", "a": "Nein" },
+        { "q": "Hast du keine Zeit? – [Ja|Doch], ich habe Zeit.", "a": "Doch" },
+        { "q": "Hast du Zeit? – [Nein|Doch], ich habe keine Zeit.", "a": "Nein" },
+        { "q": "Bist du nicht müde? – [Nein|Doch], ich bin sehr müde.", "a": "Doch" },
+        { "q": "Ist das Jonas? – [Ja|Doch], das ist Jonas.", "a": "Ja" },
+        { "q": "Trinkst du kein Bier? – [Nein|Doch], ich trinke kein Bier.", "a": "Nein" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une pregunta y respuesta",
+      "title_de": "Frage und Antwort",
+      "icon": "🔗",
+      "es": "Une cada pregunta con su respuesta lógica.",
+      "de": "Verbinde Frage und Antwort.",
+      "pairs": [
+        ["Ist das ein Hund?", "Nein, das ist kein Hund."],
+        ["Ist das teuer?", "Nein, das ist nicht teuer."],
+        ["Hast du kein Geld?", "Doch, ich habe Geld."],
+        ["Arbeitest du heute?", "Nein, ich arbeite heute nicht."],
+        ["Ist das der Chef?", "Nein, das ist nicht der Chef."],
+        ["Hast du Kinder?", "Nein, ich habe keine Kinder."]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "«No tengo tiempo» se dice «Ich habe keine Zeit».", "a": true },
+        { "q": "Los adjetivos se niegan con kein.", "a": false, "why": "con nicht: nicht teuer" },
+        { "q": "nicht + ein se convierte en kein.", "a": true },
+        { "q": "nicht va siempre delante del verbo, como en español.", "a": false, "why": "si niega el verbo, va al final: Ich komme nicht." },
+        { "q": "«Das ist nicht der Chef» es correcto.", "a": true },
+        { "q": "Respondo «Doch!» cuando digo sí a una pregunta negativa.", "a": true },
+        { "q": "nein puede ir en medio de la frase: «Ich nein komme».", "a": false, "why": "nein va solo o al principio" },
+        { "q": "Los nombres propios se niegan con nicht.", "a": true }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler.",
+      "items": [
+        { "q": "Ich habe nicht Zeit.", "a": "Ich habe keine Zeit." },
+        { "q": "Das ist nicht ein Hund.", "a": "Das ist kein Hund." },
+        { "q": "Ich nicht verstehe das.", "a": "Ich verstehe das nicht." },
+        { "q": "Das ist kein teuer.", "a": "Das ist nicht teuer." },
+        { "q": "Das ist kein Jonas.", "a": "Das ist nicht Jonas." },
+        { "q": "Lena trinkt nicht Bier.", "a": "Lena trinkt kein Bier." },
+        { "q": "Ich habe nicht Geld.", "a": "Ich habe kein Geld." },
+        { "q": "Jonas nicht arbeitet heute.", "a": "Jonas arbeitet heute nicht." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Piensa: ¿nicht, kein, nein o doch?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "No fumo.", "a": "Ich rauche nicht." },
+        { "q": "No tengo coche.", "a": "Ich habe kein Auto." },
+        { "q": "No lo entiendo.", "a": "Ich verstehe das nicht." },
+        { "q": "¡Ni idea!", "a": "Keine Ahnung!" },
+        { "q": "El piso no es caro.", "a": "Die Wohnung ist nicht teuer." },
+        { "q": "No, gracias.", "a": "Nein, danke." },
+        { "q": "Ese no es el jefe.", "a": "Das ist nicht der Chef." },
+        { "q": "¿No vienes? – ¡Que sí!", "a": "Kommst du nicht? – Doch!" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje en voz alta. Después contesta y marca V o F.",
+      "de": "Lies die Nachricht und beantworte die Fragen.",
+      "text_title": "So ein Montag!",
+      "text": [
+        "Hallo Sophie! Heute ist Montag. Der Zug kommt nicht, und ich habe kein Ticket. 🚆",
+        "Im Büro ist Herr Weber nicht da. Lena ist krank, und der Computer funktioniert nicht. Ich verstehe das nicht!",
+        "Und zu Hause? Jonas kocht nicht, wir haben keine Milch und keine Brötchen. Aber Mehmet hat Döner. Kein Problem! 😄"
+      ],
+      "items": [
+        { "q": "El tren llega puntual.", "tf": true, "a": false, "why": "Der Zug kommt nicht." },
+        { "q": "¿Quién está enfermo?", "a": "Lena (Lena ist krank)." },
+        { "q": "El señor Weber está en la oficina.", "tf": true, "a": false, "why": "Herr Weber ist nicht da." },
+        { "q": "Copia dos frases con nicht.", "a": "Dos de estas: Der Zug kommt nicht. · Herr Weber ist nicht da. · Der Computer funktioniert nicht. · Ich verstehe das nicht. · Jonas kocht nicht." },
+        { "q": "¿Qué falta en casa? Contesta con keine.", "a": "Keine Milch und keine Brötchen." },
+        { "q": "Al final hay solución: Mehmet tiene kebab.", "tf": true, "a": true }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de letras",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 8 palabras. Con cada una, haz una frase negativa en voz alta.",
+      "de": "Finde die 8 Wörter.",
+      "words": ["nicht", "kein", "Problem", "nein", "doch", "Ahnung", "teuer", "Lust"],
+      "clues": ["nicht · no", "kein · ningún", "Problem · problema", "nein · no (respuesta)", "doch · ¡que sí!", "Ahnung · idea", "teuer · caro", "Lust · ganas"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre ti con nicht y kein.",
+      "de": "Schreib über dich.",
+      "items": [
+        { "q": "Escribe 3 cosas que no haces (con nicht).", "lines": 2, "a": "Ej.: Ich rauche nicht. Ich koche nicht gern. Ich arbeite am Sonntag nicht." },
+        { "q": "Escribe 3 cosas que no tienes (con kein/keine).", "lines": 2, "a": "Ej.: Ich habe kein Auto. Ich habe keine Katze. Ich habe keine Zeit." },
+        { "q": "Contesta: «Sprichst du kein Deutsch?» (¡que sí!).", "lines": 2, "a": "Ej.: Doch! Ich spreche ein bisschen Deutsch." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Uso kein con sustantivos con ein o sin artículo: Ich habe keine Zeit.", "de": "kein vor Nomen mit ein oder ohne Artikel." },
+    { "es": "Uso nicht con verbos, adjetivos, nombres y der/die/das.", "de": "nicht für alles andere." },
+    { "es": "Pongo nicht al final si niego el verbo: Ich komme nicht.", "de": "nicht am Satzende." },
+    { "es": "Pongo nicht delante del adjetivo o del lugar: nicht teuer, nicht in Berlin.", "de": "nicht vor dem Adjektiv oder Ort." },
+    { "es": "Distingo nein (respuesta) de nicht (dentro de la frase).", "de": "nein oder nicht?" },
+    { "es": "Contesto «Doch!» a una pregunta negativa cuando es que sí.", "de": "Ich antworte mit doch." }
+  ]
+}

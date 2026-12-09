@@ -1,0 +1,34 @@
+- A1-07: title uppercase renders ß as SS ('S, SCH, Z y SS') — fix (use ẞ or avoid uppercase) at review
+- A2-06: «Ich habe seit 2020 in Berlin gewohnt» marked wrong — grammatical if no longer living there; clarify.
+- A2-09: Perfekt «Kind in den Kinderwagen» could also be gelegt; unique only via "use each once".
+- A2-01: anchor «sh + Trump + f» uses real person — replace.
+- A2-12: titles restored after sed incident — check titles are sane.
+- A1-19: map error says «¡Siempre!» for verb-first questions but echo questions exist.
+- A1-23: node 6 repeats icon 🏃 of node 2.
+- A1-10: saltillo inconsistency «dii 'árbait» vs «árbait».
+- A1-14: «es hat» note (Swiss/SW) — check accuracy.
+- A2-17: check «Lena trinkt ein kaltes Wasser».
+- A2-18: «Sie sollen in den Keller» (Sie = Fahrräder) confusable with formal Sie; figuradas Arzt «aatst», Jazz «dshes».
+- B1-06: no `say` on wird/wirst.
+- B1-07: «Österreichs Hauptstadt» also accepts postposed variant; ordering exercises may admit 2 orders (Gern trinke ich…).
+- B1-08: cites A2-17 (now exists – check consistency); ad-style «Wir suchen neuen Mitbewohner».
+- B1-03: Restaurant IPA ʁɛstoˈʁaŋ (validator rejects ã); E-Mail das in AT/CH; Physik origin "griego".
+- B1-11: «wenn … gewinnen würde» accepted as colloquial.
+- B1-12: um/damit/ohne/statt exercise — ohne might fit a statt gap.
+- ENGINE: ə in handwriting font looks like "a" (check); B1-11 wide table splits p5-6; mini-exercise "kalt___" renders with space.
+- B1-15: das Herz as "neutro rebelde".
+- B1-16: entweder pos 0/1 both given; desto/umso.
+- B1-09: Mehmet owns the Späti; dessen/deren basic.
+- B1-10: Seit/Seitdem both.
+- B1-17: double infinitive vs participle with sehen/hören both taught as correct.
+- B1-18: long figurada «vóonungsgueebabəshteetigung» check.
+- B1-19: title changed to «DESHALB Y TROTZDEM»; stresses déshalp, désveeguən, darúm, trótsdeem, áusadeem; rewrites accept full-stop version too?
+- CONSISTENCY PASS (after all reviews): du "du" vs "duu"; gibt "guipt" vs "guiipt" (correct: guiipt, /ɡiːpt/); Mehmet "méhmet" vs "méemet". Grep all content for common words' say and unify.
+- TODO A2-20: «Mehmet arbeitet nicht am Freitag» marked as error but acceptable — change the item.
+- CONSISTENCY: ver- figurada should be `fea-` (some maps still `fer-`); Wochenende glottal stop; Mehmet unify.
+- CONSISTENCY: gə vs guə (ge- prefix) — choose one (SCHEMA rule?)
+
+## B1-01/02 (autor)
+- B1-02 título "ALEMÁN de REGIONES" (el del currículo era demasiado largo): aceptable.
+- B1-01: unbekannt `únbəkant` (+ variante acento final); Baden-Württemberg figurada en dos palabras (el validador parte por guion).
+- B1-02: Baba `babáa`, Paradeiser s sorda, Grüezi `ˈɡʁyə̯tsi`, Servus `sérvus`, Chuchichäschtli `jújijeshtli`, Sonne sur `sónə`; etimología de Moin con «probablemente». Verificar.

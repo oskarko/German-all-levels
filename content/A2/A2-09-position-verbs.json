@@ -1,0 +1,655 @@
+{
+  "id": "A2-09",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "STELLEN, LEGEN, <em>HÄNGEN</em>…",
+  "file_title": "stellen legen haengen",
+  "subtitle": "Verben der Position · estar o poner",
+  "icon": "🛋️",
+  "map": {
+    "center": "Estar en un sitio: <b>stehen, liegen, sitzen, hängen</b> + dativo. Poner algo: <b>stellen, legen, setzen, hängen</b> + acusativo.",
+    "listen": "ins Regal stellen",
+    "nodes": [
+      {
+        "title": "Estar · ¿Wo?",
+        "icon": "📍",
+        "color": "purple",
+        "rows": [
+          ["steht auf <der>dem Tisch</der>", "está de pie"],
+          ["liegt auf <der>dem Tisch</der>", "está tumbado"]
+        ],
+        "after": "sin objeto · dativo"
+      },
+      {
+        "title": "Poner · ¿Wohin?",
+        "icon": "➡️",
+        "color": "red",
+        "rows": [
+          ["stellt es auf <der>den Tisch</der>", "lo pone de pie"],
+          ["legt es auf <der>den Tisch</der>", "lo pone tumbado"]
+        ],
+        "after": "con objeto · acusativo"
+      },
+      {
+        "title": "¿Cómo está?",
+        "icon": "📐",
+        "color": "green",
+        "rows": [
+          ["🍾 steht", "de pie, vertical"],
+          ["📱 liegt", "plano, horizontal"],
+          ["🖼️ hängt", "colgado"],
+          ["🔑 steckt", "metido"]
+        ]
+      },
+      {
+        "title": "Las parejas",
+        "icon": "👯",
+        "color": "blue",
+        "rows": [
+          ["stehen → stellen", "de pie"],
+          ["liegen → legen", "tumbado"],
+          ["sitzen → setzen", "sentado"],
+          ["hängen → hängen", "colgado"]
+        ]
+      },
+      {
+        "title": "En Perfekt",
+        "icon": "⏪",
+        "color": "orange",
+        "rows": [
+          ["hat gestanden", "estar → irregular"],
+          ["hat gestellt", "poner → regular"]
+        ],
+        "after": "Perfekt completo en → A2-04"
+      },
+      {
+        "title": "El truco",
+        "icon": "💡",
+        "color": "teal",
+        "html": "¿Lo pones <b>tú</b>? Verbo regular + acusativo. ¿Ya <b>está</b> ahí? Verbo irregular + dativo.",
+        "art": "📦"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich lege das Handy auf <s>dem</s> Tisch."],
+      "good": ["Ich lege das Handy auf <der>den Tisch</der>."],
+      "note": "legen es poner: ¿Wohin? → acusativo. «Das Handy liegt auf dem Tisch» (está) sí lleva dativo."
+    },
+    "mini": {
+      "es": "Escribe dem, den, der o die:",
+      "de": "Schreib den richtigen Artikel.",
+      "items": [
+        {"q": "🌷 Die Vase steht auf ___ Tisch.", "a": "dem"},
+        {"q": "➡️ Ich stelle die Vase auf ___ Tisch.", "a": "den"},
+        {"q": "📱 Das Handy liegt auf ___ Sofa.", "a": "dem"},
+        {"q": "🧥 Ich hänge die Jacke an ___ Tür.", "a": "die"},
+        {"q": "🚪 Die Jacke hängt an ___ Tür.", "a": "der"}
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Estar o poner?",
+      "title_de": "Wo ist es? Wohin kommt es?",
+      "icon": "🔎",
+      "es": "En español todo «está» y todo se «pone». El alemán es más preciso: dice <b>cómo</b> está cada cosa, de pie, tumbada, sentada o colgada. Para cada postura hay <b>dos verbos</b>: uno para <mark>estar</mark> (stehen, liegen, sitzen, hängen) y otro para <mark>poner</mark> (stellen, legen, setzen, hängen). Es la misma idea que en → A2-08: estar es ¿Wo? → <b>dativo</b>, poner es ¿Wohin? → <b>acusativo</b>. Ideal para tu mudanza a un piso alemán.",
+      "de": "stehen, liegen, sitzen, hängen + Dativ. stellen, legen, setzen, hängen + Akkusativ.",
+      "formula": ["estar + Die Vase *steht* auf dem Tisch → dativo", "poner + Ich *stelle* die Vase auf den Tisch → acusativo"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Dos verbos para cada postura",
+      "title_de": "Zwei Verben für jede Position",
+      "icon": "👯",
+      "color": "blue",
+      "es": "Aprende los verbos por parejas. El de <b>estar</b> no lleva objeto: la cosa ya está ahí. El de <b>poner</b> lleva un objeto en acusativo: <b>alguien pone algo</b> en un sitio. Mira cómo se parecen: st<b>e</b>hen → st<b>e</b>llen, l<b>ie</b>gen → l<b>e</b>gen, s<b>i</b>tzen → s<b>e</b>tzen. En hängen la forma es la misma.",
+      "de": "Position: stehen, liegen, sitzen, hängen. Bewegung: stellen, legen, setzen, hängen.",
+      "formula": ["*stehen* (estar) → *stellen* (poner)", "*liegen* (estar) → *legen* (poner)"],
+      "examples": [
+        {"de": "stehen", "say": "shtéeən", "es": "estar de pie, en vertical", "icon": "🧍"},
+        {"de": "stellen", "say": "shtélən", "es": "poner de pie, en vertical", "icon": "🫴"},
+        {"de": "liegen", "say": "líiguən", "es": "estar tumbado, en horizontal", "icon": "🛌"},
+        {"de": "legen", "say": "léeguən", "es": "poner tumbado, en horizontal", "icon": "🫳"},
+        {"de": "sitzen", "say": "<u>s</u>ítsən", "es": "estar sentado", "icon": "🪑"},
+        {"de": "setzen", "say": "<u>s</u>étsən", "es": "sentar (a alguien)", "icon": "👶"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · stehen y stellen",
+      "title_de": "stehen und stellen",
+      "icon": "🍾",
+      "color": "purple",
+      "es": "<b>stehen</b> = <mark>estar de pie</mark> o en vertical, apoyado en su base: una botella, un armario, una lámpara de pie, los libros en la estantería, un coche aparcado. <b>stellen</b> = <mark>ponerlo así</mark>. Con stehen: ¿Wo? → dativo. Con stellen: ¿Wohin? → acusativo.",
+      "de": "stehen: Wo? + Dativ. stellen: Wohin? + Akkusativ.",
+      "formula": ["Die Flasche *steht* im Kühlschrank", "Ich *stelle* die Flasche in den Kühlschrank"],
+      "examples": [
+        {"de": "Die Flasche steht im Kühlschrank.", "say": "dii fláshə shteet im küülshrank", "es": "La botella está en la nevera.", "icon": "🍾"},
+        {"de": "Ich stelle die Flasche in <der>den Kühlschrank</der>.", "say": "iç shtélə dii fláshə in deen küülshrank", "es": "Pongo la botella en la nevera.", "icon": "🧊"},
+        {"de": "Das Auto steht vor <das>dem Haus</das>.", "say": "das áuto shteet fooa deem haus", "es": "El coche está aparcado delante de la casa.", "icon": "🚗"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · liegen y legen",
+      "title_de": "liegen und legen",
+      "icon": "📱",
+      "color": "red",
+      "es": "<b>liegen</b> = <mark>estar tumbado</mark> o plano, en horizontal: el móvil sobre la mesa, la alfombra en el suelo, una persona en la cama. <b>legen</b> = <mark>ponerlo así</mark>. Cuidado: no confundas <b>liege</b> (estoy tumbado) con <b>lege</b> (pongo). También las ciudades «liegen»: Leipzig liegt in Sachsen.",
+      "de": "liegen: Wo? + Dativ. legen: Wohin? + Akkusativ.",
+      "formula": ["Das Handy *liegt* auf dem Tisch", "Ich *lege* das Handy auf den Tisch"],
+      "examples": [
+        {"de": "Das Handy liegt auf <der>dem Tisch</der>.", "say": "das héndi liikt auf deem tish", "es": "El móvil está en la mesa.", "icon": "📱"},
+        {"de": "Ich lege das Handy auf <der>den Tisch</der>.", "say": "iç léeguə das héndi auf deen tish", "es": "Pongo el móvil en la mesa.", "icon": "🫳"},
+        {"de": "Der Teppich liegt vor <das>dem Sofa</das>.", "say": "deea tépiç liikt fooa deem <u>s</u>óofa", "es": "La alfombra está delante del sofá.", "icon": "🧶"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · sitzen y setzen",
+      "title_de": "sitzen und setzen",
+      "icon": "🪑",
+      "color": "green",
+      "es": "<b>sitzen</b> = <mark>estar sentado</mark>. Ojo: los pájaros también «sitzen» en una rama. <b>setzen</b> = <mark>sentar</mark> a alguien: al niño en su silla. Para sentarte tú, setzen va con <b>sich</b>: Ich setze mich aufs Sofa (me siento). Los reflexivos, en → A2-14.",
+      "de": "sitzen: Wo? + Dativ. setzen / sich setzen: Wohin? + Akkusativ.",
+      "formula": ["Das Kind *sitzt* auf dem Stuhl", "Ich *setze* das Kind auf den Stuhl"],
+      "examples": [
+        {"de": "Das Kind sitzt auf <der>dem Stuhl</der>.", "say": "das kint <u>s</u>itst auf deem shtuul", "es": "El niño está sentado en la silla.", "icon": "🧒"},
+        {"de": "Ich setze das Kind auf <der>den Stuhl</der>.", "say": "iç <u>s</u>étsə das kint auf deen shtuul", "es": "Siento al niño en la silla.", "icon": "👶"},
+        {"de": "Ein Vogel sitzt auf <das>dem Dach</das>.", "say": "ain fóoguəl <u>s</u>itst auf deem daj", "es": "Hay un pájaro posado en el tejado.", "icon": "🐦"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · hängen y hängen",
+      "title_de": "hängen und hängen",
+      "icon": "🖼️",
+      "color": "orange",
+      "es": "Aquí el truco no está en la forma: en presente los dos son <b>hängen</b>. Lo decide la frase: si no hay objeto, es <mark>estar colgado</mark> → dativo. Si alguien cuelga algo, es <mark>colgar</mark> → acusativo. Se separan en el pasado: estar colgado es irregular (hat <b>gehangen</b>) y colgar es regular (hat <b>gehängt</b>).",
+      "de": "Das Bild hängt an der Wand (Dativ). Ich hänge das Bild an die Wand (Akkusativ).",
+      "formula": ["Das Bild *hängt* an der Wand → sin objeto", "Ich *hänge* das Bild an die Wand → con objeto"],
+      "examples": [
+        {"de": "Das Bild hängt an <die>der Wand</die>.", "say": "das bilt hengt an deea vant", "es": "El cuadro está colgado en la pared.", "icon": "🖼️"},
+        {"de": "Ich hänge das Bild an <die>die Wand</die>.", "say": "iç héngə das bilt an dii vant", "es": "Cuelgo el cuadro en la pared.", "icon": "🔨"},
+        {"de": "Die Jacke hängt im Schrank.", "say": "dii yákə hengt im shrank", "es": "La chaqueta está colgada en el armario.", "icon": "🧥"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · stecken: meter y estar metido",
+      "title_de": "stecken",
+      "icon": "🔑",
+      "color": "pink",
+      "es": "<b>stecken</b> sirve para las dos cosas: <mark>estar metido</mark> o clavado dentro de algo (la llave en la cerradura, el enchufe en la pared) y <mark>meter</mark> algo así. Es regular en los dos casos (hat gesteckt). Otra vez, el caso lo decide la pregunta: ¿Wo? → dativo, ¿Wohin? → acusativo.",
+      "de": "Der Schlüssel steckt im Schloss. Ich stecke den Schlüssel ins Schloss.",
+      "formula": ["Der Schlüssel *steckt* im Schloss", "Ich *stecke* den Schlüssel ins Schloss"],
+      "examples": [
+        {"de": "Der Schlüssel steckt im Schloss.", "say": "deea shlüsəl shtekt im shlos", "es": "La llave está metida en la cerradura.", "icon": "🔑"},
+        {"de": "Ich stecke den Schlüssel ins Schloss.", "say": "iç shtékə deen shlüsəl ins shlos", "es": "Meto la llave en la cerradura.", "icon": "🚪"},
+        {"de": "Steck das Handy in <die>die Tasche</die>!", "say": "shtek das héndi in dii táshə!", "es": "¡Mete el móvil en el bolso!", "icon": "👜"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · ¿De pie, tumbado o colgado?",
+      "title_de": "Stehen, liegen oder hängen?",
+      "icon": "📐",
+      "color": "yellow",
+      "es": "Mira la forma y la postura. Las cosas altas o con base <b>stehen</b>: botellas, vasos, platos en el armario, muebles. Las cosas planas o tumbadas <b>liegen</b>: el móvil, las llaves, un libro sobre la mesa, la alfombra. La ropa en el armario y los cuadros <b>hängen</b>. Un mismo libro puede estar de las dos maneras: de pie en la estantería y tumbado en la mesa.",
+      "de": "hoch und mit Basis → stehen. flach → liegen. an einem Haken → hängen.",
+      "formula": ["Buch im Regal → *steht*", "Buch auf dem Tisch → *liegt*"],
+      "examples": [
+        {"de": "Die Bücher stehen im Regal.", "say": "dii büüça shtéeən im regáal", "es": "Los libros están en la estantería.", "icon": "📚"},
+        {"de": "Das Buch liegt auf <der>dem Tisch</der>.", "say": "das buuj liikt auf deem tish", "es": "El libro está encima de la mesa.", "icon": "📖"},
+        {"de": "Die Teller stehen im Schrank.", "say": "dii téla shtéeən im shrank", "es": "Los platos están en el armario.", "icon": "🍽️"},
+        {"de": "Die Schlüssel liegen in <die>der Schublade</die>.", "say": "dii shlüsəl líiguən in deea shúuplaadə", "es": "Las llaves están en el cajón.", "icon": "🗝️"},
+        {"de": "Der Spiegel hängt im Bad.", "say": "deea shpíiguəl hengt im baat", "es": "El espejo está colgado en el baño.", "icon": "🪞"},
+        {"de": "Die Lampe steht in <die>der Ecke</die>.", "say": "dii lámpə shteet in deea ékə", "es": "La lámpara (de pie) está en el rincón.", "icon": "🛋️"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · En pasado: el Perfekt",
+      "title_de": "Das Perfekt",
+      "icon": "⏪",
+      "color": "teal",
+      "es": "Los verbos de <b>estar</b> son irregulares: ge<b>stand</b>en, ge<b>leg</b>en, ge<b>sess</b>en, ge<b>hang</b>en. Los de <b>poner</b> son regulares, con <b>-t</b>: gestell<b>t</b>, geleg<b>t</b>, gesetz<b>t</b>, gehäng<b>t</b>, gesteck<b>t</b>. Todos van con <b>haben</b>. <i>En el sur de Alemania, Austria y Suiza se dice «ist gestanden, ist gelegen, ist gesessen». Más Perfekt en → A2-04.</i>",
+      "de": "Position: hat gestanden, gelegen, gesessen, gehangen. Bewegung: hat gestellt, gelegt, gesetzt, gehängt.",
+      "formula": ["estar → hat *gestanden* (irregular)", "poner → hat *gestellt* (regular)"],
+      "examples": [
+        {"de": "Die Vase hat auf <der>dem Tisch</der> gestanden.", "say": "dii váa<u>s</u>ə hat auf deem tish guəshtándən", "es": "El jarrón estaba en la mesa.", "icon": "🌷"},
+        {"de": "Ich habe die Vase auf <der>den Tisch</der> gestellt.", "say": "iç háabə dii váa<u>s</u>ə auf deen tish guəshtélt", "es": "He puesto el jarrón en la mesa.", "icon": "🫴"},
+        {"de": "Das Handy hat im Auto gelegen.", "say": "das héndi hat im áuto guəléeguən", "es": "El móvil estaba en el coche.", "icon": "🚗"},
+        {"de": "Wer hat das Handy ins Auto gelegt?", "say": "veea hat das héndi ins áuto guəléekt?", "es": "¿Quién ha puesto el móvil en el coche?", "icon": "🤔"},
+        {"de": "Wir haben zwei Stunden im Zug gesessen.", "say": "viia háabən tsvai shtúndən im tsuuk guə<u>s</u>ésən", "es": "Hemos estado sentados dos horas en el tren.", "icon": "🚆"},
+        {"de": "Jonas hat das Poster über <das>das Bett</das> gehängt.", "say": "yóonas hat das póosta üüba das bet guəhéngt", "es": "Jonas ha colgado el póster encima de la cama.", "icon": "🛏️"}
+      ]
+    },
+    {
+      "t": "note",
+      "title": "Sentarse, tumbarse y «lo pone»",
+      "es": "Cuando te mueves tú, setzen y legen van con <b>sich</b>: Ich setze mich aufs Sofa (me siento), Ich lege mich ins Bett (me tumbo). Siguen con acusativo porque hay destino (→ A2-14). Y un uso que te sonará: «Das steht in der Zeitung» = lo pone en el periódico.",
+      "de": "Ich setze mich aufs Sofa. Ich lege mich ins Bett. Das steht in der Zeitung."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las parejas de un vistazo",
+      "title_de": "Die Verbpaare auf einen Blick",
+      "icon": "📋",
+      "head": ["Estar · ¿Wo? + dativo", "Significa", "Poner · ¿Wohin? + acusativo", "Significa"],
+      "rows": [
+        ["<b>stehen</b> · hat gestanden", "estar de pie, en vertical", "<b>stellen</b> · hat gestellt", "poner de pie, en vertical"],
+        ["<b>liegen</b> · hat gelegen", "estar tumbado, plano", "<b>legen</b> · hat gelegt", "poner tumbado, plano"],
+        ["<b>sitzen</b> · hat gesessen", "estar sentado", "<b>setzen</b> · hat gesetzt", "sentar (sich setzen: sentarse)"],
+        ["<b>hängen</b> · hat gehangen", "estar colgado", "<b>hängen</b> · hat gehängt", "colgar algo"],
+        ["<b>stecken</b> · hat gesteckt", "estar metido", "<b>stecken</b> · hat gesteckt", "meter algo"],
+        ["Die Vase steht auf <b>dem</b> Tisch.", "sin objeto · dativo", "Ich stelle die Vase auf <b>den</b> Tisch.", "con objeto · acusativo"]
+      ],
+      "note": "Estar: verbos irregulares, sin objeto, lugar en dativo. Poner: verbos regulares, con objeto, lugar en acusativo.",
+      "note_de": "Position → Dativ. Bewegung → Akkusativ."
+    },
+    {
+      "t": "vocab",
+      "title": "La mudanza",
+      "title_de": "Der Umzug",
+      "icon": "🚚",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        {"de": "<der>der Umzug</der>, ¨-e", "es": "la mudanza", "icon": "🚚", "say": "deea úmtsuuk"},
+        {"de": "<der>der Spiegel</der>, -", "es": "el espejo", "icon": "🪞", "say": "deea shpíiguəl"},
+        {"de": "<der>der Stuhl</der>, ¨-e", "es": "la silla", "icon": "🪑", "say": "deea shtuul"},
+        {"de": "<der>der Sessel</der>, -", "es": "el sillón", "icon": "💺", "say": "deea <u>s</u>ésəl"},
+        {"de": "<der>der Haken</der>, -", "es": "el gancho, el colgador", "icon": "🪝", "say": "deea háakən"},
+        {"de": "<die>die Vase</die>, -n", "es": "el jarrón", "icon": "🌷", "say": "dii váa<u>s</u>ə"},
+        {"de": "<die>die Lampe</die>, -n", "es": "la lámpara", "icon": "💡", "say": "dii lámpə"},
+        {"de": "<die>die Schublade</die>, -n", "es": "el cajón", "icon": "🗄️", "say": "dii shúuplaadə"},
+        {"de": "<die>die Steckdose</die>, -n", "es": "el enchufe (de la pared)", "icon": "🔌", "say": "dii shtékdoo<u>s</u>ə"},
+        {"de": "<das>das Wohnzimmer</das>, -", "es": "el salón", "icon": "🛋️", "say": "das vóontsima"},
+        {"de": "<das>das Kissen</das>, -", "es": "el cojín, la almohada", "icon": "🛏️", "say": "das kísən"},
+        {"de": "<das>das Schloss</das>, ¨-er", "es": "la cerradura (y el castillo)", "icon": "🔒", "say": "das shlos"}
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Estar frente a poner",
+      "title_de": "Position oder Bewegung?",
+      "es": "La misma cosa, el mismo sitio: cambia el verbo y el caso.",
+      "de": "Gleicher Ort, anderes Verb, anderer Kasus.",
+      "cols": [
+        {"head": "📍 Estar · ¿Wo? → dativo", "color": "purple", "items": ["Die Vase <b>steht</b> auf <b>dem</b> Tisch.", "Das Buch <b>liegt</b> auf <b>dem</b> Bett.", "Das Kind <b>sitzt</b> auf <b>dem</b> Stuhl.", "Das Bild <b>hängt</b> an <b>der</b> Wand."]},
+        {"head": "➡️ Poner · ¿Wohin? → acusativo", "color": "red", "items": ["Ich <b>stelle</b> die Vase auf <b>den</b> Tisch.", "Ich <b>lege</b> das Buch auf <b>das</b> Bett.", "Ich <b>setze</b> das Kind auf <b>den</b> Stuhl.", "Ich <b>hänge</b> das Bild an <b>die</b> Wand."]}
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {"de": "Wohin stelle ich den Kühlschrank? — In <die>die Ecke</die>, neben <das>das Fenster</das>.", "say": "vohín shtélə iç deen küülshrank? in dii ékə, néebən das fénsta", "es": "¿Dónde pongo la nevera? — En el rincón, al lado de la ventana.", "icon": "🧊"},
+        {"de": "Die Kisten stehen noch im Flur.", "say": "dii kístən shtéeən noj im fluua", "es": "Las cajas siguen en el pasillo.", "icon": "📦"},
+        {"de": "Leg die Schlüssel bitte in <die>die Schublade</die>!", "say": "leek dii shlüsəl bítə in dii shúuplaadə!", "es": "¡Pon las llaves en el cajón, por favor!", "icon": "🗝️"},
+        {"de": "Mein Handy liegt im Auto, glaube ich.", "say": "main héndi liikt im áuto, gláubə iç", "es": "Creo que mi móvil está en el coche.", "icon": "📱"},
+        {"de": "Herr Weber sitzt schon in <die>der Besprechung</die>.", "say": "her véeba <u>s</u>itst shoon in deea bəshpréçung", "es": "El señor Weber ya está (sentado) en la reunión.", "icon": "👔"},
+        {"de": "Wir hängen den Spiegel in <der>den Flur</der>.", "say": "viia héng-ən deen shpíiguəl in deen fluua", "es": "Colgamos el espejo en el pasillo.", "icon": "🪞"},
+        {"de": "Über <das>dem Sofa</das> hängt ein Foto von Mallorca.", "say": "üüba deem <u>s</u>óofa hengt ain fóoto fon mayórka", "es": "Encima del sofá hay colgada una foto de Mallorca.", "icon": "🏝️"},
+        {"de": "Mehmet stellt das Bier in <der>den Kühlschrank</der>.", "say": "méhmet shtelt das biia in deen küülshrank", "es": "Mehmet mete la cerveza en la nevera.", "icon": "🍺"},
+        {"de": "Wo liegt Leipzig? — In Sachsen, im Osten.", "say": "voo liikt láiptsiç? in <u>s</u>áksən, im óstən", "es": "¿Dónde está Leipzig? — En Sajonia, en el este.", "icon": "🗺️"},
+        {"de": "Steck das Handy weg, das Essen steht auf <der>dem Tisch</der>!", "say": "shtek das héndi vek, das ésən shteet auf deem tish!", "es": "¡Guarda el móvil, la comida está en la mesa!", "icon": "🍲"},
+        {"de": "Ich habe die Teller in <der>den Schrank</der> gestellt.", "say": "iç háabə dii téla in deen shrank guəshtélt", "es": "He puesto los platos en el armario.", "icon": "🍽️"},
+        {"de": "Setz dich! — Danke, ich sitze lieber am Fenster.", "say": "<u>s</u>ets diç! dánkə, iç <u>s</u>ítsə líiba am fénsta", "es": "¡Siéntate! — Gracias, prefiero sentarme junto a la ventana.", "icon": "🪟"}
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        {"bad": "Das Handy legt auf dem Tisch.", "good": "Das Handy <b>liegt</b> auf <der>dem Tisch</der>.", "why": "Ya está ahí, sin objeto: liegen. legen es poner.", "why_de": "Position → liegen."},
+        {"bad": "Ich lege das Handy auf dem Tisch.", "good": "Ich lege das Handy auf <der>den Tisch</der>.", "why": "legen es poner: ¿Wohin? → acusativo.", "why_de": "legen → Akkusativ."},
+        {"bad": "Die Flasche stellt im Kühlschrank.", "good": "Die Flasche <b>steht</b> im Kühlschrank.", "why": "La botella no pone nada: está. stehen.", "why_de": "Position → stehen."},
+        {"bad": "Das Handy steht auf dem Tisch.", "good": "Das Handy <b>liegt</b> auf <der>dem Tisch</der>.", "why": "Un móvil está plano: liegen.", "why_de": "flach → liegen."},
+        {"bad": "Das Bild hängt an die Wand.", "good": "Das Bild hängt an <die>der Wand</die>.", "why": "Sin objeto, ya está colgado: ¿Wo? → dativo.", "why_de": "Position → Dativ."},
+        {"bad": "Ich sitze das Kind auf den Stuhl.", "good": "Ich <b>setze</b> das Kind auf <der>den Stuhl</der>.", "why": "Sentar a alguien es setzen. sitzen es estar sentado.", "why_de": "jemanden setzen."},
+        {"bad": "Ich habe die Vase auf den Tisch gestanden.", "good": "Ich habe die Vase auf <der>den Tisch</der> <b>gestellt</b>.", "why": "Poner → stellen → gestellt. gestanden es de stehen.", "why_de": "stellen → gestellt."},
+        {"bad": "Die Jacke hat am Haken gehängt.", "good": "Die Jacke hat am Haken <b>gehangen</b>.", "why": "Estar colgado es irregular: gehangen. gehängt es colgar algo.", "why_de": "Position → gehangen."}
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo elegir verbo y caso",
+      "title_de": "So findest du Verb und Kasus",
+      "color": "orange",
+      "items": [
+        {"es": "¿La cosa ya <b>está</b> ahí o alguien la <b>pone</b>?", "de": "Position oder Bewegung?"},
+        {"es": "¿Cómo está? De pie → stehen / stellen. Plana → liegen / legen. Sentada → sitzen / setzen. Colgada → hängen. Metida → stecken.", "de": "stehen, liegen, sitzen, hängen oder stecken?"},
+        {"es": "Estar → ¿Wo? → <b>dativo</b>: dem, der, dem, den, im, am.", "de": "Position → Dativ."},
+        {"es": "Poner → ¿Wohin? → <b>acusativo</b>: den, die, das, die, ins, ans. Y no olvides el objeto: lo que pones.", "de": "Bewegung → Akkusativ + Objekt."},
+        {"es": "¿En pasado? Estar es irregular (hat gestanden, gelegen, gesessen, gehangen). Poner, regular (hat gestellt, gelegt, gesetzt, gehängt).", "de": "Perfekt: gestanden oder gestellt?"}
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "La mudanza",
+      "title_de": "Der Umzug",
+      "lines": [
+        {"who": "Jonas", "de": "So, wohin stellen wir das Sofa?", "say": "<u>s</u>oo, vohín shtélən viia das <u>s</u>óofa?", "es": "Bueno, ¿dónde ponemos el sofá?"},
+        {"who": "Tú", "de": "Stell es bitte an <die>die Wand</die>, unter <das>das Fenster</das>.", "say": "shtel es bítə an dii vant, únta das fénsta", "es": "Ponlo contra la pared, debajo de la ventana."},
+        {"who": "Jonas", "de": "Und den Teppich? Lege ich ihn vor <das>das Sofa</das>?", "say": "unt deen tépiç? léeguə iç iin fooa das <u>s</u>óofa?", "es": "¿Y la alfombra? ¿La pongo delante del sofá?"},
+        {"who": "Tú", "de": "Ja, genau. Und die Bücher kommen ins Regal.", "say": "yaa, guənáu. unt dii büüça kómən ins regáal", "es": "Sí, exacto. Y los libros van a la estantería."},
+        {"who": "Jonas", "de": "Moment… wo ist der Spiegel? Er hat doch hier gestanden!", "say": "momént… voo ist deea shpíiguəl? eea hat doj hiia guəshtándən!", "es": "Un momento… ¿dónde está el espejo? ¡Si estaba aquí!"},
+        {"who": "Tú", "de": "Er steht im Bad. Ich hänge ihn später an <die>die Tür</die>.", "say": "eea shteet im baat. iç héngə iin shpéeta an dii tüüa", "es": "Está en el baño. Luego lo cuelgo en la puerta."},
+        {"who": "Jonas", "de": "Puh! Kann ich mich kurz aufs Sofa setzen?", "say": "puu! kan iç miç kurts aufs <u>s</u>óofa <u>s</u>étsən?", "es": "¡Uf! ¿Puedo sentarme un momento en el sofá?"},
+        {"who": "Tú", "de": "Klar! Das Bier steht schon im Kühlschrank. 🍺", "say": "klaa! das biia shteet shoon im küülshrank", "es": "¡Claro! La cerveza ya está en la nevera."}
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Poner = dos acusativos",
+      "title_de": "Bewegung = zweimal Akkusativ",
+      "es": "Si pones algo, hay <b>dos acusativos</b>: lo que pones y adónde. Ich stelle <der>den Stuhl</der> in <die>die Ecke</die>. Si algo ya está, no hay objeto y el sitio va en <b>dativo</b>: <der>Der Stuhl</der> steht in <die>der Ecke</die>. Truco en español: sentar / estar sentado, tumbar / estar tumbado, colgar / estar colgado. Donde puedas decir «estar», usa dativo.",
+      "de": "Ich stelle den Stuhl in die Ecke. Der Stuhl steht in der Ecke."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Estar o poner?",
+      "title_de": "Position oder Bewegung?",
+      "icon": "❓",
+      "es": "¿Hay un objeto que alguien pone? Rodea el verbo correcto.",
+      "de": "Kreise das richtige Verb ein.",
+      "items": [
+        {"q": "Die Flasche [steht|stellt] im Kühlschrank.", "a": "steht"},
+        {"q": "Jonas [steht|stellt] die Flasche in den Kühlschrank.", "a": "stellt"},
+        {"q": "Das Handy [liegt|legt] auf dem Sofa.", "a": "liegt"},
+        {"q": "Ich [liege|lege] das Handy aufs Sofa.", "a": "lege"},
+        {"q": "Wir [sitzen|setzen] im Garten und trinken Kaffee.", "a": "sitzen"},
+        {"q": "Die Mutter [sitzt|setzt] das Baby auf den Stuhl.", "a": "setzt"},
+        {"q": "Das Bild hat lange an der Wand [gehangen|gehängt].", "a": "gehangen"},
+        {"q": "Wer hat das Bild an die Wand [gehangen|gehängt]?", "a": "gehängt"}
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Está o lo pones?",
+      "title_de": "Wo oder wohin?",
+      "icon": "🗂️",
+      "es": "Clasifica cada expresión.",
+      "de": "Sortiere die Ausdrücke.",
+      "cats": [
+        {"name": "📍 Estar · Wo? (dativo)", "words": ["steht im Regal", "liegt auf dem Bett", "sitzt am Tisch", "hängt an der Wand", "steckt im Schloss", "steht in der Ecke"]},
+        {"name": "➡️ Poner · Wohin? (acusativo)", "words": ["stellt es ins Regal", "legt es aufs Bett", "setzt sich an den Tisch", "hängt es an die Wand", "steckt ihn ins Schloss", "stellt ihn in die Ecke"]}
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada verbo con su significado.",
+      "de": "Verbinde die Verben.",
+      "pairs": [
+        ["stehen", "estar de pie, en vertical"],
+        ["stellen", "poner de pie, en vertical"],
+        ["liegen", "estar tumbado, plano"],
+        ["legen", "poner tumbado, plano"],
+        ["sitzen", "estar sentado"],
+        ["setzen", "sentar a alguien"],
+        ["hängen (hat gehangen)", "estar colgado"],
+        ["hängen (hat gehängt)", "colgar algo"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿Dónde está?",
+      "title_de": "Wo ist es?",
+      "icon": "📍",
+      "es": "Todo está ya en su sitio. Completa con el verbo de estar.",
+      "de": "Ergänze steht, liegt, sitzt, hängt oder steckt.",
+      "bank": ["steht", "liegt", "sitzt", "hängt", "steckt"],
+      "items": [
+        {"q": "Die Lampe ___ über dem Tisch.", "a": "hängt"},
+        {"q": "Der Teppich ___ vor dem Sofa.", "a": "liegt"},
+        {"q": "Der Schlüssel ___ noch im Schloss.", "a": "steckt"},
+        {"q": "Opa ___ im Sessel und liest die Zeitung.", "a": "sitzt"},
+        {"q": "Der Kühlschrank ___ in der Küche.", "a": "steht"},
+        {"q": "Meine Jacke ___ am Haken.", "a": "hängt"},
+        {"q": "Das Handy ___ flach auf dem Tisch.", "a": "liegt"},
+        {"q": "Das Auto ___ vor dem Haus.", "a": "steht"},
+        {"q": "Ein Vogel ___ auf dem Dach.", "a": "sitzt"},
+        {"q": "Der Stecker ___ in der Steckdose.", "a": "steckt"}
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿Dónde lo pongo?",
+      "title_de": "Wohin kommt es?",
+      "icon": "🫴",
+      "es": "Ahora lo pones tú. Completa con el verbo de poner.",
+      "de": "Ergänze stelle, lege, setze, hänge oder stecke.",
+      "bank": ["stelle", "lege", "setze", "hänge", "stecke"],
+      "items": [
+        {"q": "Ich ___ die Vase auf den Tisch.", "a": "stelle"},
+        {"q": "Ich ___ das Bild an die Wand.", "a": "hänge"},
+        {"q": "Ich ___ den Teppich vor das Sofa.", "a": "lege"},
+        {"q": "Ich ___ das Baby in den Kinderstuhl.", "a": "setze"},
+        {"q": "Ich ___ den Schlüssel ins Schloss.", "a": "stecke"},
+        {"q": "Ich ___ die Bücher aufrecht ins Regal.", "a": "stelle"},
+        {"q": "Ich ___ die Jacke an den Haken.", "a": "hänge"},
+        {"q": "Ich ___ die Decke aufs Bett.", "a": "lege"}
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Dativo o acusativo?",
+      "title_de": "Dativ oder Akkusativ?",
+      "icon": "⭕",
+      "es": "Mira el verbo: ¿estar o poner? Rodea el artículo correcto.",
+      "de": "Kreise den richtigen Artikel ein.",
+      "items": [
+        {"q": "Die Vase steht auf [den|dem] Tisch.", "a": "dem"},
+        {"q": "Ich stelle die Vase auf [den|dem] Tisch.", "a": "den"},
+        {"q": "Das Buch liegt unter [das|dem] Bett.", "a": "dem"},
+        {"q": "Leg das Buch auf [das|dem] Regal!", "a": "das"},
+        {"q": "Ich hänge die Lampe über [den|dem] Tisch.", "a": "den"},
+        {"q": "Die Lampe hängt über [den|dem] Tisch.", "a": "dem"},
+        {"q": "Sophie setzt das Kind auf [den|dem] Stuhl.", "a": "den"},
+        {"q": "Das Kind sitzt auf [den|dem] Stuhl.", "a": "dem"},
+        {"q": "Der Schlüssel steckt in [die|der] Tür.", "a": "der"},
+        {"q": "Steck das Handy in [die|der] Tasche!", "a": "die"}
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Ayer, en la mudanza",
+      "title_de": "Gestern beim Umzug",
+      "icon": "⏪",
+      "es": "Completa con el participio. Usa cada palabra una vez.",
+      "de": "Ergänze das Partizip.",
+      "bank": ["gestanden", "gestellt", "gelegen", "gelegt", "gesessen", "gesetzt", "gehangen", "gehängt"],
+      "items": [
+        {"q": "Ich habe die Vase auf den Tisch ___.", "a": "gestellt"},
+        {"q": "Die Vase hat den ganzen Tag auf dem Tisch ___.", "a": "gestanden"},
+        {"q": "Wer hat mein Handy in den Kühlschrank ___?", "a": "gelegt"},
+        {"q": "Das Handy hat zwei Stunden im Kühlschrank ___!", "a": "gelegen"},
+        {"q": "Wir haben drei Stunden im Umzugswagen ___.", "a": "gesessen"},
+        {"q": "Sophie hat das Kind in den Kinderstuhl ___.", "a": "gesetzt"},
+        {"q": "Jonas hat das Poster über das Bett ___.", "a": "gehängt"},
+        {"q": "Das alte Bild hat zehn Jahre im Flur ___.", "a": "gehangen"}
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe la forma de er, el Perfekt y la pregunta con su caso.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Infinitivo", "er / sie / es", "Perfekt", "Pregunta + caso"],
+      "rows": [
+        ["stehen", "steht", "hat gestanden", "Wo? + dativo"],
+        ["stellen", "?stellt", "?hat gestellt", "?Wohin? + acusativo"],
+        ["liegen", "?liegt", "?hat gelegen", "?Wo? + dativo"],
+        ["legen", "?legt", "?hat gelegt", "?Wohin? + acusativo"],
+        ["sitzen", "?sitzt", "?hat gesessen", "?Wo? + dativo"],
+        ["setzen", "?setzt", "?hat gesetzt", "?Wohin? + acusativo"],
+        ["hängen (estar colgado)", "hängt", "?hat gehangen", "?Wo? + dativo"],
+        ["hängen (colgar algo)", "hängt", "?hat gehängt", "?Wohin? + acusativo"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {"q": "stellen, legen y setzen llevan el lugar en acusativo.", "a": true},
+        {"q": "«Das Buch legt auf dem Tisch» es correcto.", "a": false, "why": "Está ahí: Das Buch liegt auf dem Tisch."},
+        {"q": "Una botella de pie en la nevera «steht» im Kühlschrank.", "a": true},
+        {"q": "Un móvil encima de la mesa «steht» auf dem Tisch.", "a": false, "why": "Está plano: Das Handy liegt auf dem Tisch."},
+        {"q": "Los pájaros «sitzen» en las ramas.", "a": true},
+        {"q": "El Perfekt de stellen es «hat gestanden».", "a": false, "why": "hat gestellt. gestanden es de stehen."},
+        {"q": "stellen, legen y setzen necesitan un objeto: algo que pones.", "a": true},
+        {"q": "«Die Jacke hat am Haken gehängt» es correcto.", "a": false, "why": "Estar colgado: Die Jacke hat am Haken gehangen."}
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "¿Y ahora dónde está?",
+      "title_de": "Und wo ist es jetzt?",
+      "icon": "🔁",
+      "es": "Lo has puesto en su sitio. Escribe dónde está ahora.",
+      "de": "Schreib, wo es jetzt ist.",
+      "items": [
+        {"q": "Ich stelle die Vase auf den Tisch.", "a": "Die Vase steht auf dem Tisch."},
+        {"q": "Ich lege das Handy aufs Sofa.", "a": "Das Handy liegt auf dem Sofa."},
+        {"q": "Ich hänge das Bild an die Wand.", "a": "Das Bild hängt an der Wand."},
+        {"q": "Ich setze das Baby in den Kinderstuhl.", "a": "Das Baby sitzt im Kinderstuhl."},
+        {"q": "Ich stecke den Schlüssel ins Schloss.", "a": "Der Schlüssel steckt im Schloss."},
+        {"q": "Ich stelle die Bücher ins Regal.", "a": "Die Bücher stehen im Regal."},
+        {"q": "Ich lege den Teppich vor das Sofa.", "a": "Der Teppich liegt vor dem Sofa."},
+        {"q": "Ich hänge die Lampe über den Tisch.", "a": "Die Lampe hängt über dem Tisch."}
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. La palabra con mayúscula que no es nombre va primero. El verbo va en segunda posición (en el imperativo, primero); el participio, al final.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        {"q": "Buch / liegt / Bett / Das / unter / dem", "a": "Das Buch liegt unter dem Bett."},
+        {"q": "das / Wohin / Sofa / wir / stellen / ?", "a": "Wohin stellen wir das Sofa?"},
+        {"q": "Jacke / hängt / Wo / meine / ?", "a": "Wo hängt meine Jacke?"},
+        {"q": "im / Schlüssel / steckt / Der / Schloss", "a": "Der Schlüssel steckt im Schloss."},
+        {"q": "Lampe / stelle / Ich / Ecke / die / in / die", "a": "Ich stelle die Lampe in die Ecke."},
+        {"q": "gestellt / Ich / Tisch / habe / Teller / den / auf / den", "a": "Ich habe den Teller auf den Tisch gestellt."},
+        {"q": "aufs / dich / Sofa / Setz / !", "a": "Setz dich aufs Sofa!"}
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        {"q": "Das Handy legt auf dem Tisch.", "a": "Das Handy liegt auf dem Tisch."},
+        {"q": "Ich stelle die Vase auf dem Tisch.", "a": "Ich stelle die Vase auf den Tisch."},
+        {"q": "Das Bild hängt an die Wand.", "a": "Das Bild hängt an der Wand."},
+        {"q": "Ich liege das Buch auf den Tisch.", "a": "Ich lege das Buch auf den Tisch."},
+        {"q": "Die Flasche stellt im Kühlschrank.", "a": "Die Flasche steht im Kühlschrank."},
+        {"q": "Ich habe den Teller auf den Tisch gestanden.", "a": "Ich habe den Teller auf den Tisch gestellt."},
+        {"q": "Die Katze setzt auf dem Sofa.", "a": "Die Katze sitzt auf dem Sofa."},
+        {"q": "Der Schlüssel steckt ins Schloss.", "a": "Der Schlüssel steckt im Schloss."}
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, pregúntate: ¿está o lo pones? ¿De pie, plano o colgado?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        {"q": "El libro está encima de la mesa.", "a": "Das Buch liegt auf dem Tisch."},
+        {"q": "Pon la botella en la nevera. <i>(du)</i>", "a": "Stell die Flasche in den Kühlschrank!"},
+        {"q": "El cuadro está colgado en la pared.", "a": "Das Bild hängt an der Wand."},
+        {"q": "Cuelgo la chaqueta en el armario.", "a": "Ich hänge die Jacke in den Schrank."},
+        {"q": "El gato está sentado en la silla.", "a": "Die Katze sitzt auf dem Stuhl."},
+        {"q": "¿Dónde pongo las cajas? <i>(die Kiste, -n)</i>", "a": "Wohin stelle ich die Kisten?"},
+        {"q": "He puesto las llaves en el cajón.", "a": "Ich habe die Schlüssel in die Schublade gelegt."},
+        {"q": "El coche está aparcado delante de la casa.", "a": "Das Auto steht vor dem Haus."}
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lena se ha mudado a Leipzig y escribe a Jonas. Lee el mensaje en voz alta y contesta.",
+      "de": "Lies die Nachricht und beantworte die Fragen.",
+      "text_title": "Lena zieht um",
+      "text": [
+        "Hallo Jonas! Endlich bin ich in Leipzig. Die Wohnung ist toll, aber überall stehen noch Kisten. Das Sofa steht schon im Wohnzimmer, zwischen dem Fenster und der Tür.",
+        "Gestern habe ich die Bücher ins Regal gestellt und den Teppich vor das Sofa gelegt. Das Bett steht noch im Flur: Es ist zu groß für die Tür! 😅",
+        "Morgen hänge ich die Lampe über den Esstisch. Das Foto von Mallorca hängt schon an der Wand. Kommst du am Samstag? Dann sitzen wir auf dem Balkon! Liebe Grüße, Lena"
+      ],
+      "items": [
+        {"q": "El sofá está entre la ventana y la puerta.", "tf": true, "a": true},
+        {"q": "La cama ya está en el dormitorio.", "tf": true, "a": false, "why": "Das Bett steht noch im Flur."},
+        {"q": "Lena ya ha colgado la lámpara.", "tf": true, "a": false, "why": "Morgen hängt sie die Lampe über den Esstisch."},
+        {"q": "¿Por qué «ins Regal gestellt» y no «im Regal»?", "a": "Porque stellen es poner (¿Wohin?): acusativo, ins = in das."},
+        {"q": "Copia dos frases con un verbo de estar (¿Wo?).", "a": "Dos de estas: Überall stehen noch Kisten. Das Sofa steht schon im Wohnzimmer. Das Bett steht noch im Flur. Das Foto von Mallorca hängt schon an der Wand. Dann sitzen wir auf dem Balkon."},
+        {"q": "¿Dónde ha puesto Lena la alfombra?", "a": "Vor das Sofa: delante del sofá (Sie hat den Teppich vor das Sofa gelegt)."}
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de la mudanza",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Con cada verbo, di una frase sobre tu casa.",
+      "de": "Finde die 10 Wörter.",
+      "words": ["Stehen", "Stellen", "Liegen", "Legen", "Sitzen", "Setzen", "Stecken", "Vase", "Spiegel", "Umzug"],
+      "clues": ["stehen · estar de pie", "stellen · poner de pie", "liegen · estar tumbado", "legen · poner tumbado", "sitzen · estar sentado", "setzen · sentar", "stecken · meter, estar metido", "die Vase · el jarrón", "der Spiegel · el espejo", "der Umzug · la mudanza"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre tu casa y tu mudanza.",
+      "de": "Schreib über deine Wohnung und deinen Umzug.",
+      "items": [
+        {"q": "Describe tu salón: ¿dónde están 3 cosas? (stehen, liegen, hängen)", "lines": 2, "a": "Ej.: Das Sofa steht an der Wand. Der Teppich liegt vor dem Sofa. Über dem Sofa hängt ein Bild."},
+        {"q": "Te mudas: ¿dónde pones 3 cosas? (stellen, legen, hängen)", "lines": 2, "a": "Ej.: Ich stelle den Tisch ans Fenster. Ich lege den Teppich ins Wohnzimmer. Ich hänge den Spiegel in den Flur."},
+        {"q": "Escribe 2 frases en Perfekt: ¿qué pusiste ayer y dónde?", "lines": 2, "a": "Ej.: Gestern habe ich die Bücher ins Regal gestellt. Dann habe ich die Lampe über den Tisch gehängt."}
+      ]
+    }
+  ],
+  "checklist": [
+    {"es": "Me sé las parejas: stehen/stellen, liegen/legen, sitzen/setzen, hängen/hängen.", "de": "Ich kenne die Verbpaare."},
+    {"es": "Estar (sin objeto) → ¿Wo? → dativo. Poner (con objeto) → ¿Wohin? → acusativo.", "de": "Position → Dativ, Bewegung → Akkusativ."},
+    {"es": "Sé si algo «steht» (de pie) o «liegt» (plano).", "de": "Ich unterscheide stehen und liegen."},
+    {"es": "Distingo «Das Bild hängt an der Wand» de «Ich hänge das Bild an die Wand».", "de": "hängen: Dativ oder Akkusativ."},
+    {"es": "Uso stecken para la llave en la cerradura.", "de": "Der Schlüssel steckt im Schloss."},
+    {"es": "En Perfekt: hat gestanden / gelegen / gesessen, pero hat gestellt / gelegt / gesetzt.", "de": "gestanden oder gestellt?"}
+  ]
+}

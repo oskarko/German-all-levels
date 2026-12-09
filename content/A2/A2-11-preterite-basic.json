@@ -1,0 +1,582 @@
+{
+  "id": "A2-11",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "WAR, HATTE, <em>KONNTE</em>",
+  "file_title": "war hatte konnte",
+  "subtitle": "Präteritum von sein, haben und Modalverben · el pasado corto",
+  "icon": "🕰️",
+  "map": {
+    "center": "Al hablar del pasado, <b>sein</b>, <b>haben</b> y los modales usan una sola palabra: <b>war</b>, <b>hatte</b>, <b>konnte</b>.",
+    "listen": "Wie war dein Wochenende?",
+    "nodes": [
+      { "title": "sein → war", "icon": "🏖️", "color": "blue", "rows": [["ich / er war", "estaba, estuve, era, fui"], ["du warst", "estabas"], ["wir waren", "estábamos"], ["ihr wart", "estabais"]] },
+      { "title": "haben → hatte", "icon": "🎒", "color": "purple", "rows": [["ich / er hatte", "tenía, tuve"], ["du hattest", "tenías"], ["wir hatten", "teníamos"]], "after": "¡doble t!" },
+      { "title": "Modales: sin puntos", "icon": "🔓", "color": "green", "rows": [["können", "konnte"], ["müssen", "musste"], ["dürfen", "durfte"], ["wollen · mögen", "wollte · mochte"]] },
+      { "title": "¿Por qué estos?", "icon": "💬", "color": "orange", "items": ["Hablando: war, hatte, konnte.", "El resto, en Perfekt: Ich bin gegangen.", "«habe gehabt» es correcto, pero más largo"] },
+      { "title": "es gab = había", "icon": "☕", "color": "pink", "html": "Lo que había o hubo: <b>Es gab</b> keinen Kaffee. Siempre en singular y con acusativo, como es gibt.", "art": "🍰" },
+      { "title": "Marcadores de pasado", "icon": "📅", "color": "teal", "rows": [["gestern", "ayer"], ["letzte Woche", "la semana pasada"], ["früher", "antes, en otros tiempos"]] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich könnte gestern nicht kommen."],
+      "good": ["Ich <b>konnte</b> gestern nicht kommen. 🙅"],
+      "note": "En pasado, los modales pierden los puntos. Con puntos, könnte significa «podría»."
+    },
+    "mini": {
+      "es": "Escribe el verbo en pasado:",
+      "de": "Schreib das Verb im Präteritum.",
+      "items": [
+        { "q": "🎉 Gestern ___ ich auf einer Party. (sein)", "a": "war" },
+        { "q": "🤒 Du ___ Fieber. (haben)", "a": "hattest" },
+        { "q": "🚆 Wir ___ lange warten. (müssen)", "a": "mussten" },
+        { "q": "☕ Es ___ keinen Kaffee. (geben)", "a": "gab" },
+        { "q": "🙅 Ich ___ nicht kommen. (können)", "a": "konnte" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "El pasado de una sola palabra",
+      "title_de": "Was ist das Präteritum?",
+      "icon": "🔎",
+      "es": "Para contar lo que hiciste, el alemán hablado usa casi siempre el <b>Perfekt</b>: Ich habe gegessen (→ A2-04). Pero hay excepciones: <b>sein</b>, <b>haben</b> y los <b>verbos modales</b> (können, müssen…) prefieren su pasado de una sola palabra, el <mark>Präteritum</mark>: <b>war</b>, <b>hatte</b>, <b>konnte</b>. Y una buena noticia: war vale para «estaba», «estuve», «era» y «fui». ¡Aquí no hay imperfecto contra indefinido!",
+      "de": "Im Gespräch benutzt man für sein, haben und die Modalverben meistens das Präteritum: war, hatte, konnte.",
+      "formula": ["Ich + *war* + müde → estaba / estuve cansado", "Ich + *hatte* + keine Zeit → no tenía / no tuve tiempo"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · sein → war",
+      "title_de": "sein im Präteritum: war",
+      "icon": "🏖️",
+      "color": "blue",
+      "es": "El pasado de <b>sein</b> (ser, estar) es <b>war</b>. Se conjuga así: ich <b>war</b>, du <b>warst</b>, er/sie/es <b>war</b>, wir <b>waren</b>, ihr <b>wart</b>, sie/Sie <b>waren</b>. Fíjate: <mark>ich y er son iguales</mark>, sin terminación. Traduce todos los pasados españoles: «estaba», «estuve», «era», «fui» (de ser). El contexto te dice cuál.",
+      "de": "sein: ich war, du warst, er war, wir waren, ihr wart, sie waren.",
+      "formula": ["ich + *war* + müde", "wir + *waren* + in Berlin"],
+      "examples": [
+        { "de": "Ich war gestern im Kino.", "say": "iç vaa guéstan im kíino", "es": "Ayer estuve en el cine.", "icon": "🎬" },
+        { "de": "Wo warst du?", "say": "voo vaast du?", "es": "¿Dónde estabas?", "icon": "🤔" },
+        { "de": "Wir waren in Hamburg.", "say": "viia váarən in hámburk", "es": "Estuvimos en Hamburgo.", "icon": "⚓" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · haben → hatte",
+      "title_de": "haben im Präteritum: hatte",
+      "icon": "🎒",
+      "color": "purple",
+      "es": "El pasado de <b>haben</b> (tener) es <b>hatte</b>, con <mark>doble t</mark>: ich <b>hatte</b>, du <b>hattest</b>, er/sie/es <b>hatte</b>, wir <b>hatten</b>, ihr <b>hattet</b>, sie/Sie <b>hatten</b>. Otra vez, ich y er son iguales. Vale para «tenía» y «tuve». Ojo con las sensaciones: hambre y sed van con haben (Ich hatte Hunger), pero el frío va con dativo: <b>Mir war kalt</b> (→ A2-10).",
+      "de": "haben: ich hatte, du hattest, er hatte, wir hatten, ihr hattet, sie hatten.",
+      "formula": ["ich + *hatte* + keine Zeit", "du + *hattest* + Hunger"],
+      "examples": [
+        { "de": "Ich hatte keine Zeit.", "say": "iç hátə káinə tsait", "es": "No tenía tiempo.", "icon": "⏰" },
+        { "de": "Hattest du Hunger?", "say": "hátəst du húng-a?", "es": "¿Tenías hambre?", "icon": "🍽️" },
+        { "de": "Lena hatte Geburtstag.", "say": "léena hátə gəbúuatstaak", "es": "Era el cumpleaños de Lena.", "icon": "🎂" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Modales: fuera puntos, + te",
+      "title_de": "Modalverben: ohne Umlaut, mit -te",
+      "icon": "🔓",
+      "color": "green",
+      "es": "Los <b>verbos modales</b> son los que acompañan a otro verbo: poder, tener que, querer… (→ A1-24). Su pasado se hace en dos pasos: <mark>quita los puntos</mark> (la diéresis) y añade <b>-te</b>. können → <b>konnte</b>, müssen → <b>musste</b>, dürfen → <b>durfte</b>. Los que no tienen puntos solo añaden -te: wollen → <b>wollte</b>, sollen → <b>sollte</b>. El raro es mögen → <b>mochte</b>: la g se vuelve ch.",
+      "de": "Modalverben im Präteritum: ohne Umlaut + -te. können → konnte, müssen → musste, dürfen → durfte, wollen → wollte, sollen → sollte, mögen → mochte.",
+      "formula": ["k*ö*nnen → k*o*nn + *te*", "m*ü*ssen → m*u*ss + *te*"],
+      "examples": [
+        { "de": "Ich konnte nicht schlafen.", "say": "iç kóntə niçt shláafən", "es": "No podía dormir.", "icon": "😵" },
+        { "de": "Wir mussten lange warten.", "say": "viia mústən lángə vártən", "es": "Tuvimos que esperar mucho.", "icon": "⌛" },
+        { "de": "Jonas wollte Pizza essen.", "say": "yóonas vóltə pítsa ésən", "es": "Jonas quería comer pizza.", "icon": "🍕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Las terminaciones",
+      "title_de": "Die Endungen",
+      "icon": "🧩",
+      "color": "orange",
+      "es": "Todos estos verbos llevan las mismas terminaciones: <b>ich –</b>, du <b>-st</b>, er <b>–</b>, wir <b>-(e)n</b>, ihr <b>-t</b>, sie <b>-(e)n</b>. Con -te queda: konnte, konnte<b>st</b>, konnte, konnte<b>n</b>, konnte<b>t</b>, konnte<b>n</b>. La regla de oro del pasado: <mark>ich = er/sie/es</mark>, sin terminación. Ni <s>ich warte</s> ni <s>ich hatt</s>: ich war, ich hatte.",
+      "de": "Endungen: ich –, du -st, er –, wir -(e)n, ihr -t, sie -(e)n. ich und er sind gleich.",
+      "formula": ["du + konnte*st*", "ihr + konnte*t*", "wir + konnte*n*"],
+      "examples": [
+        { "de": "Er war krank.", "say": "eea vaa krank", "es": "Estaba enfermo.", "icon": "🤒" },
+        { "de": "Ihr wart super!", "say": "iia vaat <u>s</u>úupa!", "es": "¡Estuvisteis geniales!", "icon": "👏" },
+        { "de": "Sie hatten kein Auto.", "say": "<u>s</u>ii hátən kain áuto", "es": "No tenían coche.", "icon": "🚗" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Modal + infinitivo al final",
+      "title_de": "Modalverb + Infinitiv am Ende",
+      "icon": "🧱",
+      "color": "teal",
+      "es": "Como en presente, el modal va en la <b>posición 2</b> y el otro verbo, en <b>infinitivo</b> (sin conjugar: arbeiten, kommen), se va <mark>al final</mark> de la frase. Solo cambia el modal: Ich muss arbeiten → Ich <b>musste</b> arbeiten. El Perfekt de los modales (Ich habe arbeiten müssen) existe, pero es más complicado: lo verás en → B1-17.",
+      "de": "Das Modalverb steht auf Position 2, der Infinitiv am Ende: Ich musste gestern lange arbeiten.",
+      "formula": ["Ich + *musste* + gestern + lange + *arbeiten*", "Sophie + *konnte* + nicht + *kommen*"],
+      "examples": [
+        { "de": "Ich musste gestern lange arbeiten.", "say": "iç mústə guéstan lángə árbaitən", "es": "Ayer tuve que trabajar hasta tarde.", "icon": "💼" },
+        { "de": "Durftest du als Kind fernsehen?", "say": "dúrftəst du als kint férn<u>s</u>eeən?", "es": "¿De niño te dejaban ver la tele?", "icon": "📺" },
+        { "de": "Sophie konnte nicht kommen.", "say": "<u>s</u>ofíi kóntə niçt kómən", "es": "Sophie no pudo venir.", "icon": "😔" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · ¿Präteritum o Perfekt?",
+      "title_de": "Präteritum oder Perfekt?",
+      "icon": "⚖️",
+      "color": "red",
+      "es": "Al <b>hablar</b>, los alemanes cuentan casi todo en Perfekt (bin gegangen, habe gegessen). Pero con <b>sein, haben, los modales y es gab</b> prefieren el Präteritum, porque es más corto: «ich bin müde gewesen» es correcto, pero suena pesado; lo natural es <mark>ich war müde</mark>. Por eso, en una misma frase se mezclan los dos. En la <b>escritura</b> (novelas, noticias) se usa mucho el Präteritum con todos los verbos: eso llega en → B1-04. En el sur (Baviera, Austria) se oye más «ich bin gewesen».",
+      "de": "Im Gespräch: sein, haben und Modalverben im Präteritum, die anderen Verben im Perfekt.",
+      "formula": ["Ich + *war* + müde + und + *bin* + früh ins Bett + *gegangen*"],
+      "examples": [
+        { "de": "Ich war müde und bin früh ins Bett gegangen.", "say": "iç vaa müüdə unt bin früü ins bet gəgáng-ən", "es": "Estaba cansado y me fui pronto a la cama.", "icon": "🛏️" },
+        { "de": "Wir hatten Hunger und haben Pizza bestellt.", "say": "viia hátən húng-a unt háabən pítsa bəshtélt", "es": "Teníamos hambre y pedimos pizza.", "icon": "🍕" },
+        { "de": "Ich konnte nicht kommen, ich habe gearbeitet.", "say": "iç kóntə niçt kómən, iç háabə gə'árbaitət", "es": "No pude venir, estuve trabajando.", "icon": "💻" },
+        { "de": "Wie war der Urlaub?", "say": "vii vaa deea úualaup?", "es": "¿Qué tal las vacaciones?", "icon": "🌴" },
+        { "de": "Es war super! Wir sind viel geschwommen.", "say": "es vaa <u>s</u>úupa! viia <u>s</u>int fiil gəshvómən", "es": "¡Genial! Nadamos mucho.", "icon": "🏊" },
+        { "de": "Hattest du am Wochenende Zeit?", "say": "hátəst du am vójənendə tsait?", "es": "¿Tuviste tiempo el fin de semana?", "icon": "📅" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · es gibt → es gab",
+      "title_de": "es gibt im Präteritum: es gab",
+      "icon": "☕",
+      "color": "pink",
+      "es": "<b>Es gibt</b> significa «hay». Su pasado es <b>es gab</b>: «había» o «hubo». Igual que en español, va <mark>siempre en singular</mark>, aunque hable de muchas cosas: Es gab viele Leute (<s>es gaben</s>). Y lo que hay va en <b>acusativo</b>: Es gab <b>einen</b> Stau. Si delante va otra palabra, el verbo sigue en posición 2: Auf der Party <b>gab es</b>…",
+      "de": "es gibt → es gab (+ Akkusativ). Immer Singular: Es gab viele Leute.",
+      "formula": ["Es + *gab* + keinen Kaffee", "Auf der Party + *gab* + es + viele Leute"],
+      "examples": [
+        { "de": "Es gab keinen Kaffee mehr.", "say": "es gaap káinən káfe meea", "es": "Ya no quedaba café.", "icon": "☕" },
+        { "de": "Auf der Autobahn gab es einen Stau.", "say": "auf deea áutobaan gaap es áinən shtau", "es": "En la autopista había un atasco.", "icon": "🚗" },
+        { "de": "Auf der Party gab es viele Leute.", "say": "auf deea páati gaap es fíilə lóitə", "es": "En la fiesta había mucha gente.", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "El Präteritum de un vistazo",
+      "title_de": "Präteritum auf einen Blick",
+      "icon": "🧭",
+      "head": ["Persona", "sein", "haben", "können", "müssen", "wollen"],
+      "rows": [
+        ["ich", "<b>war</b>", "<b>hatte</b>", "<b>konnte</b>", "<b>musste</b>", "<b>wollte</b>"],
+        ["du", "war<b>st</b>", "hatte<b>st</b>", "konnte<b>st</b>", "musste<b>st</b>", "wollte<b>st</b>"],
+        ["er / sie / es", "<b>war</b>", "<b>hatte</b>", "<b>konnte</b>", "<b>musste</b>", "<b>wollte</b>"],
+        ["wir", "war<b>en</b>", "hatte<b>n</b>", "konnte<b>n</b>", "musste<b>n</b>", "wollte<b>n</b>"],
+        ["ihr", "war<b>t</b>", "hatte<b>t</b>", "konnte<b>t</b>", "musste<b>t</b>", "wollte<b>t</b>"],
+        ["sie / Sie", "war<b>en</b>", "hatte<b>n</b>", "konnte<b>n</b>", "musste<b>n</b>", "wollte<b>n</b>"]
+      ],
+      "note": "Igual se conjugan dürfen → <b>durfte</b>, sollen → <b>sollte</b> y mögen → <b>mochte</b>. Y es gibt → <b>es gab</b>. <i>Truco: ich y er/sie/es, siempre iguales.</i>",
+      "note_de": "Genauso: dürfen → durfte, sollen → sollte, mögen → mochte. es gibt → es gab."
+    },
+    {
+      "t": "vocab",
+      "title": "Palabras para el pasado",
+      "title_de": "Zeitangaben für die Vergangenheit",
+      "icon": "📅",
+      "cols": 2,
+      "items": [
+        { "de": "gestern", "say": "guéstan", "es": "ayer", "icon": "⬅️" },
+        { "de": "vorgestern", "say": "fóoaguestan", "es": "anteayer", "icon": "⏪" },
+        { "de": "letzte Woche", "say": "létstə vójə", "es": "la semana pasada", "icon": "🗓️" },
+        { "de": "letztes Jahr", "say": "létstəs yaa", "es": "el año pasado", "icon": "📆" },
+        { "de": "letzten Montag", "say": "létstən móontaak", "es": "el lunes pasado", "icon": "😩" },
+        { "de": "am Wochenende", "say": "am vójənendə", "es": "el fin de semana", "icon": "🏖️" },
+        { "de": "vor drei Tagen", "say": "fooa drai táagən", "es": "hace tres días", "icon": "3️⃣" },
+        { "de": "früher", "say": "früüa", "es": "antes, en otros tiempos", "icon": "📻" },
+        { "de": "damals", "say": "dáamals", "es": "entonces, en aquella época", "icon": "🕰️" },
+        { "de": "als Kind", "say": "als kint", "es": "de niño, de niña", "icon": "🧒" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "Tres parejas que engañan",
+      "es": "<b>konnte</b> (pude, podía) ≠ <b>könnte</b> (podría): los puntos lo cambian todo (→ A2-19). <b>mochte</b> (me gustaba) ≠ <b>möchte</b> (quisiera). ¡Y möchte no tiene pasado propio! Ich möchte ein Bier → ayer: Ich <b>wollte</b> ein Bier. Por último, <b>sollte</b> sirve para «debía» y para «debería»: el contexto decide (→ A2-18).",
+      "de": "konnte ≠ könnte, mochte ≠ möchte. Das Präteritum von möchte ist wollte."
+    },
+    {
+      "t": "compare",
+      "title": "Al hablar: ¿cuál uso?",
+      "title_de": "Im Gespräch: Präteritum oder Perfekt?",
+      "icon": "🗣️",
+      "es": "Los verbos de la izquierda casi siempre en Präteritum; los de la derecha, en Perfekt (→ A2-04).",
+      "de": "Links meistens Präteritum, rechts meistens Perfekt.",
+      "cols": [
+        { "head": "🕰️ Präteritum", "color": "blue", "items": ["sein → war", "haben → hatte", "können → konnte", "müssen → musste", "wollen → wollte", "es gibt → es gab"] },
+        { "head": "🧩 Perfekt", "color": "orange", "items": ["gehen → bin gegangen", "essen → habe gegessen", "arbeiten → habe gearbeitet", "kaufen → habe gekauft", "fahren → bin gefahren", "sehen → habe gesehen"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Wie war dein Wochenende?", "say": "vii vaa dain vójənendə?", "es": "¿Qué tal tu fin de semana?", "icon": "🙂" },
+        { "de": "Super! Ich war in Hamburg.", "say": "<u>s</u>úupa! iç vaa in hámburk", "es": "¡Genial! Estuve en Hamburgo.", "icon": "⚓" },
+        { "de": "Leider hatte ich keine Zeit.", "say": "láida hátə iç káinə tsait", "es": "Por desgracia no tuve tiempo.", "icon": "⏰" },
+        { "de": "Herr Weber war gestern nicht im Büro.", "say": "her véeba vaa guéstan niçt im büróo", "es": "El señor Weber no estuvo ayer en la oficina.", "icon": "👔" },
+        { "de": "Er war krank und musste zu Hause bleiben.", "say": "eea vaa krank unt mústə tsu háu<u>s</u>ə bláibən", "es": "Estaba enfermo y tuvo que quedarse en casa.", "icon": "🤒" },
+        { "de": "Der Zug hatte eine Stunde Verspätung.", "say": "deea tsuuk hátə áinə shtúndə feashpéetung", "es": "El tren tenía una hora de retraso.", "icon": "🚆" },
+        { "de": "Wir konnten den Film nicht sehen.", "say": "viia kóntən deen film niçt <u>s</u>éeən", "es": "No pudimos ver la película.", "icon": "🎬" },
+        { "de": "Jonas wollte kochen, aber es gab keine Nudeln.", "say": "yóonas vóltə kójən, áaba es gaap káinə núudəln", "es": "Jonas quería cocinar, pero no había pasta.", "icon": "🍝" },
+        { "de": "Als Kind durfte ich nicht lange aufbleiben.", "say": "als kint dúrftə iç niçt lángə áufblaibən", "es": "De niño no me dejaban quedarme despierto hasta tarde.", "icon": "🌙" },
+        { "de": "Früher mochte ich keinen Fisch.", "say": "früüa mójtə iç káinən fish", "es": "Antes no me gustaba el pescado.", "icon": "🐟" },
+        { "de": "Mehmet, warst du gestern im Laden?", "say": "méhmet, vaast du guéstan im láadən?", "es": "Mehmet, ¿estuviste ayer en la tienda?", "icon": "🏪" },
+        { "de": "Damals gab es noch keine Handys.", "say": "dáamals gaap es noj káinə héndis", "es": "Entonces todavía no había móviles.", "icon": "📵" },
+        { "de": "Sophie, wo wart ihr letzte Woche?", "say": "<u>s</u>ofíi, voo vaat iia létstə vójə?", "es": "Sophie, ¿dónde estuvisteis la semana pasada?", "icon": "🗺️" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        { "bad": "Ich könnte gestern nicht kommen.", "good": "Ich <b>konnte</b> gestern nicht kommen.", "why": "En pasado, sin puntos. könnte significa «podría» (→ A2-19).", "why_de": "Präteritum ohne Umlaut: konnte." },
+        { "bad": "Ich warst in Berlin.", "good": "Ich <b>war</b> in Berlin.", "why": "Con ich, el pasado no lleva terminación: ich war, como er war.", "why_de": "ich war (ohne Endung)." },
+        { "bad": "Er hattet keine Zeit.", "good": "Er <b>hatte</b> keine Zeit.", "why": "er = ich: hatte. La -t final es para ihr (ihr hattet).", "why_de": "er hatte, ihr hattet." },
+        { "bad": "Wir musten arbeiten.", "good": "Wir <b>mussten</b> arbeiten.", "why": "müssen → musste: se queda la doble s.", "why_de": "musste mit ss." },
+        { "bad": "Es gaben viele Leute.", "good": "Es <b>gab</b> viele Leute.", "why": "es gab va siempre en singular, como «había mucha gente».", "why_de": "es gab: immer Singular." },
+        { "bad": "Es gab ein Stau.", "good": "Es gab <b>einen</b> Stau.", "why": "Lo que «hay» va en acusativo: einen Stau, keinen Kaffee.", "why_de": "es gab + Akkusativ." },
+        { "bad": "Ich möchte gestern ins Kino gehen.", "good": "Ich <b>wollte</b> gestern ins Kino gehen.", "why": "möchte es presente. Para «quería», usa wollte.", "why_de": "möchte → Präteritum: wollte." },
+        { "bad": "Ich hatte kalt.", "good": "<b>Mir war</b> kalt.", "why": "El frío no se «tiene»: va con dativo y sein (→ A2-10).", "why_de": "Mir war kalt." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cuenta tu fin de semana en 5 pasos",
+      "title_de": "Erzähl dein Wochenende in 5 Schritten",
+      "color": "orange",
+      "items": [
+        { "es": "Empieza con un marcador y pon el verbo justo detrás: <b>Am Wochenende war ich</b>…", "de": "Zeitangabe auf Position 1, Verb auf Position 2." },
+        { "es": "¿Dónde estabas o cómo estabas? <b>war</b>: Ich war in Hamburg. Ich war müde.", "de": "Ort oder Zustand: war." },
+        { "es": "¿Qué tenías? <b>hatte</b>: Ich hatte Besuch. Ich hatte keine Zeit.", "de": "Besitz oder Termin: hatte." },
+        { "es": "¿Podías, tenías que o querías algo? Modal en pasado + infinitivo al final: Ich <b>musste</b> lernen.", "de": "Modalverb im Präteritum + Infinitiv am Ende." },
+        { "es": "¿Qué hiciste (ir, comer, ver)? Esos, en <mark>Perfekt</mark>: Ich habe einen Film gesehen (→ A2-04).", "de": "Andere Verben im Perfekt." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Lunes en la oficina",
+      "title_de": "Montag im Büro",
+      "lines": [
+        { "who": "Lena", "de": "Guten Morgen! Wie war dein Wochenende?", "say": "gúutən mórgən! vii vaa dain vójənendə?", "es": "¡Buenos días! ¿Qué tal tu fin de semana?" },
+        { "who": "Tú", "de": "Super! Ich war in Hamburg. Und du?", "say": "<u>s</u>úupa! iç vaa in hámburk. unt du?", "es": "¡Genial! Estuve en Hamburgo. ¿Y tú?" },
+        { "who": "Lena", "de": "Nicht so toll. Ich hatte Besuch von meiner Mutter.", "say": "niçt <u>s</u>oo tol. iç hátə bə<u>s</u>úuj fon máina múta", "es": "No muy allá. Tuve visita de mi madre." },
+        { "who": "Tú", "de": "Oh! Konntet ihr etwas unternehmen?", "say": "oo! kóntət iia étvas untanéemən?", "es": "¡Oh! ¿Pudisteis hacer algo?" },
+        { "who": "Lena", "de": "Nein, es hat nur geregnet. Wir mussten zu Hause bleiben.", "say": "nain, es hat nuua gəréegnət. viia mústən tsu háu<u>s</u>ə bláibən", "es": "No, no paró de llover. Tuvimos que quedarnos en casa." },
+        { "who": "Herr Weber", "de": "Guten Morgen! Waren Sie am Freitag nicht im Büro?", "say": "gúutən mórgən! váarən <u>s</u>ii am fráitaak niçt im büróo?", "es": "¡Buenos días! ¿No estuvo usted el viernes en la oficina?" },
+        { "who": "Tú", "de": "Doch, aber ich musste früh gehen. Ich hatte einen Termin beim Arzt.", "say": "doj, áaba iç mústə früü guéeən. iç hátə áinən termíin baim aatst", "es": "Sí, pero tuve que irme pronto. Tenía cita con el médico." },
+        { "who": "Herr Weber", "de": "Ach so. Kein Problem!", "say": "aj <u>s</u>oo. kain probléem!", "es": "Ah, vale. ¡No pasa nada!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Los tres reyes del pasado",
+      "title_de": "Die drei Könige der Vergangenheit",
+      "es": "Piensa en <b>war</b>, <b>hatte</b> y los modales como «los reyes»: al hablar del pasado ellos van solos, en una palabra, y el resto de verbos necesita ayudante (habe gegessen, bin gegangen). Truco para no fallar la forma: <mark>quita los puntos, pon -te</mark> y recuerda que ich y er son gemelos: ich war, er war; ich konnte, er konnte. Si dudas, dilo en voz alta: «Ich war müde» suena natural y corto; «ich bin müde gewesen» es correcto, pero más largo (y más típico del sur).",
+      "de": "war, hatte, konnte: im Gespräch ein Wort. Ohne Umlaut + -te. ich = er."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿War o hatte?",
+      "title_de": "War oder hatte?",
+      "icon": "⭕",
+      "es": "Rodea la forma correcta. ¿Es estar/ser (sein) o tener (haben)?",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich [war|hatte] gestern krank.", "a": "war" },
+        { "q": "Wir [waren|hatten] keine Zeit.", "a": "hatten" },
+        { "q": "[Warst|Hattest] du im Urlaub?", "a": "Warst" },
+        { "q": "Lena [war|hatte] Geburtstag.", "a": "hatte" },
+        { "q": "Das Essen [war|hatte] super.", "a": "war" },
+        { "q": "Jonas [war|hatte] Kopfschmerzen.", "a": "hatte" },
+        { "q": "[Wart|Hattet] ihr in München?", "a": "Wart" },
+        { "q": "Herr Weber [war|hatte] im Büro.", "a": "war" },
+        { "q": "Ich [war|hatte] Hunger.", "a": "hatte" },
+        { "q": "Wir [waren|hatten] sehr müde.", "a": "waren" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Infinitivo y pasado",
+      "title_de": "Infinitiv und Präteritum",
+      "icon": "🔗",
+      "es": "Une cada verbo con su pasado (forma de ich).",
+      "de": "Verbinde den Infinitiv mit dem Präteritum.",
+      "pairs": [
+        ["sein", "war"],
+        ["haben", "hatte"],
+        ["können", "konnte"],
+        ["müssen", "musste"],
+        ["dürfen", "durfte"],
+        ["wollen", "wollte"],
+        ["sollen", "sollte"],
+        ["mögen", "mochte"]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Al hablar: ¿Präteritum o Perfekt?",
+      "title_de": "Im Gespräch: Präteritum oder Perfekt?",
+      "icon": "🗂️",
+      "es": "¿Qué pasado usan normalmente los alemanes al hablar con estos verbos? Escríbelos en su columna.",
+      "de": "Welche Vergangenheit benutzt man im Gespräch? Sortiere.",
+      "cats": [
+        { "name": "🕰️ Präteritum (war, hatte…)", "words": ["sein", "haben", "können", "müssen", "wollen", "dürfen"] },
+        { "name": "🧩 Perfekt (bin gegangen…)", "words": ["gehen", "essen", "kaufen", "schlafen", "fahren", "arbeiten"] }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Escribe las formas que faltan. Recuerda: ich = er.",
+      "de": "Ergänze die Formen im Präteritum.",
+      "head": ["Persona", "sein", "haben", "können"],
+      "rows": [
+        ["ich", "?war", "hatte", "?konnte"],
+        ["du", "?warst", "?hattest", "konntest"],
+        ["er / sie / es", "war", "?hatte", "?konnte"],
+        ["wir", "?waren", "?hatten", "?konnten"],
+        ["ihr", "?wart", "?hattet", "?konntet"],
+        ["sie / Sie", "?waren", "hatten", "?konnten"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Formas de war",
+      "title_de": "sein im Präteritum",
+      "icon": "🏖️",
+      "es": "Escribe sein en pasado: war, warst, waren o wart.",
+      "de": "Schreib sein im Präteritum.",
+      "items": [
+        { "q": "Ich ___ gestern im Kino.", "a": "war" },
+        { "q": "Wo ___ du am Samstag?", "a": "warst" },
+        { "q": "Wir ___ letztes Jahr in Spanien.", "a": "waren" },
+        { "q": "___ ihr schon mal in Berlin?", "a": "Wart" },
+        { "q": "Das Wetter ___ schlecht.", "a": "war" },
+        { "q": "Herr Weber, wo ___ Sie heute Morgen?", "a": "waren" },
+        { "q": "Lena und Jonas ___ auf einer Party.", "a": "waren" },
+        { "q": "Du ___ gestern nicht da.", "a": "warst" },
+        { "q": "Es ___ sehr kalt.", "a": "war" },
+        { "q": "Ihr ___ super!", "a": "wart" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Formas de hatte",
+      "title_de": "haben im Präteritum",
+      "icon": "🎒",
+      "es": "Escribe haben en pasado. ¡Doble t!",
+      "de": "Schreib haben im Präteritum.",
+      "items": [
+        { "q": "Ich ___ keine Zeit.", "a": "hatte" },
+        { "q": "___ du Hunger?", "a": "Hattest" },
+        { "q": "Wir ___ Glück.", "a": "hatten" },
+        { "q": "Lena ___ Kopfschmerzen.", "a": "hatte" },
+        { "q": "Ihr ___ viel Arbeit.", "a": "hattet" },
+        { "q": "Die Kinder ___ Ferien.", "a": "hatten" },
+        { "q": "Du ___ recht.", "a": "hattest" },
+        { "q": "Herr Weber ___ ein Meeting.", "a": "hatte" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Los modales en pasado",
+      "title_de": "Modalverben im Präteritum",
+      "icon": "🔓",
+      "es": "Escribe el modal en pasado: quita los puntos y pon -te con la terminación correcta.",
+      "de": "Schreib das Modalverb im Präteritum.",
+      "items": [
+        { "q": "Ich ___ gestern nicht schlafen. <i>(können)</i>", "a": "konnte" },
+        { "q": "Wir ___ zwei Stunden warten. <i>(müssen)</i>", "a": "mussten" },
+        { "q": "Jonas ___ Pizza essen. <i>(wollen)</i>", "a": "wollte" },
+        { "q": "Als Kind ___ ich keinen Kaffee trinken. <i>(dürfen)</i>", "a": "durfte" },
+        { "q": "___ du am Samstag arbeiten? <i>(müssen)</i>", "a": "Musstest" },
+        { "q": "Früher ___ ich keine Tomaten. <i>(mögen)</i>", "a": "mochte" },
+        { "q": "Warum ___ ihr nicht kommen? <i>(können)</i>", "a": "konntet" },
+        { "q": "Lena ___ mich anrufen. <i>(sollen)</i>", "a": "sollte" },
+        { "q": "Die Kinder ___ ins Kino gehen. <i>(wollen)</i>", "a": "wollten" },
+        { "q": "Du ___ das nicht wissen. <i>(können)</i>", "a": "konntest" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "Parejas trampa",
+      "title_de": "Vorsicht, Falle!",
+      "icon": "🪤",
+      "es": "Rodea la forma correcta. Fíjate en cuándo pasa: ¿ayer o ahora?",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Gestern [konnte|könnte] ich nicht kommen.", "a": "konnte" },
+        { "q": "Gestern [war|ist] es sehr kalt.", "a": "war" },
+        { "q": "Ich [mochte|möchte] jetzt einen Kaffee, bitte.", "a": "möchte" },
+        { "q": "Als Kind [mochte|möchte] ich keinen Spinat.", "a": "mochte" },
+        { "q": "Gestern [gab|gibt] es keinen Kaffee.", "a": "gab" },
+        { "q": "Heute [gab|gibt] es Pizza.", "a": "gibt" },
+        { "q": "Letzte Woche [wollte|möchte] ich ins Kino gehen.", "a": "wollte" },
+        { "q": "Ich [war|bin] letztes Jahr in Wien.", "a": "war" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Pásalo al pasado",
+      "title_de": "Schreib im Präteritum",
+      "icon": "⏪",
+      "es": "Escribe la frase en Präteritum.",
+      "de": "Schreib den Satz im Präteritum.",
+      "items": [
+        { "q": "Ich bin müde.", "a": "Ich war müde." },
+        { "q": "Wir haben keine Zeit.", "a": "Wir hatten keine Zeit." },
+        { "q": "Du kannst nicht kommen.", "a": "Du konntest nicht kommen." },
+        { "q": "Lena muss arbeiten.", "a": "Lena musste arbeiten." },
+        { "q": "Es gibt keinen Kaffee.", "a": "Es gab keinen Kaffee." },
+        { "q": "Seid ihr in Berlin?", "a": "Wart ihr in Berlin?" },
+        { "q": "Jonas will schlafen.", "a": "Jonas wollte schlafen." },
+        { "q": "Darfst du hier parken?", "a": "Durftest du hier parken?" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Dilo como un alemán",
+      "title_de": "Sag es natürlich",
+      "icon": "🗣️",
+      "es": "Estas frases en Perfekt son correctas, pero suenan pesadas. Dilas con war, hatte o es gab.",
+      "de": "Sag es kürzer: im Präteritum.",
+      "items": [
+        { "q": "Ich bin krank gewesen.", "a": "Ich war krank." },
+        { "q": "Wir haben Glück gehabt.", "a": "Wir hatten Glück." },
+        { "q": "Bist du in Paris gewesen?", "a": "Warst du in Paris?" },
+        { "q": "Lena hat keine Zeit gehabt.", "a": "Lena hatte keine Zeit." },
+        { "q": "Es hat keine Tickets gegeben.", "a": "Es gab keine Tickets." },
+        { "q": "Ihr seid sehr nett gewesen.", "a": "Ihr wart sehr nett." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La palabra con mayúscula va primero (salvo los nombres).",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "war / Ich / gestern / krank", "a": "Ich war gestern krank." },
+        { "q": "du / Wo / warst / ?", "a": "Wo warst du?" },
+        { "q": "nicht / Ich / kommen / konnte", "a": "Ich konnte nicht kommen." },
+        { "q": "keinen / Es / Kaffee / gab", "a": "Es gab keinen Kaffee." },
+        { "q": "lange / mussten / warten / Wir", "a": "Wir mussten lange warten." },
+        { "q": "Wochenende / Wie / dein / war / ?", "a": "Wie war dein Wochenende?" },
+        { "q": "keine / Lena / Zeit / hatte", "a": "Lena hatte keine Zeit." },
+        { "q": "Kind / Als / ich / durfte / nicht / fernsehen", "a": "Als Kind durfte ich nicht fernsehen." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich warst gestern im Kino.", "a": "Ich war gestern im Kino." },
+        { "q": "Er hattet keine Zeit.", "a": "Er hatte keine Zeit." },
+        { "q": "Wir könnten gestern nicht kommen.", "a": "Wir konnten gestern nicht kommen." },
+        { "q": "Es gaben viele Leute.", "a": "Es gab viele Leute." },
+        { "q": "Du musstet arbeiten.", "a": "Du musstest arbeiten." },
+        { "q": "Lena wollten Pizza essen.", "a": "Lena wollte Pizza essen." },
+        { "q": "Ich möchte gestern ins Kino gehen.", "a": "Ich wollte gestern ins Kino gehen." },
+        { "q": "Es gab ein Stau.", "a": "Es gab einen Stau." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "«ich war» y «er war» son iguales.", "a": true },
+        { "q": "Al hablar, en el norte de Alemania se dice más «ich bin müde gewesen» que «ich war müde».", "a": false, "why": "Lo normal es ich war (bin gewesen se oye más en el sur y en Austria)." },
+        { "q": "En pasado, los modales pierden los puntos: können → konnte.", "a": true },
+        { "q": "El pasado de mögen es mochte.", "a": true },
+        { "q": "es gab va con acusativo: Es gab einen Stau.", "a": true },
+        { "q": "«Ich möchte gestern ins Kino gehen» es correcto.", "a": false, "why": "möchte es presente; en pasado: Ich wollte…" },
+        { "q": "Con la mayoría de verbos (gehen, essen…), al hablar se usa el Perfekt.", "a": true },
+        { "q": "hatte se escribe con una sola t.", "a": false, "why": "Doble t: hatte, hattest." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce con war, hatte, un modal o es gab.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Ayer estaba cansado.", "a": "Gestern war ich müde. (o: Ich war gestern müde.)" },
+        { "q": "¿Dónde estabas? <i>(tú)</i>", "a": "Wo warst du?" },
+        { "q": "No tenía tiempo.", "a": "Ich hatte keine Zeit." },
+        { "q": "No pude venir.", "a": "Ich konnte nicht kommen." },
+        { "q": "Tuvimos que esperar mucho.", "a": "Wir mussten lange warten." },
+        { "q": "No había café.", "a": "Es gab keinen Kaffee." },
+        { "q": "¿Qué tal tu fin de semana? <i>(en pasado)</i>", "a": "Wie war dein Wochenende?" },
+        { "q": "De niño no me gustaba el pescado. <i>(mögen)</i>", "a": "Als Kind mochte ich keinen Fisch. (o: … mochte ich Fisch nicht.)" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje de Jonas en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht laut und beantworte die Fragen.",
+      "text_title": "Ein Wochenende in Hamburg",
+      "text": [
+        "Hallo Sophie! Mein Wochenende war eine Katastrophe. Am Samstag wollte ich mit Lena nach Hamburg fahren, aber der Zug hatte drei Stunden Verspätung!",
+        "In Hamburg war es kalt und es hat die ganze Zeit geregnet. Wir konnten nicht an den Hafen gehen. Im Hotel gab es kein Frühstück, und ich hatte so einen Hunger!",
+        "Am Sonntag musste ich schon früh zurückfahren, denn am Montag hatte ich ein Meeting mit Herrn Weber. Und wie war dein Wochenende? Liebe Grüße, Jonas"
+      ],
+      "items": [
+        { "q": "Jonas y Lena fueron a Hamburgo en coche.", "tf": true, "a": false, "why": "Fueron en tren: «der Zug hatte drei Stunden Verspätung»." },
+        { "q": "En Hamburgo hizo buen tiempo.", "tf": true, "a": false, "why": "«Es war kalt und es hat die ganze Zeit geregnet.»" },
+        { "q": "¿Qué problema hubo en el hotel?", "a": "No había desayuno: «Im Hotel gab es kein Frühstück»." },
+        { "q": "¿Por qué volvió Jonas pronto el domingo?", "a": "Porque el lunes tenía una reunión con el señor Weber." },
+        { "q": "Copia del texto tres verbos en Präteritum.", "a": "Tres de estos: war, wollte, hatte, konnten, gab, musste." },
+        { "q": "Hay un verbo en Perfekt. ¿Cuál? ¿Por qué no va en Präteritum?", "a": "hat … geregnet: regnen es un verbo normal, y al hablar va en Perfekt." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases tuyas en pasado. Léelas en voz alta.",
+      "de": "Schreib eigene Sätze im Präteritum.",
+      "items": [
+        { "q": "¿Dónde estuviste el fin de semana y qué tal fue?", "lines": 2, "a": "Ej.: Am Wochenende war ich in Madrid. Es war super!" },
+        { "q": "Algo que no pudiste hacer y por qué tuviste que quedarte en casa.", "lines": 2, "a": "Ej.: Ich konnte nicht ins Kino gehen. Ich musste arbeiten." },
+        { "q": "¿Qué no te gustaba o qué no te dejaban hacer de niño?", "lines": 2, "a": "Ej.: Als Kind mochte ich keinen Fisch. Ich durfte nicht lange fernsehen." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Conjugo sein y haben en pasado: ich war, du warst…; ich hatte, du hattest…", "de": "Ich kann sein und haben im Präteritum konjugieren." },
+    { "es": "Hago el pasado de los modales: quito los puntos y pongo -te (konnte, musste, durfte).", "de": "Ich kenne die Modalverben im Präteritum." },
+    { "es": "Recuerdo que ich y er/sie/es son iguales: ich war, er war.", "de": "ich und er haben die gleiche Form." },
+    { "es": "Al hablar, uso war, hatte y los modales en Präteritum, y el resto en Perfekt.", "de": "Im Gespräch: war, hatte, konnte, sonst Perfekt." },
+    { "es": "Digo lo que había con <b>es gab</b> + acusativo: Es gab keinen Kaffee.", "de": "Ich benutze es gab + Akkusativ." },
+    { "es": "Pregunto y cuento: Wie war dein Wochenende? — Ich war in Hamburg.", "de": "Ich kann über mein Wochenende sprechen." }
+  ]
+}

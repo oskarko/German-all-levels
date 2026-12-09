@@ -1,0 +1,616 @@
+{
+  "id": "B1-10",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "ALS, WENN, WÄHREND…",
+  "file_title": "Oraciones temporales",
+  "subtitle": "Temporalsätze · cuándo pasa qué",
+  "icon": "⏳",
+  "map": {
+    "center": "Las temporales dicen <b>cuándo</b> pasa algo: <b>Als</b> ich klein <b>war</b>, … Cada conjunción, su momento. Verbo al final.",
+    "listen": "als ich klein war",
+    "nodes": [
+      {
+        "title": "als: una vez, pasado",
+        "icon": "📸",
+        "color": "blue",
+        "rows": [
+          ["<b>Als</b> ich klein war, …", "de pequeño"],
+          ["<b>Als</b> ich ankam, …", "cuando llegué"]
+        ],
+        "after": "Un momento o una época, <mark>solo en pasado</mark>."
+      },
+      {
+        "title": "wenn: siempre o futuro",
+        "icon": "🔁",
+        "color": "green",
+        "rows": [
+          ["<b>Immer wenn</b> es regnet, …", "siempre que"],
+          ["<b>Wenn</b> ich ankomme, …", "cuando llegue"]
+        ]
+      },
+      {
+        "title": "wann: ¿cuándo?",
+        "icon": "❓",
+        "color": "purple",
+        "html": "Ich weiß nicht, <b>wann</b> er kommt.",
+        "after": "Solo para preguntar. ¿«Cuándo» con tilde? → <b>wann</b>."
+      },
+      {
+        "title": "Antes y después",
+        "icon": "↔️",
+        "color": "orange",
+        "rows": [
+          ["<b>bevor</b> ich gehe", "antes de irme"],
+          ["<b>nachdem</b> ich gegessen habe", "después de comer"]
+        ]
+      },
+      {
+        "title": "Al mismo tiempo",
+        "icon": "⏱️",
+        "color": "teal",
+        "rows": [
+          ["<b>während</b> ich koche", "mientras cocino"],
+          ["<b>solange</b> du hier bist", "mientras estés"]
+        ]
+      },
+      {
+        "title": "Desde, hasta, en cuanto",
+        "icon": "🏁",
+        "color": "pink",
+        "rows": [
+          ["<b>seit</b> ich hier wohne", "desde que"],
+          ["<b>bis</b> du kommst", "hasta que"],
+          ["<b>sobald</b> ich kann", "en cuanto"]
+        ]
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["<s>Wenn</s> ich gestern ankam, …"],
+      "good": ["<b>Als</b> ich gestern ankam, …"],
+      "note": "Una sola vez en el pasado = als. En pasado, wenn solo vale para «cada vez que»."
+    },
+    "mini": {
+      "es": "Escribe la conjunción:",
+      "de": "Schreib die Konjunktion.",
+      "items": [
+        { "q": "🧒 (de niño) ___ ich klein war, …", "a": "Als" },
+        { "q": "☔ Immer ___ es regnet, …", "a": "wenn" },
+        { "q": "❓ Weißt du, ___ er kommt?", "a": "wann" },
+        { "q": "🍳 (mientras) ___ ich koche, …", "a": "Während" },
+        { "q": "⏳ Warte, ___ ich komme!", "a": "bis" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es una temporal?",
+      "title_de": "Was ist ein Temporalsatz?",
+      "icon": "🕰️",
+      "es": "Una <b>oración temporal</b> dice <mark>cuándo</mark> pasa algo respecto a otra cosa: antes, después, a la vez, desde, hasta… Son subordinadas, así que ya sabes lo más difícil: el verbo conjugado se va <b>al final</b> y, si la temporal va delante, la principal empieza por el verbo: verbo, coma, verbo (→ A2-13). Hay dos trampas para un español. Primera: nuestro «cuando» tiene <b>tres</b> traducciones (als, wenn, wann). Segunda: el español pide subjuntivo («cuando llegues», «hasta que vengas»); el alemán, <em>nunca</em>: presente normal y corriente.",
+      "de": "Ein Temporalsatz sagt, wann etwas passiert. Das Verb steht am Ende. Steht der Temporalsatz vorne, beginnt der Hauptsatz mit dem Verb.",
+      "formula": ["*Als* + ich + *ankam*, + *regnete* + es.", "Es + *regnete*, + als + ich + *ankam*."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · als = cuando (una vez, en pasado)",
+      "title_de": "als: einmal in der Vergangenheit",
+      "icon": "📸",
+      "color": "blue",
+      "es": "Usa <b>als</b> para algo que pasó <mark>una sola vez en el pasado</mark> («cuando llegué») o para una <b>época única</b> que ya terminó («cuando era niño», «cuando vivía en Madrid»). Suele ir con <b>Präteritum</b>: war, hatte, kam, wohnte. Al hablar también oirás el Perfekt (Als ich angekommen bin, …). Si es pasado pero <em>se repetía</em>, ya no es als: lo verás en la regla 2. <i>El als de «größer als» es otra cosa: la comparación (→ A2-15).</i>",
+      "de": "als: ein Ereignis oder eine Zeit in der Vergangenheit, nur einmal. Meistens mit Präteritum.",
+      "formula": ["*Als* + ich klein + *war*, + *wohnte* + ich in Sevilla."],
+      "examples": [
+        { "de": "<b>Als</b> ich klein war, wohnte ich in Sevilla.", "es": "Cuando era pequeño, vivía en Sevilla.", "icon": "🧒" },
+        { "de": "<b>Als</b> Lena in Berlin ankam, regnete es.", "es": "Cuando Lena llegó a Berlín, llovía.", "icon": "🌧️" },
+        { "de": "<b>Als</b> ich Sophie kennenlernte, sprach ich kaum Deutsch.", "es": "Cuando conocí a Sophie, apenas hablaba alemán.", "icon": "🗣️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · wenn = cuando (siempre o futuro)",
+      "title_de": "wenn: immer wieder oder in der Zukunft",
+      "icon": "🔁",
+      "color": "green",
+      "es": "<b>wenn</b> se usa para todo lo demás. En <b>presente y futuro</b>, siempre: «cuando llegue mañana» = wenn ich morgen ankomme (aunque sea una sola vez). En <b>pasado</b>, solo si <mark>se repetía</mark>: «cada vez que», «siempre que». Para dejarlo claro se añade <b>immer wenn</b> o <b>jedes Mal, wenn</b>. Truco: si en español puedes decir «cada vez que», es wenn. El wenn de condición («si») ya lo conoces (→ A2-13).",
+      "de": "wenn: Gegenwart und Zukunft. In der Vergangenheit nur bei Wiederholung: immer wenn, jedes Mal, wenn.",
+      "formula": ["(Immer) *wenn* + es + *regnete*, + *spielten* + wir Karten.", "*Wenn* + ich morgen + *ankomme*, + *rufe* + ich dich an."],
+      "examples": [
+        { "de": "<b>Immer wenn</b> ich bei Oma war, gab es Kuchen.", "es": "Siempre que iba a casa de la abuela, había pastel.", "icon": "🍰" },
+        { "de": "<b>Wenn</b> ich morgen in Hamburg bin, besuche ich dich.", "es": "Cuando esté mañana en Hamburgo, te visito.", "icon": "🚆" },
+        { "de": "<b>Jedes Mal, wenn</b> Herr Weber lacht, wird es gefährlich.", "es": "Cada vez que el señor Weber se ríe, la cosa se pone peligrosa.", "icon": "😬" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · wann = ¿cuándo?",
+      "title_de": "wann: die Frage nach der Zeit",
+      "icon": "❓",
+      "color": "purple",
+      "es": "<b>wann</b> solo sirve para <mark>preguntar</mark> por el momento, tanto en pregunta directa (Wann kommst du?) como indirecta (Ich weiß nicht, wann…). En la indirecta, el verbo también se va al final. Truco infalible: si en español el «cuándo» lleva <b>tilde</b>, es wann. Si no lleva tilde, es als o wenn. <i>Más preguntas indirectas (wo, wie, warum…) en → B1-18.</i>",
+      "de": "wann fragt nach der Zeit, direkt oder indirekt. Im Nebensatz steht das Verb am Ende.",
+      "formula": ["*Wann* + *beginnt* + der Kurs?", "Ich weiß nicht, + *wann* + der Kurs + *beginnt*."],
+      "examples": [
+        { "de": "<b>Wann</b> beginnt der Kurs?", "es": "¿Cuándo empieza el curso?", "icon": "📅" },
+        { "de": "Ich weiß nicht, <b>wann</b> der Kurs beginnt.", "es": "No sé cuándo empieza el curso.", "icon": "🤷" },
+        { "de": "Frag Mehmet, <b>wann</b> er morgen aufmacht.", "es": "Pregúntale a Mehmet cuándo abre mañana.", "icon": "🏪" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las conjunciones de tiempo",
+      "title_de": "Die temporalen Konjunktionen",
+      "icon": "🧭",
+      "head": ["Conjunción", "Español", "Tiempo verbal", "Ejemplo"],
+      "rows": [
+        ["<b>als</b>", "cuando (una vez, pasado)", "Präteritum", "Als ich ankam, regnete es."],
+        ["<b>wenn</b>", "cuando (siempre, futuro)", "presente; pasado si se repite", "Wenn ich Zeit habe, lese ich."],
+        ["<b>wann</b>", "¿cuándo? (pregunta)", "el que toque", "Ich weiß nicht, wann er kommt."],
+        ["<b>bevor</b>", "antes de (que)", "el mismo en las dos", "Bevor ich gehe, esse ich."],
+        ["<b>nachdem</b>", "después de (que)", "un escalón atrás (→ B1-05)", "Nachdem ich gegessen habe, gehe ich."],
+        ["<b>während</b>", "mientras", "el mismo en las dos", "Während ich koche, singe ich."],
+        ["<b>seit(dem)</b>", "desde que", "presente si aún sigue", "Seit ich hier wohne, bin ich froh."],
+        ["<b>bis</b>", "hasta que", "presente para el futuro", "Warte, bis ich komme."],
+        ["<b>sobald</b>", "en cuanto", "presente para el futuro", "Sobald ich kann, rufe ich an."],
+        ["<b>solange</b>", "mientras (todo el tiempo que)", "el mismo en las dos", "Solange es regnet, bleibe ich hier."]
+      ],
+      "note": "El español pide subjuntivo («cuando llegues», «hasta que vengas»). El alemán no: indicativo, casi siempre en presente.",
+      "note_de": "Kein Konjunktiv: Für die Zukunft reicht das Präsens."
+    },
+    {
+      "t": "compare",
+      "title": "¿als, wenn o wann?",
+      "title_de": "als, wenn oder wann?",
+      "icon": "⚖️",
+      "es": "Truco del «cuando»: ¿lleva tilde? → <b>wann</b>. ¿Pasado y una sola vez? → <b>als</b>. Todo lo demás → <b>wenn</b>.",
+      "de": "Frage → wann. Einmal in der Vergangenheit → als. Sonst → wenn.",
+      "cols": [
+        { "head": "📸 als", "color": "blue", "items": ["una sola vez", "o una época única (de niño)", "solo en pasado", "Als ich ankam, …"] },
+        { "head": "🔁 wenn", "color": "green", "items": ["siempre, cada vez que", "presente y futuro (también una vez)", "pasado solo si se repite", "Wenn ich ankomme, …"] },
+        { "head": "❓ wann", "color": "purple", "items": ["¿cuándo? (pregunta)", "en español lleva tilde", "directa o indirecta", "Weißt du, wann …?"] }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · bevor = antes de (que)",
+      "title_de": "bevor",
+      "icon": "⏮️",
+      "color": "orange",
+      "es": "<b>bevor</b> <code>bəfóoa</code> = «antes de (que)». Ojo al calco: en español decimos «antes de <em>comer</em>», con infinitivo y sin sujeto. En alemán, la temporal necesita <mark>sujeto y verbo</mark>: <b>bevor ich esse</b>. Si prefieres algo corto, usa la preposición con un sustantivo: <b>vor dem Essen</b>. Los dos verbos suelen ir en el mismo tiempo.",
+      "de": "bevor + Subjekt + Verb am Ende. Kurz: vor + Dativ (vor dem Essen).",
+      "formula": ["*Bevor* + ich ins Bett + *gehe*, + *lese* + ich ein bisschen.", "antes de comer → bevor ich esse · vor dem Essen"],
+      "examples": [
+        { "de": "<b>Bevor</b> ich ins Bett gehe, lese ich ein bisschen.", "es": "Antes de acostarme, leo un poco.", "icon": "📖" },
+        { "de": "Ruf mich an, <b>bevor</b> du losfährst.", "es": "Llámame antes de salir.", "icon": "📞" },
+        { "de": "<b>Bevor</b> Jonas nach Berlin zog, wohnte er in Köln.", "es": "Antes de mudarse a Berlín, Jonas vivía en Colonia.", "icon": "🏙️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · nachdem = después de (que)",
+      "title_de": "nachdem",
+      "icon": "⏭️",
+      "color": "red",
+      "es": "<b>nachdem</b> <code>naajdéem</code> = «después de (que)». Lo que va con nachdem pasó <b>antes</b>, así que su verbo baja <mark>un escalón</mark> (→ B1-05): principal en presente → nachdem en <b>Perfekt</b>; principal en pasado → nachdem en <b>Plusquamperfekt</b>. Y como con bevor, nada de infinitivo: «después de desayunar» = nachdem ich gefrühstückt habe.",
+      "de": "nachdem: Hauptsatz Präsens → Perfekt; Hauptsatz Präteritum → Plusquamperfekt.",
+      "formula": ["*Nachdem* + ich gegessen + *habe*, + *gehe* + ich spazieren.", "*Nachdem* + ich gegessen + *hatte*, + *ging* + ich spazieren."],
+      "examples": [
+        { "de": "<b>Nachdem</b> ich gefrühstückt habe, fahre ich ins Büro.", "es": "Después de desayunar, voy a la oficina.", "icon": "☕" },
+        { "de": "<b>Nachdem</b> Sophie die Prüfung bestanden hatte, feierte sie.", "es": "Después de aprobar el examen, Sophie lo celebró.", "icon": "🎉" },
+        { "de": "<b>Nachdem</b> der Film angefangen hatte, kam Jonas endlich.", "es": "Jonas llegó por fin cuando la película ya había empezado.", "icon": "🎬" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · während = mientras",
+      "title_de": "während",
+      "icon": "⏱️",
+      "color": "teal",
+      "es": "<b>während</b> <code>véerənt</code> = «mientras»: dos cosas pasan <mark>a la vez</mark>, así que los dos verbos van en el <b>mismo tiempo</b>. No lo confundas con la preposición während + genitivo (→ B1-07): con un sustantivo es preposición (<b>während der Arbeit</b>); con sujeto y verbo, conjunción (<b>während ich arbeite</b>).",
+      "de": "während + Nebensatz: zwei Dinge gleichzeitig. Gleiche Zeitform in beiden Sätzen.",
+      "formula": ["*Während* + ich + *koche*, + *deckt* + Jonas den Tisch.", "während der Arbeit (preposición) · während ich arbeite (conjunción)"],
+      "examples": [
+        { "de": "<b>Während</b> ich koche, deckt Jonas den Tisch.", "es": "Mientras yo cocino, Jonas pone la mesa.", "icon": "🍳" },
+        { "de": "<b>Während</b> Lena telefonierte, wartete ich im Auto.", "es": "Mientras Lena hablaba por teléfono, yo esperaba en el coche.", "icon": "🚗" },
+        { "de": "Ich höre Podcasts, <b>während</b> ich jogge.", "es": "Escucho pódcasts mientras corro.", "icon": "🎧" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · seit / seitdem = desde que",
+      "title_de": "seit und seitdem",
+      "icon": "🌱",
+      "color": "green",
+      "es": "<b>seit</b> y <b>seitdem</b> significan lo mismo: «desde que». Si la situación <mark>sigue hoy</mark>, va en <b>presente</b>, igual que en español: «desde que vivo aquí» = seit ich hier wohne. Es la misma idea que seit + presente con sustantivos (seit zwei Jahren, → A2-06). Si la situación ya terminó, pasado normal.",
+      "de": "seit / seitdem: Wenn es noch andauert, steht das Präsens.",
+      "formula": ["*Seit* + ich in Berlin + *wohne*, + *fahre* + ich Fahrrad."],
+      "examples": [
+        { "de": "<b>Seit</b> ich in Berlin wohne, fahre ich Fahrrad.", "es": "Desde que vivo en Berlín, voy en bici.", "icon": "🚲" },
+        { "de": "<b>Seitdem</b> Lena einen Hund hat, steht sie um sechs auf.", "es": "Desde que Lena tiene perro, se levanta a las seis.", "icon": "🐕" },
+        { "de": "<b>Seit</b> Sophie in der WG wohnt, ist der Kühlschrank immer voll.", "es": "Desde que Sophie vive en el piso, la nevera siempre está llena.", "icon": "🧊" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · bis = hasta que",
+      "title_de": "bis",
+      "icon": "⏳",
+      "color": "purple",
+      "es": "<b>bis</b> = «hasta que». Marca el final de algo. Aquí el español mete subjuntivo («hasta que <em>vengas</em>»); el alemán usa <mark>presente</mark>: bis du kommst. Sin más. <i>Con sustantivos y horas, bis es preposición: bis Montag, bis acht Uhr (→ A1-27).</i>",
+      "de": "bis: das Ende einer Zeit. Für die Zukunft steht das Präsens.",
+      "formula": ["Ich + *warte*, + *bis* + du + *kommst*."],
+      "examples": [
+        { "de": "Ich warte, <b>bis</b> du kommst.", "es": "Espero hasta que vengas.", "icon": "⏳" },
+        { "de": "Bleib im Bett, <b>bis</b> du wieder gesund bist.", "es": "Quédate en la cama hasta que estés bien.", "icon": "🤒" },
+        { "de": "<b>Bis</b> der Bus kommt, trinken wir einen Kaffee.", "es": "Hasta que venga el autobús, nos tomamos un café.", "icon": "🚌" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 9,
+      "title": "9 · sobald y solange",
+      "title_de": "sobald und solange",
+      "icon": "🚀",
+      "color": "pink",
+      "es": "Salen de piezas que ya conoces. <b>sobald</b> <code><u>s</u>obált</code> = so + bald («pronto»): «<mark>en cuanto</mark>», justo en ese momento. <b>solange</b> <code><u>s</u>oláng-ə</code> = so + lange («mucho tiempo»): «<mark>mientras</mark>», todo el tiempo que dure algo. Muchas veces suena a condición: «mientras vivas aquí…». Con las dos, el futuro va en <b>presente</b>: «en cuanto pueda» = sobald ich kann.",
+      "de": "sobald = genau in dem Moment. solange = die ganze Zeit, in der etwas dauert.",
+      "formula": ["*sobald* = so + bald → en cuanto", "*solange* = so + lange → mientras dure"],
+      "examples": [
+        { "de": "<b>Sobald</b> ich zu Hause bin, schreibe ich dir.", "es": "En cuanto esté en casa, te escribo.", "icon": "🏠" },
+        { "de": "<b>Solange</b> es regnet, bleiben wir drinnen.", "es": "Mientras llueva, nos quedamos dentro.", "icon": "🌧️" },
+        { "de": "<b>Solange</b> du hier wohnst, putzt du auch die Küche.", "es": "Mientras vivas aquí, también limpias la cocina.", "icon": "🧽" }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Momentos de la vida",
+      "title_de": "Lebensereignisse",
+      "icon": "🗂️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<die>die Kindheit</die>", "es": "la infancia", "icon": "🧸", "say": "dii kínthait" },
+        { "de": "aufwachsen", "es": "criarse, crecer", "icon": "🌱", "say": "áufvaksən" },
+        { "de": "<der>der Umzug</der>, ¨-e", "es": "la mudanza", "icon": "📦", "say": "deea úmtsuuk" },
+        { "de": "umziehen", "es": "mudarse", "icon": "🚚", "say": "úmtsiiən" },
+        { "de": "<die>die Ausbildung</die>, -en", "es": "la formación profesional", "icon": "🛠️", "say": "dii áusbildung" },
+        { "de": "<der>der Führerschein</der>, -e", "es": "el carné de conducir", "icon": "🚗", "say": "deea füürashain" },
+        { "de": "sich verlieben", "es": "enamorarse", "icon": "💘", "say": "siç fealíibən" },
+        { "de": "<der>der Feierabend</der>", "es": "el fin de la jornada", "icon": "🍻", "say": "deea fáia'aabənt" },
+        { "de": "einschlafen", "es": "dormirse", "icon": "😴", "say": "áinshlaafən" },
+        { "de": "kündigen", "es": "dejar el trabajo; despedir", "icon": "✉️", "say": "kündiguən" },
+        { "de": "sobald", "es": "en cuanto", "icon": "🚀", "say": "<u>s</u>obált" },
+        { "de": "solange", "es": "mientras (dure)", "icon": "🕯️", "say": "<u>s</u>oláng-ə" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Als ich zwanzig war, zog ich nach Deutschland.", "es": "Cuando tenía veinte años, me mudé a Alemania.", "icon": "🧳" },
+        { "de": "Immer wenn Jonas kocht, riecht die ganze WG nach Knoblauch.", "es": "Siempre que Jonas cocina, todo el piso huele a ajo.", "icon": "🧄" },
+        { "de": "Wenn ich in Rente bin, lerne ich Italienisch.", "es": "Cuando me jubile, aprenderé italiano.", "icon": "👵" },
+        { "de": "Weißt du, wann das Bürgeramt aufmacht?", "es": "¿Sabes cuándo abre el Bürgeramt?", "icon": "🏛️" },
+        { "de": "Bevor ich kündige, suche ich eine neue Stelle.", "es": "Antes de dejar el trabajo, busco otro puesto.", "icon": "✉️" },
+        { "de": "Nachdem wir umgezogen waren, kauften wir neue Möbel.", "es": "Después de mudarnos, compramos muebles nuevos.", "icon": "📦" },
+        { "de": "Während Frau Schmidt redet, schaue ich heimlich aufs Handy.", "es": "Mientras la señora Schmidt habla, miro el móvil a escondidas.", "icon": "📱" },
+        { "de": "Seit ich den Führerschein habe, fahre ich jedes Wochenende ans Meer.", "es": "Desde que tengo el carné, voy cada fin de semana al mar.", "icon": "🚗" },
+        { "de": "Ich bleibe im Büro, bis die Präsentation fertig ist.", "es": "Me quedo en la oficina hasta que la presentación esté lista.", "icon": "💻" },
+        { "de": "Sobald Feierabend ist, verschwindet Herr Weber.", "es": "En cuanto acaba la jornada, el señor Weber desaparece.", "icon": "🏃" },
+        { "de": "Solange Mehmet den Späti hat, bekomme ich nachts noch Schokolade.", "es": "Mientras Mehmet tenga el Späti, por la noche aún consigo chocolate.", "icon": "🍫" },
+        { "de": "Als wir uns verliebten, wohnten wir in verschiedenen Städten.", "es": "Cuando nos enamoramos, vivíamos en ciudades distintas.", "icon": "💘" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "Wenn ich gestern ankam, …", "good": "<b>Als</b> ich gestern ankam, …", "why": "Una sola vez en el pasado: als.", "why_de": "Einmal in der Vergangenheit → als." },
+        { "bad": "Ich weiß nicht, wenn er kommt.", "good": "Ich weiß nicht, <b>wann</b> er kommt.", "why": "«Cuándo» con tilde es pregunta: wann.", "why_de": "Indirekte Frage → wann." },
+        { "bad": "Als ich morgen ankomme, …", "good": "<b>Wenn</b> ich morgen ankomme, …", "why": "als solo vive en el pasado. Para el futuro, wenn.", "why_de": "Zukunft → wenn, nie als." },
+        { "bad": "Bevor essen, wasche ich mir die Hände.", "good": "<b>Bevor ich esse</b>, wasche ich mir die Hände.", "why": "«Antes de + infinitivo» no se calca: hace falta sujeto y verbo (o vor dem Essen).", "why_de": "bevor + Subjekt + Verb, oder: vor dem Essen." },
+        { "bad": "Seit ich hier wohnte, bin ich glücklich.", "good": "Seit ich hier <b>wohne</b>, bin ich glücklich.", "why": "Si aún vives aquí, presente, como en español: «desde que vivo aquí».", "why_de": "Es dauert noch an → Präsens." },
+        { "bad": "Während ich koche, ich höre Musik.", "good": "Während ich koche, <b>höre ich</b> Musik.", "why": "Temporal delante → la principal empieza por el verbo: verbo, coma, verbo.", "why_de": "Nebensatz vorne → Hauptsatz beginnt mit dem Verb." },
+        { "bad": "Nachdem ich gegessen habe, ging ich.", "good": "Nachdem ich gegessen <b>hatte</b>, ging ich.", "why": "Principal en pasado → nachdem un escalón más atrás: Plusquamperfekt (→ B1-05).", "why_de": "Hauptsatz Präteritum → Plusquamperfekt." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "En el tándem",
+      "title_de": "Im Tandem",
+      "lines": [
+        { "who": "Sophie", "de": "Sag mal, wann bist du eigentlich nach Berlin gekommen?", "es": "Oye, ¿y tú cuándo llegaste a Berlín?" },
+        { "who": "Tú", "de": "Vor zwei Jahren. Als ich ankam, konnte ich nur „Danke“ sagen.", "es": "Hace dos años. Cuando llegué, solo sabía decir «Danke»." },
+        { "who": "Sophie", "de": "Und was machst du heute, wenn du ein Wort nicht verstehst?", "es": "¿Y qué haces hoy cuando no entiendes una palabra?" },
+        { "who": "Tú", "de": "Ich schreibe es auf, bevor ich es vergesse. Abends schaue ich nach.", "es": "La apunto antes de que se me olvide. Por la noche la busco." },
+        { "who": "Sophie", "de": "Super. Seit wir Tandem machen, sprichst du viel besser!", "es": "¡Genial! Desde que hacemos tándem, hablas mucho mejor." },
+        { "who": "Tú", "de": "Danke! Sobald ich B2 habe, lade ich dich zum Essen ein.", "es": "¡Gracias! En cuanto tenga el B2, te invito a comer." },
+        { "who": "Sophie", "de": "Abgemacht! Aber bis du B2 hast, bezahlst du den Kaffee. 😄", "es": "¡Trato hecho! Pero hasta que tengas el B2, pagas tú el café." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Foto, bucle o pregunta",
+      "title_de": "Foto, Schleife oder Frage",
+      "es": "Antes de decir «cuando», mira qué tienes en la cabeza. ¿Una <b>foto</b> 📸 del pasado, un solo clic (aquel día, aquella época)? → <b>als</b>. ¿Un <b>vídeo en bucle</b> 🔁 que se repite, o una cita en la agenda 📅? → <b>wenn</b>. ¿Un <b>interrogatorio</b> 🕵️, «¿cuándo?» con tilde? → <b>wann</b>. Y una regla de oro para todas las demás: <mark>en alemán no hay subjuntivo de tiempo</mark>. «Hasta que vengas», «en cuanto pueda», «cuando llegues»: presente y listo.",
+      "de": "Foto → als. Schleife oder Termin → wenn. Frage → wann. Und für die Zukunft: Präsens."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿als o wenn?",
+      "title_de": "als oder wenn?",
+      "icon": "⭕",
+      "es": "¿Una vez en el pasado (als) o se repite / presente / futuro (wenn)? Rodea.",
+      "de": "Kreise als oder wenn ein.",
+      "items": [
+        { "q": "[Als|Wenn] ich klein war, wohnte ich in Sevilla.", "a": "Als" },
+        { "q": "[Als|Wenn] ich nach Hause komme, koche ich.", "a": "Wenn" },
+        { "q": "Immer [als|wenn] es regnete, spielten wir Karten.", "a": "wenn" },
+        { "q": "[Als|Wenn] ich gestern ins Büro kam, war niemand da.", "a": "Als" },
+        { "q": "[Als|Wenn] du morgen Zeit hast, gehen wir ins Kino.", "a": "Wenn" },
+        { "q": "[Als|Wenn] Lena 2019 nach Berlin zog, sprach sie kein Deutsch.", "a": "Als" },
+        { "q": "Jedes Mal, [als|wenn] ich Herrn Weber sehe, lächelt er.", "a": "wenn" },
+        { "q": "[Als|Wenn] wir letzten Sommer in Italien waren, war es sehr heiß.", "a": "Als" },
+        { "q": "Ruf mich an, [als|wenn] du in Madrid ankommst.", "a": "wenn" },
+        { "q": "[Als|Wenn] meine Oma jung war, gab es kein Internet.", "a": "Als" },
+        { "q": "Früher, [als|wenn] ich Kind war, ging ich zu Fuß zur Schule.", "a": "als" },
+        { "q": "Jonas trinkt immer Kaffee, [als|wenn] er müde ist.", "a": "wenn" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Qué «cuando»?",
+      "title_de": "als, wenn oder wann?",
+      "icon": "🗂️",
+      "es": "¿Cómo dirías cada «cuando» en alemán? Clasifica.",
+      "de": "Ordne zu: als, wenn oder wann?",
+      "cats": [
+        { "name": "als", "words": ["cuando nací", "cuando tenía diez años", "cuando conocí a Sophie", "cuando ayer se fue la luz"] },
+        { "name": "wenn", "words": ["siempre que llueve", "cuando llegue mañana", "cada vez que veía a mi abuela", "cuando tengo hambre"] },
+        { "name": "wann", "words": ["¿cuándo empieza?", "no sé cuándo viene", "pregúntale cuándo abre", "¿sabes cuándo es?"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une conjunción y significado",
+      "title_de": "Verbinde Konjunktion und Bedeutung",
+      "icon": "🔗",
+      "es": "Une cada significado con su conjunción alemana.",
+      "de": "Verbinde.",
+      "pairs": [
+        ["cuando (una vez, en pasado)", "als"],
+        ["cuando (siempre o en futuro)", "wenn"],
+        ["¿cuándo? (pregunta)", "wann"],
+        ["antes de que", "bevor"],
+        ["después de que", "nachdem"],
+        ["mientras", "während"],
+        ["desde que", "seit"],
+        ["hasta que", "bis"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Completa con la conjunción",
+      "title_de": "Ergänze die Konjunktion",
+      "icon": "✏️",
+      "es": "La pista en español te dice cuál. Ojo a la mayúscula si va al principio.",
+      "de": "Ergänze die Konjunktion.",
+      "items": [
+        { "q": "<i>(antes de)</i> ___ ich ins Bett gehe, lese ich ein bisschen.", "a": "Bevor" },
+        { "q": "<i>(mientras)</i> ___ Jonas kocht, deckt Sophie den Tisch.", "a": "Während" },
+        { "q": "<i>(hasta que)</i> Wir warten, ___ der Regen aufhört.", "a": "bis" },
+        { "q": "<i>(desde que)</i> ___ ich in Berlin wohne, fahre ich Fahrrad.", "a": "Seit (o Seitdem)" },
+        { "q": "<i>(en cuanto)</i> Ich rufe dich an, ___ ich zu Hause bin.", "a": "sobald" },
+        { "q": "<i>(mientras dure)</i> ___ du Fieber hast, bleibst du im Bett.", "a": "Solange" },
+        { "q": "<i>(después de)</i> ___ wir gegessen hatten, gingen wir spazieren.", "a": "Nachdem" },
+        { "q": "<i>(cuando, una vez)</i> ___ ich Sophie kennenlernte, war ich 25.", "a": "Als" },
+        { "q": "<i>(¿cuándo?)</i> Weißt du, ___ der Kurs beginnt?", "a": "wann" },
+        { "q": "<i>(cada vez que)</i> Immer ___ ich Mehmet besuche, gibt er mir einen Tee.", "a": "wenn" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Qué tiempo verbal?",
+      "title_de": "Welche Zeitform?",
+      "icon": "🕰️",
+      "es": "Mira la conjunción y el verbo de la principal. Rodea la forma correcta.",
+      "de": "Kreise die richtige Verbform ein.",
+      "items": [
+        { "q": "Als ich klein [bin|war], wohnte ich auf dem Land.", "a": "war" },
+        { "q": "Wenn ich morgen in Berlin [bin|war], rufe ich dich an.", "a": "bin" },
+        { "q": "Nachdem ich gegessen [habe|hatte], ging ich spazieren.", "a": "hatte" },
+        { "q": "Nachdem ich gegessen [habe|hatte], gehe ich spazieren.", "a": "habe" },
+        { "q": "Warte hier, bis ich [komme|kam].", "a": "komme" },
+        { "q": "Sobald ich mehr [weiß|wusste], sage ich es dir.", "a": "weiß" },
+        { "q": "Seit ich in Berlin [wohne|wohnte], fahre ich Fahrrad.", "a": "wohne" },
+        { "q": "Während Jonas [schläft|schlief], putzte Sophie die Küche.", "a": "schlief" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Escribe la conjunción alemana.",
+      "de": "Ergänze die Konjunktion.",
+      "head": ["Español", "Conjunción"],
+      "rows": [
+        ["cuando (una vez, pasado)", "?als"],
+        ["cuando (siempre, futuro)", "?wenn"],
+        ["¿cuándo?", "?wann"],
+        ["antes de (que)", "?bevor"],
+        ["después de (que)", "?nachdem"],
+        ["mientras (a la vez)", "?während"],
+        ["desde que", "?seit / seitdem"],
+        ["hasta que", "?bis"],
+        ["en cuanto", "?sobald"],
+        ["mientras (todo el tiempo que)", "?solange"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El verbo en su tiempo",
+      "title_de": "Das Verb in der richtigen Zeitform",
+      "icon": "🧩",
+      "es": "Conjuga el verbo del paréntesis. Piensa: ¿pasado de una vez, futuro, escalón atrás?",
+      "de": "Konjugiere das Verb in der richtigen Zeitform.",
+      "items": [
+        { "q": "Als ich 18 ___, zog ich nach Madrid. <i>(sein)</i>", "a": "war" },
+        { "q": "Nachdem Jonas die Prüfung bestanden ___, feierte er. <i>(haben)</i>", "a": "hatte" },
+        { "q": "Wenn du morgen ___, bring Kuchen mit! <i>(kommen)</i>", "a": "kommst" },
+        { "q": "Sobald der Chef da ___, beginnen wir. <i>(sein)</i>", "a": "ist" },
+        { "q": "Seit Lena in Hamburg ___, sehen wir uns selten. <i>(wohnen)</i>", "a": "wohnt" },
+        { "q": "Während ich ___, hörte ich Musik. <i>(kochen)</i>", "a": "kochte" },
+        { "q": "Bevor wir ___, essen wir noch etwas. <i>(losfahren)</i>", "a": "losfahren" },
+        { "q": "Als Sophie mich gestern ___, war ich unter der Dusche. <i>(anrufen)</i>", "a": "anrief" },
+        { "q": "Nachdem ich die E-Mail geschrieben ___, schalte ich den Computer aus. <i>(haben)</i>", "a": "habe" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "als se usa para algo que pasó una sola vez en el pasado.", "a": true },
+        { "q": "«Siempre que llovía» se dice con als.", "a": false, "why": "se repite: (immer) wenn es regnete" },
+        { "q": "wann solo sirve para preguntar «¿cuándo?».", "a": true },
+        { "q": "«Hasta que vengas» lleva un subjuntivo en alemán.", "a": false, "why": "presente: bis du kommst" },
+        { "q": "Tras während y bevor, el verbo conjugado va al final.", "a": true },
+        { "q": "«Antes de comer» se dice «bevor essen».", "a": false, "why": "bevor ich esse, o vor dem Essen" },
+        { "q": "Si la temporal va delante, la principal empieza por el verbo.", "a": true },
+        { "q": "Con seit, lo que aún sigue hoy va en presente.", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Une las dos frases",
+      "title_de": "Verbinde die Sätze",
+      "icon": "🔁",
+      "es": "Une las frases con la conjunción del paréntesis. Empieza por ella.",
+      "de": "Verbinde die Sätze. Beginne mit der Konjunktion.",
+      "items": [
+        { "q": "Ich war in Wien. Ich habe Sophie kennengelernt. <i>(als)</i>", "a": "Als ich in Wien war, habe ich Sophie kennengelernt." },
+        { "q": "Ich trinke Kaffee. Dann arbeite ich. <i>(bevor)</i>", "a": "Bevor ich arbeite, trinke ich Kaffee." },
+        { "q": "Jonas kocht. Gleichzeitig hört er Podcasts. <i>(während)</i>", "a": "Während Jonas kocht, hört er Podcasts." },
+        { "q": "Der Regen hört auf. Dann gehen wir raus. <i>(sobald)</i>", "a": "Sobald der Regen aufhört, gehen wir raus." },
+        { "q": "Ich wohne in Berlin. Seitdem fahre ich Fahrrad. <i>(seit)</i>", "a": "Seit ich in Berlin wohne, fahre ich Fahrrad." },
+        { "q": "Ich bin müde. Immer dann trinke ich Tee. <i>(wenn)</i>", "a": "Wenn ich müde bin, trinke ich Tee." },
+        { "q": "Sie hatte die Arbeit beendet. Dann ging sie nach Hause. <i>(nachdem)</i>", "a": "Nachdem sie die Arbeit beendet hatte, ging sie nach Hause." },
+        { "q": "Du hast Fieber. So lange bleibst du zu Hause. <i>(solange)</i>", "a": "Solange du Fieber hast, bleibst du zu Hause." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. Pon la coma donde toque.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "klein / wohnte / Als / in / ich / war / Sevilla / ich", "a": "Als ich klein war, wohnte ich in Sevilla." },
+        { "q": "bis / warte / kommst / Ich / du", "a": "Ich warte, bis du kommst." },
+        { "q": "rufe / Bevor / an / ich / gehe / dich / ich", "a": "Bevor ich gehe, rufe ich dich an." },
+        { "q": "zu / regnet / Wenn / Hause / bleibe / es / ich", "a": "Wenn es regnet, bleibe ich zu Hause." },
+        { "q": "Zug / wann / Weißt / kommt / du / der / ?", "a": "Weißt du, wann der Zug kommt?" },
+        { "q": "Musik / koche / Während / ich / höre / ich", "a": "Während ich koche, höre ich Musik." },
+        { "q": "dir / Zeit / Sobald / schreibe / habe / ich / ich", "a": "Sobald ich Zeit habe, schreibe ich dir." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Wenn ich gestern nach Hause kam, war die Tür offen.", "a": "Als ich gestern nach Hause kam, war die Tür offen." },
+        { "q": "Ich weiß nicht, wenn der Kurs beginnt.", "a": "Ich weiß nicht, wann der Kurs beginnt." },
+        { "q": "Als ich nach Madrid komme, rufe ich dich an.", "a": "Wenn ich nach Madrid komme, rufe ich dich an." },
+        { "q": "Bevor ich esse, ich wasche mir die Hände.", "a": "Bevor ich esse, wasche ich mir die Hände." },
+        { "q": "Warte hier, bis ich komme zurück.", "a": "Warte hier, bis ich zurückkomme." },
+        { "q": "Nachdem ich gegessen habe, ging ich ins Bett.", "a": "Nachdem ich gegessen hatte, ging ich ins Bett." },
+        { "q": "Seit ich in Berlin wohnte, fahre ich Fahrrad.", "a": "Seit ich in Berlin wohne, fahre ich Fahrrad." },
+        { "q": "Während ich arbeite, Jonas schläft.", "a": "Während ich arbeite, schläft Jonas." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Recuerda: nada de subjuntivo y verbo al final.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Cuando era pequeño, vivía en Valencia.", "a": "Als ich klein war, wohnte ich in Valencia." },
+        { "q": "Cuando llegues, llámame.", "a": "Wenn du ankommst, ruf mich an." },
+        { "q": "No sé cuándo abre el Späti.", "a": "Ich weiß nicht, wann der Späti aufmacht." },
+        { "q": "Antes de irme, cierro la ventana.", "a": "Bevor ich gehe, schließe ich das Fenster." },
+        { "q": "Mientras Jonas duerme, yo trabajo.", "a": "Während Jonas schläft, arbeite ich." },
+        { "q": "Espera hasta que vuelva.", "a": "Warte, bis ich zurückkomme." },
+        { "q": "En cuanto tenga tiempo, te escribo.", "a": "Sobald ich Zeit habe, schreibe ich dir." },
+        { "q": "Desde que trabajo aquí, estoy contento.", "a": "Seit ich hier arbeite, bin ich zufrieden." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto de Sophie en voz alta. Subraya todas las conjunciones de tiempo. Después contesta.",
+      "de": "Lies den Text und unterstreiche alle temporalen Konjunktionen.",
+      "text_title": "Mein Berlin",
+      "text": [
+        "Als ich vor drei Jahren nach Berlin kam, kannte ich niemanden. Bevor ich eine Wohnung fand, schlief ich zwei Monate bei meiner Tante. Immer wenn sie Nachtschicht hatte, kochte ich für uns beide.",
+        "Nachdem ich die WG in Kreuzberg gefunden hatte, wurde alles leichter. Seit ich dort wohne, habe ich viele Freunde. Nur ein Problem gibt es: Während ich koche, singt Jonas im Bad, und zwar sehr laut! 😅",
+        "Bald mache ich meinen Master in Wien. Sobald ich dort eine Wohnung habe, besucht ihr mich, oder? Aber solange ich noch hier bin, feiern wir jedes Wochenende!"
+      ],
+      "items": [
+        { "q": "Cuando llegó a Berlín, Sophie ya tenía amigos allí.", "tf": true, "a": false, "why": "Als ich … kam, kannte ich niemanden." },
+        { "q": "Antes de encontrar piso, vivió en casa de su tía.", "tf": true, "a": true },
+        { "q": "Jonas canta mientras Sophie cocina.", "tf": true, "a": true },
+        { "q": "¿Por qué pone «Immer wenn sie Nachtschicht hatte» y no als?", "a": "Porque pasaba muchas veces (repetido en el pasado): wenn. als es para una sola vez." },
+        { "q": "Copia la frase con nachdem. ¿En qué tiempo está su verbo?", "a": "Nachdem ich die WG in Kreuzberg gefunden hatte: Plusquamperfekt, porque la principal (wurde) va en pasado." },
+        { "q": "«Sobald ich dort eine Wohnung habe»: ¿cómo lo dice el español?", "a": "Con subjuntivo: «en cuanto tenga piso allí». El alemán usa presente." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre tu vida. Usa conjunciones de tiempo.",
+      "de": "Schreib über dein Leben. Benutze temporale Konjunktionen.",
+      "items": [
+        { "q": "Cuenta un recuerdo de tu infancia con als.", "lines": 2, "a": "Ej.: Als ich sieben war, bekam ich mein erstes Fahrrad." },
+        { "q": "Describe tu rutina con wenn, bevor y nachdem.", "lines": 2, "a": "Ej.: Bevor ich zur Arbeit gehe, trinke ich Kaffee. Nachdem ich gegessen habe, mache ich eine Pause. Wenn ich müde bin, gehe ich früh ins Bett." },
+        { "q": "Escribe un plan con sobald o bis.", "lines": 2, "a": "Ej.: Sobald ich B2 habe, suche ich eine neue Stelle." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Uso <b>als</b> para una vez (o una época) en el pasado.", "de": "Ich benutze als für einmal in der Vergangenheit." },
+    { "es": "Uso <b>wenn</b> para lo que se repite y para el presente y el futuro.", "de": "Ich benutze wenn für Wiederholung, Gegenwart und Zukunft." },
+    { "es": "Uso <b>wann</b> solo para preguntar «¿cuándo?».", "de": "wann ist nur für Fragen." },
+    { "es": "Digo «antes de comer» y «después de comer» con sujeto y verbo: bevor ich esse, nachdem ich gegessen habe.", "de": "Ich verwende bevor und nachdem mit Subjekt und Verb." },
+    { "es": "Distingo <b>während</b>, <b>seit</b>, <b>bis</b>, <b>sobald</b> y <b>solange</b>.", "de": "Ich kenne während, seit, bis, sobald und solange." },
+    { "es": "No uso subjuntivo: «hasta que vengas» = bis du kommst.", "de": "Für die Zukunft benutze ich das Präsens." }
+  ]
+}

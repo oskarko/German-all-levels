@@ -1,0 +1,682 @@
+{
+  "id": "B2-01",
+  "level": "B2",
+  "kind": "sound",
+  "title": "ENTENDER EL HABLA RÁPIDA",
+  "file_title": "Entender el habla rápida",
+  "subtitle": "Umgangssprache im Alltag · así hablan de verdad",
+  "icon": "🎧",
+  "map": {
+    "center": "En la calle el alemán se <b>funde</b>: Hast du → <b>haste</b>, haben → <b>ham</b>. Apréndelo para <b>entender</b> e imita solo lo básico.",
+    "listen": "ich weiß nicht",
+    "nodes": [
+      {
+        "title": "du se pega",
+        "icon": "🧲",
+        "color": "blue",
+        "rows": [
+          ["Hast du", "haste · <code>hástə</code>"],
+          ["Kannst du", "kannste · <code>kánstə</code>"],
+          ["Weißt du", "weißte · <code>váistə</code>"]
+        ]
+      },
+      {
+        "title": "es y ein, a una letra",
+        "icon": "✂️",
+        "color": "green",
+        "rows": [
+          ["gibt es", "gibt's · <code>guiipts</code>"],
+          ["ist es", "isses · <code>ísəs</code>"],
+          ["ein · eine", "'n · 'ne · <code>n</code> · <code>nə</code>"]
+        ]
+      },
+      {
+        "title": "Finales que caen",
+        "icon": "🫥",
+        "color": "purple",
+        "rows": [
+          ["nicht", "nich · <code>niç</code>"],
+          ["ich habe", "ich hab · <code>iç haap</code>"],
+          ["jetzt", "jetz · <code>yets</code>"]
+        ]
+      },
+      {
+        "title": "La n se adapta",
+        "icon": "🔀",
+        "color": "orange",
+        "rows": [
+          ["haben", "habm → ham"],
+          ["sind wir", "simma · <code><u>s</u>íma</code>"]
+        ],
+        "after": "n + b/w → m: la boca ahorra"
+      },
+      {
+        "title": "Muletillas",
+        "icon": "💬",
+        "color": "pink",
+        "items": [
+          "<b>ne?</b> = ¿no? (norte)",
+          "<b>gell?</b> = ¿no? (sur)",
+          "<b>nee</b> = no · <b>na?</b> = ¿qué tal?"
+        ]
+      },
+      {
+        "title": "¿Imitar o reconocer?",
+        "icon": "🚦",
+        "color": "yellow",
+        "items": [
+          "✅ imita: haste, gibt's, nich, 'n",
+          "👂 reconoce: simma, hamma, gemma",
+          "✍️ nunca en un email formal"
+        ],
+        "art": "🎧"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["«Ich hab'n Hund» → «¿haben?»"],
+      "good": ["hab + 'n = <b>habe einen</b> 🐶"],
+      "note": "La 'n suelta casi siempre es «ein/einen». Busca el artículo escondido, no un verbo."
+    },
+    "mini": {
+      "es": "Escribe la forma completa:",
+      "de": "Schreib die volle Form.",
+      "items": [
+        { "q": "🗣️ haste → ____", "a": "hast du" },
+        { "q": "🗣️ ham → ____", "a": "haben" },
+        { "q": "🗣️ gibt's → ____", "a": "gibt es" },
+        { "q": "🗣️ nich → ____", "a": "nicht" },
+        { "q": "🗣️ 'ne → ____", "a": "eine" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Por qué no entiendo nada?",
+      "title_de": "Warum verstehe ich nichts?",
+      "icon": "🔎",
+      "es": "Lees alemán de B2, pero en <i>Dark</i> o en el Späti de Mehmet te pierdes. No es tu culpa: hablando rápido, el alemán <b>funde</b> palabras (<b>asimilación</b>: un sonido se parece al de al lado) y <b>se come</b> trozos (<b>elisión</b>). <mark>Son siempre los mismos 15-20 trucos.</mark> Ya viste los básicos en → A2-03; aquí vamos a velocidad de serie. Objetivo: <b>reconocerlos todos</b> e imitar solo los seguros.",
+      "de": "Im schnellen Sprechen verschmelzen Wörter (Assimilation) und Laute fallen weg (Elision). Lerne die Formen zu erkennen und ahme nur die sicheren nach.",
+      "formula": [
+        "Hast du + mal + einen Euro? → *Haste mal 'n Euro?*",
+        "Ich weiß es nicht. → *Weiß ich nich.*"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "La boca en modo rápido",
+      "title_de": "Der Mund im Schnellmodus",
+      "items": [
+        { "part": "jaw", "es": "La mandíbula <b>se abre menos</b>. Las vocales átonas se aflojan hasta <code>ə</code> o desaparecen: du → <code>də</code> → nada.", "de": "Der Kiefer öffnet sich weniger; unbetonte Vokale werden zu Schwa oder fallen weg." },
+        { "part": "tongue", "es": "La lengua <b>no hace viajes inútiles</b>: si va a quedarse arriba, se salta la t final (nicht → <code>niç</code>, jetzt → <code>yets</code>).", "de": "Die Zunge spart Wege: das t am Ende fällt oft weg." },
+        { "part": "lips", "es": "Si después viene b, p, m o w, la n se hace <b>m</b> porque los labios ya se cierran: haben → <code>háabm</code> → <code>ham</code>.", "de": "Vor b, p, m wird n zu m: die Lippen sind schon zu." },
+        { "part": "air", "es": "Todo sale <b>de un solo soplo</b>, sin cortes: desaparecen los golpes de glotis entre palabras (hat er → <code>háta</code>).", "de": "Alles in einem Atemzug, ohne Knacklaut zwischen den Wörtern." },
+        { "part": "ear", "es": "El oído alemán se agarra a las <b>sílabas fuertes</b>. Haz tú lo mismo: lo átono es relleno.", "de": "Hör auf die betonten Silben; der Rest ist Füllmaterial." }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · du se pega al verbo",
+      "title_de": "du verschmilzt mit dem Verb",
+      "icon": "🧲",
+      "es": "Detrás de un verbo en <b>-st</b>, el <b>du</b> se pega: la d se funde con la t de -st y la u se apaga en <code>ə</code>. Resultado: el verbo con una <b>-ste</b> de propina. Pasa con <mark>casi cualquier verbo</mark> en preguntas y tras una palabra en posición 1: <i>Was machste?</i> Ojo: musste (= musst du) suena igual que el pasado musste (tuve que); el contexto decide.",
+      "de": "Nach Verben auf -st wird du zu -te: hast du → haste, kannst du → kannste.",
+      "formula": [
+        "hast + *du* → has*te*",
+        "Was + machst + *du*? → Was mach*ste*?"
+      ],
+      "examples": [
+        { "de": "Haste Zeit?", "say": "hástə tsait?", "es": "¿Tienes tiempo?", "icon": "⏰" },
+        { "de": "Kannste mir helfen?", "say": "kánstə miia hélfən?", "es": "¿Me puedes ayudar?", "icon": "🤝" },
+        { "de": "Willste mitkommen?", "say": "vílstə mítkomən?", "es": "¿Quieres venir?", "icon": "🚶" },
+        { "de": "Weißte was?", "say": "váistə vas?", "es": "¿Sabes qué?", "icon": "💡" },
+        { "de": "Was machste heute?", "say": "vas májstə hóitə?", "es": "¿Qué haces hoy?", "icon": "📅" },
+        { "de": "Biste müde?", "say": "bístə müüdə?", "es": "¿Estás cansado?", "icon": "😴" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · es y ein, a una letra",
+      "title_de": "es → 's, ein → 'n",
+      "icon": "✂️",
+      "color": "green",
+      "es": "<b>es</b> se queda en <b>'s</b> pegada a la palabra de delante (gibt's, geht's, hab's); tras <b>ist</b> sale <b>isses</b>. El artículo <b>ein/einen</b> se reduce a <b>'n</b>, <b>eine</b> a <b>'ne</b>, <b>einem</b> a <b>'nem</b> y <b>einer</b> a <b>'ner</b>. <mark>La terminación sobrevive, así que el caso sigue ahí:</mark> mit 'nem Freund = mit einem Freund. <i>gibt's, geht's y wie war's ya se escriben así en chats y hasta en prensa.</i>",
+      "de": "es wird zu 's (gibt's, geht's); ein/einen wird zu 'n, eine zu 'ne, einem zu 'nem.",
+      "formula": [
+        "gibt + *es* → gibt*'s*",
+        "*eine* Frage → *'ne* Frage · mit *einem* → mit *'nem*"
+      ],
+      "examples": [
+        { "de": "Gibt's hier WLAN?", "say": "guiipts hiia véelaan?", "es": "¿Hay wifi aquí?", "icon": "📶" },
+        { "de": "Isses weit?", "say": "ísəs vait?", "es": "¿Está lejos?", "icon": "🗺️" },
+        { "de": "Ich hab's vergessen.", "say": "iç haaps feaguésən", "es": "Se me ha olvidado.", "icon": "🤦" },
+        { "de": "Haste 'n Stift?", "say": "hástə n shtift?", "es": "¿Tienes un boli?", "icon": "🖊️" },
+        { "de": "Ich hab 'ne Frage.", "say": "iç haap nə fráagə", "es": "Tengo una pregunta.", "icon": "❓" },
+        { "de": "Ich war mit 'nem Freund da.", "say": "iç vaa mit nəm froint daa", "es": "Estuve allí con un amigo.", "icon": "👬" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Finales que se caen",
+      "title_de": "Endungen fallen weg",
+      "icon": "🫥",
+      "color": "purple",
+      "es": "Al final de palabra caen tres cosas: la <b>-t</b> tras consonante (nicht → <b>nich</b>, jetzt → <b>jetz</b>, ist → <b>is</b>), la <b>-e</b> de la 1.ª persona (ich habe → <b>ich hab</b>, ich gehe → <b>ich geh</b>) y la <b>e</b> de -en (gehen → <code>gueen</code>, → A2-03). El clásico: <mark>Ich weiß es nicht → Weiß ich nich</mark>, con el verbo delante porque el «es» se ha ido y el hablante empieza por lo importante.",
+      "de": "Am Wortende fallen -t (nich, jetz, is) und -e (ich hab, ich geh) oft weg.",
+      "formula": [
+        "nich*t* → nich · jetz*t* → jetz",
+        "ich hab*e* → ich hab"
+      ],
+      "examples": [
+        { "de": "Weiß ich nich.", "say": "vais iç niç", "es": "Ni idea.", "icon": "🤷" },
+        { "de": "Is nich so schlimm.", "say": "is niç <u>s</u>oo shlim", "es": "No es para tanto.", "icon": "😌" },
+        { "de": "Ich hab keine Ahnung.", "say": "iç haap káinə 'áanung", "es": "No tengo ni idea.", "icon": "❔" },
+        { "de": "Ich geh jetz.", "say": "iç guee yets", "es": "Me voy ya.", "icon": "🚪" },
+        { "de": "Das geht nich.", "say": "das gueet niç", "es": "Eso no puede ser.", "icon": "🙅" },
+        { "de": "Ich komm gleich.", "say": "iç kom glaiç", "es": "Voy enseguida.", "icon": "🏃" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · La n se adapta y wir se funde",
+      "title_de": "n passt sich an, wir verschmilzt",
+      "icon": "🔀",
+      "color": "orange",
+      "es": "Primero, <b>asimilación</b>: delante de b, p, m (o de la w de wir) la <b>n</b> se convierte en <b>m</b>, porque los labios ya se están cerrando. Así haben → habm → <b>ham</b>. Después, <b>wir</b> tras el verbo se queda en <b>wa</b> (norte, Berlín) o <b>ma</b> (sur): sind wir → <b>simma</b>, haben wir → <b>hamma</b>, gehen wir → <b>gemma</b> (Baviera, Austria). <mark>Ham lo oirás en toda Alemania; simma y gemma, sobre todo en el sur.</mark>",
+      "de": "Vor b, p, m wird n zu m (haben → ham). wir wird zu wa (Norden) oder ma (Süden): simma, hamma, gemma.",
+      "formula": [
+        "habe*n* → hab*m* → *ham*",
+        "sin*d* + *wir* → si*mm*a"
+      ],
+      "examples": [
+        { "de": "Wir ham keine Zeit.", "say": "viia ham káinə tsait", "es": "No tenemos tiempo.", "icon": "⌛" },
+        { "de": "Ham wa noch Milch?", "say": "ham va noj milç?", "es": "¿Nos queda leche?", "icon": "🥛" },
+        { "de": "Simma da?", "say": "<u>s</u>íma daa?", "es": "¿Hemos llegado?", "icon": "🚗" },
+        { "de": "Hamma alles?", "say": "háma áləs?", "es": "¿Lo tenemos todo?", "icon": "🎒" },
+        { "de": "Gemma!", "say": "guéma!", "es": "¡Vamos! (sur, Austria)", "icon": "🏔️" },
+        { "de": "Gehn wa?", "say": "gueen va?", "es": "¿Nos vamos? (norte)", "icon": "👟" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Muletillas: ne?, gell?, na?",
+      "title_de": "Füllwörter und Rückfragen",
+      "icon": "💬",
+      "color": "pink",
+      "es": "<b>ne?</b> al final de frase es <b>nicht wahr?</b> encogido: nuestro «¿no?» (norte y centro). En el sur y Austria dicen <b>gell?</b> (o <b>gö?</b>), y en todas partes <b>oder?</b>. No lo confundas con <b>nee</b>, larga, que es «no» (nein). <b>Na?</b> sola es «¿qué tal?»; <b>na ja</b>, «bueno…»; <b>tja</b>, «pues nada». <i>Las partículas doch, ja, halt… tienen su propio mapa: → B2-02.</i>",
+      "de": "ne? (Norden), gell? (Süden) und oder? heißen „nicht wahr?“. nee heißt nein.",
+      "formula": [
+        "Schön, *nicht wahr*? → Schön, *ne*?",
+        "*nein* → *nee*"
+      ],
+      "examples": [
+        { "de": "Das war gut, ne?", "say": "das vaa guut, nə?", "es": "Ha estado bien, ¿no?", "icon": "👍" },
+        { "de": "Du kommst morgen, gell?", "say": "du komst mórgən, guel?", "es": "Vienes mañana, ¿no?", "icon": "🥨" },
+        { "de": "Nee, keine Lust.", "say": "nee, káinə lust", "es": "No, no me apetece.", "icon": "😑" },
+        { "de": "Na? Alles gut?", "say": "naa? áləs guut?", "es": "¿Qué tal? ¿Todo bien?", "icon": "👋" },
+        { "de": "Na ja, geht so.", "say": "naa yaa, gueet <u>s</u>oo", "es": "Bueno… regular.", "icon": "😐" },
+        { "de": "Tja, Pech gehabt.", "say": "tyaa, peç guəháapt", "es": "Pues nada, mala suerte.", "icon": "🤷" }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        { "de": "haste", "ipa": "ˈhastə", "say": "hástə", "es": "¿tienes…?", "icon": "🖐️", "anchor": "<b>hasta</b> luego 👋", "tip": "Di «hasta» con la h de vaho y apaga la última a: HÁS-tə." },
+        { "de": "biste", "ipa": "ˈbɪstə", "say": "bístə", "es": "¿estás / eres…?", "icon": "🙋", "anchor": "<b>bist</b>ec 🥩", "tip": "«Bistec» sin la c y con una e floja al final: BÍS-tə." },
+        { "de": "kannste", "ipa": "ˈkanstə", "say": "kánstə", "es": "¿puedes…?", "icon": "💪", "anchor": "<b>cans</b>ado 😮‍💨", "tip": "«¿Estás cansado? ¿Kannste helfen?». Corta tras la s y añade tə." },
+        { "de": "weißte", "ipa": "ˈvaɪ̯stə", "say": "váistə", "es": "¿sabes…?", "icon": "💡", "anchor": "<b>vais</b> 🚶‍♂️🚶 + tə", "tip": "«Vosotros vais» con v de dientes en el labio, más una tə floja." },
+        { "de": "gibt's", "ipa": "ɡiːpts", "say": "guiipts", "es": "hay", "icon": "📦", "anchor": "<b>Guip</b>úzcoa + ts", "tip": "Casi: alarga la i y remata con ts, todo de golpe. La b suena p." },
+        { "de": "isses", "ipa": "ˈɪsəs", "say": "ísəs", "es": "¿está / es…?", "icon": "❓", "anchor": "<b>Is</b>abel → <b>is</b> + əs", "tip": "Dos sílabas: ÍS-əs, con la segunda e apagada. La s es sorda." },
+        { "de": "nich", "ipa": "nɪç", "say": "niç", "es": "no", "icon": "🙅", "anchor": "<b>ni</b> + bufido de gato 🐱", "tip": "nicht sin la t. ¡Que no se te escape una jota!" },
+        { "de": "ham", "ipa": "ham", "say": "ham", "es": "tenemos / tienen", "icon": "🍖", "anchor": "vaho 🌫️ + <b>am</b>o", "tip": "Una h que se oye (no jota) y «am». Una sola sílaba." },
+        { "de": "simma", "ipa": "ˈzɪmɐ", "say": "<u>s</u>íma", "es": "somos / estamos", "icon": "🕳️", "anchor": "<b>sima</b> (abismo) 🕳️", "tip": "Igual que «sima», pero con la s zumbando como una abeja." },
+        { "de": "hamma", "ipa": "ˈhamɐ", "say": "háma", "es": "tenemos", "icon": "🌴", "anchor": "h<b>ama</b>ca 🌴", "tip": "«Hamaca» sin -ca y con la h que suena: HÁ-ma." },
+        { "de": "jetz", "ipa": "jɛts", "say": "yets", "es": "ahora", "icon": "⏱️", "anchor": "<b>yet</b>i ❄️ + s", "tip": "«Yeti» sin la i, más una s: yets. La t original se ha perdido." },
+        { "de": "nee", "ipa": "neː", "say": "nee", "es": "no", "icon": "👎", "anchor": "<b>né</b>ctar 🍑", "tip": "Una e larga y sin tensión. Corta, ne?, significa «¿no?»." }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        { "q": "hast du mal", "es": "¿tienes un momento / un…?" },
+        { "q": "gibt es", "es": "hay" },
+        { "q": "ich weiß nicht", "es": "no sé" },
+        { "q": "haben wir", "es": "tenemos" },
+        { "q": "ein bisschen", "es": "un poco" },
+        { "q": "nicht wahr", "es": "¿verdad?" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Diccionario del habla rápida",
+      "title_de": "Wörterbuch der Umgangssprache",
+      "icon": "📒",
+      "head": ["Escrito", "Hablado", "Suena", "¿Lo imito?"],
+      "rows": [
+        ["hast du · kannst du · weißt du", "haste · kannste · weißte", "<code>hástə</code> · <code>kánstə</code> · <code>váistə</code>", "✅ sí, con amigos y compañeros"],
+        ["gibt es · geht es · habe es", "gibt's · geht's · hab's", "<code>guiipts</code> · <code>gueets</code> · <code>haaps</code>", "✅ sí; gibt's y geht's, también en chats"],
+        ["ist es", "isses", "<code>ísəs</code>", "✅ hablando"],
+        ["ein, einen · eine · einem", "'n · 'ne · 'nem", "<code>n</code> · <code>nə</code> · <code>nəm</code>", "✅ hablando"],
+        ["nicht · jetzt · ist", "nich · jetz · is", "<code>niç</code> · <code>yets</code> · <code>is</code>", "✅ en registro informal"],
+        ["ich habe · ich gehe", "ich hab · ich geh", "<code>iç haap</code> · <code>iç guee</code>", "✅ muy normal"],
+        ["Ich weiß es nicht.", "Weiß ich nich.", "<code>vais iç niç</code>", "✅ informal"],
+        ["haben", "ham", "<code>ham</code>", "👂 reconoce; imítalo cuando lo oigas fluir"],
+        ["haben wir · gehen wir (norte)", "ham wa · gehn wa", "<code>ham va</code> · <code>gueen va</code>", "👂 reconoce"],
+        ["sind wir · haben wir (sur)", "simma · hamma", "<code><u>s</u>íma</code> · <code>háma</code>", "👂 solo reconocer"],
+        ["gehen wir (Baviera, Austria)", "gemma", "<code>guéma</code>", "👂 solo reconocer"],
+        ["nicht wahr?", "ne? · gell? · oder?", "<code>nə</code> · <code>guel</code> · <code>óoda</code>", "✅ ne? y oder?; gell?, en el sur"],
+        ["nein", "nee", "<code>nee</code>", "✅ informal"]
+      ],
+      "note": "Regla de prudencia: <b>imita lo que oyes a todo el mundo</b> (haste, gibt's, nich, 'n). Lo regional (simma, gemma, gell) suena a disfraz si no vives allí: tú, a reconocerlo. Y nada de esto va en un email formal.",
+      "note_de": "Ahme nach, was alle sagen. Regionales nur erkennen. Nichts davon in formelle E-Mails."
+    },
+    {
+      "t": "pairs",
+      "title": "Completa o fundida: escucha la diferencia",
+      "title_de": "Voll oder verschmolzen",
+      "icon": "👂",
+      "items": [
+        {
+          "a": { "de": "nee", "ipa": "neː", "say": "nee", "es": "no", "icon": "👎" },
+          "b": { "de": "ne?", "ipa": "nə", "say": "nə", "es": "¿no? (coletilla)", "icon": "🤝" },
+          "tip": "Larga y sola = no. Corta y al final de una frase, subiendo = ¿verdad?"
+        },
+        {
+          "a": { "de": "eine", "ipa": "ˈaɪ̯nə", "say": "áinə", "es": "una", "icon": "1️⃣" },
+          "b": { "de": "'ne", "ipa": "nə", "say": "nə", "es": "una (hablado)", "icon": "🗣️" },
+          "tip": "Se va el diptongo entero. Queda la n y la terminación."
+        },
+        {
+          "a": { "de": "haben", "ipa": "ˈhaːbn̩", "say": "háabən", "es": "tener", "icon": "📖" },
+          "b": { "de": "ham", "ipa": "ham", "say": "ham", "es": "tener (hablado)", "icon": "🗣️" },
+          "tip": "De dos sílabas a una: la b y la n se han fundido en una m."
+        },
+        {
+          "a": { "de": "hast du", "ipa": "hast duː", "say": "hast duu", "es": "tienes tú", "icon": "📖" },
+          "b": { "de": "haste", "ipa": "ˈhastə", "say": "hástə", "es": "¿tienes?", "icon": "🗣️" },
+          "tip": "La d se funde con la t, y la u se apaga en una e floja."
+        }
+      ]
+    },
+    {
+      "t": "spoken",
+      "title": "Así se escribe, así se dice",
+      "title_de": "Geschrieben und gesprochen",
+      "items": [
+        { "written": "Hast du mal einen Euro?", "spoken": "Haste mal 'n Euro?", "say": "hástə maal n óiro?", "es": "¿Tienes un euro?" },
+        { "written": "Weißt du, was ich meine?", "spoken": "Weißte, was ich mein?", "say": "váistə, vas iç main?", "es": "¿Sabes lo que quiero decir?" },
+        { "written": "Ich weiß es nicht.", "spoken": "Weiß ich nich.", "say": "vais iç niç", "es": "No lo sé." },
+        { "written": "Haben wir noch Milch?", "spoken": "Ham wa noch Milch?", "say": "ham va noj milç?", "es": "¿Nos queda leche?" },
+        { "written": "Das ist nicht so schlimm.", "spoken": "Is nich so schlimm.", "say": "is niç <u>s</u>oo shlim", "es": "No es para tanto." },
+        { "written": "Kannst du mir mal helfen?", "spoken": "Kannste mir mal helfen?", "say": "kánstə miia maal hélfən?", "es": "¿Me echas una mano?" },
+        { "written": "Sind wir schon da?", "spoken": "Simma schon da?", "say": "<u>s</u>íma shoon daa?", "es": "¿Ya hemos llegado?" },
+        { "written": "Ich habe eine Idee.", "spoken": "Ich hab 'ne Idee.", "say": "iç haap nə idée", "es": "Tengo una idea." }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases a velocidad de serie",
+      "title_de": "Sätze im Serientempo",
+      "items": [
+        { "de": "Haste heute Abend Zeit?", "say": "hástə hóitə 'áabənt tsait?", "es": "¿Tienes tiempo esta noche?", "icon": "🌆" },
+        { "de": "Gibt's noch Kaffee?", "say": "guiipts noj káfe?", "es": "¿Queda café?", "icon": "☕" },
+        { "de": "Ich hab 'n Problem mit dem Laptop.", "say": "iç haap n probléem mit deem léptop", "es": "Tengo un problema con el portátil.", "icon": "💻" },
+        { "de": "Weiß ich nich, frag mal Lena.", "say": "vais iç niç, fraak maal léena", "es": "Ni idea, pregúntale a Lena.", "icon": "🤷" },
+        { "de": "Wie geht's? — Na ja, geht so.", "say": "vii gueets? naa yaa, gueet <u>s</u>oo", "es": "¿Qué tal? —Bueno, regular.", "icon": "😐" },
+        { "de": "Kannste mal das Fenster zumachen?", "say": "kánstə maal das fénsta tsúumajən?", "es": "¿Puedes cerrar la ventana?", "icon": "🪟" },
+        { "de": "Wir ham's gleich geschafft.", "say": "viia hams glaiç guəsháft", "es": "Ya casi lo tenemos.", "icon": "🏁" },
+        { "de": "Is mir egal.", "say": "is miia 'egáal", "es": "Me da igual.", "icon": "😶" },
+        { "de": "Mach's gut, bis morgen!", "say": "majs guut, bis mórgən!", "es": "¡Cuídate, hasta mañana!", "icon": "👋" },
+        { "de": "Der Zug kommt nich, ne?", "say": "deea tsuuk komt niç, nə?", "es": "El tren no viene, ¿no?", "icon": "🚆" },
+        { "de": "Willste 'n Döner?", "say": "vílstə n döna?", "es": "¿Quieres un döner?", "icon": "🥙" },
+        { "de": "Ich geh jetz, tschüss!", "say": "iç guee yets, chüs!", "es": "Me voy ya, ¡chao!", "icon": "🚪" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las trampas!",
+      "title_de": "Fang die Fallen!",
+      "items": [
+        { "bad": "Ich hab'n Hund → «¿yo haben?»", "good": "Ich hab<b> 'n</b> Hund = Ich habe <b>einen</b> Hund", "why": "La 'n suelta es el artículo ein/einen, no la -en de un verbo.", "why_de": "'n ist meistens ein/einen." },
+        { "bad": "«Sehr geehrter Herr Weber, haste Zeit?»", "good": "Sehr geehrter Herr Weber, haben Sie Zeit?", "why": "Las formas fundidas son del habla informal. En un email formal, todo completo (y con Sie).", "why_de": "Umgangssprache gehört nicht in formelle E-Mails." },
+        { "bad": "Nee? (para pedir confirmación)", "good": "…, ne?", "why": "nee (larga) es «no»; ne? (corta, al final) es «¿verdad?».", "why_de": "nee = nein, ne? = nicht wahr?" },
+        { "bad": "«Simma, gemma!» en Hamburgo", "good": "Sind wir da? Gehen wir!", "why": "Son del sur. En el norte suenan a disfraz de Oktoberfest. Reconócelas; no las importes.", "why_de": "simma und gemma sind süddeutsch." },
+        { "bad": "gibt's → <code>guíbets</code>", "good": "<code>guiipts</code>", "why": "Una sola sílaba: la e desapareció. Y la b final suena p.", "why_de": "gibt's hat eine Silbe." },
+        { "bad": "Traducir palabra por palabra mientras escuchas", "good": "Agárrate a las sílabas fuertes", "why": "Si paras en cada palabra, la frase siguiente te atropella. Coge las palabras fuertes y deduce el resto.", "why_de": "Hör auf die betonten Wörter, nicht auf jedes Wort." },
+        { "bad": "Hablar «a lo rápido» con todo el mundo desde el primer día", "good": "Primero claro; las fusiones, poco a poco", "why": "Una fusión mal hecha se entiende peor que la forma completa. Empieza por haste, gibt's y nich.", "why_de": "Lieber deutlich sprechen und langsam anfangen." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Domingo en la WG",
+      "title_de": "Sonntag in der WG",
+      "lines": [
+        { "who": "Jonas", "de": "Ey, haste mal 'n Moment?", "say": "ai, hástə maal n momént?", "es": "Oye, ¿tienes un momento?" },
+        { "who": "Tú", "de": "Klar. Was gibt's?", "say": "klaa. vas guiipts?", "es": "Claro. ¿Qué pasa?" },
+        { "who": "Jonas", "de": "Ham wa noch Milch? Ich find keine.", "say": "ham va noj milç? iç fint káinə", "es": "¿Nos queda leche? No encuentro." },
+        { "who": "Tú", "de": "Weiß ich nich. Guck mal im Kühlschrank.", "say": "vais iç niç. guk maal im küülshrank", "es": "Ni idea. Mira en la nevera." },
+        { "who": "Jonas", "de": "Hab ich schon. Nix.", "say": "haap iç shoon. niks", "es": "Ya lo he hecho. Nada." },
+        { "who": "Tú", "de": "Dann geh ich schnell zu Mehmet, ne?", "say": "dan guee iç shnel tsuu méemet, nə?", "es": "Pues voy un momento al Späti de Mehmet, ¿vale?" },
+        { "who": "Jonas", "de": "Super! Kannste mir 'n Bier mitbringen?", "say": "<u>s</u>úupa! kánstə miia n biia mítbring-ən?", "es": "¡Genial! ¿Me traes una cerveza?" },
+        { "who": "Tú", "de": "Nee, mach's selbst! Bis gleich.", "say": "nee, majs <u>s</u>elpst! bis glaiç", "es": "¡No, hazlo tú! Hasta ahora." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Plan de escucha con series y podcasts",
+      "title_de": "Hörtraining mit Serien und Podcasts",
+      "items": [
+        { "es": "Empieza con <b>podcasts para aprendices</b> hablados con calma; cuando entiendas el 80 %, pasa a podcasts de nativos sobre un tema que te guste.", "de": "Erst Podcasts für Lernende, dann Podcasts für Muttersprachler." },
+        { "es": "Series con <b>subtítulos en alemán</b>, nunca en español. Ojo: los subtítulos escriben «hast du» aunque oigas <code>hástə</code>. ¡Eso es justo el entrenamiento!", "de": "Serien mit deutschen Untertiteln: Du liest die volle Form und hörst die kurze." },
+        { "es": "Elige 30 segundos (una escena de <i>Dark</i> o de <i>How to Sell Drugs Online (Fast)</i>) y <b>transcríbelos</b> sin subtítulos. Luego compara.", "de": "Transkribiere 30 Sekunden und vergleiche mit den Untertiteln." },
+        { "es": "Si no sale, baja a 0,75× la velocidad, pero vuelve a 1× antes de terminar.", "de": "Langsamer abspielen, aber am Ende wieder normal hören." },
+        { "es": "<b>Shadowing</b>: repite la frase a la vez que el actor, copiando ritmo y fusiones. Solo con frases de la columna ✅.", "de": "Sprich gleichzeitig mit (Shadowing), nur mit den sicheren Formen." },
+        { "es": "Usa los QR <b>Hör zu!</b>: escribes la forma completa y oyes cómo la funden alemanes de verdad.", "de": "Nutze die QR-Codes und hör echte Sprecher." }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas rápidos",
+      "title_de": "Schnellsprechsätze",
+      "items": [
+        { "de": "Haste 'n Euro? Nee, hab nich. Haste 'ne Idee? Nee, weiß ich nich.", "say": "hástə n óiro? nee, haap niç. hástə nə idée? nee, vais iç niç", "es": "¿Tienes un euro? No, no tengo. ¿Tienes alguna idea? No, ni idea." },
+        { "de": "Kannste, willste, musste? Ich kann, ich will, ich muss nich!", "say": "kánstə, vílstə, mústə? iç kan, iç vil, iç mus niç!", "es": "¿Puedes, quieres, tienes que? ¡Puedo, quiero, no tengo por qué!" },
+        { "de": "Gibt's 'n Grund, warum's heut nich geht?", "say": "guiipts n grunt, varúms hoit niç gueet?", "es": "¿Hay algún motivo por el que hoy no se pueda?" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El esqueleto de la frase",
+      "title_de": "Das Skelett des Satzes",
+      "es": "Una frase rápida es como un esqueleto 💀: las <b>sílabas fuertes</b> son los huesos y lo demás es carne que se mueve. <i>HASte mal 'n EUro?</i> → huesos: HAS-EU. Con los huesos y el contexto ya sabes qué te piden. Entrena el oído para los huesos y deja que tu cerebro rellene la carne con este mapa.",
+      "de": "Hör auf die betonten Silben: Sie sind das Skelett des Satzes. Den Rest ergänzt dein Kopf."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Qué has oído?",
+      "title_de": "Was hast du gehört?",
+      "icon": "👂",
+      "es": "Rodea la forma escrita completa de lo que has oído.",
+      "de": "Kreise die volle Form ein.",
+      "items": [
+        { "q": "haste → [hast du|hat sie|hasst du]", "a": "hast du" },
+        { "q": "kannste → [kannst du|kannst es|kann sie]", "a": "kannst du" },
+        { "q": "gibt's → [gibt es|gib es|gibt sie]", "a": "gibt es" },
+        { "q": "ham → [haben|hammer|Hamm]", "a": "haben" },
+        { "q": "'ne Frage → [eine Frage|keine Frage|die Frage]", "a": "eine Frage" },
+        { "q": "nich → [nicht|nichts|noch]", "a": "nicht" },
+        { "q": "simma → [sind wir|sie mal|sehen wir]", "a": "sind wir" },
+        { "q": "isses → [ist es|isst es|ist sie]", "a": "ist es" },
+        { "q": "jetz → [jetzt|jedes|jemand]", "a": "jetzt" },
+        { "q": "mit 'nem Freund → [mit einem Freund|mit einen Freund|mit dem Freund]", "a": "mit einem Freund" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une hablado y escrito",
+      "title_de": "Verbinde gesprochen und geschrieben",
+      "icon": "🔗",
+      "es": "Une cada forma hablada con su forma escrita.",
+      "de": "Verbinde die gesprochene mit der geschriebenen Form.",
+      "pairs": [
+        ["weißte", "weißt du"],
+        ["hab's", "habe es"],
+        ["'nem", "einem"],
+        ["hamma", "haben wir"],
+        ["is", "ist"],
+        ["gemma", "gehen wir"],
+        ["ne?", "nicht wahr?"],
+        ["nee", "nein"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿ne? o nee?",
+      "title_de": "ne? oder nee?",
+      "icon": "🤝",
+      "es": "¿Pide confirmación («¿verdad?») o dice «no»? Rodea.",
+      "de": "Kreise ein: ne? oder nee?",
+      "items": [
+        { "q": "Das Wetter ist schön, [ne|nee]?", "a": "ne" },
+        { "q": "Kommst du mit? — [Ne?|Nee], keine Zeit.", "a": "Nee" },
+        { "q": "Du bist Spanier, [ne|nee]?", "a": "ne" },
+        { "q": "Willst du noch Kaffee? — [Ne?|Nee], danke.", "a": "Nee" },
+        { "q": "Wir sehen uns morgen, [ne|nee]?", "a": "ne" },
+        { "q": "Hast du das gemacht? — [Ne?|Nee], das war Jonas!", "a": "Nee" },
+        { "q": "Der Film war gut, [ne|nee]?", "a": "ne" },
+        { "q": "Ist das dein Fahrrad? — [Ne?|Nee], das ist von Lena.", "a": "Nee" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Lo imito o solo lo reconozco?",
+      "title_de": "Nachahmen oder nur erkennen?",
+      "icon": "🚦",
+      "es": "Clasifica según la tabla del diccionario del habla rápida.",
+      "de": "Ordne zu: nachahmen oder nur erkennen?",
+      "cats": [
+        { "name": "✅ Lo imito (hablando)", "words": ["haste", "kannste", "gibt's", "hab's", "'n", "'ne", "nich", "Mach's gut"] },
+        { "name": "👂 Solo lo reconozco", "words": ["simma", "hamma", "gemma", "gell"] }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Escribe la forma completa",
+      "title_de": "Schreib die volle Form",
+      "icon": "✍️",
+      "es": "Escribe en el hueco lo que dirías por escrito.",
+      "de": "Schreib die geschriebene Form.",
+      "items": [
+        { "q": "Weißte was? → ____ was?", "a": "Weißt du" },
+        { "q": "Biste müde? → ____ müde?", "a": "Bist du" },
+        { "q": "Wie geht's? → Wie ____?", "a": "geht es" },
+        { "q": "Ich hab 'n Auto. → Ich ____ ein Auto.", "a": "habe" },
+        { "q": "Ich hab 'n Hund. → Ich habe ____ Hund.", "a": "einen" },
+        { "q": "Isses kalt? → ____ kalt?", "a": "Ist es" },
+        { "q": "Ham wa Zeit? → ____ Zeit?", "a": "Haben wir" },
+        { "q": "Is nich schlimm. → Das ____ nicht schlimm.", "a": "ist" },
+        { "q": "Ich geh jetz. → Ich gehe ____.", "a": "jetzt" },
+        { "q": "Willste 'n Tee? → ____ einen Tee?", "a": "Willst du" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Escribe la forma hablada",
+      "title_de": "Schreib die gesprochene Form",
+      "icon": "🗣️",
+      "es": "Ahora al revés: escribe cómo se dice hablando rápido.",
+      "de": "Schreib die gesprochene Form.",
+      "items": [
+        { "q": "Hast du Zeit? → ____ Zeit?", "a": "Haste" },
+        { "q": "Kannst du kommen? → ____ kommen?", "a": "Kannste" },
+        { "q": "Ich habe es vergessen. → Ich ____ vergessen.", "a": "hab's" },
+        { "q": "Hast du einen Stift? → Haste ___ Stift?", "a": "'n" },
+        { "q": "Ich habe eine Frage. → Ich hab ___ Frage.", "a": "'ne" },
+        { "q": "Ich weiß es nicht. → Weiß ich ____.", "a": "nich" },
+        { "q": "Gibt es hier WLAN? → ____ hier WLAN?", "a": "Gibt's" },
+        { "q": "mit einem Kollegen → mit ____ Kollegen", "a": "'nem" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa el diccionario",
+      "title_de": "Ergänze das Wörterbuch",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa la forma escrita, la hablada o la figurada.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Escrito", "Hablado", "Suena", "Español"],
+      "rows": [
+        ["hast du", "?haste", "<code>hástə</code>", "¿tienes?"],
+        ["?weißt du", "weißte", "?váistə", "¿sabes?"],
+        ["gibt es", "?gibt's", "?guiipts", "hay"],
+        ["?nicht", "nich", "<code>niç</code>", "?no"],
+        ["sind wir", "?simma", "<code><u>s</u>íma</code>", "?somos / estamos"],
+        ["?haben", "ham", "?ham", "tenemos / tienen"],
+        ["eine", "?'ne", "?nə", "una"],
+        ["?jetzt", "jetz", "<code>yets</code>", "?ahora"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "«haste» es la forma hablada de «hast du».", "a": true },
+        { "q": "En «Ich hab 'n Hund», la 'n es un trozo del verbo haben.", "a": false, "why": "es el artículo: einen Hund" },
+        { "q": "«nee» y «ne?» significan lo mismo.", "a": false, "why": "nee = no; ne? = ¿verdad?" },
+        { "q": "«simma» y «gemma» son típicas del sur de Alemania y de Austria.", "a": true },
+        { "q": "En un email a Herr Weber puedo escribir «Haben Sie 'ne Minute?».", "a": false, "why": "en un email formal: eine Minute" },
+        { "q": "En «haben → ham», la n se convierte en m por culpa de la b.", "a": true },
+        { "q": "«gibt's» tiene dos sílabas.", "a": false, "why": "una sola: <code>guiipts</code>" },
+        { "q": "Con subtítulos en alemán leerás «hast du» aunque oigas «haste».", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Pásalo a alemán escrito",
+      "title_de": "Schreib es in Standardsprache",
+      "icon": "🔁",
+      "es": "Escribe la frase completa, como en un libro.",
+      "de": "Schreib den Satz in der vollen Form.",
+      "items": [
+        { "q": "Haste mal 'n Euro?", "a": "Hast du mal einen Euro?" },
+        { "q": "Weiß ich nich.", "a": "Ich weiß es nicht." },
+        { "q": "Ham wa noch Brot?", "a": "Haben wir noch Brot?" },
+        { "q": "Kannste mir 'n Foto schicken?", "a": "Kannst du mir ein Foto schicken?" },
+        { "q": "Ich hab's nich gesehen.", "a": "Ich habe es nicht gesehen." },
+        { "q": "Simma jetz fertig?", "a": "Sind wir jetzt fertig?" },
+        { "q": "Gibt's 'ne Apotheke hier?", "a": "Gibt es eine Apotheke hier?" },
+        { "q": "Is mir egal.", "a": "Das ist mir egal." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase hablada",
+      "title_de": "Ordne den gesprochenen Satz",
+      "icon": "🧱",
+      "es": "Ordena las fichas y escribe la frase tal como se dice.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "mal / Haste / 'n / Euro / ?", "a": "Haste mal 'n Euro?" },
+        { "q": "ich / Weiß / nich", "a": "Weiß ich nich." },
+        { "q": "wa / noch / Ham / Milch / ?", "a": "Ham wa noch Milch?" },
+        { "q": "Jonas / gut / Mach's", "a": "Mach's gut, Jonas!" },
+        { "q": "nich / so / schlimm / Is", "a": "Is nich so schlimm." },
+        { "q": "dir / Wie / geht's / ?", "a": "Wie geht's dir?" },
+        { "q": "mir / Kannste / helfen / mal / ?", "a": "Kannste mir mal helfen?" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Email formal: corrige el registro",
+      "title_de": "Formelle E-Mail: korrigiere das Register",
+      "icon": "📧",
+      "es": "Son frases de un email formal. Cada una tiene UNA forma del habla. Escríbela bien.",
+      "de": "Jeder Satz hat eine umgangssprachliche Form. Korrigiere sie.",
+      "items": [
+        { "q": "Leider kann ich morgen nich kommen.", "a": "Leider kann ich morgen nicht kommen." },
+        { "q": "Gibt's noch freie Termine?", "a": "Gibt es noch freie Termine?" },
+        { "q": "Wir ham das Formular schon geschickt.", "a": "Wir haben das Formular schon geschickt." },
+        { "q": "Könnten Sie mir 'ne Kopie schicken?", "a": "Könnten Sie mir eine Kopie schicken?" },
+        { "q": "Isses möglich, den Termin zu verschieben?", "a": "Ist es möglich, den Termin zu verschieben?" },
+        { "q": "Ich hab die Unterlagen angehängt.", "a": "Ich habe die Unterlagen angehängt." },
+        { "q": "Ich warte noch auf 'ne Antwort.", "a": "Ich warte noch auf eine Antwort." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Dilo como un alemán",
+      "title_de": "Sag es wie ein Deutscher",
+      "icon": "🌍",
+      "es": "Traduce al alemán <b>hablado</b> (con fusiones). Entre paréntesis, la forma escrita.",
+      "de": "Übersetze in gesprochenes Deutsch.",
+      "items": [
+        { "q": "¿Tienes tiempo?", "a": "Haste Zeit? (Hast du Zeit?)" },
+        { "q": "Ni idea.", "a": "Weiß ich nich. (Ich weiß es nicht.)" },
+        { "q": "¿Hay wifi aquí?", "a": "Gibt's hier WLAN? (Gibt es hier WLAN?)" },
+        { "q": "Tengo una pregunta.", "a": "Ich hab 'ne Frage. (Ich habe eine Frage.)" },
+        { "q": "¿Me puedes ayudar?", "a": "Kannste mir helfen? (Kannst du mir helfen?)" },
+        { "q": "¡Cuídate!", "a": "Mach's gut! (Mach es gut!)" },
+        { "q": "No es para tanto.", "a": "Is nich so schlimm. (Das ist nicht so schlimm.)" },
+        { "q": "Ha estado bien, ¿no?", "a": "War gut, ne? (Es war gut, nicht wahr?)" }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee a tres velocidades",
+      "title_de": "Lies in drei Tempi",
+      "icon": "📣",
+      "es": "Lee cada frase 3 veces: despacio y completa, normal y fundida, rápida. Marca una casilla cada vez.",
+      "de": "Lies jeden Satz dreimal: langsam, normal, schnell.",
+      "items": [
+        { "q": "Haste mal 'n Moment?", "say": "hástə maal n momént?" },
+        { "q": "Weiß ich nich.", "say": "vais iç niç" },
+        { "q": "Gibt's noch Kaffee?", "say": "guiipts noj káfe?" },
+        { "q": "Ich hab 'ne Idee.", "say": "iç haap nə idée" },
+        { "q": "Kannste mir helfen?", "say": "kánstə miia hélfən?" },
+        { "q": "Is nich so schlimm.", "say": "is niç <u>s</u>oo shlim" },
+        { "q": "Ham wa noch Milch?", "say": "ham va noj milç?" },
+        { "q": "Mach's gut, bis morgen!", "say": "majs guut, bis mórgən!" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Un audio de Jonas",
+      "title_de": "Eine Sprachnachricht von Jonas",
+      "icon": "📱",
+      "es": "Es la transcripción de un audio de WhatsApp. Léelo en voz alta, rápido, y contesta.",
+      "de": "Lies die Sprachnachricht laut und beantworte die Fragen.",
+      "text_title": "Sprachnachricht, 23:14",
+      "text": [
+        "Hey, ich bin's. Sorry, ich komm heut nich mehr nach Hause, der Zug hat 'ne Stunde Verspätung. Weiß nich, wann ich da bin.",
+        "Kannste morgen früh den Müll rausbringen? Frau Schmidt war schon wieder sauer, ne? Ach, und ham wa noch Kaffee? Wenn nich, bring ich welchen mit. Mach's gut!"
+      ],
+      "items": [
+        { "q": "¿Por qué no llega Jonas a casa?", "a": "Porque el tren lleva una hora de retraso (eine Stunde Verspätung)." },
+        { "q": "¿Qué te pide que hagas mañana por la mañana?", "a": "Sacar la basura (den Müll rausbringen)." },
+        { "q": "Escribe completo: «Kannste» y «ham wa».", "a": "Kannst du · haben wir" },
+        { "q": "Jonas sabe a qué hora llegará.", "tf": true, "a": false, "why": "Weiß nich, wann ich da bin." },
+        { "q": "«'ne Stunde» significa «una hora».", "tf": true, "a": true },
+        { "q": "El «ne?» tras «sauer» significa «no».", "tf": true, "a": false, "why": "es «¿verdad?» (nicht wahr?)" }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe y grábate diciéndolo rápido. Después escucha: ¿suenas natural?",
+      "de": "Schreib und nimm dich auf.",
+      "items": [
+        { "q": "Un audio a un amigo para quedar esta noche (usa haste y gibt's).", "lines": 2, "a": "Ej.: Haste heute Abend Zeit? Gibt's 'n neues Café am Kanal." },
+        { "q": "Contesta a «Wo ist Jonas?» sin saberlo, de forma natural.", "lines": 2, "a": "Ej.: Weiß ich nich. Frag mal Lena, ne?" },
+        { "q": "Escribe la misma petición en un email a Herr Weber (registro formal).", "lines": 2, "a": "Ej.: Hätten Sie morgen kurz Zeit für eine Frage?" }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Entiendo <b>haste, kannste, weißte</b> y sé decirlos.", "de": "Ich verstehe und sage haste, kannste, weißte." },
+    { "es": "Reconozco <b>'s, 'n, 'ne, 'nem</b> y sé qué palabra esconden.", "de": "Ich erkenne 's, 'n, 'ne und 'nem." },
+    { "es": "Digo «Weiß ich nich» y «Is nich so schlimm» con naturalidad.", "de": "Ich sage „Weiß ich nich“ ganz natürlich." },
+    { "es": "Entiendo <b>ham, simma, hamma, gemma</b> aunque no los use.", "de": "Ich verstehe ham, simma, hamma und gemma." },
+    { "es": "No confundo <b>ne?</b> (¿verdad?) con <b>nee</b> (no).", "de": "Ich verwechsle ne? und nee nicht." },
+    { "es": "Sé qué imitar, qué solo reconocer y qué no escribir nunca en un email formal.", "de": "Ich weiß, was ich nachahme, was ich nur erkenne und was nicht in E-Mails gehört." },
+    { "es": "Tengo un plan de escucha con series y podcasts.", "de": "Ich habe einen Hörplan mit Serien und Podcasts." }
+  ]
+}

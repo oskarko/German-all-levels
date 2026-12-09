@@ -1,0 +1,626 @@
+{
+  "id": "A1-10",
+  "level": "A1",
+  "kind": "sound",
+  "title": "ACENTO <em>y</em> MELODÍA",
+  "file_title": "Acento y melodía",
+  "subtitle": "Betonung und Satzmelodie · dónde va la fuerza",
+  "icon": "🥁",
+  "map": {
+    "center": "En alemán la fuerza va casi siempre en la <b>primera sílaba</b>: <code>fáata</code>. Y la melodía dice si preguntas.",
+    "listen": "Entschuldigung",
+    "nodes": [
+      {
+        "title": "¡Primera sílaba!",
+        "icon": "1️⃣",
+        "color": "green",
+        "rows": [["Vater", "<code>fáata</code>"], ["Arbeit", "<code>árbait</code>"], ["Lehrerin", "<code>léerərin</code>"]],
+        "after": "la regla de oro de las palabras alemanas"
+      },
+      {
+        "title": "Prefijos sin fuerza",
+        "icon": "🙈",
+        "color": "purple",
+        "rows": [["bezahlen", "<code>bətsáalən</code>"], ["verstehen", "<code>feashtéeən</code>"]],
+        "after": "<b>be- ge- er- ver- zer- ent- emp-</b> nunca llevan la fuerza"
+      },
+      {
+        "title": "Extranjeras: al final",
+        "icon": "🌍",
+        "color": "blue",
+        "rows": [["Student", "<code>shtudént</code>"], ["Musik", "<code>mu<u>s</u>íik</code>"], ["Bäckerei", "<code>bekərái</code>"]],
+        "after": "-ent, -ion, -ei, -ieren…"
+      },
+      {
+        "title": "Golpe de glotis '",
+        "icon": "✋",
+        "color": "orange",
+        "rows": [["beachten", "<code>bə'ájtən</code>"], ["am Abend", "<code>am 'áabənt</code>"]],
+        "after": "corte seco antes de vocal: no se liga"
+      },
+      {
+        "title": "La melodía",
+        "icon": "🎶",
+        "color": "pink",
+        "items": ["afirmación: baja ↘", "pregunta con W (wo, was…): baja ↘", "pregunta de sí o no: sube ↗"]
+      },
+      {
+        "title": "El truco del tambor",
+        "icon": "🥁",
+        "color": "yellow",
+        "html": "Da un golpe en la mesa en la sílaba fuerte: <b>VA</b>-ter, be-<b>ZAH</b>-len, Stu-<b>DENT</b>.",
+        "art": "🪘"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Musik → <code>músik</code> (como «música»)"],
+      "good": ["<code>mu<u>s</u>íik</code> 🎵"],
+      "note": "Las palabras parecidas al español engañan: Musik, Sofa o Kaffee llevan la fuerza en otro sitio."
+    },
+    "mini": {
+      "es": "Escribe la sílaba fuerte:",
+      "de": "Schreib die betonte Silbe.",
+      "items": [
+        {"q": "💼 Arbeit → ____", "a": "AR"},
+        {"q": "💶 bezahlen → ____", "a": "ZAH"},
+        {"q": "🎓 Student → ____", "a": "DENT"},
+        {"q": "🥐 Bäckerei → ____", "a": "REI"},
+        {"q": "🎵 Musik → ____", "a": "SIK"}
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el acento?",
+      "title_de": "Was ist die Betonung?",
+      "icon": "🔎",
+      "es": "En cada palabra hay una sílaba <b>fuerte</b>: se dice más alto, más largo y con más energía. En español también («<b>ca</b>sa», «ca<b>fé</b>»), pero el alemán es más extremo: la sílaba fuerte <b>retumba</b> y las demás casi se tragan (por eso ves tanta <code>ə</code>). <mark>Si pones la fuerza en el sitio equivocado, no te entienden aunque digas bien todos los sonidos.</mark> Aquí verás dónde va la fuerza, el golpe de glotis y la melodía de las frases.",
+      "de": "Deutsche Wörter haben eine starke Silbe, meist die erste. Die anderen Silben sind schwach. Die Satzmelodie zeigt, ob man fragt.",
+      "formula": ["● = fuerte", "• = débil", "Vater = *●* •"]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {"part": "voice", "es": "En la sílaba fuerte, la voz sube un poco y suena <b>más alta</b>. Las débiles, flojas y rápidas, como un murmullo.", "de": "Die betonte Silbe ist lauter und etwas höher."},
+        {"part": "jaw", "es": "En la sílaba fuerte la mandíbula <b>se abre más</b>. En las débiles casi no se mueve: por eso la e se vuelve <code>ə</code>.", "de": "Bei der betonten Silbe öffnet sich der Mund weiter."},
+        {"part": "throat", "es": "El <b>golpe de glotis</b> es un cierre de la garganta antes de una vocal, como en «¡oh-oh!» cuando algo se rompe. Cortas el aire y lo sueltas.", "de": "Der Knacklaut: Die Kehle schließt kurz vor einem Vokal, wie in „oh-oh“."},
+        {"part": "ear", "es": "Escucha la <b>melodía</b> como si fuera música: al final de la frase, ¿la voz baja ↘ o sube ↗? Esa es la diferencia entre afirmar y preguntar.", "de": "Hör auf die Melodie: Geht die Stimme am Ende runter oder hoch?"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · La fuerza, en la primera sílaba",
+      "title_de": "Betonung auf der ersten Silbe",
+      "icon": "1️⃣",
+      "es": "En las palabras alemanas de toda la vida, la fuerza va en la <b>primera sílaba de la raíz</b> (la parte que lleva el significado). Las terminaciones (-en, -er, -in, -ung…) nunca la llevan. <mark>Si no sabes dónde va, apuesta por la primera: acertarás casi siempre.</mark>",
+      "de": "Deutsche Wörter betont man meist auf der ersten Silbe des Wortstamms.",
+      "formula": ["*VA* + ter → fáata", "*AR* + bei + ten → árbaitən"],
+      "examples": [
+        {"de": "der Vater", "say": "deea fáata", "es": "el padre", "icon": "👨"},
+        {"de": "die Mutter", "say": "dii múta", "es": "la madre", "icon": "👩"},
+        {"de": "die Arbeit", "say": "dii 'árbait", "es": "el trabajo", "icon": "💼"},
+        {"de": "arbeiten", "say": "árbaitən", "es": "trabajar", "icon": "🧑‍💻"},
+        {"de": "die Lehrerin", "say": "dii léerərin", "es": "la profesora", "icon": "👩‍🏫"},
+        {"de": "der Montag", "say": "deea móontaak", "es": "el lunes", "icon": "📅"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Prefijos sin fuerza",
+      "title_de": "Unbetonte Vorsilben",
+      "icon": "🙈",
+      "es": "Estos prefijos son tímidos y <b>nunca</b> llevan la fuerza: <b>be-, ge-, er-, ver-, zer-, ent-, emp-</b>. La fuerza salta a la sílaba siguiente: be<b>ZAH</b>len. <i><b>miss-</b> suele ser átono en verbos (miss<b>fal</b>len), pero en sustantivos lleva fuerza (<b>Miss</b>verständnis).</i> Ojo: los prefijos que se separan (<b>an</b>kommen) sí llevan la fuerza (→ A1-23).",
+      "de": "Die Vorsilben be-, ge-, er-, ver-, zer-, ent-, emp- sind nie betont.",
+      "formula": ["be + *ZAH* + len → bətsáalən", "ver + *STE* + hen → feashtéeən"],
+      "examples": [
+        {"de": "bezahlen", "say": "bətsáalən", "es": "pagar", "icon": "💶"},
+        {"de": "besuchen", "say": "bə<u>s</u>úujən", "es": "visitar", "icon": "🏠"},
+        {"de": "verstehen", "say": "feashtéeən", "es": "entender", "icon": "💡"},
+        {"de": "das Geschenk", "say": "das gəshénk", "es": "el regalo", "icon": "🎁"},
+        {"de": "erklären", "say": "eakléerən", "es": "explicar", "icon": "🗣️"},
+        {"de": "Entschuldigung!", "say": "entshúldigung", "es": "¡Perdón!", "icon": "🙇"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Extranjeras: fuerza al final",
+      "title_de": "Fremdwörter: Betonung hinten",
+      "icon": "🌍",
+      "es": "Muchas palabras que vienen del latín, el francés o el griego llevan la fuerza <b>al final</b>, como en español: Stu<b>DENT</b>, Pro<b>BLEM</b>. Pistas seguras: <b>-ion</b> (<code>tsióon</code>), <b>-ei</b>, <b>-ieren</b>, <b>-ent</b>, <b>-ät</b>. <mark>Pero cuidado: no siempre coinciden con el español</mark> (mira las anclas: Musik, Sofa, Kaffee).",
+      "de": "Viele Fremdwörter betont man hinten: -ion, -ei, -ieren, -ent, -ät.",
+      "formula": ["Stu + *DENT* → shtudént", "Bäcke + *REI* → bekərái"],
+      "examples": [
+        {"de": "der Student", "say": "deea shtudént", "es": "el estudiante", "icon": "🎓"},
+        {"de": "das Problem", "say": "das probléem", "es": "el problema", "icon": "⚠️"},
+        {"de": "die Information", "say": "dii 'informatsióon", "es": "la información", "icon": "ℹ️"},
+        {"de": "die Bäckerei", "say": "dii bekərái", "es": "la panadería", "icon": "🥐"},
+        {"de": "die Polizei", "say": "dii politsái", "es": "la policía", "icon": "🚓"},
+        {"de": "studieren", "say": "shtudíirən", "es": "estudiar (en la universidad)", "icon": "📚"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · El golpe de glotis",
+      "title_de": "Der Knacklaut",
+      "icon": "✋",
+      "es": "En español ligamos: «los_otros» suena «losotros». En alemán, <b>antes de una vocal</b> que empieza palabra (o pieza de palabra) hay un pequeño <b>corte seco</b> en la garganta, el golpe de glotis. Lo escribimos con <code>'</code>. <mark>Am Abend no es «amabend», sino <code>am 'áabənt</code>.</mark> Sin él, los alemanes te entienden peor.",
+      "de": "Vor einem Vokal am Wort- oder Silbenanfang macht man einen Knacklaut. Man bindet nicht.",
+      "formula": ["be + *'* + achten → bə'ájtən", "am + *'* + Abend → am 'áabənt"],
+      "examples": [
+        {"de": "beachten", "say": "bə'ájtən", "es": "tener en cuenta", "icon": "👀"},
+        {"de": "das Theater", "say": "das te'áata", "es": "el teatro", "icon": "🎭"},
+        {"de": "am Abend", "say": "am 'áabənt", "es": "por la tarde-noche", "icon": "🌆"},
+        {"de": "die Uhr", "say": "dii 'uua", "es": "el reloj", "icon": "⌚"},
+        {"de": "mein Auto", "say": "main 'áuto", "es": "mi coche", "icon": "🚗"},
+        {"de": "ein Apfel", "say": "ain 'ápfəl", "es": "una manzana", "icon": "🍎"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Melodía que baja ↘",
+      "title_de": "Fallende Melodie",
+      "icon": "↘️",
+      "es": "Las <b>afirmaciones</b> y las preguntas con palabra W (<b>wo, was, wie, wer, woher, wann…</b>) terminan <b>bajando</b> ↘. La palabra W ya dice que es una pregunta, así que la voz no necesita subir. <mark>Si subes al final de una pregunta W, suena a sorpresa o a que no has oído bien.</mark>",
+      "de": "Aussagesätze und W-Fragen haben eine fallende Melodie.",
+      "formula": ["Ich komme aus *SPA*nien ↘", "Wo*HER* kommst du ↘"],
+      "examples": [
+        {"de": "Ich komme aus Spanien.", "say": "iç kómə aus shpáaniən", "es": "Soy de España.", "icon": "↘️"},
+        {"de": "Ich heiße Ana.", "say": "iç háisə 'áana", "es": "Me llamo Ana.", "icon": "↘️"},
+        {"de": "Woher kommst du?", "say": "vohéea komst du?", "es": "¿De dónde eres?", "icon": "↘️"},
+        {"de": "Wie heißt du?", "say": "vii haist du?", "es": "¿Cómo te llamas?", "icon": "↘️"},
+        {"de": "Wo wohnst du?", "say": "voo voonst du?", "es": "¿Dónde vives?", "icon": "↘️"},
+        {"de": "Was machst du?", "say": "vas majst du?", "es": "¿Qué haces?", "icon": "↘️"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Melodía que sube ↗",
+      "title_de": "Steigende Melodie",
+      "icon": "↗️",
+      "es": "Las preguntas de <b>sí o no</b> (empiezan por el verbo) terminan <b>subiendo</b> ↗, como en español. También sube <b>Wie bitte? ↗</b> cuando no has entendido. <i>Detalle: en alemán la voz sube sobre todo en la última sílaba fuerte y lo que va detrás.</i>",
+      "de": "Ja/Nein-Fragen haben eine steigende Melodie. Auch „Wie bitte?“ steigt.",
+      "formula": ["*Kommst* du aus Spanien ↗", "Wie *BIT*te ↗"],
+      "examples": [
+        {"de": "Kommst du aus Spanien?", "say": "komst du aus shpáaniən?", "es": "¿Eres de España?", "icon": "↗️"},
+        {"de": "Bist du müde?", "say": "bist du müüdə?", "es": "¿Estás cansado?", "icon": "↗️"},
+        {"de": "Hast du Zeit?", "say": "hast du tsait?", "es": "¿Tienes tiempo?", "icon": "↗️"},
+        {"de": "Sprichst du Deutsch?", "say": "shpriçst du doich?", "es": "¿Hablas alemán?", "icon": "↗️"},
+        {"de": "Ist das dein Hund?", "say": "ist das dain hunt?", "es": "¿Es tu perro?", "icon": "↗️"},
+        {"de": "Wie bitte?", "say": "vii bítə?", "es": "¿Cómo? ¿Perdón?", "icon": "↗️"}
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {"de": "Problem", "ipa": "pʁoˈbleːm", "say": "probléem", "es": "problema", "icon": "⚠️", "anchor": "«pro<b>ble</b>ma» sin la a", "tip": "Igual que en español, pero corta la a y alarga la e: probléem."},
+        {"de": "Student", "ipa": "ʃtuˈdɛnt", "say": "shtudént", "es": "estudiante", "icon": "🎓", "anchor": "«estu<b>dian</b>te» encogido", "tip": "Fuerza al final, como «estudiante». St- inicial = sht."},
+        {"de": "Information", "ipa": "ɪnfɔʁmaˈtsi̯oːn", "say": "informatsióon", "es": "información", "icon": "ℹ️", "anchor": "«informa<b>ción</b>» con ts", "tip": "Todas las -ion llevan la fuerza en la o larga: tsióon."},
+        {"de": "Musik", "ipa": "muˈziːk", "say": "mu<u>s</u>íik", "es": "música", "icon": "🎵", "anchor": "«<b>mú</b>sica» ⚠️ ¡al revés!", "tip": "En español la fuerza va en mu-; en alemán, en -sik. Y la s zumba."},
+        {"de": "Büro", "ipa": "byˈʁoː", "say": "büróo", "es": "oficina", "icon": "🏢", "anchor": "«bu<b>ró</b>» (el mueble)", "tip": "Como «buró», con ü (labios de u y lengua de i) y o larga."},
+        {"de": "Hotel", "ipa": "hoˈtɛl", "say": "hotél", "es": "hotel", "icon": "🏨", "anchor": "«ho<b>tel</b>» con la h soplada", "tip": "Misma fuerza que en español, pero la h se oye: hotél."},
+        {"de": "Kaffee", "ipa": "ˈkafe", "say": "káfe", "es": "café", "icon": "☕", "anchor": "«ca<b>fé</b>» ⚠️ ¡al revés!", "tip": "En Alemania, fuerza en ka-: káfe. En Austria 🇦🇹, kafée."},
+        {"de": "Sofa", "ipa": "ˈzoːfa", "say": "<u>s</u>óofa", "es": "sofá", "icon": "🛋️", "anchor": "«so<b>fá</b>» ⚠️ ¡al revés!", "tip": "Fuerza en so-, con o larga y s que zumba: <u>s</u>óofa."},
+        {"de": "Familie", "ipa": "faˈmiːli̯ə", "say": "famíiliə", "es": "familia", "icon": "👨‍👩‍👧", "anchor": "«fa<b>mi</b>lia» con i larga", "tip": "Como en español, pero la i es larga y el final, una ə floja."},
+        {"de": "Schokolade", "ipa": "ʃokoˈlaːdə", "say": "shokoláadə", "es": "chocolate", "icon": "🍫", "anchor": "«choco<b>la</b>te» con sh", "tip": "La fuerza en la, como en español. Empieza con sh."},
+        {"de": "Theater", "ipa": "teˈʔaːtɐ", "say": "te'áata", "es": "teatro", "icon": "🎭", "anchor": "«te + <b>a</b>ta»", "tip": "Corte seco entre e y a: te'áata. ¡No lo ligues!"},
+        {"de": "beachten", "ipa": "bəˈʔaxtn̩", "say": "bə'ájtən", "es": "tener en cuenta", "icon": "👀", "anchor": "«be + <b>a</b>j + ten»", "tip": "be- es átono; corte seco antes de la a fuerte."},
+        {"de": "bezahlen", "ipa": "bəˈtsaːlən", "say": "bətsáalən", "es": "pagar", "icon": "💶", "anchor": "be + «<b>tsa</b>» + len", "tip": "be- casi desaparece. Toda la fuerza, en tsaa."},
+        {"de": "Entschuldigung", "ipa": "ɛntˈʃʊldɪɡʊŋ", "say": "entshúldigung", "es": "perdón", "icon": "🙇", "anchor": "ent + «<b>shul</b>» + digung", "tip": "ent- es átono. Golpea en shul: ent-SHUL-di-gung."}
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        {"q": "Entschuldigung", "es": "perdón"},
+        {"q": "Problem", "es": "problema"},
+        {"q": "Student", "es": "estudiante"},
+        {"q": "Information", "es": "información"},
+        {"q": "Theater", "es": "teatro"},
+        {"q": "bezahlen", "es": "pagar"}
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "¿Dónde va la fuerza?",
+      "title_de": "Wo ist die Betonung?",
+      "icon": "🧭",
+      "head": ["Tipo de palabra", "Fuerza", "Ejemplos", "Figurada"],
+      "rows": [
+        ["palabra alemana normal", "1.ª sílaba de la raíz", "Vater, Arbeit, Mutter", "<code>fáata</code>, <code>árbait</code>"],
+        ["con be- ge- er- ver- zer- ent- emp-", "tras el prefijo", "bezahlen, Geschenk, verstehen", "<code>bətsáalən</code>, <code>gəshénk</code>"],
+        ["extranjera en -ion", "-ion", "Information, Lektion", "<code>informatsióon</code>"],
+        ["extranjera en -ei, -ent, -ieren", "al final", "Bäckerei, Student, studieren", "<code>bekərái</code>, <code>shtudíirən</code>"],
+        ["otras extranjeras", "varía: apréndela", "Musik, Büro, Kaffee, Sofa", "<code>mu<u>s</u>íik</code>, <code>káfe</code>"]
+      ]
+    },
+    {
+      "t": "stress",
+      "title": "Golpea la sílaba fuerte",
+      "es": "Lee cada palabra dando un golpe en la mesa en la sílaba marcada.",
+      "de": "Klopf bei der betonten Silbe auf den Tisch.",
+      "cols": 3,
+      "items": [
+        {"syl": ["Va", "ter"], "s": 0, "say": "fáata", "es": "padre", "icon": "👨"},
+        {"syl": ["Ar", "beit"], "s": 0, "say": "árbait", "es": "trabajo", "icon": "💼"},
+        {"syl": ["be", "zah", "len"], "s": 1, "say": "bətsáalən", "es": "pagar", "icon": "💶"},
+        {"syl": ["ver", "ste", "hen"], "s": 1, "say": "feashtéeən", "es": "entender", "icon": "💡"},
+        {"syl": ["Ge", "schenk"], "s": 1, "say": "gəshénk", "es": "regalo", "icon": "🎁"},
+        {"syl": ["Stu", "dent"], "s": 1, "say": "shtudént", "es": "estudiante", "icon": "🎓"},
+        {"syl": ["Pro", "blem"], "s": 1, "say": "probléem", "es": "problema", "icon": "⚠️"},
+        {"syl": ["Mu", "sik"], "s": 1, "say": "mu<u>s</u>íik", "es": "música", "icon": "🎵"},
+        {"syl": ["Bä", "cke", "rei"], "s": 2, "say": "bekərái", "es": "panadería", "icon": "🥐"},
+        {"syl": ["In", "for", "ma", "tion"], "s": 3, "say": "informatsióon", "es": "información", "icon": "ℹ️"},
+        {"syl": ["stu", "die", "ren"], "s": 1, "say": "shtudíirən", "es": "estudiar", "icon": "📚"},
+        {"syl": ["Ent", "schul", "di", "gung"], "s": 1, "say": "entshúldigung", "es": "perdón", "icon": "🙇"}
+      ]
+    },
+    {
+      "t": "pairs",
+      "title": "La fuerza cambia el significado",
+      "title_de": "Die Betonung ändert die Bedeutung",
+      "icon": "👯",
+      "items": [
+        {"a": {"de": "August (mes)", "ipa": "aʊ̯ˈɡʊst", "say": "augúst", "es": "agosto", "icon": "☀️"}, "b": {"de": "August (nombre)", "ipa": "ˈaʊ̯ɡʊst", "say": "áugust", "es": "Augusto", "icon": "👴"}, "tip": "El mes, al final; el señor, al principio."},
+        {"a": {"de": "modern", "ipa": "moˈdɛʁn", "say": "modérn", "es": "moderno", "icon": "📱"}, "b": {"de": "modern", "ipa": "ˈmoːdɐn", "say": "móodan", "es": "pudrirse", "icon": "🍂"}, "tip": "¡Cuidado! Un piso «moderno» no debe «pudrirse»."},
+        {"a": {"de": "verreisen", "ipa": "fɛɐ̯ˈʁaɪ̯zn̩", "say": "fearái<u>s</u>ən", "es": "irse de viaje", "icon": "✈️"}, "b": {"de": "vereisen", "ipa": "fɛɐ̯ˈʔaɪ̯zn̩", "say": "fea'ái<u>s</u>ən", "es": "helarse", "icon": "🧊"}, "tip": "Solo el golpe de glotis los separa."},
+        {"a": {"de": "Kaffee (Alemania)", "ipa": "ˈkafe", "say": "káfe", "es": "café", "icon": "☕"}, "b": {"de": "Kaffee (Austria)", "ipa": "kaˈfeː", "say": "kafée", "es": "café", "icon": "🇦🇹"}, "tip": "Misma palabra; cada país la acentúa a su manera."}
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {"de": "Entschuldigung, wo ist die Bäckerei?", "say": "entshúldigung, voo ist dii bekərái?", "es": "Perdone, ¿dónde está la panadería? ↘", "icon": "🥐"},
+        {"de": "Ich bin Student.", "say": "iç bin shtudént", "es": "Soy estudiante. ↘", "icon": "🎓"},
+        {"de": "Kein Problem!", "say": "kain probléem", "es": "¡No hay problema! ↘", "icon": "👌"},
+        {"de": "Ich möchte bezahlen, bitte.", "say": "iç möçtə bətsáalən, bítə", "es": "Quiero pagar, por favor. ↘", "icon": "💶"},
+        {"de": "Das verstehe ich nicht.", "say": "das feashtéeə iç niçt", "es": "Eso no lo entiendo. ↘", "icon": "🤷"},
+        {"de": "Wie bitte?", "say": "vii bítə?", "es": "¿Cómo dice? ↗", "icon": "👂"},
+        {"de": "Hörst du gern Musik?", "say": "höörst du guern mu<u>s</u>íik?", "es": "¿Te gusta escuchar música? ↗", "icon": "🎵"},
+        {"de": "Am Abend gehen wir ins Theater.", "say": "am 'áabənt guéeən viia 'ins te'áata", "es": "Por la noche vamos al teatro. ↘", "icon": "🎭"},
+        {"de": "Wann kommt der Zug?", "say": "van komt deea tsuuk?", "es": "¿Cuándo llega el tren? ↘", "icon": "🚆"},
+        {"de": "Kommt der Zug pünktlich?", "say": "komt deea tsuuk pünktliç?", "es": "¿Llega el tren puntual? ↗", "icon": "⏱️"},
+        {"de": "Meine Familie wohnt in Madrid.", "say": "máinə famíiliə voont in madrít", "es": "Mi familia vive en Madrid. ↘", "icon": "👨‍👩‍👧"},
+        {"de": "Möchtest du einen Kaffee?", "say": "möçtəst du 'áinən káfe?", "es": "¿Quieres un café? ↗", "icon": "☕"}
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        {"bad": "Musik → <code>músik</code>", "good": "<code>mu<u>s</u>íik</code>", "why": "«Música» lleva la fuerza en mu-; Musik, en -sik.", "why_de": "Musik betont man hinten."},
+        {"bad": "Sofa → <code>sofá</code>", "good": "<code><u>s</u>óofa</code>", "why": "Al revés que en español: fuerza en so-.", "why_de": "Sofa betont man vorne."},
+        {"bad": "Kaffee → <code>kafée</code> (en Alemania)", "good": "<code>káfe</code>", "why": "En Alemania se dice casi siempre káfe. Kafée suena a Austria.", "why_de": "In Deutschland: KAffee."},
+        {"bad": "bezahlen → <code>bétsaalən</code>", "good": "<code>bətsáalən</code>", "why": "be- nunca lleva la fuerza.", "why_de": "Die Vorsilbe be- ist unbetont."},
+        {"bad": "Lehrerin → <code>leerərín</code>", "good": "<code>léerərin</code>", "why": "La terminación -in no lleva fuerza. La raíz manda.", "why_de": "Die Endung -in ist unbetont."},
+        {"bad": "am Abend → <code>amáabənt</code> (ligado)", "good": "<code>am 'áabənt</code>", "why": "No se liga: corte seco antes de la vocal.", "why_de": "Vor Vokal kommt ein Knacklaut."},
+        {"bad": "Woher kommst du? ↗ (subiendo)", "good": "Woher kommst du? ↘", "why": "Las preguntas con W bajan al final.", "why_de": "W-Fragen fallen am Ende."},
+        {"bad": "Information → <code>infórmatsion</code>", "good": "<code>informatsióon</code>", "why": "-ion siempre lleva la fuerza, con o larga.", "why_de": "-ion ist immer betont."}
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Tándem con Sophie",
+      "title_de": "Tandem mit Sophie",
+      "lines": [
+        {"who": "Sophie", "de": "Hallo! Bist du Ana?", "say": "hálo! bist du 'áana?", "es": "¡Hola! ¿Eres Ana? ↗"},
+        {"who": "Tú", "de": "Ja! Und du bist Sophie?", "say": "yaa! unt du bist <u>s</u>ofíi?", "es": "¡Sí! ¿Y tú eres Sophie? ↗"},
+        {"who": "Sophie", "de": "Genau. Woher kommst du?", "say": "gənáu. vohéea komst du?", "es": "Exacto. ¿De dónde eres? ↘"},
+        {"who": "Tú", "de": "Aus Spanien. Ich bin Studentin.", "say": "aus shpáaniən. iç bin shtudéntin", "es": "De España. Soy estudiante. ↘"},
+        {"who": "Sophie", "de": "Toll! Was studierst du?", "say": "tol! vas shtudíiast du?", "es": "¡Genial! ¿Qué estudias? ↘"},
+        {"who": "Tú", "de": "Informatik. Und du?", "say": "informáatik. unt du?", "es": "Informática. ¿Y tú? ↗"},
+        {"who": "Sophie", "de": "Musik. Möchtest du einen Kaffee?", "say": "mu<u>s</u>íik. möçtəst du 'áinən káfe?", "es": "Música. ¿Quieres un café? ↗"},
+        {"who": "Tú", "de": "Gern! Aber mit Milch, bitte.", "say": "guern! áaba mit milç, bítə", "es": "¡Vale! Pero con leche, por favor. ↘"}
+      ]
+    },
+    {
+      "t": "twister",
+      "items": [
+        {"de": "Bezahlen, besuchen, bestellen, beachten!", "say": "bətsáalən, bə<u>s</u>úujən, bəshtélən, bə'ájtən", "es": "¡Pagar, visitar, pedir, tener en cuenta!"},
+        {"de": "Der Student studiert Musik und Information.", "say": "deea shtudént shtudíiat mu<u>s</u>íik unt 'informatsióon", "es": "El estudiante estudia música e información."},
+        {"de": "Am Abend isst Anna ein Ei.", "say": "am 'áabənt ist 'ána ain 'ai", "es": "Por la noche Anna se come un huevo."},
+        {"de": "Kommst du? Kommst du nicht? Wann kommst du?", "say": "komst du? komst du niçt? van komst du?", "es": "¿Vienes? ¿No vienes? ¿Cuándo vienes?"}
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Marcha alemana",
+      "title_de": "Deutscher Marsch",
+      "es": "Piensa en una banda de música que desfila: <b>BUM</b>-pa, <b>BUM</b>-pa 🥁. Así suenan casi todas las palabras alemanas: <b>VA</b>-ter, <b>MUT</b>-ter, <b>AR</b>-beit. Solo dos cosas rompen el ritmo: los prefijos tímidos (be-, ver-…) y las palabras viajeras que llegan de fuera (Stu<b>DENT</b>, Musik).",
+      "de": "Deutsche Wörter klingen wie ein Marsch: BUM-pa. Ausnahmen: Vorsilben und Fremdwörter."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Cuál es la sílaba fuerte?",
+      "title_de": "Welche Silbe ist betont?",
+      "icon": "🔍",
+      "es": "Di la palabra en voz alta y rodea la sílaba fuerte.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        {"q": "Vater → [Va|ter]", "a": "Va"},
+        {"q": "Mutter → [Mut|ter]", "a": "Mut"},
+        {"q": "Student → [Stu|dent]", "a": "dent"},
+        {"q": "bezahlen → [be|zah|len]", "a": "zah"},
+        {"q": "Problem → [Pro|blem]", "a": "blem"},
+        {"q": "Arbeit → [Ar|beit]", "a": "Ar"},
+        {"q": "Musik → [Mu|sik]", "a": "sik"},
+        {"q": "Sofa → [So|fa]", "a": "So"},
+        {"q": "verstehen → [ver|ste|hen]", "a": "ste"},
+        {"q": "Bäckerei → [Bä|cke|rei]", "a": "rei"}
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte. Pista: primera sílaba, salvo prefijos átonos y palabras extranjeras.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        {"syl": ["Leh", "rer"], "s": 0, "es": "profesor"},
+        {"syl": ["Kin", "der"], "s": 0, "es": "niños"},
+        {"syl": ["be", "su", "chen"], "s": 1, "es": "visitar"},
+        {"syl": ["Ge", "schenk"], "s": 1, "es": "regalo"},
+        {"syl": ["er", "klä", "ren"], "s": 1, "es": "explicar"},
+        {"syl": ["Ho", "tel"], "s": 1, "es": "hotel"},
+        {"syl": ["Bü", "ro"], "s": 1, "es": "oficina"},
+        {"syl": ["Po", "li", "zei"], "s": 2, "es": "policía"},
+        {"syl": ["te", "le", "fo", "nie", "ren"], "s": 3, "es": "llamar por teléfono"},
+        {"syl": ["Scho", "ko", "la", "de"], "s": 2, "es": "chocolate"},
+        {"syl": ["Kaf", "fee"], "s": 0, "es": "café (en Alemania)"},
+        {"syl": ["Wo", "chen", "en", "de"], "s": 0, "es": "fin de semana"}
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Por qué va ahí la fuerza?",
+      "title_de": "Warum ist die Silbe betont?",
+      "icon": "🗂️",
+      "es": "Di cada palabra en voz alta y escríbela en su columna.",
+      "de": "Sag jedes Wort laut und ordne es zu.",
+      "cats": [
+        {"name": "1️⃣ primera sílaba", "words": ["Vater", "Arbeit", "Mutter", "Montag", "Lehrerin", "Wasser"]},
+        {"name": "🙈 prefijo átono", "words": ["bezahlen", "Geschenk", "verstehen", "erklären", "Entschuldigung", "besuchen"]},
+        {"name": "🌍 extranjera, al final", "words": ["Student", "Problem", "Bäckerei", "studieren", "Information", "Polizei"]}
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une cada palabra con su ritmo",
+      "title_de": "Verbinde Wort und Rhythmus",
+      "icon": "🔗",
+      "es": "● = sílaba fuerte, • = débil. Une cada palabra con su ritmo.",
+      "de": "Verbinde jedes Wort mit seinem Rhythmus.",
+      "pairs": [
+        ["Vater", "● •"],
+        ["Student", "• ●"],
+        ["bezahlen", "• ● •"],
+        ["Bäckerei", "• • ●"],
+        ["Lehrerin", "● • •"],
+        ["Information", "• • • ●"],
+        ["Entschuldigung", "• ● • •"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Pon la tilde",
+      "title_de": "Setz den Akzent",
+      "icon": "✍️",
+      "es": "Te damos la figurada separada en sílabas y sin tilde. Escríbela junta y con la tilde en la sílaba fuerte.",
+      "de": "Schreib die Aussprache mit Akzent.",
+      "items": [
+        {"q": "🎓 Student (shtu-dent) → ____", "a": "shtudént"},
+        {"q": "⚠️ Problem (pro-bleem) → ____", "a": "probléem"},
+        {"q": "👨 Vater (faa-ta) → ____", "a": "fáata"},
+        {"q": "💶 bezahlen (bə-tsaa-lən) → ____", "a": "bətsáalən"},
+        {"q": "💡 verstehen (fea-shtee-ən) → ____", "a": "feashtéeən"},
+        {"q": "🥐 Bäckerei (be-kə-rai) → ____", "a": "bekərái"},
+        {"q": "☕ Kaffee (ka-fe), en Alemania → ____", "a": "káfe"},
+        {"q": "🍫 Schokolade (sho-ko-laa-də) → ____", "a": "shokoláadə"},
+        {"q": "🙇 Entschuldigung (ent-shul-di-gung) → ____", "a": "entshúldigung"},
+        {"q": "ℹ️ Information (in-for-ma-tsioon) → ____", "a": "informatsióon"}
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Sube o baja?",
+      "title_de": "Steigt oder fällt die Melodie?",
+      "icon": "🎶",
+      "es": "Rodea la flecha: ¿la voz sube ↗ o baja ↘ al final?",
+      "de": "Steigt oder fällt die Melodie? Kreise ein.",
+      "items": [
+        {"q": "Woher kommst du? → [↗|↘]", "a": "↘"},
+        {"q": "Kommst du aus Spanien? → [↗|↘]", "a": "↗"},
+        {"q": "Ich heiße Ana. → [↗|↘]", "a": "↘"},
+        {"q": "Wie heißt du? → [↗|↘]", "a": "↘"},
+        {"q": "Bist du müde? → [↗|↘]", "a": "↗"},
+        {"q": "Wo wohnst du? → [↗|↘]", "a": "↘"},
+        {"q": "Hast du Zeit? → [↗|↘]", "a": "↗"},
+        {"q": "Ich verstehe das nicht. → [↗|↘]", "a": "↘"},
+        {"q": "Wie bitte? (no has oído) → [↗|↘]", "a": "↗"},
+        {"q": "Was machst du? → [↗|↘]", "a": "↘"}
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Completa los huecos. En «Por qué» escribe: 1.ª sílaba, prefijo o extranjera.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Palabra", "Español", "Sílaba fuerte", "Por qué"],
+      "rows": [
+        ["Vater", "?padre", "VA", "?1.ª sílaba"],
+        ["bezahlen", "pagar", "?ZAH", "?prefijo"],
+        ["Student", "?estudiante", "?DENT", "extranjera"],
+        ["Geschenk", "?regalo", "?SCHENK", "prefijo"],
+        ["Arbeit", "trabajo", "?AR", "?1.ª sílaba"],
+        ["Bäckerei", "?panadería", "REI", "?extranjera"],
+        ["verstehen", "entender", "?STE", "?prefijo"],
+        ["Mutter", "?madre", "?MUT", "1.ª sílaba"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {"q": "En las palabras alemanas normales, la fuerza va casi siempre en la primera sílaba.", "a": true},
+        {"q": "El prefijo be- lleva la fuerza: <code>bétsaalən</code>.", "a": false, "why": "be- es átono: <code>bətsáalən</code>"},
+        {"q": "Las palabras en -ion llevan la fuerza en -ion.", "a": true},
+        {"q": "«Musik» se acentúa como «música».", "a": false, "why": "la fuerza va al final: <code>mu<u>s</u>íik</code>"},
+        {"q": "En alemán, «am Abend» se liga: «amabend».", "a": false, "why": "hay golpe de glotis: <code>am 'áabənt</code>"},
+        {"q": "Las preguntas con W (wo, was, wie…) suelen bajar al final.", "a": true},
+        {"q": "«Kommst du?» es una pregunta de sí o no y sube al final.", "a": true},
+        {"q": "En Alemania, «Kaffee» lleva la fuerza en -fee, como «café».", "a": false, "why": "en Alemania lo normal es <code>káfe</code>; <code>kafée</code> es la forma austriaca"}
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Marca el golpe de glotis",
+      "title_de": "Markiere den Knacklaut",
+      "icon": "✋",
+      "es": "Escribe la figurada con tilde y marca con <code>'</code> el golpe de glotis antes de la vocal.",
+      "de": "Schreib die Aussprache mit Knacklaut.",
+      "items": [
+        {"q": "beachten (tener en cuenta)", "a": "<code>bə'ájtən</code>"},
+        {"q": "Theater (teatro)", "a": "<code>te'áata</code>"},
+        {"q": "am Abend (por la tarde-noche)", "a": "<code>am 'áabənt</code>"},
+        {"q": "die Uhr (el reloj)", "a": "<code>dii 'uua</code>"},
+        {"q": "mein Auto (mi coche)", "a": "<code>main 'áuto</code>"},
+        {"q": "ein Apfel (una manzana)", "a": "<code>ain 'ápfəl</code>"},
+        {"q": "ein Ei (un huevo)", "a": "<code>ain 'ai</code>"},
+        {"q": "vereisen (helarse)", "a": "<code>fea'ái<u>s</u>ən</code>"}
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la fuerza",
+      "title_de": "Korrigiere die Betonung",
+      "icon": "🩹",
+      "es": "La tilde de cada figurada está en el sitio equivocado. Escríbela bien.",
+      "de": "Der Akzent ist falsch. Korrigiere ihn.",
+      "items": [
+        {"q": "Musik → <code>músik</code>", "a": "mu<u>s</u>íik"},
+        {"q": "Sofa → <code>sofá</code>", "a": "<u>s</u>óofa"},
+        {"q": "Student → <code>shtúdent</code>", "a": "shtudént"},
+        {"q": "bezahlen → <code>bétsaalən</code>", "a": "bətsáalən"},
+        {"q": "Vater → <code>faatá</code>", "a": "fáata"},
+        {"q": "Problem → <code>próbleem</code>", "a": "probléem"},
+        {"q": "Lehrerin → <code>leerərín</code>", "a": "léerərin"},
+        {"q": "Geschenk → <code>guéshenk</code>", "a": "gəshénk"}
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez. Cuida la sílaba fuerte y la flecha.",
+      "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        {"q": "Entschuldigung! ↘", "say": "entshúldigung"},
+        {"q": "Kein Problem! ↘", "say": "kain probléem"},
+        {"q": "Ich bin Student. ↘", "say": "iç bin shtudént"},
+        {"q": "Woher kommst du? ↘", "say": "vohéea komst du?"},
+        {"q": "Kommst du aus Spanien? ↗", "say": "komst du aus shpáaniən?"},
+        {"q": "Wie bitte? ↗", "say": "vii bítə?"},
+        {"q": "Ich möchte bezahlen. ↘", "say": "iç möçtə bətsáalən"},
+        {"q": "Am Abend gehen wir ins Theater. ↘", "say": "am 'áabənt guéeən viia 'ins te'áata"}
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán (los sustantivos, con su artículo). Después dilo con la fuerza bien puesta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        {"q": "el estudiante", "a": "der Student (<code>deea shtudént</code>)"},
+        {"q": "el problema", "a": "das Problem (<code>das probléem</code>)"},
+        {"q": "la música", "a": "die Musik (<code>dii mu<u>s</u>íik</code>)"},
+        {"q": "la panadería", "a": "die Bäckerei (<code>dii bekərái</code>)"},
+        {"q": "el sofá", "a": "das Sofa (<code>das <u>s</u>óofa</code>)"},
+        {"q": "la oficina", "a": "das Büro (<code>das büróo</code>)"},
+        {"q": "el trabajo", "a": "die Arbeit (<code>dii 'árbait</code>)"},
+        {"q": "pagar", "a": "bezahlen (<code>bətsáalən</code>)"},
+        {"q": "¡Perdón!", "a": "Entschuldigung! (<code>entshúldigung</code>)"},
+        {"q": "¿Cómo dice? (no he oído)", "a": "Wie bitte? (<code>vii bítə</code>) ↗"}
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee con ritmo",
+      "title_de": "Lies mit Rhythmus",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta, golpeando las sílabas fuertes. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Sophie in der Bäckerei",
+      "text": [
+        "Sophie ist Studentin in München. Sie studiert Musik. Am Abend arbeitet sie in einer Bäckerei.",
+        "Ein Mann fragt: „Entschuldigung, haben Sie Schokolade?“ Sophie sagt: „Kein Problem! Hier, bitte.“ Der Mann möchte bezahlen."
+      ],
+      "items": [
+        {"q": "¿Qué estudia Sophie?", "a": "Música: Musik (<code>mu<u>s</u>íik</code>)."},
+        {"q": "¿Dónde trabaja por la noche?", "a": "En una panadería: in einer Bäckerei (<code>bekərái</code>)."},
+        {"q": "Escribe 2 palabras del texto con la fuerza en la primera sílaba.", "a": "Abend, arbeitet, München, haben, bitte (dos cualesquiera)."},
+        {"q": "Escribe 3 palabras del texto con la fuerza al final.", "a": "Studentin (-DEN-), studiert, Musik, Bäckerei, Problem (tres cualesquiera)."},
+        {"q": "En «bezahlen» la fuerza va en be-.", "tf": true, "a": false, "why": "be- es átono: <code>bətsáalən</code>"},
+        {"q": "«Haben Sie Schokolade?» es una pregunta de sí o no: sube ↗.", "tf": true, "a": true}
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de palabras viajeras",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 palabras. Dila en voz alta con la fuerza bien puesta cada vez que encuentres una.",
+      "de": "Finde 10 Wörter.",
+      "words": ["Student", "Problem", "Musik", "Hotel", "Theater", "Familie", "Kaffee", "Sofa", "Tomate", "Polizei"],
+      "clues": ["Student · estudiante", "Problem · problema", "Musik · música", "Hotel · hotel", "Theater · teatro", "Familie · familia", "Kaffee · café", "Sofa · sofá", "Tomate · tomate", "Polizei · policía"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe 3 frases tuyas. Subraya la sílaba fuerte de cada palabra larga y pon la flecha ↗ o ↘ al final. Léelas en voz alta y grábate.",
+      "de": "Schreib drei Sätze und nimm dich auf.",
+      "items": [
+        {"q": "Preséntate: de dónde eres y qué haces.", "lines": 2, "a": "Ej.: Ich komme aus Spanien. Ich bin Student. ↘"},
+        {"q": "Una pregunta con W (wo, was, woher…).", "lines": 2, "a": "Ej.: Wo ist die Bäckerei? ↘"},
+        {"q": "Una pregunta de sí o no.", "lines": 2, "a": "Ej.: Möchtest du einen Kaffee? ↗"}
+      ]
+    }
+  ],
+  "checklist": [
+    {"es": "Pongo la fuerza en la <b>primera sílaba</b> de las palabras alemanas: <code>fáata</code>, <code>árbait</code>.", "de": "Ich betone deutsche Wörter auf der ersten Silbe."},
+    {"es": "Sé que <b>be- ge- er- ver- zer- ent- emp-</b> no llevan fuerza: <code>bətsáalən</code>.", "de": "Vorsilben wie be- und ver- betone ich nicht."},
+    {"es": "Acentúo al final Student, Problem, -ion, -ei y -ieren.", "de": "Fremdwörter betone ich oft hinten."},
+    {"es": "No me dejo engañar por Musik, Sofa ni Kaffee.", "de": "Musik, Sofa und Kaffee betone ich richtig."},
+    {"es": "Hago el golpe de glotis: <code>am 'áabənt</code>, <code>te'áata</code>.", "de": "Ich mache den Knacklaut."},
+    {"es": "Bajo ↘ en afirmaciones y preguntas con W; subo ↗ en preguntas de sí o no.", "de": "W-Fragen fallen, Ja/Nein-Fragen steigen."}
+  ]
+}

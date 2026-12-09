@@ -1,0 +1,1631 @@
+{
+  "id": "A2-19",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "WÜRDE, HÄTTE, KÖNNTE",
+  "file_title": "würde hätte könnte",
+  "subtitle": "Konjunktiv II der Höflichkeit · pedir con educación",
+  "icon": "🎩",
+  "map": {
+    "center": "Para pedir con educación, el alemán usa su «condicional»: <b>könnte</b>, <b>würde</b>, <b>hätte</b>, <b>wäre</b>. ¡Es tu «¿podría…?»! 🎩",
+    "listen": "Ich hätte gern",
+    "nodes": [
+      {
+        "title": "Es tu condicional",
+        "icon": "🇪🇸",
+        "color": "blue",
+        "rows": [
+          [
+            "könnte",
+            "podría"
+          ],
+          [
+            "würde",
+            "-ría (haría…)"
+          ],
+          [
+            "hätte",
+            "tendría"
+          ],
+          [
+            "wäre",
+            "sería"
+          ]
+        ]
+      },
+      {
+        "title": "Pedir un favor",
+        "icon": "🙏",
+        "color": "green",
+        "items": [
+          "<b>Könnten Sie</b> mir helfen?",
+          "<b>Würden Sie</b> das wiederholen?",
+          "el infinitivo, <b>al final</b>"
+        ]
+      },
+      {
+        "title": "Pedir cosas",
+        "icon": "☕",
+        "color": "orange",
+        "rows": [
+          [
+            "Ich <b>hätte</b> gern + cosa",
+            "quisiera…"
+          ],
+          [
+            "Ich <b>würde</b> gern + verbo",
+            "me gustaría…"
+          ]
+        ],
+        "after": "Ich hätte gern einen Kaffee."
+      },
+      {
+        "title": "¿Sería posible?",
+        "icon": "📅",
+        "color": "purple",
+        "items": [
+          "<b>Wäre es möglich</b>, dass…?",
+          "<b>Hätten Sie</b> kurz Zeit?",
+          "Das <b>wäre</b> super!"
+        ]
+      },
+      {
+        "title": "Dar consejos",
+        "icon": "🩺",
+        "color": "teal",
+        "html": "<b>An deiner Stelle würde ich</b> zum Arzt gehen. = Yo que tú, iría al médico.",
+        "art": "💡"
+      },
+      {
+        "title": "Puntitos = modales",
+        "icon": "✨",
+        "color": "pink",
+        "html": "Pretérito + ¨: hatte → <b>hätte</b>, konnte → <b>könnte</b>, war → <b>wäre</b>, wurde → <b>würde</b>.",
+        "art": "🎩"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": [
+        "Konnten Sie mir helfen? (sin ¨)"
+      ],
+      "good": [
+        "<b>Könnten</b> Sie mir helfen? 🎩"
+      ],
+      "note": "Sin puntitos es pasado: «¿Pudo usted ayudarme?». Los dos puntitos ponen la educación."
+    },
+    "mini": {
+      "es": "Completa con hätte, würde, könnte o wäre:",
+      "de": "Ergänze: hätte, würde, könnte, wäre.",
+      "items": [
+        {
+          "q": "☕ Ich ___ gern einen Kaffee.",
+          "a": "hätte"
+        },
+        {
+          "q": "🙏 ___ Sie mir helfen? (¿podría…?)",
+          "a": "Könnten"
+        },
+        {
+          "q": "💳 Ich ___ gern bezahlen.",
+          "a": "würde"
+        },
+        {
+          "q": "🤩 Das ___ super! (sería)",
+          "a": "wäre"
+        },
+        {
+          "q": "🛌 An deiner Stelle ___ ich schlafen.",
+          "a": "würde"
+        }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el Konjunktiv II?",
+      "title_de": "Was ist der Konjunktiv II?",
+      "icon": "🔎",
+      "es": "Al camarero no le dices «¡Dame la cuenta!», sino «¿Me podría traer la cuenta?». Ese «podría» es el <b>condicional</b>, y suaviza cualquier frase. El alemán tiene lo mismo: el <mark>Konjunktiv II</mark> (<code>kónyunktiif tsvai</code>). Para la cortesía te bastan <b>cuatro palabras</b>: könnte (podría), würde (-ría), hätte (tendría) y wäre (sería). Con ellas pides en el restaurante, pides favores en la oficina y das consejos sin sonar mandón.",
+      "de": "Mit dem Konjunktiv II klingt man höflich: könnte, würde, hätte, wäre. So bittet man im Restaurant und im Büro.",
+      "formula": [
+        "Kannst du…? → *Könntest* du…? (¿podrías…?)",
+        "Ich will… → Ich *hätte* gern… (quisiera…)"
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Pretérito + puntitos",
+      "title_de": "Präteritum + Umlaut",
+      "icon": "✨",
+      "color": "pink",
+      "es": "La receta es facilísima. Coge el pretérito que ya conoces (→ A2-11): <b>war</b>, <b>hatte</b>, <b>konnte</b> y <b>wurde</b> (de werden). Ponle <mark>puntitos</mark> (y a war, una -e): <b>wäre</b>, <b>hätte</b>, <b>könnte</b>, <b>würde</b>. Las terminaciones son las del pretérito: ich y er/sie/es son iguales, sin -t. <i>Los «si yo fuera rico…» los verás en → B1-11. Aquí, solo buenos modales.</i>",
+      "de": "Konjunktiv II = Präteritum + Umlaut: war → wäre, hatte → hätte, konnte → könnte, wurde → würde.",
+      "formula": [
+        "hatte + *¨* → hätte",
+        "konnte + *¨* → könnte",
+        "war + *¨* + e → wäre"
+      ],
+      "examples": [
+        {
+          "de": "ich hatte → ich hätte",
+          "say": "iç hétə",
+          "es": "tenía → tendría",
+          "icon": "🤲"
+        },
+        {
+          "de": "ich konnte → ich könnte",
+          "say": "iç köntə",
+          "es": "podía → podría",
+          "icon": "💪"
+        },
+        {
+          "de": "es war → es wäre",
+          "say": "es véerə",
+          "es": "era → sería",
+          "icon": "✨"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Könnten Sie…? = ¿Podría…?",
+      "title_de": "Könnten Sie …?",
+      "icon": "🙏",
+      "color": "green",
+      "es": "La forma estrella para pedir un favor. <b>Könnten</b> va el primero, luego la persona y, <mark>al final, el infinitivo</mark>. El <b>infinitivo</b> es el verbo sin conjugar, el del diccionario: en español, «ayudar», «repetir». Es igual que «¿Podría usted ayudarme?», pero el verbo se va de viaje al final. Con amigos: <b>Könntest du…?</b> Los separables vuelven a juntarse en infinitivo: aufmachen (→ A1-23).",
+      "de": "Könnten Sie / Könntest du + … + Infinitiv am Ende.",
+      "formula": [
+        "*Könnten* + Sie + mir + *helfen*?",
+        "*Könntest* + du + das Fenster + *aufmachen*?"
+      ],
+      "examples": [
+        {
+          "de": "Könnten Sie mir bitte helfen?",
+          "say": "köntən <u>s</u>ii miia bítə hélfən?",
+          "es": "¿Podría ayudarme, por favor?",
+          "icon": "🆘"
+        },
+        {
+          "de": "Könnten Sie das noch einmal wiederholen?",
+          "say": "köntən <u>s</u>ii das noj áinmaal viidahóolən?",
+          "es": "¿Podría repetirlo otra vez?",
+          "icon": "🔁"
+        },
+        {
+          "de": "Könntest du das Fenster aufmachen?",
+          "say": "köntəst du das fénsta áufmajən?",
+          "es": "¿Podrías abrir la ventana?",
+          "icon": "🪟"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Würden Sie…? = ¿Le importaría…?",
+      "title_de": "Würden Sie …?",
+      "icon": "🤝",
+      "color": "blue",
+      "es": "<b>würde</b> es tu terminación <b>-ría</b>, pero suelta: en español se pega al verbo (habla<b>ría</b>), en alemán va en su sitio y manda el infinitivo al final. <b>Würden Sie…?</b> suena como «¿Le importaría…?» o «¿Sería tan amable de…?». Sirve para lo mismo que Könnten Sie…?: <mark>elige la que te salga</mark>. Con du: <b>Würdest du…?</b>",
+      "de": "Würden Sie / Würdest du + … + Infinitiv am Ende. Das ist genauso höflich wie Könnten Sie.",
+      "formula": [
+        "*Würden* + Sie + bitte + langsamer + *sprechen*?"
+      ],
+      "examples": [
+        {
+          "de": "Würden Sie bitte langsamer sprechen?",
+          "say": "vürdən <u>s</u>ii bítə láng<u>s</u>aama shpréçən?",
+          "es": "¿Le importaría hablar más despacio?",
+          "icon": "🐢"
+        },
+        {
+          "de": "Würden Sie mir den Zucker geben?",
+          "say": "vürdən <u>s</u>ii miia deen tsúka guéebən?",
+          "es": "¿Me pasaría el azúcar?",
+          "icon": "🍬"
+        },
+        {
+          "de": "Würdest du kurz warten?",
+          "say": "vürdəst du kurts vártən?",
+          "es": "¿Te importaría esperar un momento?",
+          "icon": "⏳"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Ich hätte gern… = Quisiera…",
+      "title_de": "Ich hätte gern …",
+      "icon": "☕",
+      "color": "orange",
+      "es": "Para pedir <b>una cosa</b> en el bar, la panadería o el Späti: <mark>Ich hätte gern + cosa</mark>. Es tu «quisiera…» o «¿me pones…?». La cosa es el complemento directo, así que va en acusativo: <b>einen</b> Kaffee (→ A1-21). Y para preguntar con tacto si alguien tiene algo, o tiene tiempo: <b>Hätten Sie…?</b> = ¿Tendría usted…?",
+      "de": "Ich hätte gern + Akkusativ: Ich hätte gern einen Kaffee. Hätten Sie …? fragt höflich.",
+      "formula": [
+        "Ich + *hätte* + gern + einen Kaffee",
+        "*Hätten* + Sie + kurz + Zeit?"
+      ],
+      "examples": [
+        {
+          "de": "Ich hätte gern einen Kaffee.",
+          "say": "iç hétə guern áinən káfe",
+          "es": "Quisiera un café.",
+          "icon": "☕"
+        },
+        {
+          "de": "Wir hätten gern die Rechnung.",
+          "say": "viia hétən guern dii réçnung",
+          "es": "Nos trae la cuenta, por favor.",
+          "icon": "🧾"
+        },
+        {
+          "de": "Hätten Sie kurz Zeit?",
+          "say": "hétən <u>s</u>ii kurts tsait?",
+          "es": "¿Tendría un momento?",
+          "icon": "⏱️"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Ich würde gern… = Me gustaría…",
+      "title_de": "Ich würde gern + Infinitiv",
+      "icon": "💭",
+      "color": "purple",
+      "es": "Si lo que quieres es <b>hacer algo</b>, usa <b>Ich würde gern</b> + … + infinitivo al final: «me gustaría…». Ich würde gern bezahlen = Me gustaría pagar. Truco para no liarte: <mark>hätte gern + cosa · würde gern + verbo</mark>. «Ich würde gern einen Kaffee» se queda cojo: le falta el verbo (trinken).",
+      "de": "Ich würde gern + Infinitiv: Ich würde gern bezahlen. Ich hätte gern + Nomen.",
+      "formula": [
+        "Ich + *würde* + gern + *bezahlen*",
+        "Wir + *würden* + gern + einen Tisch + *reservieren*"
+      ],
+      "examples": [
+        {
+          "de": "Ich würde gern mit Karte bezahlen.",
+          "say": "iç vürdə guern mit kártə bətsáalən",
+          "es": "Me gustaría pagar con tarjeta.",
+          "icon": "💳"
+        },
+        {
+          "de": "Ich würde gern einen Termin machen.",
+          "say": "iç vürdə guern áinən termíin májən",
+          "es": "Me gustaría pedir una cita.",
+          "icon": "📅"
+        },
+        {
+          "de": "Wir würden gern am Fenster sitzen.",
+          "say": "viia vürdən guern am fénsta <u>s</u>ítsən",
+          "es": "Nos gustaría sentarnos junto a la ventana.",
+          "icon": "🪟"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Wäre es möglich…? = ¿Sería posible…?",
+      "title_de": "Wäre es möglich …?",
+      "icon": "📅",
+      "color": "teal",
+      "es": "<b>wäre</b> = sería. Para pedir algo delicado sin presionar (cambiar una cita, salir antes, un día libre): <mark>Wäre es möglich, dass…?</mark> Detrás va una frase con dass y el verbo al final (→ A2-13). Y para reaccionar con alegría: <b>Das wäre super / toll / nett!</b> = ¡Sería genial! <i>También oirás «Wäre es möglich, den Termin zu verschieben?»: apréndetela de memoria; el zu + infinitivo llega en → B1-12.</i>",
+      "de": "Wäre es möglich, dass …? = höfliche Bitte. Das wäre super! = Das finde ich toll.",
+      "formula": [
+        "*Wäre* es möglich, + dass ich heute früher + *gehe*?",
+        "Das + *wäre* + super!"
+      ],
+      "examples": [
+        {
+          "de": "Wäre es möglich, dass ich heute früher gehe?",
+          "say": "véerə es möökliç, das iç hóitə früüa guéeə?",
+          "es": "¿Sería posible salir hoy antes?",
+          "icon": "🏃"
+        },
+        {
+          "de": "Wäre Montag auch okay?",
+          "say": "véerə móontaak auj okéi?",
+          "es": "¿Le iría bien también el lunes?",
+          "icon": "🗓️"
+        },
+        {
+          "de": "Das wäre wirklich nett von Ihnen!",
+          "say": "das véerə vírkliç net fon íinən!",
+          "es": "¡Sería todo un detalle por su parte!",
+          "icon": "🥰"
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Consejos: yo que tú…",
+      "title_de": "Ratschläge: An deiner Stelle …",
+      "icon": "🩺",
+      "color": "red",
+      "es": "Para aconsejar sin mandar: <mark>An deiner Stelle würde ich…</mark> = «Yo que tú… / En tu lugar…». Ojo al orden: «An deiner Stelle» ocupa la posición 1, así que <b>würde va justo detrás</b> y luego ich (→ A1-20). Con usted: An Ihrer Stelle. Otro consejo clásico: <b>Du solltest…</b> = «Deberías…» (sollen, → A2-18). Los dos llevan el infinitivo al final.",
+      "de": "An deiner Stelle würde ich … / Du solltest … + Infinitiv am Ende.",
+      "formula": [
+        "An deiner Stelle + *würde* + ich + zum Arzt + *gehen*",
+        "Du + *solltest* + mehr + *schlafen*"
+      ],
+      "examples": [
+        {
+          "de": "An deiner Stelle würde ich zum Arzt gehen.",
+          "say": "an dáina shtélə vürdə iç tsum aatst guéeən",
+          "es": "Yo que tú, iría al médico.",
+          "icon": "🩺"
+        },
+        {
+          "de": "An Ihrer Stelle würde ich den Zug nehmen.",
+          "say": "an íira shtélə vürdə iç deen tsuuk néemən",
+          "es": "Yo que usted, cogería el tren.",
+          "icon": "🚆"
+        },
+        {
+          "de": "Du solltest mehr schlafen.",
+          "say": "du <u>s</u>óltəst meea shláafən",
+          "es": "Deberías dormir más.",
+          "icon": "😴"
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las cuatro palabras mágicas",
+      "title_de": "Die vier Zauberwörter",
+      "icon": "🪄",
+      "head": [
+        "Persona",
+        "wäre (sería)",
+        "hätte (tendría)",
+        "könnte (podría)",
+        "würde (-ría)"
+      ],
+      "rows": [
+        [
+          "ich",
+          "wäre",
+          "hätte",
+          "könnte",
+          "würde"
+        ],
+        [
+          "du",
+          "wärst",
+          "hättest",
+          "könntest",
+          "würdest"
+        ],
+        [
+          "er / sie / es",
+          "wäre",
+          "hätte",
+          "könnte",
+          "würde"
+        ],
+        [
+          "wir",
+          "wären",
+          "hätten",
+          "könnten",
+          "würden"
+        ],
+        [
+          "ihr",
+          "wärt",
+          "hättet",
+          "könntet",
+          "würdet"
+        ],
+        [
+          "sie / <b>Sie</b> (usted)",
+          "wären",
+          "hätten",
+          "könnten",
+          "würden"
+        ]
+      ],
+      "note": "Dos atajos: <b>ich = er/sie/es</b> (sin -t) y <b>Sie = wir</b>. Si sabes «Könnten Sie…?», ya sabes «Könnten wir…?».",
+      "note_de": "ich = er/sie/es, und Sie = wir: Könnten Sie …? Könnten wir …?"
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Kit de supervivencia educada",
+      "title_de": "Höflich überleben",
+      "icon": "🧰",
+      "head": [
+        "Quieres…",
+        "Dilo así",
+        "En español"
+      ],
+      "rows": [
+        [
+          "pedir algo en el bar",
+          "Ich hätte gern ein Wasser.",
+          "Quisiera un agua."
+        ],
+        [
+          "pagar",
+          "Wir würden gern bezahlen.",
+          "Nos gustaría pagar."
+        ],
+        [
+          "pedir un favor",
+          "Könnten Sie mir helfen?",
+          "¿Podría ayudarme?"
+        ],
+        [
+          "que repitan",
+          "Könnten Sie das wiederholen?",
+          "¿Podría repetirlo?"
+        ],
+        [
+          "que hablen despacio",
+          "Würden Sie langsamer sprechen?",
+          "¿Le importaría hablar más despacio?"
+        ],
+        [
+          "robar un minuto",
+          "Hätten Sie kurz Zeit?",
+          "¿Tendría un momento?"
+        ],
+        [
+          "cambiar algo",
+          "Wäre es möglich, dass wir morgen telefonieren?",
+          "¿Sería posible hablar mañana por teléfono?"
+        ],
+        [
+          "aconsejar",
+          "An deiner Stelle würde ich warten.",
+          "Yo que tú, esperaría."
+        ],
+        [
+          "aceptar encantado",
+          "Das wäre toll!",
+          "¡Sería genial!"
+        ]
+      ],
+      "note": "Recórtala y llévala en la cartera para tu primera semana en Alemania. ✂️",
+      "note_de": "Schneid die Tabelle aus und nimm sie mit."
+    },
+    {
+      "t": "compare",
+      "title": "De borde a encantador",
+      "title_de": "Von unhöflich zu charmant",
+      "icon": "🌡️",
+      "es": "Las tres columnas son gramaticalmente correctas. Lo que cambia es <b>cómo te miran</b>. Y <b>Ich möchte</b> (→ A1-24) también es Konjunktiv II (de mögen): alterna möchte, hätte gern y würde gern para no repetirte. «<s>Ich will</s>…» al camarero suena a niño caprichoso 😤.",
+      "de": "Alles ist grammatisch richtig, aber der Ton ist anders. Ich möchte ist auch höflich; ich will klingt fordernd.",
+      "cols": [
+        {
+          "head": "😠 Directo",
+          "color": "red",
+          "items": [
+            "Wasser!",
+            "Ich will die Rechnung.",
+            "Helfen Sie mir!",
+            "Wiederholen Sie das!"
+          ]
+        },
+        {
+          "head": "🙂 Correcto",
+          "color": "orange",
+          "items": [
+            "Ein Wasser, bitte.",
+            "Die Rechnung, bitte.",
+            "Helfen Sie mir bitte!",
+            "Wie bitte?"
+          ]
+        },
+        {
+          "head": "🎩 Encantador",
+          "color": "green",
+          "items": [
+            "Ich hätte gern ein Wasser.",
+            "Wir würden gern bezahlen.",
+            "Könnten Sie mir helfen?",
+            "Könnten Sie das wiederholen?"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "En el restaurante y en la oficina",
+      "title_de": "Im Restaurant und im Büro",
+      "icon": "🍽️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        {
+          "de": "<die>die Speisekarte</die>, -n",
+          "es": "la carta",
+          "icon": "📜",
+          "say": "dii shpái<u>s</u>əkartə"
+        },
+        {
+          "de": "<die>die Rechnung</die>, -en",
+          "es": "la cuenta, la factura",
+          "icon": "🧾",
+          "say": "dii réçnung"
+        },
+        {
+          "de": "<das>das Glas</das>, ¨-er",
+          "es": "el vaso",
+          "icon": "🥛",
+          "say": "das glaas"
+        },
+        {
+          "de": "<der>der Tisch</der>, -e",
+          "es": "la mesa",
+          "icon": "🍽️",
+          "say": "deea tish"
+        },
+        {
+          "de": "<der>der Termin</der>, -e",
+          "es": "la cita",
+          "icon": "📅",
+          "say": "deea termíin"
+        },
+        {
+          "de": "<die>die Präsentation</die>, -en",
+          "es": "la presentación",
+          "icon": "📊",
+          "say": "dii pre<u>s</u>entatsióon"
+        },
+        {
+          "de": "<die>die Datei</die>, -en",
+          "es": "el archivo",
+          "icon": "📎",
+          "say": "dii datái"
+        },
+        {
+          "de": "<die>die Stelle</die>, -n",
+          "es": "el lugar; el puesto",
+          "icon": "📍",
+          "say": "dii shtélə"
+        },
+        {
+          "de": "bezahlen",
+          "es": "pagar",
+          "icon": "💶",
+          "say": "bətsáalən"
+        },
+        {
+          "de": "wiederholen",
+          "es": "repetir",
+          "icon": "🔁",
+          "say": "viidahóolən"
+        },
+        {
+          "de": "verschieben",
+          "es": "aplazar, cambiar de día",
+          "icon": "↪️",
+          "say": "feashíibən"
+        },
+        {
+          "de": "reservieren",
+          "es": "reservar",
+          "icon": "📞",
+          "say": "re<u>s</u>ervíirən"
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {
+          "de": "Ich hätte gern ein Glas Wasser, bitte.",
+          "say": "iç hétə guern ain glaas vása, bítə",
+          "es": "Quisiera un vaso de agua, por favor.",
+          "icon": "💧"
+        },
+        {
+          "de": "Wir hätten gern die Speisekarte.",
+          "say": "viia hétən guern dii shpái<u>s</u>əkartə",
+          "es": "¿Nos trae la carta?",
+          "icon": "📜"
+        },
+        {
+          "de": "Mehmet, ich hätte gern einen Döner ohne Zwiebeln.",
+          "say": "méhmet, iç hétə guern áinən dööna óonə tsvíibəln",
+          "es": "Mehmet, quisiera un döner sin cebolla.",
+          "icon": "🥙"
+        },
+        {
+          "de": "Würden Sie das Fenster zumachen?",
+          "say": "vürdən <u>s</u>ii das fénsta tsúumajən?",
+          "es": "¿Le importaría cerrar la ventana?",
+          "icon": "🪟"
+        },
+        {
+          "de": "Lena, könntest du mir kurz helfen?",
+          "say": "léena, köntəst du miia kurts hélfən?",
+          "es": "Lena, ¿me echas una mano un momento?",
+          "icon": "🤝"
+        },
+        {
+          "de": "Könnten Sie mir die Datei schicken?",
+          "say": "köntən <u>s</u>ii miia dii datái shíkən?",
+          "es": "¿Podría enviarme el archivo?",
+          "icon": "📎"
+        },
+        {
+          "de": "Hätten Sie morgen um zehn Zeit?",
+          "say": "hétən <u>s</u>ii mórgən um tseen tsait?",
+          "es": "¿Tendría tiempo mañana a las diez?",
+          "icon": "🕙"
+        },
+        {
+          "de": "Ich würde gern einen Tisch für zwei reservieren.",
+          "say": "iç vürdə guern áinən tish füüa tsvai re<u>s</u>ervíirən",
+          "es": "Me gustaría reservar una mesa para dos.",
+          "icon": "📞"
+        },
+        {
+          "de": "Wäre es möglich, dass wir morgen telefonieren?",
+          "say": "véerə es möökliç, das viia mórgən telefoníirən?",
+          "es": "¿Sería posible hablar mañana por teléfono?",
+          "icon": "☎️"
+        },
+        {
+          "de": "Jonas, würdest du bitte den Müll rausbringen?",
+          "say": "yóonas, vürdəst du bítə deen mül ráusbring-ən?",
+          "es": "Jonas, ¿te importaría bajar la basura?",
+          "icon": "🗑️"
+        },
+        {
+          "de": "An deiner Stelle würde ich die Wohnung nehmen.",
+          "say": "an dáina shtélə vürdə iç dii vóonung néemən",
+          "es": "Yo que tú, me quedaría el piso.",
+          "icon": "🏠"
+        },
+        {
+          "de": "Ein freier Tag? Das wäre super!",
+          "say": "ain fráia taak? das véerə <u>s</u>úupa!",
+          "es": "¿Un día libre? ¡Sería genial!",
+          "icon": "🏖️"
+        }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        {
+          "bad": "Konnten Sie mir helfen?",
+          "good": "<b>Könnten</b> Sie mir helfen?",
+          "why": "Sin puntitos es pasado: «¿Pudo usted ayudarme?». Para pedir, siempre con ¨.",
+          "why_de": "Ohne Umlaut ist es Präteritum."
+        },
+        {
+          "bad": "Ich würde haben einen Kaffee.",
+          "good": "Ich <b>hätte</b> gern einen Kaffee.",
+          "why": "Calco de «tendría». Con haben, sein y können no se usa würde: tienen forma propia (hätte, wäre, könnte).",
+          "why_de": "Nicht würde haben, sondern hätte."
+        },
+        {
+          "bad": "Ich würde gern einen Kaffee.",
+          "good": "Ich <b>hätte</b> gern einen Kaffee.",
+          "why": "würde necesita un verbo al final. Para una cosa, hätte gern (o: …einen Kaffee <b>trinken</b>).",
+          "why_de": "würde braucht einen Infinitiv."
+        },
+        {
+          "bad": "Könnten Sie helfen mir?",
+          "good": "Könnten Sie mir <b>helfen</b>?",
+          "why": "El infinitivo se va al final de la frase. Siempre.",
+          "why_de": "Der Infinitiv steht am Ende."
+        },
+        {
+          "bad": "Ich hätte gern ein Salat.",
+          "good": "Ich hätte gern <b>einen</b> Salat.",
+          "why": "Lo que pides va en acusativo: der Salat → einen Salat.",
+          "why_de": "Ich hätte gern + Akkusativ."
+        },
+        {
+          "bad": "An deiner Stelle ich würde warten.",
+          "good": "An deiner Stelle <b>würde ich</b> warten.",
+          "why": "«An deiner Stelle» es la posición 1; el verbo, en la 2.",
+          "why_de": "Das Verb steht auf Position 2."
+        },
+        {
+          "bad": "Würdest Sie bitte warten?",
+          "good": "<b>Würden</b> Sie bitte warten?",
+          "why": "Sie (usted) se conjuga como wir: würden, könnten, hätten.",
+          "why_de": "Sie hat die Form von wir."
+        },
+        {
+          "bad": "Ich will die Rechnung!",
+          "good": "Wir <b>würden</b> gern bezahlen.",
+          "why": "No es un error de gramática, sino de tono: «Ich will» al camarero suena exigente.",
+          "why_de": "Ich will klingt unhöflich."
+        }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "De orden a petición fina",
+      "title_de": "Vom Befehl zur höflichen Bitte",
+      "color": "orange",
+      "items": [
+        {
+          "es": "Parte de la orden: «Helfen Sie mir!» (¡Ayúdeme!).",
+          "de": "Start: der Befehl."
+        },
+        {
+          "es": "Pon delante la palabra mágica: <b>Könnten</b> o <b>Würden</b> (con du: Könntest, Würdest).",
+          "de": "Könnten oder Würden an Position 1."
+        },
+        {
+          "es": "Sigue con la persona y el resto: Könnten <b>Sie mir</b>…",
+          "de": "Dann die Person und der Rest."
+        },
+        {
+          "es": "Manda el verbo de la acción, en <b>infinitivo</b>, al final: …<b>helfen</b>?",
+          "de": "Das Verb im Infinitiv ans Ende."
+        },
+        {
+          "es": "Remata con <b>bitte</b>, una sonrisa y la voz que sube ↗. ¡Pajarita puesta! 🎩",
+          "de": "Mit bitte und Lächeln: fertig!"
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Cena con Sophie en Múnich",
+      "title_de": "Abendessen mit Sophie in München",
+      "lines": [
+        {
+          "who": "Kellnerin",
+          "de": "Guten Abend! Was hätten Sie gern?",
+          "say": "gúutən áabənt! vas hétən <u>s</u>ii guern?",
+          "es": "¡Buenas noches! ¿Qué desean?"
+        },
+        {
+          "who": "Tú",
+          "de": "Ich hätte gern ein Schnitzel mit Pommes, bitte.",
+          "say": "iç hétə guern ain shnítsəl mit pómes, bítə",
+          "es": "Quisiera un escalope con patatas fritas, por favor."
+        },
+        {
+          "who": "Sophie",
+          "de": "Und ich hätte gern einen Salat. Könnten Sie mir noch ein Glas Wasser bringen?",
+          "say": "unt iç hétə guern áinən <u>s</u>aláat. köntən <u>s</u>ii miia noj ain glaas vása bríng-ən?",
+          "es": "Y yo quisiera una ensalada. ¿Me podría traer también un vaso de agua?"
+        },
+        {
+          "who": "Kellnerin",
+          "de": "Natürlich! Sonst noch etwas?",
+          "say": "natüüaliç! <u>s</u>onst noj étvas?",
+          "es": "¡Claro! ¿Algo más?"
+        },
+        {
+          "who": "Tú",
+          "de": "Nein, danke. … Entschuldigung! Wir würden gern bezahlen.",
+          "say": "nain, dánkə. entshúldigung! viia vürdən guern bətsáalən",
+          "es": "No, gracias. … ¡Perdone! Nos gustaría pagar."
+        },
+        {
+          "who": "Kellnerin",
+          "de": "Gern. Zusammen oder getrennt?",
+          "say": "guern. tsu<u>s</u>ámən óoda gətrént?",
+          "es": "Claro. ¿Junto o por separado?"
+        },
+        {
+          "who": "Sophie",
+          "de": "Zusammen. Könnte ich mit Karte zahlen?",
+          "say": "tsu<u>s</u>ámən. köntə iç mit kártə tsáalən?",
+          "es": "Junto. ¿Podría pagar con tarjeta?"
+        },
+        {
+          "who": "Tú",
+          "de": "Sophie, nein! Heute zahle ich. Das wäre ja noch schöner! 😄",
+          "say": "<u>s</u>ofíi, nain! hóitə tsáalə iç. das véerə yaa noj shööna!",
+          "es": "¡Sophie, no! Hoy pago yo. ¡Hasta ahí podíamos llegar!"
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Una petición al jefe",
+      "title_de": "Eine Bitte an den Chef",
+      "lines": [
+        {
+          "who": "Herr Weber",
+          "de": "Hätten Sie kurz Zeit?",
+          "say": "hétən <u>s</u>ii kurts tsait?",
+          "es": "¿Tendría un momento?"
+        },
+        {
+          "who": "Tú",
+          "de": "Ja, natürlich. Was kann ich für Sie tun?",
+          "say": "yaa, natüüaliç. vas kan iç füüa <u>s</u>ii tuun?",
+          "es": "Sí, claro. ¿Qué puedo hacer por usted?"
+        },
+        {
+          "who": "Herr Weber",
+          "de": "Könnten Sie die Präsentation bis Freitag fertig machen?",
+          "say": "köntən <u>s</u>ii dii pre<u>s</u>entatsióon bis fráitaak fértiç májən?",
+          "es": "¿Podría terminar la presentación para el viernes?"
+        },
+        {
+          "who": "Tú",
+          "de": "Hm, das wird schwierig. Wäre es möglich, dass ich sie am Montag schicke?",
+          "say": "hm, das virt shvíiriç. véerə es möökliç, das iç <u>s</u>ii am móontaak shíkə?",
+          "es": "Mmm, va a ser difícil. ¿Sería posible enviarla el lunes?"
+        },
+        {
+          "who": "Herr Weber",
+          "de": "Na gut. Aber würden Sie mir am Mittwoch einen Entwurf zeigen?",
+          "say": "naa guut. áaba vürdən <u>s</u>ii miia am mítvoj áinən entvúrf tsáigən?",
+          "es": "Bueno, vale. ¿Pero me enseñaría un borrador el miércoles?"
+        },
+        {
+          "who": "Tú",
+          "de": "Klar! Und könnte Lena mir helfen?",
+          "say": "klaa! unt köntə léena miia hélfən?",
+          "es": "¡Claro! ¿Y podría ayudarme Lena?"
+        },
+        {
+          "who": "Herr Weber",
+          "de": "Gute Idee. An Ihrer Stelle würde ich sie gleich fragen.",
+          "say": "gúutə idée. an íira shtélə vürdə iç <u>s</u>ii glaiç fráagən",
+          "es": "Buena idea. Yo que usted, se lo preguntaría ya."
+        },
+        {
+          "who": "Tú",
+          "de": "Danke, Herr Weber. Das wäre super!",
+          "say": "dánkə, her véeba. das véerə <u>s</u>úupa!",
+          "es": "Gracias, señor Weber. ¡Sería genial!"
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La pajarita del verbo",
+      "title_de": "Die Fliege am Verb",
+      "es": "Imagina que los dos puntitos ¨ son los <b>botones del esmoquin</b> 🤵. Sin ellos, el verbo va en chándal y además habla del pasado: <i>konnte, hatte, war</i>. Con ellos, se pone pajarita 🎩 y se vuelve educado: <mark>könnte, hätte, wäre, würde</mark>. Antes de pedir algo en Alemania, pregúntate: «¿Lleva pajarita mi verbo?».",
+      "de": "Die zwei Punkte sind die Knöpfe am Smoking: mit Umlaut ist das Verb höflich."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Chándal o pajarita?",
+      "title_de": "Präteritum oder Konjunktiv?",
+      "icon": "🎩",
+      "es": "Todas son peticiones o consejos de hoy, no del pasado. Rodea la forma correcta.",
+      "de": "Alles sind höfliche Bitten. Kreise die richtige Form ein.",
+      "items": [
+        {
+          "q": "[Konnten|Könnten] Sie mir helfen? <i>(¿podría…?)</i>",
+          "a": "Könnten"
+        },
+        {
+          "q": "Ich [hatte|hätte] gern einen Tee. <i>(quisiera)</i>",
+          "a": "hätte"
+        },
+        {
+          "q": "Das [war|wäre] toll! <i>(¡sería genial!)</i>",
+          "a": "wäre"
+        },
+        {
+          "q": "[Wurden|Würden] Sie bitte warten? <i>(¿le importaría…?)</i>",
+          "a": "Würden"
+        },
+        {
+          "q": "[Hatten|Hätten] Sie kurz Zeit? <i>(¿tendría…?)</i>",
+          "a": "Hätten"
+        },
+        {
+          "q": "[Konntest|Könntest] du das Fenster aufmachen? <i>(¿podrías…?)</i>",
+          "a": "Könntest"
+        },
+        {
+          "q": "[War|Wäre] es möglich, dass wir morgen telefonieren?",
+          "a": "Wäre"
+        },
+        {
+          "q": "An deiner Stelle [wurde|würde] ich das kaufen. <i>(yo que tú)</i>",
+          "a": "würde"
+        },
+        {
+          "q": "Wir [hatten|hätten] gern die Rechnung. <i>(quisiéramos)</i>",
+          "a": "hätten"
+        },
+        {
+          "q": "[Wurdest|Würdest] du mir das Salz geben? <i>(¿me pasarías…?)</i>",
+          "a": "Würdest"
+        }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada frase con su traducción.",
+      "de": "Verbinde die Sätze.",
+      "pairs": [
+        [
+          "Könnten Sie mir helfen?",
+          "¿Podría ayudarme?"
+        ],
+        [
+          "Ich hätte gern einen Kaffee.",
+          "Quisiera un café."
+        ],
+        [
+          "Ich würde gern bezahlen.",
+          "Me gustaría pagar."
+        ],
+        [
+          "Wäre das möglich?",
+          "¿Sería posible?"
+        ],
+        [
+          "Das wäre nett!",
+          "¡Sería un detalle!"
+        ],
+        [
+          "Würden Sie das wiederholen?",
+          "¿Le importaría repetirlo?"
+        ],
+        [
+          "An deiner Stelle würde ich…",
+          "Yo que tú…"
+        ],
+        [
+          "Hätten Sie kurz Zeit?",
+          "¿Tendría un momento?"
+        ]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Para qué sirve?",
+      "title_de": "Wofür ist der Satz?",
+      "icon": "🗂️",
+      "es": "Escribe cada frase en su columna: ¿pide una cosa, pide un favor o da un consejo?",
+      "de": "Sortiere: etwas bestellen, um einen Gefallen bitten oder einen Rat geben?",
+      "cats": [
+        {
+          "name": "☕ Pedir una cosa",
+          "words": [
+            "Ich hätte gern ein Bier.",
+            "Wir hätten gern die Rechnung.",
+            "Ich hätte gern eine Cola.",
+            "Ich hätte gern zwei Brötchen."
+          ]
+        },
+        {
+          "name": "🙏 Pedir un favor",
+          "words": [
+            "Könnten Sie mir helfen?",
+            "Würden Sie bitte warten?",
+            "Könntest du kurz kommen?",
+            "Würdest du das Fenster zumachen?"
+          ]
+        },
+        {
+          "name": "🩺 Dar un consejo",
+          "words": [
+            "An deiner Stelle würde ich gehen.",
+            "Du solltest mehr schlafen.",
+            "Du solltest zum Arzt gehen.",
+            "An Ihrer Stelle würde ich warten."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa las formas. Recuerda los atajos: ich = er/sie/es y Sie = wir.",
+      "de": "Ergänze die Formen.",
+      "head": [
+        "Persona",
+        "wäre",
+        "hätte",
+        "könnte",
+        "würde"
+      ],
+      "rows": [
+        [
+          "ich",
+          "?wäre",
+          "hätte",
+          "?könnte",
+          "würde"
+        ],
+        [
+          "du",
+          "?wärst",
+          "?hättest",
+          "könntest",
+          "?würdest"
+        ],
+        [
+          "er / sie / es",
+          "wäre",
+          "?hätte",
+          "?könnte",
+          "?würde"
+        ],
+        [
+          "wir",
+          "?wären",
+          "hätten",
+          "?könnten",
+          "würden"
+        ],
+        [
+          "ihr",
+          "wärt",
+          "?hättet",
+          "?könntet",
+          "?würdet"
+        ],
+        [
+          "sie / Sie",
+          "?wären",
+          "?hätten",
+          "könnten",
+          "?würden"
+        ]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "La palabra mágica",
+      "title_de": "Das Zauberwort",
+      "icon": "🪄",
+      "es": "Completa con una palabra de la caja. La pista en español te dice cuál.",
+      "de": "Ergänze mit einem Wort aus dem Kasten.",
+      "bank": [
+        "hätte",
+        "hätten",
+        "würde",
+        "würden",
+        "könnten",
+        "wäre"
+      ],
+      "items": [
+        {
+          "q": "Ich ___ gern ein Glas Wasser. <i>(quisiera)</i>",
+          "a": "hätte"
+        },
+        {
+          "q": "___ Sie mir bitte helfen? <i>(¿podría…?)</i>",
+          "a": "Könnten"
+        },
+        {
+          "q": "Ich ___ gern mit Karte bezahlen. <i>(me gustaría)</i>",
+          "a": "würde"
+        },
+        {
+          "q": "___ es möglich, dass ich heute früher gehe? <i>(¿sería…?)</i>",
+          "a": "Wäre"
+        },
+        {
+          "q": "Das ___ wirklich nett! <i>(sería)</i>",
+          "a": "wäre"
+        },
+        {
+          "q": "___ Sie bitte langsamer sprechen? <i>(¿le importaría…?)</i>",
+          "a": "Würden"
+        },
+        {
+          "q": "Wir ___ gern die Speisekarte. <i>(quisiéramos)</i>",
+          "a": "hätten"
+        },
+        {
+          "q": "___ Sie morgen Zeit? <i>(¿tendría…?)</i>",
+          "a": "Hätten"
+        },
+        {
+          "q": "An deiner Stelle ___ ich den Job nehmen. <i>(yo que tú)</i>",
+          "a": "würde"
+        },
+        {
+          "q": "Wir ___ gern einen Tisch für vier reservieren. <i>(nos gustaría)</i>",
+          "a": "würden"
+        }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Termina el verbo",
+      "title_de": "Ergänze die Endung",
+      "icon": "🧩",
+      "es": "Escribe la terminación que falta. Fíjate en la persona.",
+      "de": "Schreib die Endung.",
+      "bank": [
+        "-e",
+        "-est",
+        "-st",
+        "-en",
+        "-et"
+      ],
+      "items": [
+        {
+          "q": "Könnt___ du mir helfen?",
+          "a": "-est"
+        },
+        {
+          "q": "Würd___ ihr bitte leise sein?",
+          "a": "-et"
+        },
+        {
+          "q": "Hätt___ Sie einen Stift für mich?",
+          "a": "-en"
+        },
+        {
+          "q": "Wär___ du so nett? <i>(forma corta)</i>",
+          "a": "-st"
+        },
+        {
+          "q": "Wir würd___ gern bestellen.",
+          "a": "-en"
+        },
+        {
+          "q": "Lena könnt___ uns helfen.",
+          "a": "-e"
+        },
+        {
+          "q": "Hätt___ ihr morgen Zeit?",
+          "a": "-et"
+        },
+        {
+          "q": "Ich hätt___ gern eine Cola.",
+          "a": "-e"
+        }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Cuál es más amable?",
+      "title_de": "Was ist höflicher?",
+      "icon": "🌡️",
+      "es": "Las dos frases son correctas. Rodea la más educada para cada situación.",
+      "de": "Beide Sätze sind richtig. Kreise den höflicheren Satz ein.",
+      "items": [
+        {
+          "q": "En el bar: [Ich will ein Bier.|Ich hätte gern ein Bier.]",
+          "a": "Ich hätte gern ein Bier."
+        },
+        {
+          "q": "A tu jefe: [Helfen Sie mir!|Könnten Sie mir helfen?]",
+          "a": "Könnten Sie mir helfen?"
+        },
+        {
+          "q": "Al camarero: [Die Rechnung!|Wir würden gern bezahlen.]",
+          "a": "Wir würden gern bezahlen."
+        },
+        {
+          "q": "En el Bürgeramt: [Wiederholen Sie das!|Würden Sie das bitte wiederholen?]",
+          "a": "Würden Sie das bitte wiederholen?"
+        },
+        {
+          "q": "A Jonas: [Mach das Fenster zu!|Könntest du das Fenster zumachen?]",
+          "a": "Könntest du das Fenster zumachen?"
+        },
+        {
+          "q": "A Herr Weber: [Ich gehe heute früher.|Wäre es möglich, dass ich heute früher gehe?]",
+          "a": "Wäre es möglich, dass ich heute früher gehe?"
+        },
+        {
+          "q": "A Mehmet: [Einen Döner!|Ich hätte gern einen Döner.]",
+          "a": "Ich hätte gern einen Döner."
+        },
+        {
+          "q": "A Sophie, que tiene fiebre: [Geh zum Arzt!|An deiner Stelle würde ich zum Arzt gehen.]",
+          "a": "An deiner Stelle würde ich zum Arzt gehen."
+        }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Ponle pajarita",
+      "title_de": "Mach den Satz höflich",
+      "icon": "🎀",
+      "es": "Convierte la orden en una petición con <b>Könnten Sie…?</b> (o <b>Könntest du…?</b> si la orden es de tú). ¡Ojo con los separables: en infinitivo se juntan!",
+      "de": "Schreib eine höfliche Bitte mit Könnten Sie / Könntest du.",
+      "items": [
+        {
+          "q": "Helfen Sie mir!",
+          "a": "Könnten Sie mir helfen?"
+        },
+        {
+          "q": "Wiederholen Sie das bitte!",
+          "a": "Könnten Sie das bitte wiederholen?"
+        },
+        {
+          "q": "Sprechen Sie langsamer!",
+          "a": "Könnten Sie langsamer sprechen?"
+        },
+        {
+          "q": "Schicken Sie mir die Datei!",
+          "a": "Könnten Sie mir die Datei schicken?"
+        },
+        {
+          "q": "Warten Sie kurz!",
+          "a": "Könnten Sie kurz warten?"
+        },
+        {
+          "q": "Mach das Fenster auf!",
+          "a": "Könntest du das Fenster aufmachen?"
+        },
+        {
+          "q": "Ruf mich an!",
+          "a": "Könntest du mich anrufen?"
+        },
+        {
+          "q": "Bring den Müll raus!",
+          "a": "Könntest du den Müll rausbringen?"
+        }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Yo que tú…",
+      "title_de": "An deiner Stelle …",
+      "icon": "🩺",
+      "es": "Convierte la orden en un consejo amable con <b>An deiner Stelle würde ich…</b>",
+      "de": "Mach aus dem Befehl einen Rat mit „An deiner Stelle würde ich …“.",
+      "items": [
+        {
+          "q": "Geh zum Arzt!",
+          "a": "An deiner Stelle würde ich zum Arzt gehen."
+        },
+        {
+          "q": "Nimm den Zug!",
+          "a": "An deiner Stelle würde ich den Zug nehmen."
+        },
+        {
+          "q": "Schlaf mehr!",
+          "a": "An deiner Stelle würde ich mehr schlafen."
+        },
+        {
+          "q": "Ruf Lena an!",
+          "a": "An deiner Stelle würde ich Lena anrufen."
+        },
+        {
+          "q": "Lern jeden Tag Deutsch!",
+          "a": "An deiner Stelle würde ich jeden Tag Deutsch lernen."
+        },
+        {
+          "q": "Sprich mit Frau Schmidt!",
+          "a": "An deiner Stelle würde ich mit Frau Schmidt sprechen."
+        },
+        {
+          "q": "Kauf die Wohnung nicht!",
+          "a": "An deiner Stelle würde ich die Wohnung nicht kaufen."
+        },
+        {
+          "q": "Fahr nicht mit dem Auto!",
+          "a": "An deiner Stelle würde ich nicht mit dem Auto fahren."
+        }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. Empieza por la que lleva mayúscula y deja el infinitivo para el final.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        {
+          "q": "Sie / mir / Könnten / helfen / ?",
+          "a": "Könnten Sie mir helfen?"
+        },
+        {
+          "q": "gern / Ich / einen / hätte / Kaffee",
+          "a": "Ich hätte gern einen Kaffee."
+        },
+        {
+          "q": "würden / bezahlen / Wir / gern",
+          "a": "Wir würden gern bezahlen."
+        },
+        {
+          "q": "Sie / Würden / bitte / warten / ?",
+          "a": "Würden Sie bitte warten?"
+        },
+        {
+          "q": "Stelle / deiner / würde / An / ich / gehen / nach Hause",
+          "a": "An deiner Stelle würde ich nach Hause gehen."
+        },
+        {
+          "q": "du / Könntest / anrufen / mich / ?",
+          "a": "Könntest du mich anrufen?"
+        },
+        {
+          "q": "Zeit / Sie / Hätten / morgen / ?",
+          "a": "Hätten Sie morgen Zeit?"
+        },
+        {
+          "q": "wäre / Das / nett / sehr",
+          "a": "Das wäre sehr nett."
+        }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        {
+          "q": "Konnten Sie mir bitte helfen?",
+          "a": "Könnten Sie mir bitte helfen?"
+        },
+        {
+          "q": "Könnten Sie helfen mir?",
+          "a": "Könnten Sie mir helfen?"
+        },
+        {
+          "q": "Ich hätte gern ein Salat.",
+          "a": "Ich hätte gern einen Salat."
+        },
+        {
+          "q": "An deiner Stelle ich würde warten.",
+          "a": "An deiner Stelle würde ich warten."
+        },
+        {
+          "q": "Würdest Sie bitte kurz warten?",
+          "a": "Würden Sie bitte kurz warten?"
+        },
+        {
+          "q": "Wir hätte gern die Rechnung.",
+          "a": "Wir hätten gern die Rechnung."
+        },
+        {
+          "q": "Das würde super!",
+          "a": "Das wäre super!"
+        },
+        {
+          "q": "Könntest du das Fenster machen auf?",
+          "a": "Könntest du das Fenster aufmachen?"
+        },
+        {
+          "q": "Ich würde haben gern ein Wasser.",
+          "a": "Ich hätte gern ein Wasser."
+        }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {
+          "q": "«könnte» equivale al español «podría».",
+          "a": true
+        },
+        {
+          "q": "«Konnten Sie…?» y «Könnten Sie…?» significan lo mismo.",
+          "a": false,
+          "why": "konnten = pudieron (pasado); könnten = podrían"
+        },
+        {
+          "q": "Con würde, el infinitivo va al final de la frase.",
+          "a": true
+        },
+        {
+          "q": "En un bar, «Ich würde gern einen Kaffee» es correcto.",
+          "a": false,
+          "why": "würde necesita verbo: Ich hätte gern einen Kaffee"
+        },
+        {
+          "q": "Con Sie se usa la misma forma que con wir: könnten, hätten.",
+          "a": true
+        },
+        {
+          "q": "«Ich will die Rechnung» al camarero suena exigente.",
+          "a": true
+        },
+        {
+          "q": "En «An deiner Stelle würde ich…», ich va delante de würde.",
+          "a": false,
+          "why": "würde ich: el verbo va en la posición 2"
+        },
+        {
+          "q": "ich y er tienen la misma forma: ich hätte, er hätte.",
+          "a": true
+        }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿pides una cosa, un favor o das un consejo? Usted = Sie.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        {
+          "q": "¿Podría ayudarme? <i>(usted)</i>",
+          "a": "Könnten Sie mir helfen?"
+        },
+        {
+          "q": "Quisiera un té, por favor.",
+          "a": "Ich hätte gern einen Tee, bitte."
+        },
+        {
+          "q": "Nos gustaría pagar.",
+          "a": "Wir würden gern bezahlen."
+        },
+        {
+          "q": "¿Sería posible?",
+          "a": "Wäre das möglich? (o: Wäre es möglich?)"
+        },
+        {
+          "q": "¿Tendría un momento? <i>(usted)</i>",
+          "a": "Hätten Sie kurz Zeit?"
+        },
+        {
+          "q": "Yo que tú, cogería el tren.",
+          "a": "An deiner Stelle würde ich den Zug nehmen."
+        },
+        {
+          "q": "¡Sería genial!",
+          "a": "Das wäre super! (o: Das wäre toll!)"
+        },
+        {
+          "q": "Jonas, ¿podrías bajar la basura? <i>(rausbringen)</i>",
+          "a": "Jonas, könntest du den Müll rausbringen?"
+        },
+        {
+          "q": "¿Le importaría hablar más despacio?",
+          "a": "Würden Sie bitte langsamer sprechen? (bitte es opcional, pero queda mejor)"
+        },
+        {
+          "q": "Me gustaría reservar una mesa para dos.",
+          "a": "Ich würde gern einen Tisch für zwei reservieren."
+        }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el correo en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die E-Mail laut und beantworte die Fragen.",
+      "text_title": "Eine Bitte an Herrn Weber",
+      "text": [
+        "Lieber Herr Weber, hätten Sie morgen kurz Zeit? Ich habe eine Frage zum Projekt.",
+        "Am Freitag habe ich einen Termin beim Arzt. Wäre es möglich, dass ich am Freitag um 14 Uhr gehe? Ich könnte am Donnerstag länger arbeiten.",
+        "Und noch etwas: Könnten Sie mir die Präsentation von Lena schicken? Das wäre sehr nett. Viele Grüße"
+      ],
+      "items": [
+        {
+          "q": "Quiere hablar con Herr Weber mañana.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "El viernes tiene una reunión con un cliente.",
+          "tf": true,
+          "a": false,
+          "why": "Tiene cita con el médico: einen Termin beim Arzt."
+        },
+        {
+          "q": "«Ich könnte am Donnerstag länger arbeiten» es una oferta, no un hecho.",
+          "tf": true,
+          "a": true
+        },
+        {
+          "q": "¿Qué ofrece a cambio de salir antes el viernes?",
+          "a": "Trabajar más horas el jueves."
+        },
+        {
+          "q": "¿Qué le pide a Herr Weber al final?",
+          "a": "Que le envíe la presentación de Lena."
+        },
+        {
+          "q": "Copia las cinco formas de Konjunktiv II del texto.",
+          "a": "hätten, Wäre, könnte, Könnten, wäre"
+        }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa educada",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, di una frase educada con ella.",
+      "de": "Finde die 10 Wörter.",
+      "words": [
+        "hätte",
+        "würde",
+        "könnte",
+        "wäre",
+        "gern",
+        "bitte",
+        "möglich",
+        "Stelle",
+        "Termin",
+        "Rechnung"
+      ],
+      "clues": [
+        "hätte · tendría",
+        "würde · -ría",
+        "könnte · podría",
+        "wäre · sería",
+        "gern · con gusto",
+        "bitte · por favor",
+        "möglich · posible",
+        "Stelle · lugar",
+        "Termin · cita",
+        "Rechnung · cuenta"
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases educadas para estas situaciones. Léelas en voz alta con la voz que sube ↗.",
+      "de": "Schreib höfliche Sätze.",
+      "items": [
+        {
+          "q": "Estás en un restaurante: pide comida, bebida y, al final, la cuenta.",
+          "lines": 2,
+          "a": "Ej.: Ich hätte gern eine Pizza und ein Wasser. … Wir würden gern bezahlen."
+        },
+        {
+          "q": "Pídele a un compañero de trabajo un favor y propón otro día para una reunión.",
+          "lines": 2,
+          "a": "Ej.: Könntest du mir kurz helfen? Wäre es möglich, dass wir am Montag sprechen?"
+        },
+        {
+          "q": "Jonas siempre llega tarde al trabajo. Dale un consejo.",
+          "lines": 2,
+          "a": "Ej.: An deiner Stelle würde ich früher aufstehen."
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "es": "Sé formar könnte, hätte, wäre y würde: pretérito + puntitos.",
+      "de": "Ich kenne könnte, hätte, wäre und würde."
+    },
+    {
+      "es": "Pido favores con <b>Könnten Sie…?</b> y <b>Würden Sie…?</b>, con el infinitivo al final.",
+      "de": "Ich bitte höflich: Könnten Sie …? Würden Sie …?"
+    },
+    {
+      "es": "Pido en un bar con <b>Ich hätte gern…</b> y digo lo que quiero hacer con <b>Ich würde gern…</b>",
+      "de": "Ich bestelle mit „Ich hätte gern …“."
+    },
+    {
+      "es": "Propongo cambios con <b>Wäre es möglich, dass…?</b> y reacciono con «Das wäre super!».",
+      "de": "Ich frage: Wäre es möglich, dass …?"
+    },
+    {
+      "es": "Doy consejos con <b>An deiner Stelle würde ich…</b>",
+      "de": "Ich gebe Ratschläge: An deiner Stelle würde ich …"
+    },
+    {
+      "es": "No confundo konnte (pasado) con könnte (cortesía).",
+      "de": "Ich verwechsle konnte und könnte nicht."
+    }
+  ]
+}

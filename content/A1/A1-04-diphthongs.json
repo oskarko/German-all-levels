@@ -1,0 +1,888 @@
+{
+  "id": "A1-04",
+  "level": "A1",
+  "kind": "sound",
+  "title": "EI, IE, EU <em>y</em> AU",
+  "file_title": "EI IE EU y AU",
+  "subtitle": "Diphthonge · las vocales que van de dos en dos",
+  "icon": "🍷",
+  "map": {
+    "center": "Dos letras, <b>un solo sonido</b>: ei = <code>ai</code>, ie = <code>ii</code>, eu y äu = <code>oi</code>, au = <code>au</code>.",
+    "listen": "heute",
+    "nodes": [
+      {
+        "title": "ei / ai = ai",
+        "icon": "🍷",
+        "color": "green",
+        "rows": [
+          ["mein", "<code>main</code>"],
+          ["Wein", "<code>vain</code>"],
+          ["Mai", "<code>mai</code>"]
+        ],
+        "after": "como en «baile»; nunca «e-i»"
+      },
+      {
+        "title": "ie = i larga",
+        "icon": "🍺",
+        "color": "blue",
+        "rows": [
+          ["Liebe", "<code>líibə</code>"],
+          ["vier", "<code>fiia</code>"],
+          ["Bier", "<code>biia</code>"]
+        ],
+        "after": "la e no suena: solo alarga la i"
+      },
+      {
+        "title": "El truco",
+        "icon": "💡",
+        "color": "purple",
+        "html": "Manda la <b>segunda letra</b>, con su nombre en inglés: e<b>I</b> → «ai», i<b>E</b> → «ii».",
+        "art": "🔤"
+      },
+      {
+        "title": "eu / äu = oi",
+        "icon": "📅",
+        "color": "orange",
+        "rows": [
+          ["heute", "<code>hóitə</code>"],
+          ["neu", "<code>noi</code>"],
+          ["Häuser", "<code>hói<u>s</u>a</code>"]
+        ],
+        "after": "como en «hoy»"
+      },
+      {
+        "title": "au = au",
+        "icon": "🏠",
+        "color": "teal",
+        "rows": [
+          ["Haus", "<code>haus</code>"],
+          ["Frau", "<code>frau</code>"],
+          ["Auto", "<code>áuto</code>"]
+        ],
+        "after": "¡igual que en español!"
+      },
+      {
+        "title": "Parejas trampa",
+        "icon": "⚠️",
+        "color": "pink",
+        "rows": [
+          ["Wein 🍷 <code>vain</code>", "Wien 🏰 <code>viin</code>"],
+          ["nein ❌ <code>nain</code>", "neun 9️⃣ <code>noin</code>"]
+        ]
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["mein → <code>méin</code> (e + i)"],
+      "good": ["<code>main</code> 🙋"],
+      "note": "Las dos letras no se leen por separado: ei es siempre «ai». Y ie es casi siempre una i larga."
+    },
+    "mini": {
+      "es": "Escribe cómo suena:",
+      "de": "Schreib, wie es klingt.",
+      "items": [
+        { "q": "🍷 Wein → ____", "a": "vain" },
+        { "q": "🍺 Bier → ____", "a": "biia" },
+        { "q": "🏠 Haus → ____", "a": "haus" },
+        { "q": "📅 heute → ____", "a": "hóitə" },
+        { "q": "4️⃣ vier → ____", "a": "fiia" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es un diptongo?",
+      "title_de": "Was ist ein Diphthong?",
+      "icon": "🔎",
+      "es": "En español leemos cada vocal tal cual, pero en alemán algunas parejas de vocales tienen <b>su propio sonido</b>: <b>ei</b> suena <code>ai</code>, como en «baile», y <b>eu</b> suena <code>oi</code>, como en «hoy». Lo más traicionero es <b>ie</b>: no es «i-e», sino una <b>i larga</b>. <mark>Si confundes ei e ie, confundes Wein 🍷 con Wien 🏰.</mark> Aquí tienes los cuatro sonidos, un truco para no liarte y las pocas excepciones.",
+      "de": "Das Deutsche hat drei Diphthonge: ei/ai (mein), eu/äu (heute) und au (Haus). Die Schreibung ie ist kein Diphthong, sondern ein langes i (Liebe).",
+      "formula": [
+        "e + *i* → *ai* (mein)",
+        "i + *e* → *ii* (Liebe)",
+        "e + *u* → *oi* (heute)"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {
+          "part": "jaw",
+          "es": "En <b>ai</b> y <b>au</b> la mandíbula empieza <b>bien abierta</b> (a) y se cierra un poco al final. Es un deslizamiento suave, no dos golpes.",
+          "de": "Bei ai und au ist der Mund zuerst weit offen und schließt sich dann ein bisschen."
+        },
+        {
+          "part": "tongue",
+          "es": "En <b>ie</b> la lengua se queda <b>quieta arriba</b>, como en una «i» española muy larga. ¡No se mueve hacia la e!",
+          "de": "Bei ie bleibt die Zunge oben, wie bei einem langen i."
+        },
+        {
+          "part": "lips",
+          "es": "En <b>eu/äu</b> los labios empiezan redondos (o) y terminan estirados (i). En <b>au</b>, al revés: acaban redondos (u).",
+          "de": "Bei eu: Lippen erst rund, dann breit. Bei au: am Ende rund."
+        },
+        {
+          "part": "ear",
+          "es": "La primera parte es la <b>fuerte</b>; la segunda, corta y suave: <b>A</b>i, <b>O</b>i, <b>A</b>u. En ie solo se oye una vocal: <b>iii</b>.",
+          "de": "Der erste Teil ist stark, der zweite kurz. Bei ie hört man nur ein i."
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · ei y ai = ai",
+      "title_de": "ei und ai klingen wie ai",
+      "icon": "🍷",
+      "es": "<b>ei</b> (y también <b>ai</b>, mucho menos frecuente) suena <code>ai</code>, como en «baile» o «aire». Es el diptongo estrella del alemán: mein, ein, nein, zwei, drei… En apellidos y nombres de lugar verás también <b>ey</b> y <b>ay</b>: Meyer, Bayern. <mark>Nunca «e-i».</mark>",
+      "de": "ei und ai spricht man wie ai: mein, Mai. Auch ey und ay in Namen: Meyer, Bayern.",
+      "formula": [
+        "m + *ei* + n → m*ai*n (mein)",
+        "M + *ai* → m*ai* (Mai)"
+      ],
+      "examples": [
+        { "de": "mein", "say": "main", "es": "mi", "icon": "🙋" },
+        { "de": "zwei", "say": "tsvai", "es": "dos", "icon": "2️⃣" },
+        { "de": "drei", "say": "drai", "es": "tres", "icon": "3️⃣" },
+        { "de": "der Mai", "say": "deea mai", "es": "mayo", "icon": "🌸" },
+        { "de": "das Eis", "say": "das ais", "es": "el helado", "icon": "🍦" },
+        { "de": "heißen", "say": "háisən", "es": "llamarse", "icon": "📛" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · ie = i larga",
+      "title_de": "ie ist ein langes i",
+      "icon": "🍺",
+      "es": "<b>ie</b> no es un diptongo: es la manera de escribir una <b>i larga</b>. La e no suena, solo alarga la i: Liebe = <code>líibə</code>. Si detrás va una r, esa r se convierte en «a» (→ A1-05): vier = <code>fiia</code>, Bier = <code>biia</code>.",
+      "de": "ie spricht man als langes i. Das e hört man nicht.",
+      "formula": [
+        "L + *ie* + be → l*ii*bə (Liebe)",
+        "v + *ie* + r → f*ii*a (vier)"
+      ],
+      "examples": [
+        { "de": "die Liebe", "say": "dii líibə", "es": "el amor", "icon": "❤️" },
+        { "de": "vier", "say": "fiia", "es": "cuatro", "icon": "4️⃣" },
+        { "de": "das Bier", "say": "das biia", "es": "la cerveza", "icon": "🍺" },
+        { "de": "wie?", "say": "vii", "es": "¿cómo?", "icon": "❓" },
+        { "de": "spielen", "say": "shpíilən", "es": "jugar", "icon": "⚽" },
+        { "de": "der Brief", "say": "deea briif", "es": "la carta", "icon": "✉️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · El truco: manda la segunda",
+      "title_de": "Der Trick: der zweite Buchstabe",
+      "icon": "💡",
+      "es": "¿ei o ie? Mira la <b>segunda letra</b> y di su nombre en inglés: en e<b>i</b>, la I se llama «ai» → <code>ai</code>; en i<b>e</b>, la E se llama «ii» → <code>ii</code>. <mark>Manda siempre la segunda.</mark> Con este truco ya no confundes el vino con la ciudad.",
+      "de": "Trick: Sprich den zweiten Buchstaben wie im Englischen aus. ei → ai, ie → ii.",
+      "formula": [
+        "e + *I* → «*ai*» (Wein)",
+        "i + *E* → «*ii*» (Wien)"
+      ],
+      "examples": [
+        { "de": "der Wein", "say": "deea vain", "es": "el vino", "icon": "🍷" },
+        { "de": "Wien", "say": "viin", "es": "Viena", "icon": "🏰" },
+        { "de": "das Bein", "say": "das bain", "es": "la pierna", "icon": "🦵" },
+        { "de": "die Biene", "say": "dii bíinə", "es": "la abeja", "icon": "🐝" },
+        { "de": "die Reise", "say": "dii rái<u>s</u>ə", "es": "el viaje", "icon": "🧳" },
+        { "de": "der Riese", "say": "deea ríi<u>s</u>ə", "es": "el gigante", "icon": "🗿" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · eu y äu = oi",
+      "title_de": "eu und äu klingen wie oi",
+      "icon": "📅",
+      "es": "<b>eu</b> y <b>äu</b> suenan exactamente igual: <code>oi</code>, como en «hoy» o «Moisés». La äu sale sobre todo en plurales y en palabras de la familia de otra con au: Haus → Häuser, Maus → Mäuse (→ A1-03). <mark>Nunca «e-u»</mark> (salvo palabras cultas como Museum: regla 6).",
+      "de": "eu und äu spricht man gleich, wie oi: heute, Häuser.",
+      "formula": [
+        "h + *eu* + te → h*ói*tə (heute)",
+        "Haus → H*äu*ser (*oi*)"
+      ],
+      "examples": [
+        { "de": "heute", "say": "hóitə", "es": "hoy", "icon": "📅" },
+        { "de": "neu", "say": "noi", "es": "nuevo", "icon": "✨" },
+        { "de": "neun", "say": "noin", "es": "nueve", "icon": "9️⃣" },
+        { "de": "der Freund", "say": "deea froint", "es": "el amigo", "icon": "🤝" },
+        { "de": "die Häuser", "say": "dii hói<u>s</u>a", "es": "las casas", "icon": "🏘️" },
+        { "de": "teuer", "say": "tóia", "es": "caro", "icon": "💸" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · au = au",
+      "title_de": "au klingt wie au",
+      "icon": "🏠",
+      "es": "Por fin uno fácil: <b>au</b> suena <code>au</code>, como en «auto» o «causa». Dos detalles: la <b>a</b> es la fuerte y la u es breve, y la h de delante se aspira: Haus = <code>haus</code>, no «aus». <i>Ojo: aus (de, fuera) y Haus (casa) son palabras distintas.</i>",
+      "de": "au spricht man wie im Spanischen: Haus, Frau, Auto.",
+      "formula": [
+        "H + *au* + s → h*au*s (Haus)"
+      ],
+      "examples": [
+        { "de": "das Haus", "say": "das haus", "es": "la casa", "icon": "🏠" },
+        { "de": "die Frau", "say": "dii frau", "es": "la mujer", "icon": "👩" },
+        { "de": "das Auto", "say": "das áuto", "es": "el coche", "icon": "🚗" },
+        { "de": "kaufen", "say": "káufən", "es": "comprar", "icon": "🛒" },
+        { "de": "auch", "say": "auj", "es": "también", "icon": "➕" },
+        { "de": "blau", "say": "blau", "es": "azul", "icon": "🔵" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Cuando no es diptongo",
+      "title_de": "Wenn es kein Diphthong ist",
+      "icon": "🧩",
+      "es": "A veces las dos letras van en <b>sílabas distintas</b>. En palabras como Familie o Ferien, la <b>-ie</b> átona suena <code>iə</code>: <code>famíiliə</code>. Pero si la -ie final lleva el acento (Biologie, Melodie), es una <code>ii</code> normal. Y en palabras cultas como Museum, la e y la u se separan: <code>mu<u>s</u>éeum</code>.",
+      "de": "In Familie und Ferien spricht man -ie als i + ə. Betontes -ie am Ende ist ein langes i. In Museum gehören e und u zu verschiedenen Silben.",
+      "examples": [
+        { "de": "die Familie", "say": "dii famíiliə", "es": "la familia", "icon": "👨‍👩‍👧" },
+        { "de": "die Ferien", "say": "dii féeriən", "es": "las vacaciones", "icon": "🏖️" },
+        { "de": "Italien", "say": "itáaliən", "es": "Italia", "icon": "🇮🇹" },
+        { "de": "die Biologie", "say": "dii biologuíi", "es": "la biología", "icon": "🧬" },
+        { "de": "die Melodie", "say": "dii melodíi", "es": "la melodía", "icon": "🎵" },
+        { "de": "das Museum", "say": "das mu<u>s</u>éeum", "es": "el museo", "icon": "🏛️" }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {
+          "de": "Mai",
+          "ipa": "maɪ̯",
+          "say": "mai",
+          "es": "mayo",
+          "icon": "🌸",
+          "anchor": "<b>Mai</b>te 👧",
+          "tip": "Maite cumple años en mayo. Di «Maite» sin el «-te»: mai."
+        },
+        {
+          "de": "Bein",
+          "ipa": "baɪ̯n",
+          "say": "bain",
+          "es": "pierna",
+          "icon": "🦵",
+          "anchor": "<b>bai</b>le 💃 + n",
+          "tip": "Para el baile hacen falta piernas. «Bai» de baile y una n: bain."
+        },
+        {
+          "de": "Wein",
+          "ipa": "vaɪ̯n",
+          "say": "vain",
+          "es": "vino",
+          "icon": "🍷",
+          "anchor": "<b>vain</b>a 🫛",
+          "tip": "Di «vaina» y córtala antes de la última a: vain. La W alemana suena v."
+        },
+        {
+          "de": "Eis",
+          "ipa": "aɪ̯s",
+          "say": "ais",
+          "es": "helado",
+          "icon": "🍦",
+          "anchor": "¡<b>ay</b>! + s 🥶",
+          "tip": "El helado está tan frío que dices «¡ay!»: ais."
+        },
+        {
+          "de": "vier",
+          "ipa": "fiːɐ̯",
+          "say": "fiia",
+          "es": "cuatro",
+          "icon": "4️⃣",
+          "anchor": "<b>fía</b> 🤝",
+          "tip": "«Fía», con la i bien larga: fiia. La v alemana suena f y la r final, a."
+        },
+        {
+          "de": "wie",
+          "ipa": "viː",
+          "say": "vii",
+          "es": "cómo",
+          "icon": "❓",
+          "anchor": "<b>vi</b> 👀 (de ver)",
+          "tip": "«Lo vi», pero alargando la i: vii. Wie geht's? = ¿Qué tal?"
+        },
+        {
+          "de": "sie",
+          "ipa": "ziː",
+          "say": "<u>s</u>ii",
+          "es": "ella / ellos",
+          "icon": "👩",
+          "anchor": "<b>sí</b> 👍 con zumbido 🐝",
+          "tip": "Di «sí» largo con una s que zumba como una abeja (→ A1-07)."
+        },
+        {
+          "de": "Bier",
+          "ipa": "biːɐ̯",
+          "say": "biia",
+          "es": "cerveza",
+          "icon": "🍺",
+          "anchor": "<s>bíer</s> → <b>bía</b> 🍺",
+          "tip": "Ancla de aviso: «bíer» suena a guiri. Es una i larga y una a: bii-a."
+        },
+        {
+          "de": "heute",
+          "ipa": "ˈhɔʏ̯tə",
+          "say": "hóitə",
+          "es": "hoy",
+          "icon": "📅",
+          "anchor": "<b>hoy</b> + te 📅",
+          "tip": "¡Casi igual que en español! «Hoy» con h aspirada y una ə suave: HÓI-tə."
+        },
+        {
+          "de": "Euro",
+          "ipa": "ˈɔʏ̯ʁo",
+          "say": "óiro",
+          "es": "euro",
+          "icon": "💶",
+          "anchor": "<s>éuro</s> → <b>óiro</b> 💶",
+          "tip": "Ancla de aviso: en alemán el euro lleva «oi». Vier Euro = fiia óiro."
+        },
+        {
+          "de": "Mäuse",
+          "ipa": "ˈmɔʏ̯zə",
+          "say": "mói<u>s</u>ə",
+          "es": "ratones",
+          "icon": "🐭",
+          "anchor": "<b>Moi</b>sés 🧺",
+          "tip": "Moisés tiene ratones en la cesta. «Moi» y una s que zumba: MÓI-sə."
+        },
+        {
+          "de": "Auto",
+          "ipa": "ˈaʊ̯to",
+          "say": "áuto",
+          "es": "coche",
+          "icon": "🚗",
+          "anchor": "<b>auto</b> 🚗",
+          "tip": "Igual que en español. El diptongo más fácil de la ficha."
+        },
+        {
+          "de": "Bauer",
+          "ipa": "ˈbaʊ̯ɐ",
+          "say": "báua",
+          "es": "campesino",
+          "icon": "👨‍🌾",
+          "anchor": "<b>bau</b>tizo 👶 + a",
+          "tip": "«Bau» de bautizo y una a final (la -er es a): BÁU-a."
+        },
+        {
+          "de": "Haus",
+          "ipa": "haʊ̯s",
+          "say": "haus",
+          "es": "casa",
+          "icon": "🏠",
+          "anchor": "p<b>aus</b>a ⏸️ con h",
+          "tip": "Di «pausa» sin la p ni la a final y echa aire al empezar: haus."
+        }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        { "q": "heute", "es": "hoy" },
+        { "q": "Wein", "es": "vino" },
+        { "q": "Wien", "es": "Viena" },
+        { "q": "vier", "es": "cuatro" },
+        { "q": "neun", "es": "nueve" },
+        { "q": "Haus", "es": "casa" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Todas las parejas de vocales",
+      "title_de": "Alle Vokalpaare",
+      "icon": "🧭",
+      "head": ["Se escribe", "Suena", "Figurada", "Ejemplos"],
+      "rows": [
+        ["ei", "como «baile»", "<code>ai</code>", "mein, drei, Wein"],
+        ["ai", "como «baile»", "<code>ai</code>", "Mai, Kaiser"],
+        ["ey, ay (nombres)", "como «baile»", "<code>ai</code>", "Meyer, Bayern"],
+        ["ie", "i larga", "<code>ii</code>", "Liebe, vier, Bier"],
+        ["-ie átona al final", "i + ə", "<code>iə</code>", "Familie, Ferien"],
+        ["eu", "como «hoy»", "<code>oi</code>", "heute, neu, Euro"],
+        ["äu", "como «hoy»", "<code>oi</code>", "Häuser, Mäuse"],
+        ["au", "como «auto»", "<code>au</code>", "Haus, Frau, Auto"],
+        ["e-u en dos sílabas", "e + u", "<code>eeu</code>", "Museum"]
+      ],
+      "note": "Solo hay <b>tres diptongos</b> de verdad: <code>ai</code>, <code>oi</code> y <code>au</code>. La ie es una i larga disfrazada.",
+      "note_de": "Es gibt nur drei echte Diphthonge: ai, oi und au. ie ist ein langes i."
+    },
+    {
+      "t": "pairs",
+      "title": "¿ei o ie? Cambia el significado",
+      "title_de": "ei oder ie?",
+      "icon": "👯",
+      "items": [
+        {
+          "a": { "de": "Wein", "ipa": "vaɪ̯n", "say": "vain", "es": "vino", "icon": "🍷" },
+          "b": { "de": "Wien", "ipa": "viːn", "say": "viin", "es": "Viena", "icon": "🏰" },
+          "tip": "Un vino en Viena: ein Wein in Wien."
+        },
+        {
+          "a": { "de": "Bein", "ipa": "baɪ̯n", "say": "bain", "es": "pierna", "icon": "🦵" },
+          "b": { "de": "Biene", "ipa": "ˈbiːnə", "say": "bíinə", "es": "abeja", "icon": "🐝" },
+          "tip": "¡Una abeja en la pierna! Ai para la pierna, ii para la abeja."
+        },
+        {
+          "a": { "de": "Leid", "ipa": "laɪ̯t", "say": "lait", "es": "pena", "icon": "😢" },
+          "b": { "de": "Lied", "ipa": "liːt", "say": "liit", "es": "canción", "icon": "🎵" },
+          "tip": "Una canción triste: ein Lied voller Leid. La d final suena t (→ A1-09)."
+        },
+        {
+          "a": { "de": "Reise", "ipa": "ˈʁaɪ̯zə", "say": "rái<u>s</u>ə", "es": "viaje", "icon": "🧳" },
+          "b": { "de": "Riese", "ipa": "ˈʁiːzə", "say": "ríi<u>s</u>ə", "es": "gigante", "icon": "🗿" },
+          "tip": "El viaje del gigante: die Reise des Riesen."
+        }
+      ]
+    },
+    {
+      "t": "pairs",
+      "title": "¿ai, oi o au?",
+      "title_de": "ai, oi oder au?",
+      "icon": "🎯",
+      "items": [
+        {
+          "a": { "de": "nein", "ipa": "naɪ̯n", "say": "nain", "es": "no", "icon": "❌" },
+          "b": { "de": "neun", "ipa": "nɔʏ̯n", "say": "noin", "es": "nueve", "icon": "9️⃣" },
+          "tip": "«Nein, neun!» = «¡No, nueve!». Practícalo en el súper."
+        },
+        {
+          "a": { "de": "Mais", "ipa": "maɪ̯s", "say": "mais", "es": "maíz", "icon": "🌽" },
+          "b": { "de": "Maus", "ipa": "maʊ̯s", "say": "maus", "es": "ratón", "icon": "🐭" },
+          "tip": "El ratón se come el maíz: die Maus isst Mais."
+        },
+        {
+          "a": { "de": "Feier", "ipa": "ˈfaɪ̯ɐ", "say": "fáia", "es": "fiesta", "icon": "🎉" },
+          "b": { "de": "Feuer", "ipa": "ˈfɔʏ̯ɐ", "say": "fóia", "es": "fuego", "icon": "🔥" },
+          "tip": "Una fiesta con fuego: cuidado con decir la que no es."
+        },
+        {
+          "a": { "de": "Bayer", "ipa": "ˈbaɪ̯ɐ", "say": "báia", "es": "bávaro", "icon": "🥨" },
+          "b": { "de": "Bauer", "ipa": "ˈbaʊ̯ɐ", "say": "báua", "es": "campesino", "icon": "👨‍🌾" },
+          "tip": "Un campesino de Baviera es un bayerischer Bauer."
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Mein Freund heißt Jonas.", "say": "main froint haist yóonas", "es": "Mi amigo se llama Jonas.", "icon": "🤝" },
+        { "de": "Heute trinke ich Wein.", "say": "hóitə trínkə iç vain", "es": "Hoy bebo vino.", "icon": "🍷" },
+        { "de": "Ich liebe Bier.", "say": "iç líibə biia", "es": "Me encanta la cerveza.", "icon": "🍺" },
+        { "de": "Wir sind neun Leute.", "say": "viia <u>s</u>int noin lóitə", "es": "Somos nueve personas.", "icon": "👥" },
+        { "de": "Das Auto ist neu.", "say": "das áuto ist noi", "es": "El coche es nuevo.", "icon": "🚗" },
+        { "de": "Meine Frau ist in Wien.", "say": "máinə frau ist in viin", "es": "Mi mujer está en Viena.", "icon": "🏰" },
+        { "de": "Wie viel kostet das Eis?", "say": "vii fiil kóstət das ais", "es": "¿Cuánto cuesta el helado?", "icon": "🍦" },
+        { "de": "Die Mäuse sind im Haus.", "say": "dii mói<u>s</u>ə <u>s</u>int im haus", "es": "Los ratones están en la casa.", "icon": "🐭" },
+        { "de": "Im Mai reise ich nach Bayern.", "say": "im mai rái<u>s</u>ə iç naaj báian", "es": "En mayo viajo a Baviera.", "icon": "🥨" },
+        { "de": "Das ist aber teuer!", "say": "das ist áaba tóia", "es": "¡Pues sí que es caro!", "icon": "💸" },
+        { "de": "Ich heiße Sophie.", "say": "iç háisə <u>s</u>ofíi", "es": "Me llamo Sophie.", "icon": "📛" },
+        { "de": "Auf Wiedersehen!", "say": "auf víida<u>s</u>eeən", "es": "¡Adiós!", "icon": "👋" },
+        { "de": "Die Biene sitzt auf meinem Bein.", "say": "dii bíinə <u>s</u>itst auf máinəm bain", "es": "La abeja está en mi pierna.", "icon": "🐝" },
+        { "de": "Vier Euro, bitte.", "say": "fiia óiro, bítə", "es": "Cuatro euros, por favor.", "icon": "💶" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        {
+          "bad": "mein → <code>méin</code>",
+          "good": "<code>main</code>",
+          "why": "ei es siempre «ai», como en «baile». Nunca e + i.",
+          "why_de": "ei spricht man wie ai."
+        },
+        {
+          "bad": "Bier → <code>bíer</code>",
+          "good": "<code>biia</code>",
+          "why": "ie es una i larga: la e no suena. Y la r final suena a.",
+          "why_de": "ie ist ein langes i."
+        },
+        {
+          "bad": "Wien → <code>vain</code>",
+          "good": "<code>viin</code>",
+          "why": "Eso es Wein, «vino». Viena lleva i larga: manda la segunda letra.",
+          "why_de": "Wien mit langem i, Wein mit ai."
+        },
+        {
+          "bad": "heute → <code>éute</code>",
+          "good": "<code>hóitə</code>",
+          "why": "eu = oi. Además, la h se aspira y la e final es una ə suave.",
+          "why_de": "eu spricht man wie oi."
+        },
+        {
+          "bad": "Euro → <code>éuro</code>",
+          "good": "<code>óiro</code>",
+          "why": "Hasta la moneda lleva oi en alemán.",
+          "why_de": "Euro spricht man mit oi."
+        },
+        {
+          "bad": "Häuser → <code>háu<u>s</u>er</code>",
+          "good": "<code>hói<u>s</u>a</code>",
+          "why": "äu suena igual que eu: oi. Y la -er final es a.",
+          "why_de": "äu klingt wie eu."
+        },
+        {
+          "bad": "Familie → <code>familíi</code>",
+          "good": "<code>famíiliə</code>",
+          "why": "Aquí la -ie es átona: suena iə y el acento va en «mii».",
+          "why_de": "In Familie spricht man -ie als i + ə."
+        },
+        {
+          "bad": "Haus → <code>aus</code>",
+          "good": "<code>haus</code>",
+          "why": "La h alemana se aspira (→ A1-08). Aus, sin h, significa «de, fuera».",
+          "why_de": "Das h spricht man."
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "En el Späti de Mehmet",
+      "title_de": "Im Späti bei Mehmet",
+      "lines": [
+        { "who": "Mehmet", "de": "Hallo, Jonas! Was möchtest du heute?", "say": "hálo, yóonas! vas möçtəst du hóitə?", "es": "¡Hola, Jonas! ¿Qué quieres hoy?" },
+        { "who": "Jonas", "de": "Zwei Bier, bitte. Ich feiere!", "say": "tsvai biia, bítə. iç fáiərə!", "es": "Dos cervezas, por favor. ¡Estoy de celebración!" },
+        { "who": "Mehmet", "de": "Super! Was feierst du?", "say": "<u>s</u>úupa! vas fáiast du?", "es": "¡Genial! ¿Qué celebras?" },
+        { "who": "Jonas", "de": "Ich habe eine neue Arbeit in Wien.", "say": "iç háabə áinə nóiə árbait in viin", "es": "Tengo un trabajo nuevo en Viena." },
+        { "who": "Mehmet", "de": "In Wien oder im Wein?", "say": "in viin óoda im vain?", "es": "¿En Viena o en el vino?" },
+        { "who": "Jonas", "de": "In Wien, in Österreich! Ich fliege im Mai.", "say": "in viin, in öösteraiç! iç flíiguə im mai", "es": "¡En Viena, en Austria! Vuelo en mayo." },
+        { "who": "Mehmet", "de": "Toll! Das macht vier Euro.", "say": "tol! das majt fiia óiro", "es": "¡Genial! Son cuatro euros." },
+        { "who": "Jonas", "de": "Vier Euro? Heute ist alles teuer!", "say": "fiia óiro? hóitə ist áləs tóia!", "es": "¿Cuatro euros? ¡Hoy todo es caro!" }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas",
+      "title_de": "Zungenbrecher",
+      "items": [
+        {
+          "de": "Wir lieben Wein in Wien und Bier in Bayern.",
+          "say": "viia líibən vain in viin unt biia in báian",
+          "es": "Nos encanta el vino en Viena y la cerveza en Baviera."
+        },
+        {
+          "de": "Neun neue Mäuse feiern heute im Haus.",
+          "say": "noin nóiə mói<u>s</u>ə fáian hóitə im haus",
+          "es": "Nueve ratones nuevos están de fiesta hoy en la casa."
+        },
+        {
+          "de": "Die Biene sitzt auf meinem Bein!",
+          "say": "dii bíinə <u>s</u>itst auf máinəm bain!",
+          "es": "¡La abeja está en mi pierna!"
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Freizeit y «hoy»",
+      "title_de": "Freizeit und heute",
+      "es": "Dos palabras para recordarlo todo. <b>Freizeit</b> (tiempo libre) tiene dos ei, así que dos veces <code>ai</code>: <code>fráitsait</code>. Y el alemán dice «hoy» casi como tú: <b>heute</b> = <code>hóitə</code>, con eu = oi. Si dudas entre ei e ie, recuerda: <mark>manda la segunda letra</mark>.",
+      "de": "Freizeit hat zweimal ei: ai, ai. Und heute klingt fast wie das spanische hoy."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿ai o ii?",
+      "title_de": "ai oder ii?",
+      "icon": "🔍",
+      "es": "Mira la segunda letra y rodea cómo suena.",
+      "de": "Kreise ein: ai oder ii?",
+      "items": [
+        { "q": "mein → [ai|ii]", "a": "ai" },
+        { "q": "Liebe → [ai|ii]", "a": "ii" },
+        { "q": "Wein → [ai|ii]", "a": "ai" },
+        { "q": "Wien → [ai|ii]", "a": "ii" },
+        { "q": "vier → [ai|ii]", "a": "ii" },
+        { "q": "drei → [ai|ii]", "a": "ai" },
+        { "q": "Bier → [ai|ii]", "a": "ii" },
+        { "q": "Eis → [ai|ii]", "a": "ai" },
+        { "q": "sie → [ai|ii]", "a": "ii" },
+        { "q": "Mai → [ai|ii]", "a": "ai" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Clasifica por sonido",
+      "title_de": "Ordne nach Klang",
+      "icon": "🗂️",
+      "es": "Di cada palabra en voz alta y escríbela en su columna.",
+      "de": "Sag jedes Wort laut und schreib es in die richtige Spalte.",
+      "cats": [
+        { "name": "🍷 ai", "words": ["mein", "drei", "Eis", "Mai", "zwei", "klein"] },
+        { "name": "🍺 ii", "words": ["vier", "Bier", "Liebe", "wie", "Brief", "Wien"] },
+        { "name": "📅 oi", "words": ["heute", "neu", "Euro", "Häuser", "Freund", "Mäuse"] },
+        { "name": "🏠 au", "words": ["Haus", "Frau", "Auto", "kaufen", "blau", "Baum"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une cada palabra con su sonido",
+      "title_de": "Verbinde Wort und Klang",
+      "icon": "🔗",
+      "es": "Une la palabra con su pronunciación figurada. ¡Cuidado con las parejas trampa!",
+      "de": "Verbinde jedes Wort mit seiner Aussprache.",
+      "pairs": [
+        ["Wein", "<code>vain</code>"],
+        ["Wien", "<code>viin</code>"],
+        ["nein", "<code>nain</code>"],
+        ["neun", "<code>noin</code>"],
+        ["Haus", "<code>haus</code>"],
+        ["heute", "<code>hóitə</code>"],
+        ["Bier", "<code>biia</code>"],
+        ["Mäuse", "<code>mói<u>s</u>ə</code>"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Escribe cómo suena",
+      "title_de": "Schreib, wie es klingt",
+      "icon": "✍️",
+      "es": "Escribe la pronunciación figurada: ai, ii, oi o au. Vocal larga = doble; r final = a.",
+      "de": "Schreib die Aussprache auf.",
+      "items": [
+        { "q": "3️⃣ drei → ____", "a": "drai" },
+        { "q": "❤️ Liebe → ____", "a": "líibə" },
+        { "q": "✨ neu → ____", "a": "noi" },
+        { "q": "👩 Frau → ____", "a": "frau" },
+        { "q": "2️⃣ zwei → ____", "a": "tsvai" },
+        { "q": "✉️ Brief → ____", "a": "briif" },
+        { "q": "💶 Euro → ____", "a": "óiro" },
+        { "q": "🚗 Auto → ____", "a": "áuto" },
+        { "q": "🤝 Freund → ____", "a": "froint" },
+        { "q": "🏘️ Häuser → ____", "a": "hói<u>s</u>a" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Cuál es?",
+      "title_de": "Welches Wort?",
+      "icon": "🎯",
+      "es": "Rodea la palabra alemana que corresponde al significado.",
+      "de": "Kreise das richtige Wort ein.",
+      "items": [
+        { "q": "vino → [Wein|Wien]", "a": "Wein" },
+        { "q": "Viena → [Wein|Wien]", "a": "Wien" },
+        { "q": "nueve → [nein|neun]", "a": "neun" },
+        { "q": "no → [nein|neun]", "a": "nein" },
+        { "q": "abeja → [Beine|Biene]", "a": "Biene" },
+        { "q": "canción → [Leid|Lied]", "a": "Lied" },
+        { "q": "fuego → [Feier|Feuer]", "a": "Feuer" },
+        { "q": "ratón → [Mais|Maus]", "a": "Maus" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Completa los huecos. En la última columna escribe ai, ii, oi o au.",
+      "de": "Ergänze die Lücken.",
+      "head": ["Alemán", "Español", "Suena", "¿ai, ii, oi, au?"],
+      "rows": [
+        ["mein", "mi", "?main", "?ai"],
+        ["Bier", "?cerveza", "biia", "?ii"],
+        ["?heute", "hoy", "hóitə", "oi"],
+        ["Haus", "?casa", "?haus", "au"],
+        ["Mäuse", "?ratones", "mói<u>s</u>ə", "?oi"],
+        ["?vier", "cuatro", "fiia", "?ii"],
+        ["Wein", "?vino", "?vain", "ai"],
+        ["Auto", "coche", "?áuto", "?au"]
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte. Pista: mira bien las palabras con -ie al final.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        { "syl": ["Lie", "be"], "s": 0, "es": "amor" },
+        { "syl": ["Fa", "mi", "lie"], "s": 1, "es": "familia" },
+        { "syl": ["Fe", "ri", "en"], "s": 0, "es": "vacaciones" },
+        { "syl": ["Bi", "o", "lo", "gie"], "s": 3, "es": "biología" },
+        { "syl": ["Mu", "se", "um"], "s": 1, "es": "museo" },
+        { "syl": ["Eu", "ro"], "s": 0, "es": "euro" },
+        { "syl": ["Häu", "ser"], "s": 0, "es": "casas" },
+        { "syl": ["I", "ta", "li", "en"], "s": 1, "es": "Italia" },
+        { "syl": ["Me", "lo", "die"], "s": 2, "es": "melodía" },
+        { "syl": ["hei", "ßen"], "s": 0, "es": "llamarse" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "ei suena como la «ai» de «baile».", "a": true },
+        { "q": "En «Liebe» se oye una e después de la i.", "a": false, "why": "ie = i larga: <code>líibə</code>" },
+        { "q": "eu y äu suenan igual.", "a": true },
+        { "q": "«Wein» y «Wien» se pronuncian igual.", "a": false, "why": "<code>vain</code> es vino; <code>viin</code>, Viena" },
+        { "q": "En «Haus» hay que aspirar la h.", "a": true },
+        { "q": "«Euro» se dice como en español.", "a": false, "why": "se dice <code>óiro</code>" },
+        { "q": "En «Familie», la -ie final suena i + ə.", "a": true },
+        { "q": "«neun» significa «no».", "a": false, "why": "significa «nueve»; «no» es nein" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Una casa, muchas casas",
+      "title_de": "Ein Haus, viele Häuser",
+      "icon": "🔁",
+      "es": "Escribe el plural y cómo suena. El plural cambia <b>au</b> por <b>äu</b>, es decir, <code>au</code> por <code>oi</code>.",
+      "de": "Schreib den Plural und die Aussprache.",
+      "items": [
+        { "q": "das Haus (casa)", "a": "die Häuser · <code>hói<u>s</u>a</code>" },
+        { "q": "die Maus (ratón)", "a": "die Mäuse · <code>mói<u>s</u>ə</code>" },
+        { "q": "der Baum (árbol)", "a": "die Bäume · <code>bóimə</code>" },
+        { "q": "der Traum (sueño)", "a": "die Träume · <code>tróimə</code>" },
+        { "q": "der Raum (sala)", "a": "die Räume · <code>róimə</code>" },
+        { "q": "der Bauch (barriga)", "a": "die Bäuche · <code>bóiçə</code>" },
+        { "q": "die Laus (piojo)", "a": "die Läuse · <code>lói<u>s</u>ə</code>" },
+        { "q": "der Zaun (valla)", "a": "die Zäune · <code>tsóinə</code>" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la pronunciación",
+      "title_de": "Korrigiere die Aussprache",
+      "icon": "🩹",
+      "es": "Cada pronunciación figurada tiene un fallo. Escríbela bien.",
+      "de": "Jede Aussprache hat einen Fehler. Korrigiere sie.",
+      "items": [
+        { "q": "mein → <code>méin</code>", "a": "main" },
+        { "q": "Bier → <code>bíer</code>", "a": "biia" },
+        { "q": "heute → <code>éute</code>", "a": "hóitə" },
+        { "q": "Euro → <code>éuro</code>", "a": "óiro" },
+        { "q": "Wien (Viena) → <code>vain</code>", "a": "viin (vain es Wein, vino)" },
+        { "q": "Häuser → <code>háuser</code>", "a": "hói<u>s</u>a" },
+        { "q": "Liebe → <code>liébe</code>", "a": "líibə" },
+        { "q": "neun (nueve) → <code>nain</code>", "a": "noin (nain es nein, no)" }
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "¿Cómo se escribe?",
+      "title_de": "Wie schreibt man das?",
+      "icon": "🔤",
+      "es": "Escribe la palabra alemana que suena así. Los sustantivos, con mayúscula.",
+      "de": "Schreib das Wort.",
+      "items": [
+        { "q": "<code>vain</code> (vino)", "a": "Wein" },
+        { "q": "<code>fiia</code> (cuatro)", "a": "vier" },
+        { "q": "<code>noin</code> (nueve)", "a": "neun" },
+        { "q": "<code>hói<u>s</u>a</code> (casas)", "a": "Häuser" },
+        { "q": "<code>líibə</code> (amor)", "a": "Liebe" },
+        { "q": "<code>frau</code> (mujer)", "a": "Frau" }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez.",
+      "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        { "q": "Mein Wein!", "say": "main vain" },
+        { "q": "Nein, neun!", "say": "nain, noin" },
+        { "q": "Wie viel?", "say": "vii fiil" },
+        { "q": "Heute nicht.", "say": "hóitə niçt" },
+        { "q": "Drei Bier, bitte.", "say": "drai biia, bítə" },
+        { "q": "Die Frau kauft ein Auto.", "say": "dii frau kauft ain áuto" },
+        { "q": "Ich liebe Wien.", "say": "iç líibə viin" },
+        { "q": "Neue Häuser sind teuer.", "say": "nóiə hói<u>s</u>a <u>s</u>int tóia" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán (los sustantivos, con su artículo). Después dilo en voz alta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        { "q": "dos", "a": "zwei (<code>tsvai</code>)" },
+        { "q": "la cerveza", "a": "das Bier (<code>das biia</code>)" },
+        { "q": "hoy", "a": "heute (<code>hóitə</code>)" },
+        { "q": "la casa", "a": "das Haus (<code>das haus</code>)" },
+        { "q": "cuatro", "a": "vier (<code>fiia</code>)" },
+        { "q": "nueve", "a": "neun (<code>noin</code>)" },
+        { "q": "el amigo", "a": "der Freund (<code>deea froint</code>)" },
+        { "q": "la mujer", "a": "die Frau (<code>dii frau</code>)" },
+        { "q": "el vino", "a": "der Wein (<code>deea vain</code>)" },
+        { "q": "nuevo", "a": "neu (<code>noi</code>)" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de diptongos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 palabras. Dila en voz alta cada vez que encuentres una: ¿ai, ii, oi o au?",
+      "de": "Finde 10 Wörter.",
+      "words": ["Wein", "Bier", "Haus", "Frau", "heute", "Euro", "Liebe", "Auto", "Maus", "Freund"],
+      "clues": ["Wein · vino", "Bier · cerveza", "Haus · casa", "Frau · mujer", "heute · hoy", "Euro · euro", "Liebe · amor", "Auto · coche", "Maus · ratón", "Freund · amigo"]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y caza los diptongos",
+      "title_de": "Lies und finde die Diphthonge",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Jonas geht nach Wien",
+      "text": [
+        "Jonas hat eine neue Arbeit in Wien. Er feiert mit Mehmet: zwei Bier im Späti.",
+        "Im Mai fliegt Jonas nach Wien. Lena und Sophie kaufen ihm ein Buch über Österreich. Heute ist Jonas glücklich, aber auch ein bisschen traurig."
+      ],
+      "items": [
+        { "q": "¿Dónde está el trabajo nuevo de Jonas?", "a": "En Viena (Wien, <code>viin</code>)." },
+        { "q": "Escribe 3 palabras del texto con <code>ai</code>.", "a": "eine, Arbeit, feiert, zwei, Mai, ein, Österreich (tres cualesquiera)." },
+        { "q": "Escribe las 2 palabras del texto con <code>oi</code>.", "a": "neue y heute." },
+        { "q": "Jonas lo celebra con cerveza.", "tf": true, "a": true },
+        { "q": "Jonas vuela a Viena en junio.", "tf": true, "a": false },
+        { "q": "En «Wien» la ie suena <code>ii</code>.", "tf": true, "a": true }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe 3 frases tuyas con palabras de esta ficha. Léelas en voz alta y grábate.",
+      "de": "Schreib drei Sätze und nimm dich auf.",
+      "items": [
+        { "q": "Pide algo de beber (Bier, Wein…) con un número.", "lines": 2, "a": "Ej.: Zwei Bier, bitte." },
+        { "q": "Una frase con heute.", "lines": 2, "a": "Ej.: Heute kaufe ich ein Auto." },
+        { "q": "Una frase con una pareja trampa: Wein/Wien o nein/neun.", "lines": 2, "a": "Ej.: Ich trinke Wein in Wien." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Digo <b>ei</b> como <code>ai</code>: mein, drei, Wein.", "de": "Ich spreche ei wie ai." },
+    { "es": "Sé que <b>ie</b> es una i larga: Liebe = <code>líibə</code>.", "de": "ie ist ein langes i." },
+    { "es": "Digo <b>eu</b> y <b>äu</b> como <code>oi</code>: heute, Häuser.", "de": "eu und äu klingen wie oi." },
+    { "es": "No confundo Wein 🍷 con Wien 🏰, ni nein con neun.", "de": "Ich verwechsle Wein und Wien nicht." },
+    { "es": "Uso el truco: <b>manda la segunda letra</b>.", "de": "Ich kenne den Trick mit dem zweiten Buchstaben." },
+    { "es": "Sé decir Familie: <code>famíiliə</code>.", "de": "Ich kann Familie richtig sagen." }
+  ]
+}

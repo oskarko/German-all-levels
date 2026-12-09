@@ -1,0 +1,577 @@
+{
+  "id": "A2-07",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "DURCH, FÜR, <em>GEGEN</em>…",
+  "file_title": "durch für gegen",
+  "subtitle": "Präpositionen mit Akkusativ · siempre con acusativo",
+  "icon": "🐶",
+  "map": {
+    "center": "Tras <b>durch, ohne, gegen, für, um</b> (y bis, entlang) va <mark>siempre el acusativo</mark>: für <der>den Chef</der>.",
+    "listen": "ohne dich",
+    "nodes": [
+      { "title": "El truco DOGFU", "icon": "🐶", "color": "blue", "chips": ["Durch", "Ohne", "Gegen", "Für", "Um"], "after": "+ <b>bis</b> y <b>entlang</b>: siempre acusativo" },
+      { "title": "Solo cambia der", "icon": "🔵", "color": "purple", "rows": [["<der>der</der> → <der>den</der>", "für <der>den Chef</der>"], ["<die>die</die> · <das>das</das> · <pl>die</pl>", "¡no cambian!"], ["ich → <b>mich</b>", "für mich"]] },
+      { "title": "¿Qué significan?", "icon": "🗺️", "color": "green", "rows": [["durch", "a través de"], ["für", "para, por"], ["gegen", "contra"], ["ohne", "sin"], ["um", "alrededor de"]] },
+      { "title": "Contracciones", "icon": "🧩", "color": "orange", "chips": ["fürs", "durchs", "ums"], "after": "für + das = <b>fürs</b> (y el famoso <b>ins</b> → A2-08)" },
+      { "title": "Tiempo", "icon": "⏳", "color": "pink", "items": ["<b>für</b> zwei Wochen: duración prevista", "<b>gegen</b> acht: hacia las ocho", "<b>um</b> acht: a las ocho en punto"] },
+      { "title": "bis y entlang", "icon": "🛤️", "color": "teal", "html": "<b>bis</b> Montag, bis Berlin: sin artículo. <b>entlang</b> va detrás: <der>den Fluss</der> entlang.", "art": "🚶" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Das ist für <s>der</s> Chef."],
+      "good": ["Das ist für <der>den Chef</der>. 🔵"],
+      "note": "Tras für, el masculino der pasa a den. Femenino, neutro y plural no cambian."
+    },
+    "mini": {
+      "es": "Escribe den, die o das:",
+      "de": "Schreib den, die oder das.",
+      "items": [
+        { "q": "🎁 für ___ Chef", "a": "den" },
+        { "q": "☕ ohne ___ Milch", "a": "die" },
+        { "q": "🌲 durch ___ Wald", "a": "den" },
+        { "q": "🏠 um ___ Haus herum", "a": "das" },
+        { "q": "🌳 gegen ___ Baum", "a": "den" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es una preposición con acusativo?",
+      "title_de": "Was sind Präpositionen mit Akkusativ?",
+      "icon": "🔎",
+      "es": "Una <b>preposición</b> es una palabrita como «para», «sin» o «contra». En alemán cada preposición <mark>elige un caso</mark> para lo que va detrás. El <b>acusativo</b> (→ A1-21) es la forma de «lo que recibe la acción»: en «compro <u>el café</u>», el café. Su seña es que <der>der</der> se convierte en <der>den</der>. Hoy aprendes las preposiciones que piden <b>siempre</b> acusativo: <b>durch, ohne, gegen, für, um</b>, más <b>bis</b> y <b>entlang</b>.",
+      "de": "Nach durch, ohne, gegen, für, um, bis und entlang steht immer der Akkusativ.",
+      "formula": ["für + *den* Chef", "ohne + *die* Milch", "durch + *das* Haus"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · DOGFU: las cinco fijas",
+      "title_de": "DOGFU: immer Akkusativ",
+      "icon": "🐶",
+      "color": "blue",
+      "es": "Junta las iniciales: <b>D</b>urch, <b>O</b>hne, <b>G</b>egen, <b>F</b>ür, <b>U</b>m = <mark>DOGFU</mark>, un perro (dog) que hace kung fu 🥋. Detrás de ellas va <b>siempre</b> acusativo, sin excepciones y sin pensar si hay movimiento o no. Añade dos más: <b>bis</b> (hasta) y <b>entlang</b> (a lo largo de).",
+      "de": "Durch, ohne, gegen, für, um (DOGFU), dazu bis und entlang: immer Akkusativ.",
+      "formula": ["D + O + G + F + U → *Akkusativ*"],
+      "examples": [
+        { "de": "durch <der>den Park</der>", "say": "durç deen park", "es": "a través del parque", "icon": "🌳" },
+        { "de": "ohne <die>die Brille</die>", "say": "óonə dii brílə", "es": "sin las gafas", "icon": "👓" },
+        { "de": "gegen <der>den Wind</der>", "say": "guéeguən deen vint", "es": "contra el viento", "icon": "🌬️" },
+        { "de": "für <das>das Kind</das>", "say": "füüa das kint", "es": "para el niño", "icon": "🧒" },
+        { "de": "um <der>den Tisch</der> herum", "say": "um deen tish herúm", "es": "alrededor de la mesa", "icon": "🍽️" },
+        { "de": "bis Freitag", "say": "bis fráitaak", "es": "hasta el viernes", "icon": "📅" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Solo cambia el masculino",
+      "title_de": "Nur maskulin ändert sich",
+      "icon": "🔵",
+      "color": "purple",
+      "es": "Buena noticia: en acusativo <mark>solo cambia el masculino</mark>. <der>der</der> → <der>den</der>, ein → <b>einen</b>, mein → <b>meinen</b>, kein → <b>keinen</b>. El femenino (<die>die</die>, eine), el neutro (<das>das</das>, ein) y el plural (<pl>die</pl>) se quedan igual. Así que la pregunta clave es: ¿es <b>der</b>? Entonces, <b>-en</b>.",
+      "de": "Im Akkusativ ändert sich nur das Maskulinum: der → den, ein → einen.",
+      "formula": ["der Bruder → für *meinen* Bruder", "die Stadt → durch *die* Stadt", "das Auto → ohne *das* Auto"],
+      "examples": [
+        { "de": "für <der>meinen Bruder</der>", "say": "füüa máinən brúuda", "es": "para mi hermano", "icon": "👦" },
+        { "de": "ohne <der>einen Euro</der>", "say": "óonə áinən óiro", "es": "sin un euro", "icon": "💶" },
+        { "de": "durch <die>die Stadt</die>", "say": "durç dii shtat", "es": "por la ciudad", "icon": "🏙️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Pronombres: mich, dich, ihn",
+      "title_de": "Pronomen: mich, dich, ihn",
+      "icon": "👉",
+      "color": "red",
+      "es": "Con pronombres también va el acusativo: <b>mich</b> (mí), <b>dich</b> (ti), <b>ihn</b> (él), <b>sie</b> (ella), <b>es</b>, <b>uns</b> (nosotros), <b>euch</b> (vosotros), <b>sie</b> (ellos) y <b>Sie</b> (usted). Ojo, que en español decimos «para <u>mí</u>» y apetece soltar <s>für mir</s>: ¡es <b>für mich</b>! Tabla completa de pronombres en → A2-10.",
+      "de": "Auch Pronomen stehen im Akkusativ: für mich, ohne dich, gegen ihn.",
+      "formula": ["für + *mich*", "ohne + *dich*", "gegen + *ihn*"],
+      "examples": [
+        { "de": "Ist der Kaffee für mich?", "say": "ist deea káfe füüa miç?", "es": "¿El café es para mí?", "icon": "☕" },
+        { "de": "Ohne dich ist es langweilig.", "say": "óonə diç ist es lángvailiç", "es": "Sin ti es aburrido.", "icon": "🥱" },
+        { "de": "Ich habe nichts gegen ihn.", "say": "iç háabə niçts guéeguən iin", "es": "No tengo nada contra él.", "icon": "🤷" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · durch y um … herum",
+      "title_de": "durch und um … herum",
+      "icon": "🌀",
+      "color": "teal",
+      "es": "<b>durch</b> = <mark>a través de, por dentro de</mark>: entras por un lado y sales por el otro (un parque, un túnel, la ciudad). <b>um</b> = <mark>alrededor de</mark>: rodeas algo sin entrar. Para que quede claro se añade <b>herum</b> al final: <i>um <der>den See</der> herum</i>. ¿Y «um acht Uhr»? Es la hora exacta (→ A1-27).",
+      "de": "durch = von einer Seite zur anderen. um … herum = im Kreis um etwas.",
+      "formula": ["durch + *den* Tunnel → por dentro", "um + *den* See + herum → alrededor"],
+      "examples": [
+        { "de": "Der Zug fährt durch <der>den Tunnel</der>.", "say": "deea tsuuk feeat durç deen túnəl", "es": "El tren pasa por el túnel.", "icon": "🚆" },
+        { "de": "Wir laufen um <der>den See</der> herum.", "say": "viia láufən um deen <u>s</u>ee herúm", "es": "Corremos alrededor del lago.", "icon": "🏃" },
+        { "de": "Die Sonne scheint durch <das>das Fenster</das>.", "say": "dii <u>s</u>ónə shaint durç das fénsta", "es": "El sol entra por la ventana.", "icon": "🪟" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · für: para, por… y tiempo",
+      "title_de": "für: Person, Grund, Preis, Zeit",
+      "icon": "🎁",
+      "color": "orange",
+      "es": "<b>für</b> es «para» (un regalo <b>für</b> Lena), «por» en gracias y precios (Danke <b>für</b>…, <b>für</b> 10 Euro) y «a favor de». Con tiempo indica una <mark>duración prevista</mark>: «Ich bin <b>für</b> zwei Wochen in Berlin» (voy a estar dos semanas). Ojo: «desde hace» es <b>seit</b> + dativo (→ A2-06), no für.",
+      "de": "für = Person, Dank, Preis. Mit Zeit: eine geplante Dauer (für zwei Wochen).",
+      "formula": ["für + *Lena* → para Lena", "für + *zwei Wochen* → duración prevista"],
+      "examples": [
+        { "de": "Das Geschenk ist für Lena.", "say": "das guəshénk ist füüa léena", "es": "El regalo es para Lena.", "icon": "🎁" },
+        { "de": "Danke für <die>die Einladung</die>!", "say": "dánkə füüa dii áinlaadung!", "es": "¡Gracias por la invitación!", "icon": "💌" },
+        { "de": "Ich kaufe das Fahrrad für 50 Euro.", "say": "iç káufə das fáaraat füüa fünftsiç óiro", "es": "Compro la bici por 50 euros.", "icon": "🚲" },
+        { "de": "Ich bin für <die>eine Woche</die> in Madrid.", "say": "iç bin füüa áinə vójə in madrít", "es": "Voy a estar una semana en Madrid.", "icon": "✈️" },
+        { "de": "Ich miete das Zimmer für ein Jahr.", "say": "iç míitə das tsíma füüa ain yaa", "es": "Alquilo la habitación por un año.", "icon": "🏠" },
+        { "de": "Bist du für oder gegen den Plan?", "say": "bist duu füüa óoda guéeguən deen plaan?", "es": "¿Estás a favor o en contra del plan?", "icon": "🗳️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · gegen y ohne",
+      "title_de": "gegen und ohne",
+      "icon": "🥊",
+      "color": "red",
+      "es": "<b>gegen</b> = <mark>contra</mark>: un partido (Spanien gegen Deutschland), una medicina (gegen Kopfschmerzen) o chocar con algo. Con la hora significa «hacia las»: gegen acht (→ A1-27). <b>ohne</b> = <mark>sin</mark>, y muchas veces va sin artículo: Kaffee ohne Zucker. <i>Trampa: su contrario, mit, pide dativo (→ A2-06).</i>",
+      "de": "gegen = contra (und ungefähr bei der Uhrzeit). ohne = sin, oft ohne Artikel.",
+      "formula": ["gegen + *einen* Baum", "ohne + Zucker (sin artículo)"],
+      "examples": [
+        { "de": "Jonas fährt gegen <der>einen Baum</der>.", "say": "yóonas feeat guéeguən áinən baum", "es": "Jonas choca contra un árbol.", "icon": "🌳" },
+        { "de": "Die Tablette hilft gegen Kopfschmerzen.", "say": "dii tablétə hilft guéeguən kópfshmertsən", "es": "La pastilla va bien para el dolor de cabeza.", "icon": "💊" },
+        { "de": "Einen Kaffee ohne Zucker, bitte.", "say": "áinən káfe óonə tsúka, bítə", "es": "Un café sin azúcar, por favor.", "icon": "☕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · bis y entlang",
+      "title_de": "bis und entlang",
+      "icon": "🛤️",
+      "color": "green",
+      "es": "<b>bis</b> = <mark>hasta</mark>. Se usa casi siempre <b>sin artículo</b>: bis Montag, bis Berlin, bis morgen. Si hace falta artículo, se le pega otra preposición: bis <b>zum</b> Bahnhof (con zu manda el dativo, → A2-06). <b>entlang</b> = <mark>a lo largo de</mark>, y con acusativo va <b>detrás</b>: <der>den Fluss</der> entlang. <i>Delante lleva genitivo (entlang des Flusses, → B2-08).</i>",
+      "de": "bis meistens ohne Artikel. entlang steht hinter dem Nomen: den Fluss entlang.",
+      "formula": ["bis + Montag", "den Fluss + *entlang*"],
+      "examples": [
+        { "de": "Ich arbeite bis Freitag.", "say": "iç árbaitə bis fráitaak", "es": "Trabajo hasta el viernes.", "icon": "💼" },
+        { "de": "Der Zug fährt nur bis Hamburg.", "say": "deea tsuuk feeat nuua bis hámburk", "es": "El tren solo va hasta Hamburgo.", "icon": "🚉" },
+        { "de": "Wir gehen <der>den Fluss</der> entlang.", "say": "viia guéeən deen flus entláng", "es": "Caminamos a lo largo del río.", "icon": "🏞️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Contracciones: fürs, durchs, ums",
+      "title_de": "Kurzformen: fürs, durchs, ums",
+      "icon": "🧩",
+      "color": "yellow",
+      "es": "Al hablar, la preposición y <das>das</das> se funden en una palabra: für das → <b>fürs</b>, durch das → <b>durchs</b>, um das → <b>ums</b>. Es como nuestro «a + el = al». En la lengua estándar solo pasa con <b>das</b>, no con den ni die. <i>La más famosa es <b>ins</b> (in + das), pero in no es de este grupo: → A2-08.</i>",
+      "de": "für das = fürs, durch das = durchs, um das = ums.",
+      "formula": ["für + das → *fürs*", "durch + das → *durchs*", "um + das → *ums*"],
+      "examples": [
+        { "de": "Danke fürs Essen!", "say": "dánkə füüas ésən!", "es": "¡Gracias por la comida!", "icon": "🍲" },
+        { "de": "Die Katze springt durchs Fenster.", "say": "dii kátsə shpringt durçs fénsta", "es": "El gato salta por la ventana.", "icon": "🐈" },
+        { "de": "Wir gehen ums Haus herum.", "say": "viia guéeən ums haus herúm", "es": "Rodeamos la casa.", "icon": "🏠" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las siete preposiciones de un vistazo",
+      "title_de": "Präpositionen mit Akkusativ auf einen Blick",
+      "icon": "🧭",
+      "head": ["Preposición", "Significa", "Con masculino", "Ejemplo"],
+      "rows": [
+        ["<b>durch</b>", "a través de, por", "durch <der>den Park</der>", "Ich gehe durch den Park."],
+        ["<b>für</b>", "para, por", "für <der>den Chef</der>", "Der Kaffee ist für den Chef."],
+        ["<b>für</b> + tiempo", "duración prevista", "für <der>einen Monat</der>", "Ich bin für einen Monat hier."],
+        ["<b>gegen</b>", "contra", "gegen <der>den Wind</der>", "Wir fahren gegen den Wind."],
+        ["<b>gegen</b> + hora", "hacia las", "—", "Ich komme gegen acht."],
+        ["<b>ohne</b>", "sin", "ohne <der>meinen Schlüssel</der>", "Jonas kommt ohne seinen Schlüssel."],
+        ["<b>um</b> (… herum)", "alrededor de", "um <der>den See</der> herum", "Wir laufen um den See herum."],
+        ["<b>bis</b>", "hasta", "(sin artículo)", "Bis Montag!"],
+        ["<b>entlang</b> (detrás)", "a lo largo de", "<der>den Fluss</der> entlang", "Wir gehen den Fluss entlang."]
+      ],
+      "note": "Femenino, neutro y plural no cambian: für die Mutter, für das Kind, für die Kinder. Pronombres: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+      "note_de": "Nur maskulin ändert sich: der → den, ein → einen."
+    },
+    {
+      "t": "vocab",
+      "title": "Por dónde, contra qué, para quién",
+      "title_de": "Wörter für heute",
+      "icon": "🏞️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Park</der>, -s", "es": "el parque", "icon": "🌳", "say": "deea park" },
+        { "de": "<der>der Wald</der>, ¨-er", "es": "el bosque", "icon": "🌲", "say": "deea valt" },
+        { "de": "<der>der Fluss</der>, ¨-e", "es": "el río", "icon": "🏞️", "say": "deea flus" },
+        { "de": "<der>der See</der>, -n", "es": "el lago", "icon": "🏊", "say": "deea <u>s</u>ee" },
+        { "de": "<der>der Tunnel</der>, -", "es": "el túnel", "icon": "🚇", "say": "deea túnəl" },
+        { "de": "<der>der Baum</der>, ¨-e", "es": "el árbol", "icon": "🌳", "say": "deea baum" },
+        { "de": "<der>der Wind</der>, -e", "es": "el viento", "icon": "🌬️", "say": "deea vint" },
+        { "de": "<der>der Zucker</der>", "es": "el azúcar", "icon": "🍬", "say": "deea tsúka" },
+        { "de": "<die>die Stadt</die>, ¨-e", "es": "la ciudad", "icon": "🏙️", "say": "dii shtat" },
+        { "de": "<die>die Brille</die>, -n", "es": "las gafas", "icon": "👓", "say": "dii brílə" },
+        { "de": "<das>das Geschenk</das>, -e", "es": "el regalo", "icon": "🎁", "say": "das guəshénk" },
+        { "de": "<pl>die Kopfschmerzen</pl> (pl.)", "es": "el dolor de cabeza", "icon": "🤕", "say": "dii kópfshmertsən" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "mit frente a ohne",
+      "title_de": "mit oder ohne?",
+      "es": "Son contrarios, pero cada uno pide un caso distinto. ¡No los mezcles!",
+      "de": "mit + Dativ, ohne + Akkusativ.",
+      "cols": [
+        { "head": "mit + dativo (→ A2-06)", "color": "purple", "items": ["mit <b>dem</b> Chef", "mit <b>einem</b> Freund", "mit <b>mir</b>", "Kaffee mit Milch"] },
+        { "head": "ohne + acusativo", "color": "blue", "items": ["ohne <der>den Chef</der>", "ohne <der>einen Freund</der>", "ohne <b>mich</b>", "Kaffee ohne Milch"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich gehe jeden Tag durch <der>den Park</der>.", "say": "iç guéeə yéedən taak durç deen park", "es": "Paso por el parque todos los días.", "icon": "🌳" },
+        { "de": "Der Kaffee ist für dich, Lena.", "say": "deea káfe ist füüa diç, léena", "es": "El café es para ti, Lena.", "icon": "☕" },
+        { "de": "Jonas geht nie ohne sein Handy aus dem Haus.", "say": "yóonas gueet nii óonə <u>s</u>ain héndi aus deem haus", "es": "Jonas nunca sale de casa sin el móvil.", "icon": "📱" },
+        { "de": "Wir sitzen um <der>den Tisch</der> herum.", "say": "viia <u>s</u>ítsən um deen tish herúm", "es": "Estamos sentados alrededor de la mesa.", "icon": "🍽️" },
+        { "de": "Ich habe nichts gegen <die>die Idee</die>.", "say": "iç háabə niçts guéeguən dii idée", "es": "No tengo nada contra la idea.", "icon": "💡" },
+        { "de": "Herr Weber kommt gegen zehn Uhr.", "say": "her véeba komt guéeguən tseen uua", "es": "El señor Weber viene hacia las diez.", "icon": "🕙" },
+        { "de": "Einen Döner ohne Zwiebeln, bitte!", "say": "áinən dööna óonə tsvíibəln, bítə!", "es": "¡Un döner sin cebolla, por favor!", "icon": "🥙" },
+        { "de": "Frau Schmidt ist gegen <der>den Lärm</der>.", "say": "frau shmit ist guéeguən deen lerm", "es": "La señora Schmidt está en contra del ruido.", "icon": "🔇" },
+        { "de": "Die Blumen sind für <die>meine Mutter</die>.", "say": "dii blúumən <u>s</u>int füüa máinə múta", "es": "Las flores son para mi madre.", "icon": "💐" },
+        { "de": "Danke fürs Zuhören!", "say": "dánkə füüas tsúuhöörən!", "es": "¡Gracias por escuchar!", "icon": "👂" },
+        { "de": "Wir fahren mit dem Rad <der>den Fluss</der> entlang.", "say": "viia fáarən mit deem raat deen flus entláng", "es": "Vamos en bici a lo largo del río.", "icon": "🚲" },
+        { "de": "Bis morgen, Sophie!", "say": "bis mórguən, <u>s</u>ofíi!", "es": "¡Hasta mañana, Sophie!", "icon": "👋" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        { "bad": "für der Chef", "good": "für <der>den Chef</der>", "why": "für pide acusativo: der pasa a den.", "why_de": "für + Akkusativ: der → den." },
+        { "bad": "Das ist für mir.", "good": "Das ist für <b>mich</b>.", "why": "«Para mí» tienta con mir, pero mir es dativo. Con für: mich.", "why_de": "für + mich, nicht mir." },
+        { "bad": "ohne dem Handy", "good": "ohne <das>das Handy</das>", "why": "Su contrario mit lleva dativo, pero ohne pide acusativo.", "why_de": "mit + Dativ, aber ohne + Akkusativ." },
+        { "bad": "Jonas fährt gegen einem Baum.", "good": "Jonas fährt gegen <der>einen Baum</der>.", "why": "gegen es de DOGFU: einen, no einem.", "why_de": "gegen + Akkusativ: einen." },
+        { "bad": "Wir sitzen um dem Tisch herum.", "good": "Wir sitzen um <der>den Tisch</der> herum.", "why": "um es acusativo aunque no haya movimiento.", "why_de": "um + Akkusativ, auch ohne Bewegung." },
+        { "bad": "Ich lerne für drei Jahre Deutsch.", "good": "Ich lerne <b>seit</b> drei Jahren Deutsch.", "why": "«Desde hace» es seit + dativo (→ A2-06). für + tiempo es una duración prevista.", "why_de": "seit = desde hace; für = geplante Dauer." },
+        { "bad": "Wir gehen entlang den Fluss.", "good": "Wir gehen <der>den Fluss</der> entlang.", "why": "Con acusativo, entlang va detrás del sustantivo.", "why_de": "entlang steht nach dem Nomen." },
+        { "bad": "bis der Montag", "good": "bis Montag", "why": "bis va casi siempre sin artículo.", "why_de": "bis meistens ohne Artikel." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo acertar el caso",
+      "title_de": "So findest du den richtigen Kasus",
+      "color": "orange",
+      "items": [
+        { "es": "Mira la preposición: ¿es de <b>DOGFU</b>, o bis o entlang? Entonces, <mark>acusativo</mark>, sin más preguntas.", "de": "Ist die Präposition durch, ohne, gegen, für, um, bis oder entlang?" },
+        { "es": "Busca el género del sustantivo: <der>der</der>, <die>die</die>, <das>das</das> o plural.", "de": "Welches Genus hat das Nomen?" },
+        { "es": "Solo si es <b>der</b>, cambia: den, einen, meinen, keinen.", "de": "Nur maskulin: der → den, ein → einen." },
+        { "es": "¿Es un pronombre? ich → mich, du → dich, er → ihn, wir → uns.", "de": "Pronomen: mich, dich, ihn, uns …" },
+        { "es": "¿Va <das>das</das> detrás? Al hablar, júntalos: fürs, durchs, ums.", "de": "für das → fürs, durch das → durchs, um das → ums." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Un regalo para Lena",
+      "title_de": "Ein Geschenk für Lena",
+      "lines": [
+        { "who": "Jonas", "de": "Hast du ein Geschenk für Lena? Sie hat morgen Geburtstag.", "say": "hast duu ain guəshénk füüa léena? <u>s</u>ii hat mórguən guəbúuatstaak", "es": "¿Tienes un regalo para Lena? Mañana es su cumpleaños." },
+        { "who": "Tú", "de": "Ja, Schokolade! Und du?", "say": "yaa, shokoláadə! unt duu?", "es": "¡Sí, chocolate! ¿Y tú?" },
+        { "who": "Jonas", "de": "Oh nein! Ich habe nichts für sie.", "say": "oo nain! iç háabə niçts füüa <u>s</u>ii", "es": "¡Oh, no! No tengo nada para ella." },
+        { "who": "Tú", "de": "Kein Problem. Der Blumenladen ist gleich um die Ecke.", "say": "kain probléem. deea blúumənlaadən ist glaiç um dii ékə", "es": "No pasa nada. La floristería está a la vuelta de la esquina." },
+        { "who": "Jonas", "de": "Super! Wir gehen durch den Park, das ist schneller.", "say": "<u>s</u>úupa! viia guéeən durç deen park, das ist shnéla", "es": "¡Genial! Vamos por el parque, es más rápido." },
+        { "who": "Tú", "de": "Okay. Aber nicht ohne Jacke, es ist kalt!", "say": "okée. áaba niçt óonə yákə, es ist kalt!", "es": "Vale. Pero no sin chaqueta, ¡hace frío!" },
+        { "who": "Jonas", "de": "Und wann ist die Party?", "say": "unt van ist dii páati?", "es": "¿Y cuándo es la fiesta?" },
+        { "who": "Tú", "de": "Gegen acht. Und bitte ohne Verspätung, Jonas! 😅", "say": "guéeguən ajt. unt bítə óonə feashpéetung, yóonas!", "es": "Hacia las ocho. ¡Y sin retraso, por favor, Jonas!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El perro karateca DOGFU",
+      "title_de": "Der Kung-Fu-Hund DOGFU",
+      "es": "Imagina un perro 🐶 que hace kung fu y lleva un collar azul con la palabra <b>DEN</b>. Salta <b>durch</b> la ventana, entra <b>ohne</b> miedo, pelea <b>gegen</b> el ladrón, lo hace todo <b>für</b> su dueño y da vueltas <b>um</b> la casa. Sus dos cachorros se llaman <b>Bis</b> y <b>Entlang</b>. Y el collar recuerda la regla: solo cambia el masculino, der → <der>den</der>.",
+      "de": "DOGFU = durch, ohne, gegen, für, um. Dazu bis und entlang. Immer Akkusativ!"
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Rodea la forma correcta",
+      "title_de": "Kreise die richtige Form ein",
+      "icon": "⭕",
+      "es": "Todas son preposiciones con acusativo. Rodea la forma correcta.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Ich gehe durch [den|dem|der] Park.", "a": "den" },
+        { "q": "Das Geschenk ist für [mir|mich|ich].", "a": "mich" },
+        { "q": "Ich gehe nie ohne [den|dem|der] Schlüssel aus dem Haus.", "a": "den" },
+        { "q": "Jonas fährt gegen [einem|einen|ein] Baum.", "a": "einen" },
+        { "q": "Wir sitzen um [den|dem] Tisch herum.", "a": "den" },
+        { "q": "Die Blumen sind für [meiner|meine|meinem] Mutter.", "a": "meine" },
+        { "q": "Ich habe nichts gegen [ihm|ihn|er].", "a": "ihn" },
+        { "q": "Wir laufen [den Fluss entlang|entlang dem Fluss].", "a": "den Fluss entlang" },
+        { "q": "Ohne [dich|dir|du] ist die WG langweilig.", "a": "dich" },
+        { "q": "Danke [fürs|für dem] Essen!", "a": "fürs" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Acusativo o dativo?",
+      "title_de": "Akkusativ oder Dativ?",
+      "icon": "🗂️",
+      "es": "Clasifica las preposiciones. Las de dativo las viste en → A2-06.",
+      "de": "Sortiere die Präpositionen.",
+      "cats": [
+        { "name": "🐶 siempre acusativo", "words": ["durch", "ohne", "gegen", "für", "um", "bis", "entlang"] },
+        { "name": "🟣 siempre dativo", "words": ["aus", "bei", "mit", "nach", "seit", "von", "zu"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada expresión con su traducción.",
+      "de": "Verbinde die Ausdrücke.",
+      "pairs": [
+        ["durch den Tunnel", "por el túnel"],
+        ["für meinen Bruder", "para mi hermano"],
+        ["gegen den Wind", "contra el viento"],
+        ["ohne Zucker", "sin azúcar"],
+        ["um den See herum", "alrededor del lago"],
+        ["bis Freitag", "hasta el viernes"],
+        ["den Fluss entlang", "a lo largo del río"],
+        ["gegen acht Uhr", "hacia las ocho"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El artículo en acusativo",
+      "title_de": "Der Artikel im Akkusativ",
+      "icon": "✏️",
+      "es": "Completa con el artículo en acusativo. Entre paréntesis tienes el artículo del diccionario.",
+      "de": "Ergänze den Artikel im Akkusativ.",
+      "bank": ["den", "die", "das", "einen", "eine", "ein"],
+      "items": [
+        { "q": "Der Kaffee ist für ___ Chef. <i>(der)</i>", "a": "den" },
+        { "q": "Wir fahren durch ___ Stadt. <i>(die)</i>", "a": "die" },
+        { "q": "Die Katze springt durch ___ Fenster. <i>(das)</i>", "a": "das" },
+        { "q": "Ich kaufe Blumen für ___ Freund. <i>(ein)</i>", "a": "einen" },
+        { "q": "Lena geht nie ohne ___ Brille. <i>(die)</i>", "a": "die" },
+        { "q": "Wir laufen um ___ See herum. <i>(der)</i>", "a": "den" },
+        { "q": "Das Auto fährt gegen ___ Wand. <i>(die)</i>", "a": "die" },
+        { "q": "Ich suche ein Geschenk für ___ Kind. <i>(ein)</i>", "a": "ein" },
+        { "q": "Der Bus fährt durch ___ Tunnel. <i>(der)</i>", "a": "den" },
+        { "q": "Ich bin für ___ Woche in Berlin. <i>(eine)</i>", "a": "eine" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Para mí, sin ti",
+      "title_de": "Für mich, ohne dich",
+      "icon": "👉",
+      "es": "Completa con el pronombre en acusativo.",
+      "de": "Ergänze das Pronomen im Akkusativ.",
+      "bank": ["mich", "dich", "ihn", "sie", "uns", "euch", "Sie"],
+      "items": [
+        { "q": "Ist das Geschenk für ___? <i>(yo)</i>", "a": "mich" },
+        { "q": "Ohne ___ gehe ich nicht zur Party. <i>(tú)</i>", "a": "dich" },
+        { "q": "Herr Weber? Ich habe nichts gegen ___. <i>(él)</i>", "a": "ihn" },
+        { "q": "Die Blumen sind für Lena. Sie sind für ___. <i>(ella)</i>", "a": "sie" },
+        { "q": "Jonas macht das Frühstück für ___. <i>(nosotros)</i>", "a": "uns" },
+        { "q": "Kinder, das Eis ist für ___! <i>(vosotros)</i>", "a": "euch" },
+        { "q": "Herr Weber, dieser Brief ist für ___. <i>(usted)</i>", "a": "Sie" },
+        { "q": "Die Kinder spielen. Wir sitzen um ___ herum. <i>(ellos)</i>", "a": "sie" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Qué preposición?",
+      "title_de": "Welche Präposition?",
+      "icon": "🤔",
+      "es": "Rodea la preposición que tiene sentido.",
+      "de": "Kreise die passende Präposition ein.",
+      "items": [
+        { "q": "Der Zug fährt [durch|ohne|für] den Tunnel.", "a": "durch" },
+        { "q": "Ich trinke Kaffee [gegen|ohne|um] Zucker.", "a": "ohne" },
+        { "q": "Die Tablette hilft [gegen|für|durch] Kopfschmerzen.", "a": "gegen" },
+        { "q": "Danke [ohne|für|gegen] die Blumen!", "a": "für" },
+        { "q": "Wir sitzen [durch|um|für] den Tisch herum.", "a": "um" },
+        { "q": "Spanien spielt heute [gegen|ohne|durch] Deutschland.", "a": "gegen" },
+        { "q": "Ich arbeite [bis|um|durch] Freitag, dann habe ich Urlaub.", "a": "bis" },
+        { "q": "Die Sonne scheint [durch|gegen|ohne] das Fenster.", "a": "durch" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Pasa cada forma al acusativo detrás de für y de ohne.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Nominativo", "für + …", "ohne + …", "Español"],
+      "rows": [
+        ["der Chef", "?für den Chef", "?ohne den Chef", "el jefe"],
+        ["ein Freund", "?für einen Freund", "?ohne einen Freund", "un amigo"],
+        ["die Mutter", "?für die Mutter", "?ohne die Mutter", "la madre"],
+        ["das Kind", "?für das Kind", "?ohne das Kind", "el niño"],
+        ["die Kinder", "?für die Kinder", "?ohne die Kinder", "los niños"],
+        ["mein Bruder", "?für meinen Bruder", "?ohne meinen Bruder", "mi hermano"],
+        ["ich", "?für mich", "?ohne mich", "yo"],
+        ["er", "?für ihn", "?ohne ihn", "él"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Tras für, gegen y ohne va siempre acusativo.", "a": true },
+        { "q": "En acusativo, die cambia a den.", "a": false, "why": "solo cambia el masculino: der → den" },
+        { "q": "«Para mí» se dice für mir.", "a": false, "why": "für mich" },
+        { "q": "Con um, el acusativo solo se usa si hay movimiento.", "a": false, "why": "DOGFU es acusativo siempre, con o sin movimiento" },
+        { "q": "fürs es la contracción de für + das.", "a": true },
+        { "q": "«Ich bin für zwei Wochen in Berlin» habla de una duración prevista.", "a": true },
+        { "q": "mit y ohne piden el mismo caso.", "a": false, "why": "mit + dativo, ohne + acusativo" },
+        { "q": "Con acusativo, entlang va detrás del sustantivo.", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cambia por un pronombre",
+      "title_de": "Ersetze durch ein Pronomen",
+      "icon": "🔁",
+      "es": "Sustituye la parte subrayada por mich, dich, ihn, sie, es, uns…",
+      "de": "Ersetze das Nomen durch ein Pronomen.",
+      "items": [
+        { "q": "Das Geschenk ist für <u>den Chef</u>.", "a": "Das Geschenk ist für ihn." },
+        { "q": "Ich gehe nicht ohne <u>Lena</u>.", "a": "Ich gehe nicht ohne sie." },
+        { "q": "Wir haben nichts gegen <u>den Nachbarn</u>.", "a": "Wir haben nichts gegen ihn." },
+        { "q": "Die Schokolade ist für <u>die Kinder</u>.", "a": "Die Schokolade ist für sie." },
+        { "q": "Wir gehen ohne <u>dich und Jonas</u>.", "a": "Wir gehen ohne euch." },
+        { "q": "Der Kuchen ist für <u>Jonas und mich</u>.", "a": "Der Kuchen ist für uns." },
+        { "q": "Wir feiern ohne <u>Herrn Weber</u>.", "a": "Wir feiern ohne ihn." },
+        { "q": "Das Bier ist für <u>Sophie</u>.", "a": "Das Bier ist für sie." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. Recuerda: el verbo va en segunda posición.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "den / Ich / Park / durch / gehe", "a": "Ich gehe durch den Park." },
+        { "q": "für / ist / Der / dich / Kaffee", "a": "Der Kaffee ist für dich." },
+        { "q": "ohne / Jonas / kommt / Schlüssel / seinen", "a": "Jonas kommt ohne seinen Schlüssel." },
+        { "q": "gegen / komme / Ich / acht", "a": "Ich komme gegen acht." },
+        { "q": "den / entlang / Wir / Fluss / gehen", "a": "Wir gehen den Fluss entlang." },
+        { "q": "herum / sitzen / Tisch / den / um / Wir", "a": "Wir sitzen um den Tisch herum." },
+        { "q": "Freitag / du / bis / Arbeitest / ?", "a": "Arbeitest du bis Freitag?" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Das Geschenk ist für der Chef.", "a": "Das Geschenk ist für den Chef." },
+        { "q": "Ist der Kaffee für mir?", "a": "Ist der Kaffee für mich?" },
+        { "q": "Ich gehe nie ohne dem Handy aus dem Haus.", "a": "Ich gehe nie ohne das Handy aus dem Haus." },
+        { "q": "Wir laufen durch dem Wald.", "a": "Wir laufen durch den Wald." },
+        { "q": "Jonas fährt gegen einem Baum.", "a": "Jonas fährt gegen einen Baum." },
+        { "q": "Ich habe nichts gegen er.", "a": "Ich habe nichts gegen ihn." },
+        { "q": "Wir gehen entlang den Fluss.", "a": "Wir gehen den Fluss entlang." },
+        { "q": "Bis der Montag, Lena!", "a": "Bis Montag, Lena!" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa: ¿es der? Entonces, den.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "El regalo es para mi hermano.", "a": "Das Geschenk ist für meinen Bruder." },
+        { "q": "Un café sin azúcar, por favor.", "a": "Einen Kaffee ohne Zucker, bitte." },
+        { "q": "Paseamos por el parque. <i>(spazieren gehen)</i>", "a": "Wir gehen durch den Park spazieren. (También: Wir gehen im Park spazieren.)" },
+        { "q": "No tengo nada contra él.", "a": "Ich habe nichts gegen ihn." },
+        { "q": "Voy a estar dos semanas en Múnich.", "a": "Ich bin für zwei Wochen in München. (También sin für: zwei Wochen.)" },
+        { "q": "Llego hacia las nueve.", "a": "Ich komme gegen neun (Uhr)." },
+        { "q": "¡Gracias por la invitación!", "a": "Danke für die Einladung!" },
+        { "q": "¡Hasta el lunes!", "a": "Bis Montag!" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje de Sophie en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht und beantworte die Fragen.",
+      "text_title": "Ein Wochenende in München",
+      "text": [
+        "Hallo! Kommst du am Samstag nach München? Du kannst für zwei Nächte bei mir schlafen.",
+        "Am Samstag gehen wir durch den Englischen Garten und dann die Isar entlang. Am Abend sitzen wir mit Freunden um einen großen Tisch herum im Biergarten.",
+        "Bring bitte eine Jacke mit: Ohne Jacke ist es am Abend kalt! Ich habe ein kleines Geschenk für dich. Bis Samstag! Sophie"
+      ],
+      "items": [
+        { "q": "Puedes dormir dos noches en casa de Sophie.", "tf": true, "a": true },
+        { "q": "El sábado van a cruzar el Englischer Garten.", "tf": true, "a": true },
+        { "q": "Por la noche no hace falta chaqueta.", "tf": true, "a": false, "why": "Ohne Jacke ist es am Abend kalt." },
+        { "q": "Copia del texto las seis preposiciones con acusativo distintas.", "a": "für (zwei Nächte, dich), durch (den Englischen Garten), entlang (die Isar entlang), um (einen großen Tisch herum), ohne (Jacke), bis (Samstag)." },
+        { "q": "¿Por qué es «um einen großen Tisch» y no «um ein großer Tisch»?", "a": "Porque um pide acusativo y Tisch es masculino: ein → einen." },
+        { "q": "¿Qué significa «für zwei Nächte»?", "a": "Una duración prevista: dos noches (por dos noches)." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa DOGFU",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una preposición, di una frase con ella.",
+      "de": "Finde die 10 Wörter.",
+      "words": ["Durch", "Ohne", "Gegen", "Für", "Bis", "Entlang", "Park", "Tunnel", "Geschenk", "Fluss"],
+      "clues": ["durch · a través de", "ohne · sin", "gegen · contra", "für · para", "bis · hasta", "entlang · a lo largo de", "der Park · el parque", "der Tunnel · el túnel", "das Geschenk · el regalo", "der Fluss · el río"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases tuyas con preposiciones DOGFU.",
+      "de": "Schreib eigene Sätze.",
+      "items": [
+        { "q": "¿Para quién compras regalos? Escribe 2 frases con für.", "lines": 2, "a": "Ej.: Ich kaufe Blumen für meine Mutter. Das Buch ist für meinen Bruder." },
+        { "q": "¿Sin qué no sales nunca de casa? Usa ohne.", "lines": 2, "a": "Ej.: Ich gehe nie ohne mein Handy und ohne meinen Schlüssel aus dem Haus." },
+        { "q": "Describe un paseo con durch, um … herum o entlang.", "lines": 2, "a": "Ej.: Ich gehe durch den Park und dann den Fluss entlang." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Me sé el truco DOGFU: durch, ohne, gegen, für, um (+ bis, entlang).", "de": "Ich kenne DOGFU." },
+    { "es": "Sé que solo cambia el masculino: für <der>den Chef</der>, ohne <der>einen Euro</der>.", "de": "Nur maskulin ändert sich: den, einen." },
+    { "es": "Digo für <b>mich</b>, ohne <b>dich</b>, gegen <b>ihn</b>.", "de": "Ich benutze mich, dich, ihn." },
+    { "es": "Distingo um … herum (alrededor) y durch (a través).", "de": "Ich kenne um … herum und durch." },
+    { "es": "Uso für + tiempo para una duración prevista y no la confundo con seit.", "de": "für zwei Wochen ≠ seit zwei Wochen." },
+    { "es": "Pongo entlang detrás y uso fürs, durchs, ums al hablar.", "de": "den Fluss entlang · fürs, durchs, ums." }
+  ]
+}

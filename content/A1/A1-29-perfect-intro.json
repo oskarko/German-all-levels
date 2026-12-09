@@ -1,0 +1,560 @@
+{
+  "id": "A1-29",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "EL <em>PERFEKT</em>",
+  "file_title": "el perfekt",
+  "subtitle": "Das Perfekt · contar lo que has hecho",
+  "icon": "📸",
+  "map": {
+    "center": "Para contar el pasado hablando: <b>haben</b> o <b>sein</b> en posición 2 y el <b>participio al final</b>.",
+    "listen": "Was hast du gemacht",
+    "nodes": [
+      { "title": "haben + participio", "icon": "🍕", "color": "green", "rows": [["Ich habe", "… gegessen"], ["Du hast", "… gemacht"], ["Wir haben", "… gespielt"]], "after": "Casi todos los verbos" },
+      { "title": "La pinza", "icon": "🥪", "color": "blue", "rows": [["habe", "posición 2"], ["gegessen", "al final"]], "after": "Ich habe Pizza gegessen." },
+      { "title": "ge- … -t", "icon": "🛒", "color": "orange", "rows": [["machen", "gemacht"], ["kaufen", "gekauft"], ["arbeiten", "gearbeitet"]], "after": "Los regulares" },
+      { "title": "ge- … -en", "icon": "🧠", "color": "purple", "rows": [["essen", "gegessen"], ["trinken", "getrunken"], ["sehen", "gesehen"]], "after": "De memoria" },
+      { "title": "sein: de A a B", "icon": "🚆", "color": "red", "rows": [["gehen", "bin gegangen"], ["fahren", "bin gefahren"], ["kommen", "bin gekommen"]], "after": "Moverse = sein" },
+      { "title": "Lunes en la oficina", "icon": "☕", "color": "pink", "chips": ["gestern", "am Wochenende", "letzte Woche"], "after": "Was hast du am Wochenende gemacht?", "art": "💬" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich habe nach Köln gefahren.", "Ich habe gegessen Pizza."],
+      "good": ["Ich <b>bin</b> nach Köln gefahren.", "Ich habe Pizza <b>gegessen</b>."],
+      "note": "Si te mueves de A a B, sein. Y el participio siempre va al final."
+    },
+    "mini": {
+      "es": "¿haben o sein? Escribe la forma:",
+      "de": "haben oder sein? Ergänze.",
+      "items": [
+        { "q": "🍕 Ich ___ Pizza gegessen.", "a": "habe" },
+        { "q": "🚆 Ich ___ nach Köln gefahren.", "a": "bin" },
+        { "q": "⚽ Wir ___ Fußball gespielt.", "a": "haben" },
+        { "q": "🎬 Lena ___ ins Kino gegangen.", "a": "ist" },
+        { "q": "💼 Du ___ viel gearbeitet.", "a": "hast" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el Perfekt?",
+      "title_de": "Was ist das Perfekt?",
+      "icon": "🔎",
+      "es": "El lunes en la oficina todo el mundo pregunta lo mismo: <b>Was hast du am Wochenende gemacht?</b> (¿qué hiciste el finde?). Para contar el pasado <b>hablando</b>, el alemán usa casi siempre el <mark>Perfekt</mark>. Se parece a nuestro «he comido»: un verbo ayudante (<b>haben</b> o <b>sein</b>) y un <b>participio</b> (gegessen = comido). La buena noticia: sirve a la vez para «he comido» y para «comí».",
+      "de": "Im Gespräch erzählt man Vergangenes meistens im Perfekt: haben oder sein + Partizip.",
+      "formula": ["Ich *habe* Pizza *gegessen*. → He comido / comí pizza.", "Ich *bin* nach Köln *gefahren*. → He ido / fui a Colonia."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · haben o sein + participio",
+      "title_de": "haben oder sein + Partizip",
+      "icon": "🧩",
+      "color": "green",
+      "es": "El Perfekt tiene dos piezas. La primera es el verbo ayudante, el <b>auxiliar</b>: <mark>haben</mark> para la gran mayoría de verbos y <mark>sein</mark> para los de movimiento (regla 6). Se conjuga como siempre (→ A1-12, A1-14): ich habe, du hast… / ich bin, du bist… La segunda pieza es el <b>participio</b> (gemacht, gegessen), que <mark>no cambia nunca</mark>, diga quien lo diga.",
+      "de": "Perfekt = haben oder sein (konjugiert) + Partizip. Das Partizip bleibt immer gleich.",
+      "formula": ["*haben* + gegessen / gemacht / gearbeitet", "*sein* + gegangen / gefahren / gekommen"],
+      "examples": [
+        { "de": "Ich habe Pizza gegessen.", "say": "iç háabə pítsa gəguésən", "es": "He comido pizza.", "icon": "🍕" },
+        { "de": "Du hast viel gearbeitet.", "say": "du hast fiil gə'árbaitət", "es": "Has trabajado mucho.", "icon": "💼" },
+        { "de": "Lena hat einen Film gesehen.", "say": "léena hat áinən film gə<u>s</u>éeən", "es": "Lena ha visto una película.", "icon": "🎬" },
+        { "de": "Ich bin nach Hause gegangen.", "say": "iç bin naaj háusə gəgáng-ən", "es": "Me he ido a casa.", "icon": "🏠" },
+        { "de": "Jonas ist nach Köln gefahren.", "say": "yóonas ist naaj köln gəfáarən", "es": "Jonas ha ido a Colonia.", "icon": "🚆" },
+        { "de": "Wir sind spät gekommen.", "say": "viia <u>s</u>int shpeet gəkómən", "es": "Hemos llegado tarde.", "icon": "⏰" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · La pinza: posición 2 y final",
+      "title_de": "Die Satzklammer",
+      "icon": "🥪",
+      "color": "blue",
+      "es": "Aquí está la gran diferencia con el español. El auxiliar va en <mark>posición 2</mark>, como cualquier verbo conjugado (→ A1-20), y el participio se va <mark>al final de la frase</mark>, del todo. Todo lo demás (cuándo, qué, dónde) queda en medio, como el relleno de un bocadillo. Nunca digas «Ich habe gegessen Pizza».",
+      "de": "Das Hilfsverb steht auf Position 2, das Partizip ganz am Ende. Dazwischen steht der Rest.",
+      "formula": ["Ich + *habe* + gestern Fußball + *gespielt*.", "Am Samstag + *hat* + Lena Kuchen + *gekauft*."],
+      "examples": [
+        { "de": "Ich habe gestern Fußball gespielt.", "say": "iç háabə guéstan fúusbal gəshpíilt", "es": "Ayer jugué al fútbol.", "icon": "⚽" },
+        { "de": "Am Samstag hat Lena Kuchen gekauft.", "say": "am <u>s</u>ámstaak hat léena kúujən gəkáuft", "es": "El sábado Lena compró pastel.", "icon": "🍰" },
+        { "de": "Wir haben am Abend Spaghetti gekocht.", "say": "viia háabən am áabənt shpaguéti gəkójt", "es": "Por la noche hicimos espaguetis.", "icon": "🍝" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Regulares: ge- + raíz + -t",
+      "title_de": "Regelmäßig: ge- + Stamm + -t",
+      "icon": "🛒",
+      "color": "orange",
+      "es": "Los verbos regulares hacen el participio con una receta fija: quita <b>-en</b> al infinitivo para sacar la raíz, pon <mark>ge-</mark> delante y <mark>-t</mark> detrás. machen → mach → <b>gemacht</b>; kaufen → kauf → <b>gekauft</b>; spielen → spiel → <b>gespielt</b>. La ge- no lleva acento: suena como una «gue» muy floja (gə).",
+      "de": "Regelmäßige Verben: ge- + Stamm + -t. machen → gemacht, kaufen → gekauft.",
+      "formula": ["*ge* + mach + *t* → gemacht", "*ge* + kauf + *t* → gekauft"],
+      "examples": [
+        { "de": "Ich habe Sport gemacht.", "say": "iç háabə shport gəmájt", "es": "He hecho deporte.", "icon": "🏃" },
+        { "de": "Du hast Brot gekauft.", "say": "du hast broot gəkáuft", "es": "Has comprado pan.", "icon": "🥖" },
+        { "de": "Wir haben Karten gespielt.", "say": "viia háabən kártən gəshpíilt", "es": "Hemos jugado a las cartas.", "icon": "🃏" },
+        { "de": "Ich habe Deutsch gelernt.", "say": "iç háabə doich gəlérnt", "es": "He estudiado alemán.", "icon": "📚" },
+        { "de": "Jonas hat Musik gehört.", "say": "yóonas hat mu<u>s</u>íik gəhöört", "es": "Jonas ha escuchado música.", "icon": "🎧" },
+        { "de": "Mehmet hat Suppe gekocht.", "say": "méhmet hat <u>s</u>úpə gəkójt", "es": "Mehmet ha hecho sopa.", "icon": "🍲" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Raíz en -t o -d: ge-…-et",
+      "title_de": "Stamm auf -t/-d: ge-…-et",
+      "icon": "🧱",
+      "color": "yellow",
+      "es": "Igual que en el presente (du arbeitest), si la raíz acaba en <b>-t</b> o <b>-d</b>, metemos una <mark>-e-</mark> para poder pronunciarlo: arbeiten → <b>gearbeitet</b>, warten → <b>gewartet</b>, antworten → <b>geantwortet</b>. Sin esa e, la t se tragaría a la otra.",
+      "de": "Stamm auf -t oder -d: ge- + Stamm + -et. gearbeitet, gewartet, geantwortet.",
+      "formula": ["*ge* + arbeit + *et* → gearbeitet", "*ge* + wart + *et* → gewartet"],
+      "examples": [
+        { "de": "Ich habe bis sechs Uhr gearbeitet.", "say": "iç háabə bis <u>s</u>eks uua gə'árbaitət", "es": "He trabajado hasta las seis.", "icon": "💼" },
+        { "de": "Wir haben eine Stunde gewartet.", "say": "viia háabən áinə shtúndə gəvártət", "es": "Hemos esperado una hora.", "icon": "⏳" },
+        { "de": "Herr Weber hat nicht geantwortet.", "say": "her véeba hat niçt gə'ántvortət", "es": "El señor Weber no ha contestado.", "icon": "📧" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Irregulares: ge- … -en",
+      "title_de": "Unregelmäßig: ge- … -en",
+      "icon": "🧠",
+      "color": "purple",
+      "es": "Muchos verbos muy frecuentes terminan en <mark>-en</mark>, y a veces cambian también la vocal: essen → <b>gegessen</b>, trinken → <b>getrunken</b>, schreiben → <b>geschrieben</b>. Estos hay que <mark>aprenderlos de memoria</mark>, como en español «hecho», «visto» o «escrito». Empieza por los de la tabla y apréndelos siempre con el auxiliar: <i>hat gegessen</i>.",
+      "de": "Unregelmäßige Verben: ge- … -en, oft mit anderem Vokal. Lern sie auswendig!",
+      "formula": ["essen → *gegessen*", "trinken → getr*u*nk*en*"],
+      "examples": [
+        { "de": "Ich habe einen Döner gegessen.", "say": "iç háabə áinən dööna gəguésən", "es": "Me he comido un döner.", "icon": "🥙" },
+        { "de": "Wir haben Kaffee getrunken.", "say": "viia háabən káfe gətrúnkən", "es": "Hemos tomado café.", "icon": "☕" },
+        { "de": "Hast du den Film gesehen?", "say": "hast du deen film gə<u>s</u>éeən?", "es": "¿Has visto la película?", "icon": "🎬" },
+        { "de": "Sophie hat ein Buch gelesen.", "say": "<u>s</u>ofíi hat ain buuj gəlée<u>s</u>ən", "es": "Sophie ha leído un libro.", "icon": "📖" },
+        { "de": "Ich habe lange geschlafen.", "say": "iç háabə láng-ə gəshláafən", "es": "He dormido mucho.", "icon": "😴" },
+        { "de": "Lena hat eine E-Mail geschrieben.", "say": "léena hat áinə íimeil gəshríibən", "es": "Lena ha escrito un correo.", "icon": "✉️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · sein: moverse de A a B",
+      "title_de": "sein: Bewegung von A nach B",
+      "icon": "🚆",
+      "color": "red",
+      "es": "Los verbos que dicen que <mark>te mueves de un sitio a otro</mark> van con <b>sein</b>: gehen (<b>ist gegangen</b>), fahren (<b>ist gefahren</b>), kommen (<b>ist gekommen</b>), fliegen (<b>ist geflogen</b>), laufen (<b>ist gelaufen</b>). Truco: si puedes preguntar «¿adónde?» o «¿de dónde?», piensa en sein. Hay algún otro verbo con sein (bleiben, passieren), pero lo verás en → A2-04.",
+      "de": "Verben der Bewegung von A nach B: Perfekt mit sein. Ich bin gegangen, gefahren, gekommen.",
+      "formula": ["ich *bin* / du *bist* / er *ist* + gegangen", "wir *sind* / ihr *seid* / sie *sind* + gefahren"],
+      "examples": [
+        { "de": "Wir sind ins Kino gegangen.", "say": "viia <u>s</u>int ins kíino gəgáng-ən", "es": "Hemos ido al cine.", "icon": "🍿" },
+        { "de": "Ich bin mit dem Zug gefahren.", "say": "iç bin mit deem tsuuk gəfáarən", "es": "He ido en tren.", "icon": "🚆" },
+        { "de": "Bist du gut nach Hause gekommen?", "say": "bist du guut naaj háusə gəkómən?", "es": "¿Has llegado bien a casa?", "icon": "🏡" },
+        { "de": "Sophie ist nach Madrid geflogen.", "say": "<u>s</u>ofíi ist naaj madrít gəflóogən", "es": "Sophie ha volado a Madrid.", "icon": "✈️" },
+        { "de": "Jonas ist zur Arbeit gelaufen.", "say": "yóonas ist tsuua árbait gəláufən", "es": "Jonas ha ido andando (o corriendo) al trabajo.", "icon": "🏃" },
+        { "de": "Ihr seid spät gekommen!", "say": "iia <u>s</u>ait shpeet gəkómən!", "es": "¡Habéis llegado tarde!", "icon": "😤" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Preguntas en Perfekt",
+      "title_de": "Fragen im Perfekt",
+      "icon": "❓",
+      "color": "pink",
+      "es": "Para preguntar, el <b>auxiliar</b> se pone en primera posición (pregunta de sí o no) o justo detrás de la palabra interrogativa (Was, Wann, Wohin…). El participio, como siempre, <mark>al final</mark>. La pregunta estrella del lunes: <b>Was hast du am Wochenende gemacht?</b>",
+      "de": "Ja/Nein-Frage: Hilfsverb zuerst. W-Frage: W-Wort + Hilfsverb. Das Partizip steht am Ende.",
+      "formula": ["*Hast* du gut *geschlafen*?", "Was *hast* du *gemacht*?"],
+      "examples": [
+        { "de": "Was hast du am Wochenende gemacht?", "say": "vas hast du am vójən'endə gəmájt?", "es": "¿Qué hiciste el fin de semana?", "icon": "🗓️" },
+        { "de": "Hast du gut geschlafen?", "say": "hast du guut gəshláafən?", "es": "¿Has dormido bien?", "icon": "🛏️" },
+        { "de": "Wohin seid ihr gefahren?", "say": "vohín <u>s</u>ait iia gəfáarən?", "es": "¿Adónde fuisteis?", "icon": "🧭" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "Ojo: lo que viene después",
+      "es": "Con <b>sein</b> y <b>haben</b>, para hablar del pasado los alemanes casi siempre dicen <b>war</b> y <b>hatte</b>: Ich war im Kino (estuve en el cine), Ich hatte keine Zeit (no tenía tiempo). Lo verás en → A2-11. Los separables (aufgestanden, eingekauft) y los verbos sin ge- (studiert, besucht) llegan en → A2-04. Y para negar, <b>nicht</b> va justo antes del participio: Ich habe <b>nicht</b> geschlafen.",
+      "de": "sein und haben: meistens war und hatte (→ A2-11). Trennbare Verben und Verben ohne ge-: → A2-04. Ich habe nicht geschlafen."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los participios más útiles",
+      "title_de": "Die wichtigsten Partizipien",
+      "icon": "🧭",
+      "head": ["Infinitivo", "Participio", "Auxiliar", "Español"],
+      "rows": [
+        ["machen", "gemacht", "haben", "hacer"],
+        ["kaufen", "gekauft", "haben", "comprar"],
+        ["spielen", "gespielt", "haben", "jugar"],
+        ["arbeiten", "gearbeitet", "haben", "trabajar"],
+        ["essen", "<em>gegessen</em>", "haben", "comer"],
+        ["trinken", "<em>getrunken</em>", "haben", "beber"],
+        ["sehen", "<em>gesehen</em>", "haben", "ver"],
+        ["schlafen", "<em>geschlafen</em>", "haben", "dormir"],
+        ["gehen", "<em>gegangen</em>", "<em>sein</em>", "ir (andando)"],
+        ["fahren", "<em>gefahren</em>", "<em>sein</em>", "ir (en coche, tren…)"],
+        ["kommen", "<em>gekommen</em>", "<em>sein</em>", "venir, llegar"],
+        ["fliegen", "<em>geflogen</em>", "<em>sein</em>", "ir en avión, volar"]
+      ],
+      "note": "En rojo: participios en -en, que hay que aprender de memoria, y el auxiliar sein.",
+      "note_de": "Rot = auswendig lernen."
+    },
+    {
+      "t": "vocab",
+      "title": "12 participios para el lunes",
+      "title_de": "12 Partizipien für Montag",
+      "icon": "🧰",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "gemacht", "es": "hecho · machen", "icon": "🛠️", "say": "gəmájt" },
+        { "de": "gekauft", "es": "comprado · kaufen", "icon": "🛒", "say": "gəkáuft" },
+        { "de": "gespielt", "es": "jugado · spielen", "icon": "⚽", "say": "gəshpíilt" },
+        { "de": "gearbeitet", "es": "trabajado · arbeiten", "icon": "💼", "say": "gə'árbaitət" },
+        { "de": "gegessen", "es": "comido · essen", "icon": "🍽️", "say": "gəguésən" },
+        { "de": "getrunken", "es": "bebido · trinken", "icon": "🥤", "say": "gətrúnkən" },
+        { "de": "gesehen", "es": "visto · sehen", "icon": "👀", "say": "gə<u>s</u>éeən" },
+        { "de": "gelesen", "es": "leído · lesen", "icon": "📖", "say": "gəlée<u>s</u>ən" },
+        { "de": "geschlafen", "es": "dormido · schlafen", "icon": "😴", "say": "gəshláafən" },
+        { "de": "gegangen", "es": "ido · gehen (sein)", "icon": "🚶", "say": "gəgáng-ən" },
+        { "de": "gefahren", "es": "ido · fahren (sein)", "icon": "🚗", "say": "gəfáarən" },
+        { "de": "gekommen", "es": "venido · kommen (sein)", "icon": "🏁", "say": "gəkómən" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Español frente a alemán",
+      "title_de": "Spanisch und Deutsch",
+      "es": "En España distinguimos «he comido» (hoy) y «comí» (ayer). En la conversación alemana, las dos se dicen con el <b>Perfekt</b>. Y el participio, siempre al final.",
+      "de": "Im Gespräch sagt man für beide Zeiten das Perfekt.",
+      "cols": [
+        { "head": "🇪🇸 Español", "color": "red", "items": ["Hoy he comido paella.", "Ayer comí paella.", "He ido a Colonia.", "Fui a Colonia.", "¿Qué hiciste el finde?"] },
+        { "head": "🇩🇪 Deutsch", "color": "blue", "items": ["Heute habe ich Paella <b>gegessen</b>.", "Gestern habe ich Paella <b>gegessen</b>.", "Ich bin nach Köln <b>gefahren</b>.", "Ich bin nach Köln <b>gefahren</b>.", "Was hast du am Wochenende <b>gemacht</b>?"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich habe am Samstag lange geschlafen.", "say": "iç háabə am <u>s</u>ámstaak láng-ə gəshláafən", "es": "El sábado dormí mucho.", "icon": "😴" },
+        { "de": "Am Sonntag sind wir in die Berge gefahren.", "say": "am <u>s</u>óntaak <u>s</u>int viia in dii bérgə gəfáarən", "es": "El domingo fuimos a la montaña.", "icon": "⛰️" },
+        { "de": "Herr Weber hat heute nichts gegessen.", "say": "her véeba hat hóitə niçts gəguésən", "es": "El señor Weber no ha comido nada hoy.", "icon": "🍽️" },
+        { "de": "Habt ihr die Hausaufgaben gemacht?", "say": "haapt iia dii háus'aufgaabən gəmájt?", "es": "¿Habéis hecho los deberes?", "icon": "📚" },
+        { "de": "Lena ist um acht Uhr gekommen.", "say": "léena ist um ajt uua gəkómən", "es": "Lena ha llegado a las ocho.", "icon": "⏰" },
+        { "de": "Wir haben im Park Fußball gespielt.", "say": "viia háabən im park fúusbal gəshpíilt", "es": "Hemos jugado al fútbol en el parque.", "icon": "⚽" },
+        { "de": "Du hast den Schlüssel gefunden!", "say": "du hast deen shlüsəl gəfúndən!", "es": "¡Has encontrado la llave!", "icon": "🔑" },
+        { "de": "Frau Schmidt hat einen Brief geschrieben.", "say": "frau shmit hat áinən briif gəshríibən", "es": "La señora Schmidt ha escrito una carta.", "icon": "✉️" },
+        { "de": "Wir sind nach Berlin geflogen.", "say": "viia <u>s</u>int naaj berlíin gəflóogən", "es": "Hemos volado a Berlín.", "icon": "✈️" },
+        { "de": "Ich habe zwei Stunden gewartet!", "say": "iç háabə tsvai shtúndən gəvártət!", "es": "¡He esperado dos horas!", "icon": "⏳" },
+        { "de": "Jonas hat viel Bier getrunken.", "say": "yóonas hat fiil biia gətrúnkən", "es": "Jonas ha bebido mucha cerveza.", "icon": "🍺" },
+        { "de": "Sophie hat Paella gekocht.", "say": "<u>s</u>ofíi hat pa'élya gəkójt", "es": "Sophie ha hecho paella.", "icon": "🥘" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "items": [
+        { "bad": "Ich habe nach Köln gefahren.", "good": "Ich <b>bin</b> nach Köln gefahren.", "why": "Moverse de A a B va con sein.", "why_de": "Bewegung von A nach B: sein." },
+        { "bad": "Ich bin Pizza gegessen.", "good": "Ich <b>habe</b> Pizza gegessen.", "why": "Comer no es moverse: haben.", "why_de": "essen: Perfekt mit haben." },
+        { "bad": "Ich habe gegessen Pizza.", "good": "Ich habe Pizza <b>gegessen</b>.", "why": "El participio se escapa al final de la frase.", "why_de": "Das Partizip steht am Ende." },
+        { "bad": "Lena hat Brot kauft.", "good": "Lena hat Brot <b>gekauft</b>.", "why": "Falta ge-: ge + kauf + t.", "why_de": "Partizip mit ge-: gekauft." },
+        { "bad": "Wir haben Kaffee getrinkt.", "good": "Wir haben Kaffee <b>getrunken</b>.", "why": "trinken es irregular: getrunken.", "why_de": "trinken → getrunken." },
+        { "bad": "Ich habe gearbeit.", "good": "Ich habe <b>gearbeitet</b>.", "why": "Raíz en -t: añade -et.", "why_de": "Stamm auf -t: gearbeitet." },
+        { "bad": "Ich gegessen einen Döner.", "good": "Ich <b>habe</b> einen Döner gegessen.", "why": "Sin auxiliar no hay Perfekt.", "why_de": "Das Hilfsverb fehlt." },
+        { "bad": "Ich bin gegeht.", "good": "Ich bin <b>gegangen</b>.", "why": "gehen es irregular: gegangen.", "why_de": "gehen → gegangen." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo construir el Perfekt",
+      "title_de": "So baust du das Perfekt",
+      "color": "orange",
+      "items": [
+        { "es": "¿Te mueves de A a B (gehen, fahren, kommen, fliegen)? → <b>sein</b>. Si no → <b>haben</b>.", "de": "Bewegung? sein. Sonst: haben." },
+        { "es": "Conjuga el auxiliar y ponlo en <mark>posición 2</mark>: Ich habe… / Wir sind…", "de": "Das Hilfsverb steht auf Position 2." },
+        { "es": "Forma el participio: <b>ge-…-t</b> si es regular (gemacht), <b>ge-…-et</b> si la raíz acaba en -t/-d (gearbeitet), <b>ge-…-en</b> de memoria (gegessen).", "de": "Partizip: gemacht, gearbeitet, gegessen." },
+        { "es": "Coloca el participio <mark>al final</mark>, del todo.", "de": "Das Partizip steht ganz am Ende." },
+        { "es": "Para preguntar: auxiliar primero (<b>Hast</b> du…?) o detrás de la palabra W (Was <b>hast</b> du…?).", "de": "Fragen: Hast du …? Was hast du …?" }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Lunes en la oficina",
+      "title_de": "Montag im Büro",
+      "lines": [
+        { "who": "Lena", "de": "Guten Morgen! Was hast du am Wochenende gemacht?", "say": "gúutən mórgən! vas hast du am vójən'endə gəmájt?", "es": "¡Buenos días! ¿Qué hiciste el fin de semana?" },
+        { "who": "Tú", "de": "Am Samstag bin ich nach Köln gefahren.", "say": "am <u>s</u>ámstaak bin iç naaj köln gəfáarən", "es": "El sábado fui a Colonia." },
+        { "who": "Lena", "de": "Toll! Was hast du dort gemacht?", "say": "tol! vas hast du dort gəmájt?", "es": "¡Genial! ¿Qué hiciste allí?" },
+        { "who": "Tú", "de": "Ich habe den Dom gesehen und Kölsch getrunken.", "say": "iç háabə deen doom gə<u>s</u>éeən unt kölsh gətrúnkən", "es": "Vi la catedral y bebí Kölsch (la cerveza de Colonia)." },
+        { "who": "Lena", "de": "Und am Sonntag?", "say": "unt am <u>s</u>óntaak?", "es": "¿Y el domingo?" },
+        { "who": "Tú", "de": "Ich habe lange geschlafen und Paella gekocht. Und du?", "say": "iç háabə láng-ə gəshláafən unt pa'élya gəkójt. unt du?", "es": "Dormí mucho e hice paella. ¿Y tú?" },
+        { "who": "Lena", "de": "Ich habe den ganzen Tag gelernt. Nächste Woche habe ich eine Prüfung.", "say": "iç háabə deen gántsən taak gəlérnt. néeçstə vójə háabə iç áinə prüüfung", "es": "Estuve estudiando todo el día. La semana que viene tengo un examen." },
+        { "who": "Tú", "de": "Viel Glück!", "say": "fiil glük!", "es": "¡Mucha suerte!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El bocadillo del Perfekt",
+      "title_de": "Das Perfekt-Sandwich",
+      "es": "Imagina el Perfekt como un <b>bocadillo</b> 🥪: el auxiliar (habe, bin…) es el pan de arriba, en posición 2, y el participio (gegessen, gefahren…) es el pan de abajo, <b>al final</b>. Todo lo demás es el relleno: Ich <b>habe</b> gestern mit Lena im Park Pizza <b>gegessen</b>. Y para elegir el pan de arriba: ¿te has movido de A a B? Pan de <b>sein</b>. ¿No? Pan de <b>haben</b>.",
+      "de": "Das Perfekt ist ein Sandwich: oben das Hilfsverb, unten das Partizip, dazwischen der Rest."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿haben o sein?",
+      "title_de": "haben oder sein?",
+      "icon": "⭕",
+      "es": "Rodea el auxiliar correcto.",
+      "de": "Kreise das richtige Hilfsverb ein.",
+      "items": [
+        { "q": "Ich [habe|bin] Pizza gegessen.", "a": "habe" },
+        { "q": "Wir [haben|sind] nach Madrid geflogen.", "a": "sind" },
+        { "q": "Lena [hat|ist] einen Film gesehen.", "a": "hat" },
+        { "q": "Jonas [hat|ist] ins Kino gegangen.", "a": "ist" },
+        { "q": "Du [hast|bist] viel gearbeitet.", "a": "hast" },
+        { "q": "[Hast|Bist] du gut geschlafen?", "a": "Hast" },
+        { "q": "Ich [habe|bin] mit dem Zug nach Köln gefahren.", "a": "bin" },
+        { "q": "Ihr [habt|seid] spät gekommen.", "a": "seid" },
+        { "q": "Herr Weber [hat|ist] Kaffee getrunken.", "a": "hat" },
+        { "q": "Sophie [hat|ist] nach Hause gelaufen.", "a": "ist" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿-t o -en?",
+      "title_de": "-t oder -en?",
+      "icon": "🗂️",
+      "es": "Escribe cada participio en su columna.",
+      "de": "Schreib jedes Partizip in die richtige Spalte.",
+      "cats": [
+        { "name": "🛒 ge- … -t", "words": ["gemacht", "gekauft", "gespielt", "gelernt", "gearbeitet", "gewartet", "gekocht", "gehört"] },
+        { "name": "🧠 ge- … -en", "words": ["gegessen", "getrunken", "gesehen", "gelesen", "geschlafen", "geschrieben", "gegangen", "gefahren"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une español y alemán",
+      "title_de": "Verbinde Spanisch und Deutsch",
+      "icon": "🔗",
+      "es": "Une cada participio con su traducción.",
+      "de": "Verbinde die Partizipien.",
+      "pairs": [
+        ["comido", "gegessen"],
+        ["bebido", "getrunken"],
+        ["visto", "gesehen"],
+        ["leído", "gelesen"],
+        ["hecho", "gemacht"],
+        ["comprado", "gekauft"],
+        ["dormido", "geschlafen"],
+        ["escrito", "geschrieben"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Fabrica el participio",
+      "title_de": "Bilde das Partizip",
+      "icon": "🏭",
+      "es": "Escribe el participio del verbo entre paréntesis.",
+      "de": "Schreib das Partizip.",
+      "items": [
+        { "q": "Ich habe Brot ___.", "a": "gekauft", "hint": "kaufen" },
+        { "q": "Wir haben Fußball ___.", "a": "gespielt", "hint": "spielen" },
+        { "q": "Hast du die Hausaufgaben ___?", "a": "gemacht", "hint": "machen" },
+        { "q": "Lena hat bis sechs Uhr ___.", "a": "gearbeitet", "hint": "arbeiten" },
+        { "q": "Ich habe einen Döner ___.", "a": "gegessen", "hint": "essen" },
+        { "q": "Jonas hat zu viel Bier ___.", "a": "getrunken", "hint": "trinken" },
+        { "q": "Habt ihr den Film ___?", "a": "gesehen", "hint": "sehen" },
+        { "q": "Sophie hat ein Buch ___.", "a": "gelesen", "hint": "lesen" },
+        { "q": "Ich bin nach Hause ___.", "a": "gegangen", "hint": "gehen" },
+        { "q": "Wir sind nach Köln ___.", "a": "gefahren", "hint": "fahren" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El pan de arriba",
+      "title_de": "Das Hilfsverb",
+      "icon": "🥪",
+      "es": "Completa con la forma correcta de haben o sein.",
+      "de": "Ergänze haben oder sein in der richtigen Form.",
+      "items": [
+        { "q": "Ich ___ Deutsch gelernt.", "a": "habe", "hint": "haben / sein" },
+        { "q": "Du ___ nach Berlin geflogen.", "a": "bist", "hint": "haben / sein" },
+        { "q": "Mehmet ___ Suppe gekocht.", "a": "hat", "hint": "haben / sein" },
+        { "q": "Wir ___ ins Kino gegangen.", "a": "sind", "hint": "haben / sein" },
+        { "q": "Ihr ___ viel gearbeitet.", "a": "habt", "hint": "haben / sein" },
+        { "q": "Lena und Jonas ___ spät gekommen.", "a": "sind", "hint": "haben / sein" },
+        { "q": "___ du gut geschlafen?", "a": "Hast", "hint": "haben / sein" },
+        { "q": "Ich ___ mit dem Bus gefahren.", "a": "bin", "hint": "haben / sein" },
+        { "q": "Herr Weber ___ eine E-Mail geschrieben.", "a": "hat", "hint": "haben / sein" },
+        { "q": "___ ihr nach Spanien gefahren?", "a": "Seid", "hint": "haben / sein" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe el participio y el auxiliar.",
+      "de": "Ergänze das Partizip und das Hilfsverb.",
+      "head": ["Infinitivo", "Participio", "haben / sein", "Español"],
+      "rows": [
+        ["kaufen", "?gekauft", "?haben", "comprar"],
+        ["essen", "?gegessen", "?haben", "comer"],
+        ["gehen", "?gegangen", "?sein", "ir (andando)"],
+        ["arbeiten", "?gearbeitet", "?haben", "trabajar"],
+        ["fahren", "?gefahren", "?sein", "ir (en coche, tren…)"],
+        ["trinken", "?getrunken", "?haben", "beber"],
+        ["kommen", "?gekommen", "?sein", "venir, llegar"],
+        ["lesen", "?gelesen", "?haben", "leer"]
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Del presente al Perfekt",
+      "title_de": "Vom Präsens ins Perfekt",
+      "icon": "🔁",
+      "es": "Cuenta la frase en pasado, con el Perfekt.",
+      "de": "Schreib den Satz im Perfekt.",
+      "items": [
+        { "q": "Ich kaufe Brot.", "a": "Ich habe Brot gekauft." },
+        { "q": "Du spielst Fußball.", "a": "Du hast Fußball gespielt." },
+        { "q": "Lena arbeitet viel.", "a": "Lena hat viel gearbeitet." },
+        { "q": "Wir essen Paella.", "a": "Wir haben Paella gegessen." },
+        { "q": "Jonas trinkt Kaffee.", "a": "Jonas hat Kaffee getrunken." },
+        { "q": "Ich gehe nach Hause.", "a": "Ich bin nach Hause gegangen." },
+        { "q": "Ihr fahrt nach Köln.", "a": "Ihr seid nach Köln gefahren." },
+        { "q": "Sophie liest die Zeitung.", "a": "Sophie hat die Zeitung gelesen." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. La mayúscula te dice cuál va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "Pizza / gegessen / habe / Ich", "a": "Ich habe Pizza gegessen." },
+        { "q": "gemacht / du / Was / hast / ?", "a": "Was hast du gemacht?" },
+        { "q": "nach / bin / Ich / gefahren / Köln", "a": "Ich bin nach Köln gefahren." },
+        { "q": "einen / Film / hat / gesehen / Lena", "a": "Lena hat einen Film gesehen." },
+        { "q": "Wochenende / geschlafen / habe / Am / ich / lange", "a": "Am Wochenende habe ich lange geschlafen." },
+        { "q": "du / Hast / gut / geschlafen / ?", "a": "Hast du gut geschlafen?" },
+        { "q": "ins / Kino / Wir / gegangen / sind", "a": "Wir sind ins Kino gegangen." },
+        { "q": "Weber / nicht / hat / Herr / geantwortet", "a": "Herr Weber hat nicht geantwortet." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich habe nach Berlin gefahren.", "a": "Ich bin nach Berlin gefahren." },
+        { "q": "Wir sind Kaffee getrunken.", "a": "Wir haben Kaffee getrunken." },
+        { "q": "Ich habe gesehen den Film.", "a": "Ich habe den Film gesehen." },
+        { "q": "Lena hat Brot kauft.", "a": "Lena hat Brot gekauft." },
+        { "q": "Du hast viel Wasser getrinkt.", "a": "Du hast viel Wasser getrunken." },
+        { "q": "Jonas hat bis sechs Uhr gearbeit.", "a": "Jonas hat bis sechs Uhr gearbeitet." },
+        { "q": "Ich gegessen einen Döner.", "a": "Ich habe einen Döner gegessen." },
+        { "q": "Sophie hat nach Hause gegangen.", "a": "Sophie ist nach Hause gegangen." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En la conversación, el Perfekt es la forma normal de hablar del pasado.", "a": true },
+        { "q": "El participio va justo detrás del auxiliar.", "a": false, "why": "va al final de la frase" },
+        { "q": "«gemacht» viene de machen.", "a": true },
+        { "q": "«gegessen» es un participio regular en -t.", "a": false, "why": "es irregular, en -en" },
+        { "q": "gehen, fahren y kommen hacen el Perfekt con sein.", "a": true },
+        { "q": "«Ich habe Pizza gegessen» puede ser «he comido pizza» y «comí pizza».", "a": true },
+        { "q": "El participio de arbeiten es «gearbeit».", "a": false, "why": "raíz en -t: gearbeitet" },
+        { "q": "«Hast du gut geschlafen?» es una pregunta en Perfekt.", "a": true }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce con el Perfekt. Antes, piensa: ¿haben o sein?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Ayer comí pizza.", "a": "Ich habe gestern Pizza gegessen. (o: Gestern habe ich Pizza gegessen.)" },
+        { "q": "¿Qué hiciste el fin de semana?", "a": "Was hast du am Wochenende gemacht?" },
+        { "q": "He comprado pan.", "a": "Ich habe Brot gekauft." },
+        { "q": "Fuimos al cine.", "a": "Wir sind ins Kino gegangen." },
+        { "q": "Lena ha trabajado mucho.", "a": "Lena hat viel gearbeitet." },
+        { "q": "¿Has dormido bien?", "a": "Hast du gut geschlafen?" },
+        { "q": "Jonas fue a Colonia en tren.", "a": "Jonas ist mit dem Zug nach Köln gefahren." },
+        { "q": "No he visto la película.", "a": "Ich habe den Film nicht gesehen." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje que Jonas le manda a Lena. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht von Jonas und beantworte die Fragen.",
+      "text_title": "Jonas schreibt Lena 📱",
+      "text": [
+        "Hallo Lena! Am Samstag bin ich mit Mehmet nach Hamburg gefahren.",
+        "Wir haben den Hafen gesehen und Fischbrötchen gegessen. Am Abend sind wir ins Konzert gegangen.",
+        "Am Sonntag habe ich lange geschlafen. Dann habe ich Deutsch gelernt – na ja, nur eine Stunde. 😅",
+        "Und du? Was hast du gemacht? Bis Montag! Jonas"
+      ],
+      "items": [
+        { "q": "Jonas ha ido a Hamburgo con Mehmet.", "tf": true, "a": true },
+        { "q": "En Hamburgo comieron pizza.", "tf": true, "a": false, "why": "Fischbrötchen gegessen" },
+        { "q": "El domingo Jonas se levantó temprano.", "tf": true, "a": false, "why": "lange geschlafen" },
+        { "q": "¿Adónde fueron el sábado por la noche?", "a": "Al concierto (ins Konzert gegangen)." },
+        { "q": "Copia los dos participios que van con sein.", "a": "gefahren y gegangen" },
+        { "q": "¿Cuánto tiempo estudió Jonas?", "a": "Solo una hora." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de participios",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 10 participios. Cuando encuentres uno, di una frase con él.",
+      "de": "Finde die 10 Partizipien und sag einen Satz.",
+      "words": ["gemacht", "gekauft", "gespielt", "gegessen", "gesehen", "gelesen", "getrunken", "gegangen", "gefahren", "gekommen"],
+      "clues": ["machen · hacer", "kaufen · comprar", "spielen · jugar", "essen · comer", "sehen · ver", "lesen · leer", "trinken · beber", "gehen · ir", "fahren · ir en vehículo", "kommen · venir"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Cuenta tu pasado con el Perfekt.",
+      "de": "Erzähl im Perfekt.",
+      "items": [
+        { "q": "Escribe 3 frases: ¿qué hiciste el fin de semana?", "lines": 2, "a": "Ej.: Ich habe lange geschlafen. Ich bin ins Kino gegangen. Ich habe Paella gekocht." },
+        { "q": "Escribe 2 preguntas para Lena sobre su fin de semana.", "lines": 2, "a": "Ej.: Was hast du gemacht? Bist du nach Berlin gefahren?" },
+        { "q": "Escribe qué comiste y qué bebiste ayer.", "lines": 2, "a": "Ej.: Ich habe gestern Tortilla gegessen und Wasser getrunken." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Cuento el pasado con haben o sein + participio.", "de": "Ich erzähle im Perfekt." },
+    { "es": "Pongo el auxiliar en posición 2 y el participio al final.", "de": "Hilfsverb auf Position 2, Partizip am Ende." },
+    { "es": "Formo participios regulares: gemacht, gekauft, gearbeitet.", "de": "Ich bilde gemacht, gekauft, gearbeitet." },
+    { "es": "Me sé los irregulares básicos: gegessen, getrunken, gesehen.", "de": "Ich kenne gegessen, getrunken, gesehen." },
+    { "es": "Uso sein con gehen, fahren, kommen y fliegen.", "de": "Bewegung: Perfekt mit sein." },
+    { "es": "Pregunto y contesto: Was hast du am Wochenende gemacht?", "de": "Ich frage: Was hast du am Wochenende gemacht?" }
+  ]
+}

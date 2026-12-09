@@ -1,0 +1,596 @@
+{
+  "id": "A2-15",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "MÁS, TAN, <em>EL MÁS</em>",
+  "file_title": "comparison",
+  "subtitle": "größer als · so groß wie · am größten",
+  "icon": "🏆",
+  "map": {
+    "center": "Para comparar: <b>-er + als</b> (größer als) o <b>so … wie</b> (so groß wie). Para el número uno: <mark>am -sten</mark>.",
+    "listen": "größer als",
+    "nodes": [
+      { "title": "Más … que: -er als", "icon": "📈", "color": "blue", "rows": [["klein", "klein<b>er</b> als"], ["schnell", "schnell<b>er</b> als"], ["billig", "billig<b>er</b> als"]], "after": "nada de «mehr klein»" },
+      { "title": "Tan … como: so … wie", "icon": "🟰", "color": "green", "html": "Igual: <b>so</b> groß <b>wie</b>.<br>No tan: <b>nicht so</b> teuer <b>wie</b>.<br>Lena ist so alt wie Jonas." },
+      { "title": "Puntitos: Umlaut", "icon": "🔴", "color": "red", "rows": [["alt", "<b>ä</b>lter"], ["groß", "gr<b>ö</b>ßer"], ["jung", "j<b>ü</b>nger"], ["warm", "w<b>ä</b>rmer"]] },
+      { "title": "Los rebeldes", "icon": "😈", "color": "purple", "rows": [["gut", "besser · am besten"], ["viel", "mehr · am meisten"], ["gern", "lieber · am liebsten"], ["hoch", "höher · am höchsten"]] },
+      { "title": "El número uno: am -sten", "icon": "🏆", "color": "orange", "items": ["am schnell<b>sten</b>", "am ält<b>esten</b>"], "after": "-esten tras -d, -t, -s, -ß, -z" },
+      { "title": "¿als o wie?", "icon": "⚖️", "color": "pink", "rows": [["más … que", "<b>als</b>"], ["tan … como", "<b>wie</b>"]], "after": "tras -er, siempre als" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Jonas ist mehr groß wie Lena."],
+      "good": ["Jonas ist <b>größer als</b> Lena."],
+      "note": "Nada de «mehr + adjetivo»: el alemán pega -er al adjetivo. Y detrás del comparativo va als, no wie."
+    },
+    "mini": {
+      "es": "Completa:",
+      "de": "Ergänze.",
+      "items": [
+        { "q": "🐘 Ein Elefant ist ___ als ein Hund. (groß)", "a": "größer" },
+        { "q": "🍵 Der Tee ist so heiß ___ der Kaffee.", "a": "wie" },
+        { "q": "👴 Opa ist ___ als Papa. (alt)", "a": "älter" },
+        { "q": "🍕 Pizza schmeckt mir am ___. (gut)", "a": "besten" },
+        { "q": "🍰 Ich esse ___ Kuchen als Brot. (gern)", "a": "lieber" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Comparar en alemán",
+      "title_de": "Vergleichen auf Deutsch",
+      "icon": "🔎",
+      "es": "El español compara con palabras sueltas: «<i>más</i> rápido <i>que</i>», «<i>el más</i> rápido». El alemán lo hace <mark>pegando terminaciones al adjetivo</mark>, como el inglés (fast, faster, fastest): schnell → schnell<b>er</b> → am schnell<b>sten</b>. Tres peldaños: <b>igual</b> (so schnell wie), <b>más</b> (schneller als) y <b>el que más</b> (am schnellsten). Con un par de trucos (Umlaut y cuatro rebeldes) lo tienes.",
+      "de": "Positiv, Komparativ, Superlativ: schnell, schneller, am schnellsten.",
+      "formula": ["schnell → schnell*er* (als) → am schnell*sten*"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Más … que: -er + als",
+      "title_de": "Der Komparativ: -er + als",
+      "icon": "📈",
+      "es": "Para «más … que», pega <b>-er</b> al adjetivo y usa <b>als</b> para «que». Nunca «mehr schnell»: el «más» ya va dentro del <b>-er</b>. Ojo: este -er no tiene nada que ver con el género, sirve igual para der, die y das. <i>Delante de un sustantivo («el coche más rápido») el comparativo lleva además la terminación del adjetivo: lo verás en → A2-16.</i>",
+      "de": "Komparativ = Adjektiv + -er. Vergleich mit als.",
+      "formula": ["schnell + *er* + *als*", "más rápido que = schneller als"],
+      "examples": [
+        { "de": "<der>Der Zug</der> ist schneller als <der>der Bus</der>.", "say": "deea tsuuk ist shnéla als deea bus", "es": "El tren es más rápido que el autobús.", "icon": "🚆" },
+        { "de": "Meine Wohnung ist kleiner als deine.", "say": "máinə vóonung ist kláina als dáinə", "es": "Mi piso es más pequeño que el tuyo.", "icon": "🏠" },
+        { "de": "Im Sommer ist es in Spanien heißer als in Deutschland.", "say": "im <u>s</u>óma ist es in shpáaniən háisa als in dóichlant", "es": "En verano hace más calor en España que en Alemania.", "icon": "☀️" },
+        { "de": "Im Supermarkt ist Wasser billiger als Saft.", "say": "im <u>s</u>úupamarkt ist vása bíliga als <u>s</u>aft", "es": "En el súper el agua es más barata que el zumo.", "icon": "💧" },
+        { "de": "Lena spricht schneller als ich.", "say": "léena shpriçt shnéla als iç", "es": "Lena habla más rápido que yo.", "icon": "🗣️" },
+        { "de": "Mehmets Döner ist leckerer als <der>der Döner</der> am Bahnhof.", "say": "méhmets dööna ist lékəra als deea dööna am báanhoof", "es": "El döner de Mehmet está más rico que el de la estación.", "icon": "🥙" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Tan … como: so … wie",
+      "title_de": "Gleich: so … wie",
+      "icon": "🟰",
+      "color": "green",
+      "es": "Para la igualdad, el adjetivo se queda <b>tal cual</b>, entre <b>so</b> y <b>wie</b>: so alt wie (tan mayor como). Para «no tan … como», añade nicht: <b>nicht so</b> gut <b>wie</b>. Para insistir en que es igualito, <b>genauso</b>: genauso groß wie.",
+      "de": "Gleichheit: so + Adjektiv + wie. Ungleichheit: nicht so … wie.",
+      "formula": ["*so* + alt + *wie*", "*nicht so* + gut + *wie*"],
+      "examples": [
+        { "de": "Lena ist so alt wie Jonas.", "say": "léena ist <u>s</u>oo alt vii yóonas", "es": "Lena tiene la misma edad que Jonas.", "icon": "🎂" },
+        { "de": "<der>Der Film</der> ist nicht so gut wie <das>das Buch</das>.", "say": "deea film ist niçt <u>s</u>oo guut vii das buuj", "es": "La peli no es tan buena como el libro.", "icon": "📚" },
+        { "de": "Heute ist es so kalt wie im Winter.", "say": "hóitə ist es <u>s</u>oo kalt vii im vínta", "es": "Hoy hace tanto frío como en invierno.", "icon": "🥶" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Los puntitos: Umlaut",
+      "title_de": "Komparativ mit Umlaut",
+      "icon": "🔴",
+      "color": "red",
+      "es": "Muchos adjetivos <b>cortos</b> (una sílaba) con <b>a, o, u</b> se ponen <mark>los puntitos</mark>: alt → <b>ä</b>lter, groß → gr<b>ö</b>ßer, jung → j<b>ü</b>nger. Los más usados: alt, jung, groß, kurz, lang, warm, kalt, arm, stark. Ojo, no todos: klar → klarer, toll → toller, laut → lauter. Apréndelos de dos en dos: <i>alt – älter</i>.",
+      "de": "Viele kurze Adjektive mit a, o, u bekommen einen Umlaut: alt – älter, groß – größer, jung – jünger.",
+      "formula": ["*a* → *ä*: alt → älter", "*o* → *ö*: groß → größer", "*u* → *ü*: jung → jünger"],
+      "examples": [
+        { "de": "Sophie ist älter als <der>ihr Bruder</der>.", "say": "<u>s</u>ofíi ist élta als iia brúuda", "es": "Sophie es mayor que su hermano.", "icon": "👫" },
+        { "de": "Im Juli ist es wärmer als im April.", "say": "im yúuli ist es vérma als im apríl", "es": "En julio hace más calor que en abril.", "icon": "🌡️" },
+        { "de": "Berlin ist größer als München.", "say": "berlíin ist gröösa als münçən", "es": "Berlín es más grande que Múnich.", "icon": "🏙️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Los rebeldes: besser, mehr, höher",
+      "title_de": "Unregelmäßige Formen",
+      "icon": "😈",
+      "color": "purple",
+      "es": "Como en español (bueno → <i>mejor</i>, no «más bueno»), hay rebeldes que <mark>se aprenden de memoria</mark>: <b>gut → besser → am besten</b>; <b>viel → mehr → am meisten</b>; <b>hoch → höher → am höchsten</b> (pierde la c); <b>nah → näher → am nächsten</b>. Y <b>gern</b>, que tiene su propia regla (→ regla 8).",
+      "de": "gut – besser – am besten, viel – mehr – am meisten, hoch – höher – am höchsten.",
+      "formula": ["gut → *besser* → am *besten*", "viel → *mehr* → am *meisten*"],
+      "examples": [
+        { "de": "Mein Deutsch wird immer besser!", "say": "main doich virt íma bésa!", "es": "¡Mi alemán es cada vez mejor!", "icon": "💪" },
+        { "de": "Herr Weber arbeitet mehr als ich.", "say": "her véeba árbaitət meea als iç", "es": "El señor Weber trabaja más que yo.", "icon": "💼" },
+        { "de": "<das>Das Hochhaus</das> ist höher als <die>die Kirche</die>.", "say": "das hóojhaus ist hööa als dii kírçə", "es": "El rascacielos es más alto que la iglesia.", "icon": "🏢" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · El número uno: am -sten",
+      "title_de": "Der Superlativ: am -sten",
+      "icon": "🏆",
+      "color": "orange",
+      "es": "Para «el que más», pon <b>am</b> delante y <b>-sten</b> detrás: am schnell<b>sten</b>. Va con verbos como sein, laufen, schmecken…: Sophie läuft <b>am schnellsten</b> (Sophie es la que corre más rápido). El Umlaut del comparativo se mantiene: am <b>ä</b>ltesten, am w<b>ä</b>rmsten. <i>Delante de un sustantivo se dice «der schnellste Zug»: más en → A2-16.</i>",
+      "de": "Superlativ: am + Adjektiv + -sten.",
+      "formula": ["*am* + schnell + *sten*"],
+      "examples": [
+        { "de": "Lena ist schnell, Jonas ist schneller, aber Sophie ist am schnellsten.", "say": "léena ist shnel, yóonas ist shnéla, áaba <u>s</u>ofíi ist am shnélstən", "es": "Lena es rápida, Jonas más, pero Sophie es la más rápida.", "icon": "🏃" },
+        { "de": "Im Mai ist Berlin am schönsten.", "say": "im mai ist berlíin am shöönstən", "es": "En mayo es cuando Berlín está más bonito.", "icon": "🌸" },
+        { "de": "Welches Handy ist am billigsten?", "say": "vélçəs héndi ist am bíliçstən?", "es": "¿Qué móvil es el más barato?", "icon": "📱" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · -esten: para poder pronunciarlo",
+      "title_de": "Superlativ mit -esten",
+      "icon": "👅",
+      "color": "teal",
+      "es": "Si el adjetivo acaba en <b>-d, -t, -s, -ß, -z</b> (o -sch), se mete una <b>e</b>: am ält<b>esten</b>, am heiß<b>esten</b>, am kürz<b>esten</b>. Si no, «am altsten» sería un trabalenguas. Excepción famosa: groß → am grö<b>ßten</b> (sin e).",
+      "de": "Nach -d, -t, -s, -ß, -z: am -esten (am ältesten). Aber: am größten.",
+      "formula": ["alt → am ält*esten*", "kurz → am kürz*esten*", "groß → am größ*ten* (¡excepción!)"],
+      "examples": [
+        { "de": "Mein Opa ist am ältesten.", "say": "main óopa ist am éltəstən", "es": "Mi abuelo es el mayor.", "icon": "👴" },
+        { "de": "Im August ist es am heißesten.", "say": "im augúst ist es am háisəstən", "es": "En agosto es cuando más calor hace.", "icon": "🔥" },
+        { "de": "<der>Dieser Weg</der> ist am kürzesten.", "say": "díi<u>s</u>a veek ist am kürtsəstən", "es": "Este camino es el más corto.", "icon": "🗺️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · teuer y dunkel pierden una e",
+      "title_de": "teuer – teurer, dunkel – dunkler",
+      "icon": "💸",
+      "color": "pink",
+      "es": "Los adjetivos en <b>-el</b> y los acabados en <b>-euer/-auer</b> (teuer, sauer) pierden la e en el comparativo, para no decir «teuerer»: teuer → <b>teurer</b>, dunkel → <b>dunkler</b>. En el superlativo la recuperan: am teu<b>e</b>rsten, am dunk<b>e</b>lsten.",
+      "de": "Adjektive auf -el und teuer/sauer verlieren im Komparativ das e: teurer, dunkler.",
+      "formula": ["teuer → *teurer* → am teuersten", "dunkel → *dunkler* → am dunkelsten"],
+      "examples": [
+        { "de": "<die>Die Wohnung</die> in München ist teurer als in Berlin.", "say": "dii vóonung in münçən ist tóira als in berlíin", "es": "El piso en Múnich es más caro que en Berlín.", "icon": "💶" },
+        { "de": "Heute ist <der>der Himmel</der> dunkler als gestern.", "say": "hóitə ist deea híməl dúnkla als guéstan", "es": "Hoy el cielo está más oscuro que ayer.", "icon": "🌧️" },
+        { "de": "<das>Das Hotel</das> am Meer ist am teuersten.", "say": "das hotél am meea ist am tóiastən", "es": "El hotel junto al mar es el más caro.", "icon": "🏨" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · gern, lieber, am liebsten",
+      "title_de": "Vorlieben: gern – lieber – am liebsten",
+      "icon": "❤️",
+      "color": "yellow",
+      "es": "Para gustos y preferencias: <b>gern</b> (me gusta), <b>lieber</b> (prefiero) y <b>am liebsten</b> (lo que más me gusta). Van con el verbo: Ich trinke <b>lieber</b> Kaffee = prefiero beber café. Es la forma más natural de decir «prefiero» en alemán. <i>Nunca «mehr gern» ni «am gernsten».</i>",
+      "de": "gern – lieber – am liebsten: so sagst du, was du magst.",
+      "formula": ["me gusta = *gern*", "prefiero = *lieber*", "lo que más = *am liebsten*"],
+      "examples": [
+        { "de": "Ich trinke gern Tee.", "say": "iç trínkə guern tee", "es": "Me gusta beber té.", "icon": "🍵" },
+        { "de": "Ich trinke lieber Kaffee als Tee.", "say": "iç trínkə líiba káfe als tee", "es": "Prefiero el café al té.", "icon": "☕" },
+        { "de": "Am liebsten trinke ich Kakao.", "say": "am líipstən trínkə iç kakáu", "es": "Lo que más me gusta beber es cacao.", "icon": "🍫" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 9,
+      "title": "9 · als ich, wie du",
+      "title_de": "als und wie + Nominativ",
+      "icon": "⚖️",
+      "color": "blue",
+      "es": "Regla de oro: <b>-er + als</b> (más … que) y <b>so + wie</b> (tan … como). En la calle oirás «größer wie», pero es incorrecto. Y detrás de als o wie, el pronombre va en <mark>nominativo</mark>, como en español «más alto que <i>yo</i>»: als <b>ich</b>, wie <b>du</b>, als <b>er</b> (nunca «als mich»).",
+      "de": "Komparativ + als, so … wie. Danach steht der Nominativ: als ich, wie du.",
+      "formula": ["größer *als ich*", "so gut *wie du*"],
+      "examples": [
+        { "de": "Jonas ist größer als ich.", "say": "yóonas ist gröösa als iç", "es": "Jonas es más alto que yo.", "icon": "📏" },
+        { "de": "Du kochst so gut wie <die>meine Mutter</die>!", "say": "du kojst <u>s</u>oo guut vii máinə múta!", "es": "¡Cocinas tan bien como mi madre!", "icon": "👩‍🍳" },
+        { "de": "Sophie verdient mehr als er.", "say": "<u>s</u>ofíi feadíint meea als eea", "es": "Sophie gana más que él.", "icon": "💰" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los tres peldaños",
+      "title_de": "Positiv, Komparativ, Superlativ",
+      "icon": "🪜",
+      "head": ["Adjetivo", "Significado", "Comparativo (+ als)", "Superlativo"],
+      "rows": [
+        ["klein", "pequeño", "klein<b>er</b>", "am klein<b>sten</b>"],
+        ["schnell", "rápido", "schnell<b>er</b>", "am schnell<b>sten</b>"],
+        ["billig", "barato", "billig<b>er</b>", "am billig<b>sten</b>"],
+        ["alt", "viejo, mayor", "<em>ä</em>lt<b>er</b>", "am <em>ä</em>lt<b>esten</b>"],
+        ["jung", "joven", "j<em>ü</em>ng<b>er</b>", "am j<em>ü</em>ng<b>sten</b>"],
+        ["groß", "grande, alto", "gr<em>ö</em>ß<b>er</b>", "am gr<em>ö</em>ß<b>ten</b>"],
+        ["kurz", "corto", "k<em>ü</em>rz<b>er</b>", "am k<em>ü</em>rz<b>esten</b>"],
+        ["teuer", "caro", "teur<b>er</b>", "am teuer<b>sten</b>"],
+        ["gut", "bueno, bien", "<em>besser</em>", "am <em>besten</em>"],
+        ["viel", "mucho", "<em>mehr</em>", "am <em>meisten</em>"],
+        ["gern", "con gusto", "<em>lieber</em>", "am <em>liebsten</em>"],
+        ["hoch", "alto (cosas)", "<em>höher</em>", "am <em>höchsten</em>"]
+      ],
+      "note": "En rojo, lo que cambia: Umlaut y rebeldes. groß es «alto» para personas; hoch, para edificios y montañas.",
+      "note_de": "Lerne immer alle drei Formen: alt – älter – am ältesten."
+    },
+    {
+      "t": "vocab",
+      "title": "Adjetivos para comparar",
+      "title_de": "Adjektive zum Vergleichen",
+      "icon": "📒",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "groß", "es": "grande, alto", "icon": "🦒", "say": "groos" },
+        { "de": "klein", "es": "pequeño", "icon": "🐭", "say": "klain" },
+        { "de": "alt", "es": "viejo, mayor", "icon": "👴", "say": "alt" },
+        { "de": "jung", "es": "joven", "icon": "👶", "say": "yung" },
+        { "de": "schnell", "es": "rápido", "icon": "🐆", "say": "shnel" },
+        { "de": "langsam", "es": "lento", "icon": "🐢", "say": "láng<u>s</u>aam" },
+        { "de": "teuer", "es": "caro", "icon": "💎", "say": "tóia" },
+        { "de": "billig", "es": "barato", "icon": "🪙", "say": "bíliç" },
+        { "de": "warm", "es": "cálido", "icon": "☀️", "say": "varm" },
+        { "de": "kalt", "es": "frío", "icon": "❄️", "say": "kalt" },
+        { "de": "lang", "es": "largo", "icon": "🐍", "say": "lang" },
+        { "de": "kurz", "es": "corto", "icon": "✂️", "say": "kurts" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Igual, más o el que más",
+      "title_de": "Gleich, mehr oder am meisten?",
+      "icon": "🪜",
+      "es": "Tres peldaños, tres estructuras. No las mezcles.",
+      "de": "so … wie, -er als, am -sten.",
+      "cols": [
+        { "head": "🟰 so … wie", "color": "green", "items": ["tan … como", "so groß wie", "nicht so teuer wie", "Lena ist so alt wie Jonas."] },
+        { "head": "📈 -er + als", "color": "blue", "items": ["más … que", "größer als", "besser als", "Berlin ist größer als Bonn."] },
+        { "head": "🏆 am -sten", "color": "orange", "items": ["el / la que más", "am größten", "am besten", "Sophie läuft am schnellsten."] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Wer ist am größten in deiner Familie?", "say": "veea ist am grööstən in dáina famíiliə?", "es": "¿Quién es el más alto de tu familia?", "icon": "👨‍👩‍👧" },
+        { "de": "<das>Das Leben</das> in Madrid ist billiger als in München.", "say": "das léebən in madrít ist bíliga als in münçən", "es": "La vida en Madrid es más barata que en Múnich.", "icon": "🇪🇸" },
+        { "de": "<der>Mein Bruder</der> ist zwei Jahre jünger als ich.", "say": "main brúuda ist tsvai yáarə yüng-a als iç", "es": "Mi hermano es dos años menor que yo.", "icon": "👦" },
+        { "de": "Am Wochenende schlafe ich am längsten.", "say": "am vójənendə shláafə iç am léngstən", "es": "El fin de semana es cuando más duermo.", "icon": "😴" },
+        { "de": "Fahr bitte langsamer!", "say": "faar bítə láng<u>s</u>aama!", "es": "¡Conduce más despacio, por favor!", "icon": "🚗" },
+        { "de": "Bei Mehmet schmeckt <der>der Döner</der> am besten.", "say": "bai méhmet shmekt deea dööna am béstən", "es": "Donde Mehmet el döner está más rico que en ningún sitio.", "icon": "🥙" },
+        { "de": "Ich spreche besser Englisch als Deutsch.", "say": "iç shpréçə bésa énglish als doich", "es": "Hablo mejor inglés que alemán.", "icon": "🇬🇧" },
+        { "de": "<die>Die U-Bahn</die> ist schneller als <der>der Bus</der>.", "say": "dii úu-baan ist shnéla als deea bus", "es": "El metro es más rápido que el autobús.", "icon": "🚇" },
+        { "de": "Ich mag <pl>Hunde</pl> lieber als <pl>Katzen</pl>.", "say": "iç maak húndə líiba als kátsən", "es": "Me gustan más los perros que los gatos.", "icon": "🐶" },
+        { "de": "Dieses Jahr ist <der>der Winter</der> kälter als letztes Jahr.", "say": "díi<u>s</u>əs yaar ist deea vínta kélta als létstəs yaar", "es": "Este año el invierno es más frío que el año pasado.", "icon": "❄️" },
+        { "de": "Frau Schmidt ist genauso neugierig wie ihre Katze.", "say": "frau shmit ist gənáu<u>s</u>oo nóiguiiriç vii íirə kátsə", "es": "La señora Schmidt es igual de cotilla que su gato.", "icon": "🐈" },
+        { "de": "Was machst du am liebsten am Wochenende?", "say": "vas majst du am líipstən am vójənendə?", "es": "¿Qué es lo que más te gusta hacer el fin de semana?", "icon": "🎉" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "puntitos",
+      "title": "¡Caza a los Puntitos!",
+      "title_de": "Fang die Pünktchen!",
+      "items": [
+        { "bad": "Jonas ist mehr groß als Lena.", "good": "Jonas ist <b>größer</b> als Lena.", "why": "No hay «mehr + adjetivo»: pega -er (y aquí, Umlaut).", "why_de": "Komparativ: Adjektiv + -er." },
+        { "bad": "Berlin ist größer wie München.", "good": "Berlin ist größer <b>als</b> München.", "why": "Tras el comparativo, als. wie es para so … wie.", "why_de": "Komparativ + als." },
+        { "bad": "Lena ist so alt als Jonas.", "good": "Lena ist so alt <b>wie</b> Jonas.", "why": "La igualdad es so … wie.", "why_de": "so … wie." },
+        { "bad": "Sophie ist alter als ihr Bruder.", "good": "Sophie ist <b>älter</b> als ihr Bruder.", "why": "alt lleva puntitos: älter.", "why_de": "alt – älter: mit Umlaut." },
+        { "bad": "Döner schmeckt guter als Pizza.", "good": "Döner schmeckt <b>besser</b> als Pizza.", "why": "gut es rebelde: besser, am besten.", "why_de": "gut – besser – am besten." },
+        { "bad": "Ich trinke mehr gern Kaffee.", "good": "Ich trinke <b>lieber</b> Kaffee.", "why": "«Prefiero» = lieber. Nada de «mehr gern».", "why_de": "gern – lieber – am liebsten." },
+        { "bad": "Sophie läuft am schnellesten.", "good": "Sophie läuft am <b>schnellsten</b>.", "why": "-esten solo tras -d, -t, -s, -ß, -z.", "why_de": "schnell – am schnellsten." },
+        { "bad": "Jonas ist größer als mich.", "good": "Jonas ist größer als <b>ich</b>.", "why": "Tras als, nominativo: als ich, como «que yo».", "why_de": "Nach als: Nominativ." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo comparar",
+      "title_de": "So vergleichst du",
+      "color": "orange",
+      "items": [
+        { "es": "¿Son iguales? <b>so</b> + adjetivo + <b>wie</b>: so alt wie.", "de": "Gleich? so … wie." },
+        { "es": "¿Uno gana? Adjetivo + <b>-er</b> + <b>als</b>: schneller als. ¿Corto con a, o, u? Mira si lleva puntitos: älter.", "de": "Mehr? -er + als." },
+        { "es": "¿Es el número uno? <b>am</b> + adjetivo + <b>-sten</b> (o -esten tras d, t, s, ß, z): am schnellsten, am ältesten.", "de": "Am meisten? am -sten." },
+        { "es": "¿Es gut, viel, gern o hoch? Usa el rebelde: besser, mehr, lieber, höher.", "de": "Unregelmäßig? besser, mehr, lieber, höher." },
+        { "es": "Detrás de als o wie, pronombre en nominativo: als ich, wie du.", "de": "Nach als und wie: Nominativ." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "¿Qué piso cogemos?",
+      "title_de": "Welche Wohnung nehmen wir?",
+      "lines": [
+        { "who": "Lena", "de": "Schau mal, zwei Wohnungen! Welche ist <b>besser</b>?", "say": "shau maal, tsvai vóonung-ən! vélçə ist bésa?", "es": "¡Mira, dos pisos! ¿Cuál es mejor?" },
+        { "who": "Jonas", "de": "Die Wohnung in Kreuzberg ist <b>größer als</b> die in Mitte.", "say": "dii vóonung in króitsberk ist gröösa als dii in mítə", "es": "El piso de Kreuzberg es más grande que el de Mitte." },
+        { "who": "Lena", "de": "Ja, aber sie ist auch <b>teurer</b>. 900 Euro!", "say": "yaa, áaba <u>s</u>ii ist auj tóira. nóinhundat óiro!", "es": "Sí, pero también es más caro. ¡900 euros!" },
+        { "who": "Jonas", "de": "Und die in Mitte? Ist sie <b>billiger</b>?", "say": "unt dii in mítə? ist <u>s</u>ii bíliga?", "es": "¿Y el de Mitte? ¿Es más barato?" },
+        { "who": "Lena", "de": "Ja, und sie ist <b>so</b> hell <b>wie</b> die andere.", "say": "yaa, unt <u>s</u>ii ist <u>s</u>oo hel vii dii ándərə", "es": "Sí, y es tan luminoso como el otro." },
+        { "who": "Jonas", "de": "Aber sie hat keinen Balkon. Ein Balkon ist mir <b>am wichtigsten</b>!", "say": "áaba <u>s</u>ii hat káinən balkóon. ain balkóon ist miia am víçtiçstən!", "es": "Pero no tiene balcón. ¡Para mí, un balcón es lo más importante!" },
+        { "who": "Lena", "de": "Und mir ist die Miete <b>am wichtigsten</b>.", "say": "unt miia ist dii míitə am víçtiçstən", "es": "Y para mí lo más importante es el alquiler." },
+        { "who": "Jonas", "de": "Okay … Dann fragen wir Mehmet. Er kennt Berlin <b>besser als</b> wir!", "say": "okéi. dan fráagən viia méhmet. eea kent berlíin bésa als viia!", "es": "Vale… Pues preguntamos a Mehmet. ¡Conoce Berlín mejor que nosotros!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La escalera del podio",
+      "title_de": "Das Siegertreppchen",
+      "es": "Imagina un podio 🥉🥈🥇. Tercer puesto: <b>gut</b>. Segundo: <b>besser</b>. Oro: <b>am besten</b>. Repite en voz alta tres podios cada día, los rebeldes primero: <i>gut – besser – am besten · viel – mehr – am meisten · gern – lieber – am liebsten</i>. Y recuerda la pareja de baile: <mark>-er con als, so con wie</mark>.",
+      "de": "gut – besser – am besten: Sag es jeden Tag laut!"
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿als o wie?",
+      "title_de": "als oder wie?",
+      "icon": "⭕",
+      "es": "Rodea als (más … que) o wie (tan … como).",
+      "de": "Kreise als oder wie ein.",
+      "items": [
+        { "q": "Berlin ist größer [als|wie] Bonn.", "a": "als" },
+        { "q": "Lena ist so alt [als|wie] Jonas.", "a": "wie" },
+        { "q": "Tee ist billiger [als|wie] Kaffee.", "a": "als" },
+        { "q": "Der Film ist nicht so gut [als|wie] das Buch.", "a": "wie" },
+        { "q": "Ich bin älter [als|wie] du.", "a": "als" },
+        { "q": "Heute ist es so kalt [als|wie] im Winter.", "a": "wie" },
+        { "q": "Mehmet kocht besser [als|wie] ich.", "a": "als" },
+        { "q": "Ich trinke lieber Tee [als|wie] Kaffee.", "a": "als" },
+        { "q": "Sophie ist genauso groß [als|wie] Lena.", "a": "wie" },
+        { "q": "Mein Handy ist teurer [als|wie] dein Laptop.", "a": "als" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Con puntitos o sin ellos?",
+      "title_de": "Komparativ mit oder ohne Umlaut?",
+      "icon": "🔴",
+      "es": "¿El comparativo lleva Umlaut (älter) o no (kleiner)? Escribe cada adjetivo en su columna.",
+      "de": "Mit oder ohne Umlaut?",
+      "cats": [
+        { "name": "🔴 con Umlaut", "words": ["alt", "jung", "groß", "warm", "kurz"] },
+        { "name": "⚪ sin Umlaut", "words": ["klein", "schnell", "billig", "schön", "teuer"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada expresión con su traducción.",
+      "de": "Verbinde die Ausdrücke.",
+      "pairs": [
+        ["größer als", "más grande que"],
+        ["so groß wie", "tan grande como"],
+        ["am größten", "el más grande"],
+        ["besser", "mejor"],
+        ["am besten", "lo mejor"],
+        ["mehr", "más (cantidad)"],
+        ["lieber", "con más gusto, preferiblemente"],
+        ["höher", "más alto (un edificio)"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El comparativo",
+      "title_de": "Der Komparativ",
+      "icon": "✍️",
+      "es": "Escribe el comparativo del adjetivo entre paréntesis.",
+      "de": "Schreib den Komparativ.",
+      "items": [
+        { "q": "Der Zug ist ___ als der Bus. (schnell)", "a": "schneller" },
+        { "q": "Sophie ist ___ als Lena. (alt)", "a": "älter" },
+        { "q": "Berlin ist ___ als Hamburg. (groß)", "a": "größer" },
+        { "q": "Mein Kaffee ist ___ als dein Tee. (heiß)", "a": "heißer" },
+        { "q": "Im Juli ist es ___ als im März. (warm)", "a": "wärmer" },
+        { "q": "Jonas kocht ___ als ich. (gut)", "a": "besser" },
+        { "q": "Herr Weber arbeitet ___ als wir. (viel)", "a": "mehr" },
+        { "q": "Diese Wohnung ist ___ als die andere. (teuer)", "a": "teurer" },
+        { "q": "Mein Bruder ist drei Jahre ___ als ich. (jung)", "a": "jünger" },
+        { "q": "Der Turm ist ___ als die Kirche. (hoch)", "a": "höher" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Los tres peldaños",
+      "title_de": "Positiv, Komparativ, Superlativ",
+      "icon": "📋",
+      "es": "Completa la tabla. ¡Ojo con los puntitos y los rebeldes!",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Adjetivo", "Comparativo", "Superlativo"],
+      "rows": [
+        ["klein", "?kleiner", "?am kleinsten"],
+        ["schnell", "schneller", "?am schnellsten"],
+        ["alt", "?älter", "?am ältesten"],
+        ["jung", "?jünger", "am jüngsten"],
+        ["groß", "?größer", "?am größten"],
+        ["kurz", "kürzer", "?am kürzesten"],
+        ["gut", "?besser", "?am besten"],
+        ["viel", "?mehr", "?am meisten"],
+        ["gern", "?lieber", "?am liebsten"],
+        ["hoch", "?höher", "am höchsten"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El número uno",
+      "title_de": "Der Superlativ",
+      "icon": "🏆",
+      "es": "Completa el superlativo (am …).",
+      "de": "Ergänze den Superlativ.",
+      "items": [
+        { "q": "Sophie läuft am ___. (schnell)", "a": "schnellsten" },
+        { "q": "Mein Opa ist am ___. (alt)", "a": "ältesten" },
+        { "q": "Im August ist es am ___. (heiß)", "a": "heißesten" },
+        { "q": "Mehmets Döner schmeckt am ___. (gut)", "a": "besten" },
+        { "q": "Am ___ trinke ich Kakao. (gern)", "a": "liebsten" },
+        { "q": "Dieser Weg ist am ___. (kurz)", "a": "kürzesten" },
+        { "q": "Das Hotel am Meer ist am ___. (teuer)", "a": "teuersten" },
+        { "q": "Jonas isst am ___. (viel)", "a": "meisten" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "«Más grande que» se dice «größer als».", "a": true },
+        { "q": "«Tan … como» se dice so … als.", "a": false, "why": "es so … wie." },
+        { "q": "gut → guter → am gutesten.", "a": false, "why": "gut → besser → am besten." },
+        { "q": "Muchos adjetivos cortos con a, o, u llevan Umlaut: alt → älter.", "a": true },
+        { "q": "Tras als, el pronombre va en nominativo: als ich.", "a": true },
+        { "q": "«Más rápido» se dice «mehr schnell».", "a": false, "why": "se dice schneller." },
+        { "q": "teuer pierde una e en el comparativo: teurer.", "a": true },
+        { "q": "«am liebsten» significa «lo que más me gusta».", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Compara a los dos",
+      "title_de": "Vergleiche die zwei",
+      "icon": "📊",
+      "es": "Escribe una frase. Empieza por el primero y usa el adjetivo del paréntesis.",
+      "de": "Vergleiche. Beginne mit dem ersten Wort.",
+      "items": [
+        { "q": "Jonas (1,85 m) / Lena (1,70 m) · groß", "a": "Jonas ist größer als Lena." },
+        { "q": "Sophie (32 años) / Lena (28 años) · alt", "a": "Sophie ist älter als Lena." },
+        { "q": "der Zug (200 km/h) / der Bus (80 km/h) · schnell", "a": "Der Zug ist schneller als der Bus." },
+        { "q": "Kaffee (3 €) / Tee (2 €) · teuer", "a": "Kaffee ist teurer als Tee." },
+        { "q": "Lena (28 años) / Jonas (28 años) · alt", "a": "Lena ist so alt wie Jonas." },
+        { "q": "Berlin (3,7 millones) / München (1,5 millones) · groß", "a": "Berlin ist größer als München." },
+        { "q": "der Film ★★ / das Buch ★★★★ · gut (nicht so … wie)", "a": "Der Film ist nicht so gut wie das Buch." },
+        { "q": "Mehmet ★★★★ / ich ★★ · kochen, gut", "a": "Mehmet kocht besser als ich." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "¿Quién gana?",
+      "title_de": "Wer ist am …?",
+      "icon": "🥇",
+      "es": "Mira los datos y escribe una frase con am -sten.",
+      "de": "Schreib einen Satz mit dem Superlativ.",
+      "items": [
+        { "q": "Lena 1,70 m · Jonas 1,85 m · Sophie 1,65 m (groß)", "a": "Jonas ist am größten." },
+        { "q": "Opa 80 años · Papa 50 años · ich 25 años (alt)", "a": "Opa ist am ältesten." },
+        { "q": "der Bus 80 km/h · der Zug 200 km/h · das Fahrrad 20 km/h (schnell)", "a": "Der Zug ist am schnellsten." },
+        { "q": "Tee 2 € · Kaffee 3 € · Wasser 1 € (billig)", "a": "Wasser ist am billigsten." },
+        { "q": "die Pizza ★★ · der Döner ★★★★ · der Salat ★ (gut)", "a": "Der Döner ist am besten. (o: Der Döner schmeckt am besten.)" },
+        { "q": "im Januar −5 °C · im April 12 °C · im Juli 25 °C (warm)", "a": "Im Juli ist es am wärmsten." },
+        { "q": "Weg A 2 km · Weg B 5 km · Weg C 3 km (kurz)", "a": "Weg A ist am kürzesten." },
+        { "q": "Ich trinke: Tee 🙂 · Kaffee 😀 · Kakao 😍 (gern)", "a": "Am liebsten trinke ich Kakao. (o: Ich trinke am liebsten Kakao.)" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in die richtige Reihenfolge",
+      "icon": "🧩",
+      "es": "Ordena las fichas. La mayúscula te dice cuál va primero.",
+      "de": "Ordne die Wörter.",
+      "items": [
+        { "q": "als / ich / älter / Sophie / ist", "a": "Sophie ist älter als ich." },
+        { "q": "so / wie / Der Film / ist / gut / das Buch", "a": "Der Film ist so gut wie das Buch." },
+        { "q": "am / Sophie / schnellsten / läuft", "a": "Sophie läuft am schnellsten." },
+        { "q": "lieber / Ich / zu Hause / bleibe", "a": "Ich bleibe lieber zu Hause." },
+        { "q": "besser / kocht / als / Mehmet / ich", "a": "Mehmet kocht besser als ich." },
+        { "q": "nicht / Mein Handy / so / teuer / ist / wie / deins", "a": "Mein Handy ist nicht so teuer wie deins." },
+        { "q": "es / Im August / ist / heißesten / am", "a": "Im August ist es am heißesten." },
+        { "q": "mehr / als / Herr Weber / arbeitet / wir", "a": "Herr Weber arbeitet mehr als wir." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔴",
+      "es": "Cada frase tiene un error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Korrigiere ihn.",
+      "items": [
+        { "q": "Mein Auto ist mehr schnell als dein Auto.", "a": "Mein Auto ist schneller als dein Auto." },
+        { "q": "Hamburg ist kleiner wie Berlin.", "a": "Hamburg ist kleiner als Berlin." },
+        { "q": "Ich bin so groß als mein Vater.", "a": "Ich bin so groß wie mein Vater." },
+        { "q": "Im Juli ist es warmer als im Mai.", "a": "Im Juli ist es wärmer als im Mai." },
+        { "q": "Mehmet kocht guter als ich.", "a": "Mehmet kocht besser als ich." },
+        { "q": "Sophie ist älter als mich.", "a": "Sophie ist älter als ich." },
+        { "q": "Am gernsten esse ich Pizza.", "a": "Am liebsten esse ich Pizza." },
+        { "q": "Dieser Weg ist am kürzsten.", "a": "Dieser Weg ist am kürzesten." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🇩🇪",
+      "es": "Traduce. Fíjate en el adjetivo del paréntesis.",
+      "de": "Übersetze die Sätze.",
+      "items": [
+        { "q": "Berlín es más grande que Múnich.", "a": "Berlin ist größer als München." },
+        { "q": "Soy tan alto como mi hermano. <i>(groß)</i>", "a": "Ich bin so groß wie mein Bruder." },
+        { "q": "El tren es más rápido que el autobús.", "a": "Der Zug ist schneller als der Bus." },
+        { "q": "Mi alemán es mejor que mi inglés.", "a": "Mein Deutsch ist besser als mein Englisch." },
+        { "q": "Prefiero beber té. <i>(lieber)</i>", "a": "Ich trinke lieber Tee." },
+        { "q": "Lo que más me gusta comer es pizza. <i>(am liebsten)</i>", "a": "Am liebsten esse ich Pizza. (o: Ich esse am liebsten Pizza.)" },
+        { "q": "Sophie es mayor que yo.", "a": "Sophie ist älter als ich." },
+        { "q": "En agosto es cuando más calor hace. <i>(heiß)</i>", "a": "Im August ist es am heißesten." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de comparativos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 9 comparativos. Cuando encuentres uno, di los tres peldaños: «alt, älter, am ältesten».",
+      "de": "Finde die 9 Komparative.",
+      "words": ["kleiner", "älter", "jünger", "wärmer", "besser", "mehr", "lieber", "höher", "schneller"],
+      "clues": ["kleiner · más pequeño", "älter · mayor", "jünger · más joven", "wärmer · más cálido", "besser · mejor", "mehr · más", "lieber · preferiblemente", "höher · más alto", "schneller · más rápido"]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Drei Freunde",
+      "text": [
+        "Lena, Jonas und Sophie sind Freunde. Jonas ist am größten: Er ist 1,85 m groß. Lena ist 1,70 m groß, und Sophie ist kleiner als Lena.",
+        "Sophie ist am ältesten, sie ist 32. Lena und Jonas sind 28: Lena ist so alt wie Jonas.",
+        "Alle kochen gern, aber Jonas kocht am besten. Lena isst am liebsten Pasta, und Sophie isst lieber Fisch als Fleisch. Und Mehmet? Er sagt: „Mein Döner ist besser als eure Pasta!“"
+      ],
+      "items": [
+        { "q": "Sophie es la más alta.", "tf": true, "a": false, "why": "Jonas ist am größten." },
+        { "q": "Lena y Jonas tienen la misma edad.", "tf": true, "a": true },
+        { "q": "Lena cocina mejor que Jonas.", "tf": true, "a": false, "why": "Jonas kocht am besten." },
+        { "q": "¿Quién es la mayor?", "a": "Sophie: Sophie ist am ältesten." },
+        { "q": "¿Qué prefiere Sophie, pescado o carne?", "a": "Pescado: Sophie isst lieber Fisch als Fleisch." },
+        { "q": "Copia la frase de Mehmet. ¿Qué comparativo rebelde usa?", "a": "Mein Döner ist besser als eure Pasta! (gut → besser)" }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases tuyas comparando.",
+      "de": "Schreib eigene Sätze.",
+      "items": [
+        { "q": "Compárate con alguien de tu familia (alt, groß…).", "lines": 2, "a": "Ej.: Mein Bruder ist älter als ich, aber ich bin größer als er." },
+        { "q": "Compara tu ciudad con Berlín.", "lines": 2, "a": "Ej.: Sevilla ist kleiner als Berlin, aber im Sommer ist es viel heißer." },
+        { "q": "¿Qué te gusta, qué prefieres y qué es lo que más te gusta comer?", "lines": 2, "a": "Ej.: Ich esse gern Pasta, lieber Pizza und am liebsten Paella." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Formo el comparativo con -er + als: schneller als.", "de": "Komparativ: -er + als." },
+    { "es": "Digo «tan … como» con so … wie.", "de": "Gleichheit: so … wie." },
+    { "es": "Pongo Umlaut en alt, jung, groß, warm, kurz: älter, jünger…", "de": "Viele kurze Adjektive haben einen Umlaut." },
+    { "es": "Sé los rebeldes: besser, mehr, lieber, höher.", "de": "Ich kenne gut – besser, viel – mehr, gern – lieber, hoch – höher." },
+    { "es": "Formo el superlativo con am -sten: am schnellsten, am ältesten.", "de": "Superlativ: am -sten." },
+    { "es": "Uso als ich, no «als mich».", "de": "Nach als: Nominativ." }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "id": "B1-02",
+  "level": "B1",
+  "kind": "sound",
+  "title": "ALEMÁN <em>de</em> REGIONES",
+  "file_title": "Austria, Suiza y dialectos",
+  "subtitle": "Regionales Deutsch · reconoce (sin imitar) el alemán de cada región",
+  "icon": "🗺️",
+  "map": {
+    "center": "El alemán tiene <b>tres estándares</b> (Alemania, Austria, Suiza) y muchos dialectos. <b>Reconócelos</b>; tú, habla estándar.",
+    "listen": "Grüß Gott",
+    "nodes": [
+      {"title": "Austria", "icon": "🇦🇹", "color": "green", "rows": [["Grüß Gott", "buenos días"], ["Jänner", "enero"]], "after": "Paradeiser = tomate"},
+      {"title": "Suiza", "icon": "🇨🇭", "color": "blue", "rows": [["Grüezi", "buenos días"], ["Velo", "bici"]], "after": "y nunca ß: Strasse"},
+      {"title": "Baviera y Suabia", "icon": "🥨", "color": "purple", "items": ["<b>Servus</b> = hola y adiós", "-le = -ito: Spätzle, Häusle", "<b>isch</b> = ist (Suabia)"]},
+      {"title": "Berlín", "icon": "🐻", "color": "orange", "rows": [["icke", "ich"], ["jut", "gut"]], "after": "la g suena <code>y</code>"},
+      {"title": "Norte", "icon": "⚓", "color": "pink", "items": ["<b>Moin</b> = hola, a cualquier hora", "<b>Tach</b> = Tag, con <code>j</code>"]},
+      {"title": "Colonia y Hesse", "icon": "🎭", "color": "yellow", "rows": [["isch", "ich"]], "after": "Kirche suena casi como Kirsche"}
+    ],
+    "error": {"title": "Error común", "bad": ["Moin → solo por la mañana"], "good": ["Moin a cualquier hora ⚓"], "note": "Moin no viene de «Morgen»: probablemente viene de «moi» (bueno, bonito). Vale de día y de noche."},
+    "mini": {"es": "Pásalo al alemán de Alemania:", "de": "Wie sagt man das in Deutschland?", "items": [
+      {"q": "🇦🇹 Jänner → ____", "a": "Januar"},
+      {"q": "🍅 Paradeiser → ____", "a": "Tomate"},
+      {"q": "🚲 Velo → ____", "a": "Fahrrad"},
+      {"q": "🐻 icke → ____", "a": "ich"},
+      {"q": "🇨🇭 merci → ____", "a": "danke"}
+    ]}
+  },
+  "explain": [
+    {"t": "intro", "title": "¿Un alemán o muchos?", "title_de": "Ein Deutsch oder viele?", "icon": "🔎", "es": "Llegas a Viena y te dicen «Grüß Gott»; en Zúrich, «Grüezi»; en Hamburgo, «Moin». ¿Es el mismo idioma? Sí. El alemán es <b>pluricéntrico</b>: como el español de España, México o Argentina, tiene <mark>tres estándares igual de correctos</mark> (Alemania, Austria y Suiza) y, además, muchos dialectos. Tu objetivo en B1 es <b>reconocer</b> las variantes para no perderte, no imitarlas. Tú sigue con el estándar de esta colección: te entienden en todas partes.", "de": "Deutsch hat drei Standardvarietäten: Deutschland, Österreich und die Schweiz. Dazu kommen viele Dialekte. Erkenne sie, aber sprich Standarddeutsch."},
+    {"t": "mouth", "title": "Lo que cambia en la boca", "title_de": "Was sich im Mund ändert", "items": [
+      {"part": "tongue", "es": "En Baviera, Austria y Suiza mucha gente hace la <b>r con la punta de la lengua</b>, como la r de «pero». En el estándar de Alemania suele sonar en la garganta.", "de": "Im Süden rollen viele das r mit der Zungenspitze."},
+      {"part": "throat", "es": "En Suiza, la ch suena <b>siempre ronca</b>, en el fondo de la garganta, incluso en «ich»: <code>ij</code>. En Alemania sería <code>iç</code> (→ A1-06).", "de": "In der Schweiz klingt ch immer hinten im Hals, auch in „ich“."},
+      {"part": "lips", "es": "En Colonia y en Hesse, la ç se convierte en <b>sh</b>: «ich» → <code>ish</code>. Por eso Kirche y Kirsche suenan casi igual.", "de": "In Köln und Hessen wird der Ich-Laut zu sch: isch."},
+      {"part": "voice", "es": "En Sajonia, p, t y k se ablandan y suenan casi como b, d y g: «Kaffee» → <code>gáfe</code>.", "de": "Im Sächsischen klingen p, t, k weich wie b, d, g."},
+      {"part": "ear", "es": "Escucha la <b>melodía</b> más que las palabras: el suizo canta, el bávaro arrastra y el berlinés va rápido y con chulería.", "de": "Hör auf die Melodie: Jede Region klingt anders."}
+    ]},
+    {"t": "rule", "num": 1, "title": "1 · Tres estándares correctos", "title_de": "Drei richtige Standards", "icon": "🌍", "es": "Lo que se dice en Austria o en Suiza <b>no es un error</b>: es su estándar, el que sale en sus periódicos y en sus colegios. Los exámenes oficiales aceptan las tres variantes. <mark>Regla práctica:</mark> entiéndelas todas y usa una (la de Alemania, la de esta colección) de forma coherente.", "de": "Österreichisches und Schweizer Standarddeutsch sind keine Fehler. Man versteht alle und benutzt eine Variante.", "formula": ["🇩🇪 Tomate = 🇦🇹 Paradeiser", "🇩🇪 Fahrrad = 🇨🇭 Velo"], "examples": [
+      {"de": "die Tomate", "say": "dii tomáatə", "es": "el tomate (Alemania)", "icon": "🇩🇪"},
+      {"de": "der Paradeiser", "say": "deea paradáisa", "es": "el tomate (Austria)", "icon": "🇦🇹"},
+      {"de": "das Velo", "say": "das véelo", "es": "la bici (Suiza)", "icon": "🇨🇭"}
+    ]},
+    {"t": "rule", "num": 2, "title": "2 · Austria: Grüß Gott y Jänner", "title_de": "Österreich: Grüß Gott und Jänner", "icon": "🇦🇹", "es": "En Austria se saluda con <b>Grüß Gott</b> (formal) o <b>Servus</b> (informal, vale para hola y adiós), y se despide uno con <b>Baba</b>. Muchas palabras de cocina cambian: Paradeiser, Erdapfel, Marille, Topfen, Obers. Y suena distinto: <mark>Kaffee lleva el golpe al final</mark> (<code>kafée</code>), la s inicial es sorda (<code>sérvus</code>) y -ig suena <code>ik</code>.", "de": "In Österreich sagt man Grüß Gott, Servus und Baba. Viele Wörter sind anders: Jänner, Paradeiser, Marille, Topfen.", "formula": ["Januar → *Jänner*", "Kaffee → Kaf*FEE*"], "examples": [
+      {"de": "Grüß Gott!", "say": "grüüs got!", "es": "¡Buenos días! (formal)", "icon": "👋"},
+      {"de": "Servus!", "say": "sérvus!", "es": "¡Hola! / ¡Adiós! (informal)", "icon": "🙋"},
+      {"de": "der Jänner", "say": "deea yéna", "es": "enero", "icon": "❄️"},
+      {"de": "die Marille", "say": "dii marílə", "es": "el albaricoque", "icon": "🍑"},
+      {"de": "der Topfen", "say": "deea tópfən", "es": "el requesón (quark)", "icon": "🧀"},
+      {"de": "das Sackerl", "say": "das sákal", "es": "la bolsa", "icon": "🛍️"}
+    ]},
+    {"t": "rule", "num": 3, "title": "3 · Suiza: Grüezi y sin ß", "title_de": "Schweiz: Grüezi und kein ß", "icon": "🇨🇭", "es": "En Suiza, en la calle se habla <b>dialecto</b> (Schwiizerdütsch) y se escribe estándar. Te bastará con reconocer unas cuantas cosas: <b>Grüezi</b> (formal) y <b>Hoi</b> (informal), <b>merci</b> para dar las gracias, <b>Velo</b> (bici) y <b>parkieren</b> (aparcar). La ch suena siempre ronca (<code>ij</code>). <mark>Y en Suiza no existe la ß</mark>: escriben Strasse, gross.", "de": "In der Schweiz spricht man Dialekt und schreibt Standarddeutsch ohne ß. Man sagt Grüezi, merci und Velo.", "formula": ["Straße → *Strasse*", "parken → park*ieren*"], "examples": [
+      {"de": "Grüezi!", "say": "grüətsi!", "es": "¡Buenos días! (formal)", "icon": "👋"},
+      {"de": "Hoi!", "say": "hoi!", "es": "¡Hola! (informal)", "icon": "🙋"},
+      {"de": "Merci!", "say": "mérsi!", "es": "¡Gracias!", "icon": "🙏"},
+      {"de": "das Velo", "say": "das véelo", "es": "la bici", "icon": "🚲"},
+      {"de": "parkieren", "say": "parkíirən", "es": "aparcar", "icon": "🅿️"},
+      {"de": "die Strasse", "say": "dii shtráasə", "es": "la calle (escrito en Suiza)", "icon": "🛣️"}
+    ]},
+    {"t": "rule", "num": 4, "title": "4 · Baviera y Suabia", "title_de": "Bayern und Schwaben", "icon": "🥨", "es": "En <b>Baviera</b> oirás Servus, «des» (das), «ned» (nicht) y «gell?» (¿verdad?). En el Oktoberfest, la cerveza va en una <b>Mass</b> (jarra de un litro) con una <b>Brezn</b>. En <b>Suabia</b> (Stuttgart), el diminutivo es <b>-le</b> (Spätzle, Häusle) y la st suena <code>sht</code> también en medio: «isch» = ist. El lema de su estado, Baden-Wurtemberg, es famoso: <i>Wir können alles. Außer Hochdeutsch.</i>", "de": "Bairisch: Servus, des, ned, gell. Schwäbisch: -le statt -chen, isch statt ist.", "formula": ["Häuschen → *Häusle*", "ist → *isch*"], "examples": [
+      {"de": "O'zapft is!", "say": "óo tsapft is!", "es": "¡Ya está abierto! (el barril, Oktoberfest)", "icon": "🍺"},
+      {"de": "die Brezn", "say": "dii bréetsən", "es": "el pretzel (Baviera)", "icon": "🥨"},
+      {"de": "Gell?", "say": "guel?", "es": "¿Verdad?", "icon": "🤝"},
+      {"de": "<pl>die Spätzle</pl>", "say": "dii shpétslə", "es": "la pasta suaba", "icon": "🍝"},
+      {"de": "das Häusle", "say": "das hóislə", "es": "la casita (Suabia)", "icon": "🏡"},
+      {"de": "Des isch gut.", "say": "des ish guut", "es": "Esto está bien. (Suabia)", "icon": "👍"}
+    ]},
+    {"t": "rule", "num": 5, "title": "5 · Berlín y Sajonia", "title_de": "Berlin und Sachsen", "icon": "🐻", "es": "El <b>berlinés</b> es rápido y directo: «icke» o «ick» (ich), «wat» (was), «dit» (das), «ooch» (auch), «keen» (kein). Y la g inicial suena <code>y</code>: <mark>jut</mark> (gut), <mark>Jeld</mark> (Geld). Al panecillo lo llaman <b>Schrippe</b>. En <b>Sajonia</b> (Leipzig, Dresde), las consonantes se ablandan (Gaffee) y «nu» significa «sí».", "de": "Berlinerisch: icke, wat, dit, jut. Sächsisch: weiche Konsonanten und nu für ja.", "formula": ["gut → *j*ut", "was → w*at*"], "examples": [
+      {"de": "Icke? Wat?", "say": "íkə? vat?", "es": "¿Yo? ¿Qué?", "icon": "🤷"},
+      {"de": "Dit is jut.", "say": "dit is yuut", "es": "Esto está bien.", "icon": "👍"},
+      {"de": "Ick hab keen Jeld.", "say": "ik haap keen yelt", "es": "No tengo dinero.", "icon": "💸"},
+      {"de": "die Schrippe", "say": "dii shrípə", "es": "el panecillo (Berlín)", "icon": "🥖"},
+      {"de": "die Stulle", "say": "dii shtúlə", "es": "el bocadillo (Berlín)", "icon": "🥪"},
+      {"de": "Nu!", "say": "nu!", "es": "¡Sí! (Sajonia)", "icon": "✅"}
+    ]},
+    {"t": "rule", "num": 6, "title": "6 · Norte, Colonia y Hesse", "title_de": "Norden, Köln und Hessen", "icon": "⚓", "es": "En el <b>norte</b> (Hamburgo, Bremen) se saluda con <b>Moin</b> a cualquier hora, y «Tag» suena <code>taj</code>. Allí se charla (<b>schnacken</b>) y lo pequeño es <b>lütt</b>. En <b>Colonia</b> y en <b>Hesse</b> (Fráncfort), la ç se vuelve <code>sh</code>: «isch» (ich), y <mark>Kirche y Kirsche suenan casi igual</mark>.", "de": "Im Norden sagt man Moin und Tach. In Köln und Hessen sagt man isch statt ich.", "formula": ["Tag → Ta*ch*", "ich → i*sch*"], "examples": [
+      {"de": "Moin!", "say": "moin!", "es": "¡Hola! (a cualquier hora)", "icon": "⚓"},
+      {"de": "Tach!", "say": "taj!", "es": "¡Buenas!", "icon": "👋"},
+      {"de": "schnacken", "say": "shnákən", "es": "charlar (norte)", "icon": "💬"},
+      {"de": "lütt", "say": "lüt", "es": "pequeño (norte)", "icon": "🐣"},
+      {"de": "Isch hab Hunger.", "say": "ish haap húnga", "es": "Tengo hambre. (Colonia)", "icon": "🍽️"},
+      {"de": "Kirche oder Kirsche?", "say": "kírçə óoda kírshə?", "es": "¿Iglesia o cereza?", "icon": "⛪"}
+    ]},
+    {"t": "anchors", "title": "Anclas en español", "title_de": "Spanische Anker", "items": [
+      {"de": "Servus", "ipa": "ˈsɛʁvʊs", "say": "sérvus", "es": "hola / adiós (sur, Austria)", "icon": "🙋", "anchor": "<b>ser</b> + <b>bus</b>", "tip": "S sorda, como en español; la v, con dientes y labio. Vale para llegar y para irse."},
+      {"de": "Grüß Gott", "ipa": "ɡʁyːs ˈɡɔt", "say": "grüüs got", "es": "buenos días (sur, Austria)", "icon": "👋", "anchor": "<b>go</b>ta sin la a", "tip": "ü larga con labios de «u» y lengua de «i». Golpe en Gott."},
+      {"de": "Baba", "ipa": "baˈbaː", "say": "babáa", "es": "adiós (Austria)", "icon": "👋", "anchor": "como pa<b>PÁ</b>", "tip": "Golpe en la última a, larga. Es informal."},
+      {"de": "Jänner", "ipa": "ˈjɛnɐ", "say": "yéna", "es": "enero (Austria)", "icon": "❄️", "anchor": "como <b>LLE</b>na", "tip": "La -er final suena a, como siempre."},
+      {"de": "Paradeiser", "ipa": "paʁaˈdaɪ̯sɐ", "say": "paradáisa", "es": "tomate (Austria)", "icon": "🍅", "anchor": "para<b>Í</b>so, casi", "tip": "Viene de «Paradiesapfel», la manzana del paraíso. Golpe en DEI."},
+      {"de": "Kaffee", "ipa": "kaˈfeː", "say": "kafée", "es": "café (Austria)", "icon": "☕", "anchor": "como ca<b>FÉ</b>", "tip": "En Viena, golpe al final, como en español. En Alemania: <code>káfe</code>."},
+      {"de": "Grüezi", "ipa": "ˈɡʁyə̯tsi", "say": "grüətsi", "es": "buenos días (Suiza)", "icon": "🇨🇭", "anchor": "<b>grue</b>sa con ü", "tip": "Golpe en GRÜ; la e casi no se oye. Es de usted."},
+      {"de": "Merci", "ipa": "ˈmɛʁsi", "say": "mérsi", "es": "gracias (Suiza)", "icon": "🙏", "anchor": "el francés <b>mer</b>ci", "tip": "Ojo: los suizos ponen el golpe al principio: MER-si."},
+      {"de": "Velo", "ipa": "ˈveːlo", "say": "véelo", "es": "bici (Suiza)", "icon": "🚲", "anchor": "<b>ve</b>lo de novia", "tip": "Viene del francés: en estándar suena v (de dientes y labio), aunque muchos suizos dicen <code>féelo</code>."},
+      {"de": "Moin", "ipa": "mɔɪ̯n", "say": "moin", "es": "hola (norte)", "icon": "⚓", "anchor": "b<b>oin</b>a con m", "tip": "Una sílaba. Los muy del norte dicen «Moin moin»."},
+      {"de": "Tach", "ipa": "tax", "say": "taj", "es": "buenas (norte, oeste)", "icon": "👋", "anchor": "ta<b>j</b>ada", "tip": "Es «Tag» con la g convertida en jota."},
+      {"de": "icke", "ipa": "ˈɪkə", "say": "íkə", "es": "yo (Berlín)", "icon": "🐻", "anchor": "como <b>I</b>kea", "tip": "Sin ç: una k seca y una ə floja."},
+      {"de": "wat", "ipa": "vat", "say": "vat", "es": "qué (Berlín, norte)", "icon": "❓", "anchor": "<b>Vat</b>icano", "tip": "Es «was» con t. La v, con los dientes en el labio (no «bat»)."},
+      {"de": "isch", "ipa": "ɪʃ", "say": "ish", "es": "yo (Colonia, Hesse)", "icon": "🎭", "anchor": "i + «¡<b>shh</b>!»", "tip": "La ç de «ich» se convierte en algo muy parecido a sh."}
+    ]},
+    {"t": "listen", "items": [
+      {"q": "Grüß Gott", "es": "buenos días (sur)"},
+      {"q": "Servus", "es": "hola / adiós"},
+      {"q": "Moin", "es": "hola (norte)"},
+      {"q": "Grüezi", "es": "buenos días (Suiza)"},
+      {"q": "Jänner", "es": "enero (Austria)"},
+      {"q": "Paradeiser", "es": "tomate (Austria)"}
+    ]},
+    {"t": "table", "wide": true, "title": "Tres países, tres palabras", "title_de": "Drei Länder, drei Wörter", "icon": "🧭", "head": ["Español", "🇩🇪 Alemania", "🇦🇹 Austria", "🇨🇭 Suiza"], "rows": [
+      ["buenos días", "Guten Tag", "Grüß Gott", "Grüezi"],
+      ["hola (informal)", "Hallo", "Servus", "Hoi"],
+      ["enero", "Januar", "Jänner", "Januar"],
+      ["tomate", "Tomate", "Paradeiser", "Tomate"],
+      ["patata", "Kartoffel", "Erdapfel", "Kartoffel"],
+      ["albaricoque", "Aprikose", "Marille", "Aprikose"],
+      ["requesón (quark)", "Quark", "Topfen", "Quark"],
+      ["nata", "Sahne", "Obers", "Rahm"],
+      ["bici", "Fahrrad", "Fahrrad", "Velo"],
+      ["hospital", "Krankenhaus", "Spital, Krankenhaus", "Spital"],
+      ["aparcar", "parken", "parken", "parkieren"],
+      ["calle (escrito)", "Straße", "Straße", "Strasse"]
+    ]},
+    {"t": "pairs", "title": "Misma palabra, otro sonido", "title_de": "Gleiches Wort, anderer Klang", "icon": "👯", "items": [
+      {"a": {"de": "Kirche", "ipa": "ˈkɪʁçə", "say": "kírçə", "es": "iglesia", "icon": "⛪"}, "b": {"de": "Kirsche", "ipa": "ˈkɪʁʃə", "say": "kírshə", "es": "cereza", "icon": "🍒"}, "tip": "En el estándar se distinguen (ç / sh). En Colonia las dos suenan <code>kírshə</code>."},
+      {"a": {"de": "Männchen", "ipa": "ˈmɛnçən", "say": "ménçən", "es": "hombrecillo", "icon": "🧍"}, "b": {"de": "Menschen", "ipa": "ˈmɛnʃn̩", "say": "ménshən", "es": "personas", "icon": "👥"}, "tip": "Otra pareja que en Hesse y en Colonia se confunde."},
+      {"a": {"de": "Kaffee", "ipa": "ˈkafe", "say": "káfe", "es": "café (Alemania)", "icon": "🇩🇪"}, "b": {"de": "Kaffee", "ipa": "kaˈfeː", "say": "kafée", "es": "café (Austria)", "icon": "🇦🇹"}, "tip": "Golpe delante en Alemania; detrás en Austria."},
+      {"a": {"de": "Sonne", "ipa": "ˈzɔnə", "say": "<u>s</u>ónə", "es": "sol (norte, centro)", "icon": "☀️"}, "b": {"de": "Sonne", "ipa": "ˈsɔnə", "say": "sónə", "es": "sol (sur, Austria, Suiza)", "icon": "🌞"}, "tip": "En el sur, la s inicial es sorda, como en español."},
+      {"a": {"de": "ich", "ipa": "ɪç", "say": "iç", "es": "yo (Alemania)", "icon": "🐱"}, "b": {"de": "ich", "ipa": "ɪχ", "say": "ij", "es": "yo (Suiza)", "icon": "🇨🇭"}, "tip": "Los suizos usan la ch ronca en todas partes. Tú, en Alemania, <code>iç</code>."},
+      {"a": {"de": "Tag", "ipa": "taːk", "say": "taak", "es": "día (estándar)", "icon": "📅"}, "b": {"de": "Tach", "ipa": "tax", "say": "taj", "es": "día (norte, oeste)", "icon": "⚓"}, "tip": "En el norte y en el Ruhr, la g final se vuelve jota: Tach."}
+    ]},
+    {"t": "spoken", "title": "Del estándar al dialecto", "items": [
+      {"written": "ich", "spoken": "icke (Berlín)", "say": "íkə", "es": "yo"},
+      {"written": "Was?", "spoken": "Wat? (Berlín, norte)", "say": "vat?", "es": "¿Qué?"},
+      {"written": "Das ist gut.", "spoken": "Dit is jut. (Berlín)", "say": "dit is yuut", "es": "Está bien."},
+      {"written": "auch", "spoken": "ooch (Berlín)", "say": "ooj", "es": "también"},
+      {"written": "nicht", "spoken": "ned (Baviera)", "say": "net", "es": "no"},
+      {"written": "das", "spoken": "des (Baviera, Suabia)", "say": "des", "es": "eso"},
+      {"written": "ich", "spoken": "isch (Colonia, Hesse)", "say": "ish", "es": "yo"},
+      {"written": "Guten Tag", "spoken": "Tach (norte)", "say": "taj", "es": "buenas"}
+    ]},
+    {"t": "examples", "title": "Frases para reconocer", "title_de": "Sätze zum Erkennen", "items": [
+      {"de": "Grüß Gott, Frau Huber!", "say": "grüüs got, frau húuba!", "es": "¡Buenos días, señora Huber! (Austria)", "icon": "🇦🇹"},
+      {"de": "Servus, wie geht's?", "say": "sérvus, vii gueets?", "es": "¡Hola! ¿Qué tal? (Austria, Baviera)", "icon": "🙋"},
+      {"de": "Ich hätte gern ein Kilo Paradeiser.", "say": "iç hétə guern ain kíilo paradáisa", "es": "Quería un kilo de tomates. (Austria)", "icon": "🍅"},
+      {"de": "Im Jänner ist es in Wien kalt.", "say": "im yéna ist es in viin kalt", "es": "En enero hace frío en Viena.", "icon": "❄️"},
+      {"de": "Grüezi, ich nehme das Velo.", "say": "grüətsi, iç néemə das véelo", "es": "Buenos días, me llevo la bici. (Suiza)", "icon": "🚲"},
+      {"de": "Merci vielmal!", "say": "mérsi fíilmaal!", "es": "¡Muchas gracias! (Suiza)", "icon": "🙏"},
+      {"de": "Moin! Alles klar?", "say": "moin! áləs klaa?", "es": "¡Hola! ¿Todo bien? (norte)", "icon": "⚓"},
+      {"de": "Ick hab keen Jeld.", "say": "ik haap keen yelt", "es": "No tengo dinero. (Berlín)", "icon": "💸"},
+      {"de": "Zwei Schrippen, bitte!", "say": "tsvai shrípən, bítə!", "es": "¡Dos panecillos, por favor! (Berlín)", "icon": "🥖"},
+      {"de": "O'zapft is!", "say": "óo tsapft is!", "es": "¡Ya está abierto el barril! (Múnich)", "icon": "🍺"},
+      {"de": "Des isch a Häusle.", "say": "des ish a hóislə", "es": "Es una casita. (Suabia)", "icon": "🏡"},
+      {"de": "Nu, das ist schön.", "say": "nu, das ist shöön", "es": "Sí, qué bonito. (Sajonia)", "icon": "✅"}
+    ]},
+    {"t": "errors", "monster": "trampas", "title": "¡Caza las trampas!", "title_de": "Finde die Fallen!", "items": [
+      {"bad": "«Grüezi!» a tus amigos en Zúrich", "good": "«Hoi!» o «Sali!»", "why": "Grüezi es de usted. Con amigos se dice Hoi o Sali.", "why_de": "Grüezi sagt man zu Leuten, die man siezt."},
+      {"bad": "«Moin» solo por la mañana", "good": "«Moin» a cualquier hora", "why": "Moin no es «Morgen»: vale de día y de noche.", "why_de": "Moin sagt man den ganzen Tag."},
+      {"bad": "Corregir «Jänner» a un austriaco", "good": "«Jänner» es correcto en Austria", "why": "Es su estándar, no un error.", "why_de": "Jänner ist österreichisches Standarddeutsch."},
+      {"bad": "Escribir «Strasse» en un examen en Alemania", "good": "Straße", "why": "Solo Suiza escribe ss en lugar de ß.", "why_de": "Nur in der Schweiz schreibt man ss statt ß."},
+      {"bad": "Decir «icke» en una entrevista de trabajo", "good": "ich (<code>iç</code>)", "why": "Reconoce el dialecto, pero habla estándar.", "why_de": "Dialekt erkennen, aber Standard sprechen."},
+      {"bad": "Creer que el «kafée» de Viena está mal dicho", "good": "<code>kafée</code> en Austria, <code>káfe</code> en Alemania", "why": "Las dos formas son correctas, cada una en su país.", "why_de": "Beide Betonungen sind richtig."},
+      {"bad": "Imitar el «ij» suizo en Berlín", "good": "<code>iç</code>", "why": "Fuera de Suiza, la ch de ich es el soplido de gato.", "why_de": "In Deutschland spricht man den Ich-Laut."},
+      {"bad": "Pensar que «Servus» solo sirve para saludar", "good": "Servus = hola y adiós", "why": "En Austria y Baviera vale para las dos cosas.", "why_de": "Servus sagt man zur Begrüßung und zum Abschied."}
+    ]},
+    {"t": "dialogue", "title": "En el Oktoberfest", "title_de": "Auf dem Oktoberfest", "lines": [
+      {"who": "Sophie", "de": "Servus! Willkommen in München!", "say": "sérvus! vilkómən in münçən!", "es": "¡Hola! ¡Bienvenido a Múnich!"},
+      {"who": "Tú", "de": "Servus, Sophie! Ist das hier die Wiesn?", "say": "sérvus, <u>s</u>ofíi! ist das hiia dii víisən?", "es": "¡Hola, Sophie! ¿Esto es el Oktoberfest?"},
+      {"who": "Sophie", "de": "Genau. Gleich heißt es: O'zapft is!", "say": "gənáu. glaiç haist es: óo tsapft is!", "es": "Exacto. Enseguida dirán: «¡Ya está abierto!»"},
+      {"who": "Kellnerin", "de": "Grüß Gott! Was mögt ihr?", "say": "grüüs got! vas möökt iia?", "es": "¡Buenas! ¿Qué queréis?"},
+      {"who": "Tú", "de": "Zwei Mass und zwei Brezn, bitte.", "say": "tsvai mas unt tsvai bréetsən, bítə", "es": "Dos jarras de litro y dos pretzels, por favor."},
+      {"who": "Sophie", "de": "Gell, das schmeckt? Prost!", "say": "guel, das shmekt? proost!", "es": "Está bueno, ¿verdad? ¡Salud!"},
+      {"who": "Tú", "de": "Super! Aber ich verstehe nur die Hälfte.", "say": "<u>s</u>úupa! áaba iç feashtéeə nuua dii hélftə", "es": "¡Genial! Pero solo entiendo la mitad."},
+      {"who": "Sophie", "de": "Keine Sorge, das geht allen so!", "say": "káinə <u>s</u>órguə, das gueet álən <u>s</u>oo!", "es": "¡Tranquilo, nos pasa a todos!"}
+    ]},
+    {"t": "twister", "title": "Trabalenguas regionales", "title_de": "Regionale Zungenbrecher", "items": [
+      {"de": "Oachkatzlschwoaf", "say": "óajkatslshvoaf", "es": "cola de ardilla (bávaro y austriaco; prueba de fuego para forasteros)"},
+      {"de": "Chuchichäschtli", "say": "jújijeshtli", "es": "armarito de cocina (suizo)"},
+      {"de": "Eine jut jebratene Jans is 'ne jute Jabe Jottes.", "say": "áinə yuut yəbráatənə yans is nə yúutə yáabə yótəs", "es": "Un ganso bien asado es un buen regalo de Dios. (Berlín)"}
+    ]},
+    {"t": "tip", "title": "Viaja con el Tatort", "title_de": "Reisen mit dem Tatort", "es": "La serie policiaca <b>Tatort</b> 🕵️ tiene equipos en muchas ciudades: Múnich, Colonia, Berlín, Viena, Zúrich… Cada uno tiene su acento. Mira un episodio de cada sitio con subtítulos en alemán y apunta cómo saludan y cómo dicen «ich». Es el viaje más barato para entrenar el oído.", "de": "Schau den Tatort aus verschiedenen Städten und hör auf die Aussprache."}
+  ],
+  "exercises": [
+    {"t": "choose", "title": "¿De dónde es?", "title_de": "Woher kommt das Wort?", "icon": "🔍", "es": "Rodea la región típica de cada palabra.", "de": "Kreise die Region ein.", "items": [
+      {"q": "Grüezi → [Austria|Suiza|Berlín|Norte]", "a": "Suiza"},
+      {"q": "Jänner → [Austria|Suiza|Berlín|Norte]", "a": "Austria"},
+      {"q": "Moin → [Austria|Suiza|Berlín|Norte]", "a": "Norte"},
+      {"q": "icke → [Austria|Suiza|Berlín|Norte]", "a": "Berlín"},
+      {"q": "Velo → [Austria|Suiza|Berlín|Norte]", "a": "Suiza"},
+      {"q": "Paradeiser → [Austria|Suiza|Berlín|Norte]", "a": "Austria"},
+      {"q": "Schrippe → [Austria|Suiza|Berlín|Norte]", "a": "Berlín"},
+      {"q": "Marille → [Austria|Suiza|Berlín|Norte]", "a": "Austria"},
+      {"q": "parkieren → [Austria|Suiza|Berlín|Norte]", "a": "Suiza"},
+      {"q": "schnacken → [Austria|Suiza|Berlín|Norte]", "a": "Norte"}
+    ]},
+    {"t": "classify", "title": "Clasifica por región", "title_de": "Ordne nach Region", "icon": "🗂️", "es": "Escribe cada palabra en su región.", "de": "Ordne jedes Wort einer Region zu.", "cats": [
+      {"name": "🇦🇹 Austria", "words": ["Topfen", "Sackerl", "Erdapfel", "Baba"]},
+      {"name": "🇨🇭 Suiza", "words": ["Hoi", "Strasse", "merci", "Chuchichäschtli"]},
+      {"name": "🐻 Berlín", "words": ["Schrippe", "dit", "jut", "keen"]},
+      {"name": "⚓ Norte", "words": ["Moin", "lütt", "schnacken", "Tach"]}
+    ]},
+    {"t": "match", "title": "Alemania ↔ Austria", "title_de": "Deutschland ↔ Österreich", "icon": "🔗", "es": "Une la palabra de Alemania con la de Austria.", "de": "Verbinde das deutsche und das österreichische Wort.", "pairs": [
+      ["Januar", "Jänner"],
+      ["Tomate", "Paradeiser"],
+      ["Kartoffel", "Erdapfel"],
+      ["Aprikose", "Marille"],
+      ["Quark", "Topfen"],
+      ["Sahne", "Obers"],
+      ["Tüte", "Sackerl"],
+      ["Tschüss", "Baba"]
+    ]},
+    {"t": "match", "title": "Suiza ↔ Alemania", "title_de": "Schweiz ↔ Deutschland", "icon": "🔗", "es": "Une la palabra suiza con la de Alemania.", "de": "Verbinde das Schweizer und das deutsche Wort.", "pairs": [
+      ["Velo", "Fahrrad"],
+      ["merci", "danke"],
+      ["parkieren", "parken"],
+      ["Rahm", "Sahne"],
+      ["Grüezi", "Guten Tag"],
+      ["Hoi", "Hallo"]
+    ]},
+    {"t": "fill", "title": "Del berlinés al estándar", "title_de": "Vom Berlinerischen zum Standard", "icon": "✍️", "es": "Escribe la palabra del alemán estándar.", "de": "Schreib das Standardwort.", "items": [
+      {"q": "🐻 icke → ___", "a": "ich"},
+      {"q": "❓ wat → ___", "a": "was"},
+      {"q": "👉 dit → ___", "a": "das"},
+      {"q": "👍 jut → ___", "a": "gut"},
+      {"q": "💶 Jeld → ___", "a": "Geld"},
+      {"q": "➕ ooch → ___", "a": "auch"},
+      {"q": "🚫 keen → ___", "a": "kein"},
+      {"q": "🙆 Kopp → ___", "a": "Kopf"}
+    ]},
+    {"t": "tablefill", "wide": true, "title": "Completa los tres países", "title_de": "Ergänze die drei Länder", "icon": "📋", "es": "Completa los huecos con la palabra de cada país.", "de": "Ergänze die Lücken.", "head": ["Español", "🇩🇪 Alemania", "🇦🇹 Austria", "🇨🇭 Suiza"], "rows": [
+      ["buenos días", "Guten Tag", "?Grüß Gott", "?Grüezi"],
+      ["enero", "Januar", "?Jänner", "Januar"],
+      ["tomate", "?Tomate", "Paradeiser", "Tomate"],
+      ["bici", "Fahrrad", "Fahrrad", "?Velo"],
+      ["nata", "?Sahne", "Obers", "?Rahm"],
+      ["albaricoque", "?Aprikose", "?Marille", "Aprikose"],
+      ["calle (escrito)", "Straße", "?Straße", "?Strasse"],
+      ["aparcar", "parken", "parken", "?parkieren"]
+    ]},
+    {"t": "truefalse", "title": "¿Verdadero o falso?", "title_de": "Richtig oder falsch?", "icon": "🤔", "es": "Rodea V (verdadero) o F (falso).", "de": "Richtig oder falsch?", "items": [
+      {"q": "El alemán de Austria y el de Suiza son estándares tan correctos como el de Alemania.", "a": true},
+      {"q": "«Grüezi» se dice a los amigos.", "a": false, "why": "es de usted; con amigos, Hoi o Sali"},
+      {"q": "«Moin» solo se usa por la mañana.", "a": false, "why": "vale a cualquier hora"},
+      {"q": "En Suiza no se escribe ß.", "a": true},
+      {"q": "«Jänner» es un error típico de los austriacos.", "a": false, "why": "es el estándar de Austria"},
+      {"q": "En Berlín, la g de «gut» suele sonar como una y.", "a": true},
+      {"q": "En Colonia, «Kirche» y «Kirsche» pueden sonar casi igual.", "a": true},
+      {"q": "Para integrarte, debes imitar el dialecto de tu ciudad.", "a": false, "why": "reconócelo, pero habla estándar"},
+      {"q": "«Servus» sirve para saludar y para despedirse.", "a": true}
+    ]},
+    {"t": "choose", "title": "¿Cómo suena allí?", "title_de": "Wie klingt es dort?", "icon": "👂", "es": "Rodea cómo suena en esa región.", "de": "Kreise die regionale Aussprache ein.", "items": [
+      {"q": "Suiza: ich → [iç|ij]", "a": "ij"},
+      {"q": "Viena: Kaffee → [káfe|kafée]", "a": "kafée"},
+      {"q": "Berlín: gut → [guut|yuut]", "a": "yuut"},
+      {"q": "Colonia: ich → [iç|ish]", "a": "ish"},
+      {"q": "Norte: Tag → [taak|taj]", "a": "taj"},
+      {"q": "Sajonia: Kaffee → [káfe|gáfe]", "a": "gáfe"},
+      {"q": "Suabia: ist → [ist|ish]", "a": "ish"},
+      {"q": "Austria: Sonne → [<u>s</u>ónə|sónə]", "a": "sónə"},
+      {"q": "Suiza: Merci → [mérsi|mersí]", "a": "mérsi"}
+    ]},
+    {"t": "rewrite", "title": "Pásalo al estándar", "title_de": "Schreib es auf Hochdeutsch", "icon": "🔁", "es": "Escribe la frase en alemán estándar.", "de": "Schreib den Satz auf Hochdeutsch.", "items": [
+      {"q": "Ick hab keen Jeld. (Berlín)", "a": "Ich habe kein Geld."},
+      {"q": "Dit is jut. (Berlín)", "a": "Das ist gut."},
+      {"q": "Wat is dit? (Berlín)", "a": "Was ist das?"},
+      {"q": "Des is ned schlecht. (Baviera)", "a": "Das ist nicht schlecht."},
+      {"q": "Isch hab Hunger. (Colonia)", "a": "Ich habe Hunger."},
+      {"q": "Des isch a Häusle. (Suabia)", "a": "Das ist ein Häuschen."},
+      {"q": "Ick weeß nich. (Berlín)", "a": "Ich weiß nicht."},
+      {"q": "Grüß Gott, a Semmel, bitte. (Baviera)", "a": "Guten Tag, ein Brötchen, bitte."}
+    ]},
+    {"t": "order", "title": "Ordena la frase", "title_de": "Bring die Wörter in Ordnung", "icon": "🧩", "es": "Ordena las fichas y lee la frase en voz alta.", "de": "Ordne die Wörter und lies den Satz laut.", "items": [
+      {"q": "heißt / In / Wien / Tomate / die / Paradeiser", "a": "In Wien heißt die Tomate Paradeiser."},
+      {"q": "Velo / Fahrrad / heißt / In / der / Schweiz / das", "a": "In der Schweiz heißt das Fahrrad Velo."},
+      {"q": "sagt / man / Norden / Im / Moin", "a": "Im Norden sagt man Moin."},
+      {"q": "Berliner / sagen / Die / icke", "a": "Die Berliner sagen icke."},
+      {"q": "Jänner / Im / es / ist / kalt", "a": "Im Jänner ist es kalt."},
+      {"q": "Brötchen / In / heißen / Berlin / Schrippen / die", "a": "In Berlin heißen die Brötchen Schrippen."},
+      {"q": "kein / Schweizer / schreiben / Die / ß", "a": "Die Schweizer schreiben kein ß."},
+      {"q": "Tatort / Ich / den / aus / sehe / Wien", "a": "Ich sehe den Tatort aus Wien."}
+    ]},
+    {"t": "error", "title": "De Suiza a Alemania", "title_de": "Von der Schweiz nach Deutschland", "icon": "🩹", "es": "Estas frases están escritas a la suiza. Escríbelas como en Alemania (con ß donde toque).", "de": "Schreib die Sätze mit ß wie in Deutschland.", "items": [
+      {"q": "Die Strasse ist lang.", "a": "Die Straße ist lang."},
+      {"q": "Das Haus ist gross.", "a": "Das Haus ist groß."},
+      {"q": "Ich gehe zu Fuss.", "a": "Ich gehe zu Fuß."},
+      {"q": "Viele Grüsse!", "a": "Viele Grüße!"},
+      {"q": "Ich heisse Lena.", "a": "Ich heiße Lena."},
+      {"q": "Ich weiss es nicht.", "a": "Ich weiß es nicht."},
+      {"q": "Der Kuchen ist süss.", "a": "Der Kuchen ist süß."},
+      {"q": "Er isst einen Kloss.", "a": "Er isst einen Kloß."}
+    ]},
+    {"t": "readaloud", "title": "Lee en voz alta", "title_de": "Lies laut vor", "icon": "📣", "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez. Son para reconocer: no hace falta que imites el acento.", "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.", "items": [
+      {"q": "Grüß Gott!", "say": "grüüs got!"},
+      {"q": "Servus, wie geht's?", "say": "sérvus, vii gueets?"},
+      {"q": "Ich hätte gern ein Kilo Paradeiser.", "say": "iç hétə guern ain kíilo paradáisa"},
+      {"q": "Grüezi! Merci vielmal!", "say": "grüətsi! mérsi fíilmaal!"},
+      {"q": "Moin! Alles klar?", "say": "moin! áləs klaa?"},
+      {"q": "Zwei Schrippen, bitte.", "say": "tsvai shrípən, bítə"},
+      {"q": "Ick hab keen Jeld.", "say": "ik haap keen yelt"},
+      {"q": "Baba, bis morgen!", "say": "babáa, bis mórguən!"}
+    ]},
+    {"t": "translate", "title": "Traduce a la austriaca (o a la suiza)", "title_de": "Übersetze regional", "icon": "🌍", "es": "Traduce con la palabra de la región indicada, con su artículo.", "de": "Übersetze mit dem regionalen Wort.", "items": [
+      {"q": "el tomate (Austria)", "a": "<der>der Paradeiser</der>"},
+      {"q": "la patata (Austria)", "a": "<der>der Erdapfel</der>"},
+      {"q": "el albaricoque (Austria)", "a": "<die>die Marille</die>"},
+      {"q": "el requesón (Austria)", "a": "<der>der Topfen</der>"},
+      {"q": "la nata (Austria)", "a": "<das>das Obers</das>"},
+      {"q": "la bolsa (Austria)", "a": "<das>das Sackerl</das>"},
+      {"q": "enero (Austria)", "a": "<der>der Jänner</der>"},
+      {"q": "la bici (Suiza)", "a": "<das>das Velo</das>"},
+      {"q": "el panecillo (Berlín)", "a": "<die>die Schrippe</die>"}
+    ]},
+    {"t": "wordsearch", "title": "Sopa regional", "title_de": "Regionaler Buchstabensalat", "icon": "🔎", "es": "Busca 10 palabras regionales. Al encontrar cada una, di de qué región es.", "de": "Finde 10 regionale Wörter.", "words": ["Servus", "Moin", "Grüezi", "Velo", "Jänner", "Marille", "Topfen", "Sackerl", "Schrippe", "Spätzle"], "clues": ["Servus · hola/adiós", "Moin · hola (norte)", "Grüezi · buenos días (CH)", "Velo · bici (CH)", "Jänner · enero (AT)", "Marille · albaricoque (AT)", "Topfen · requesón (AT)", "Sackerl · bolsa (AT)", "Schrippe · panecillo", "Spätzle · pasta suaba"]},
+    {"t": "reading", "title": "Lee y reconoce", "title_de": "Lies und erkenne", "icon": "📖", "es": "Lee el texto en voz alta. Después contesta.", "de": "Lies den Text laut und beantworte die Fragen.", "text_title": "Drei Länder, eine Sprache", "text": ["Lena macht eine Reise. Zuerst fährt sie nach Wien. Im Café sagt der Kellner „Grüß Gott!“, und Lena bestellt einen Kaffee und einen Topfenstrudel. Auf dem Markt kauft sie Paradeiser und Marillen.", "Dann fährt sie nach Zürich. Dort sagt man „Grüezi!“ und „Merci!“. Lena mietet ein Velo und fährt durch die Stadt. Am Abend schreibt sie Jonas: „Viele Grüße aus der Schweiz! Ich verstehe nur die Hälfte, aber es ist super.“"], "items": [
+      {"q": "¿Qué compra Lena en el mercado de Viena?", "a": "Paradeiser (tomates) y Marillen (albaricoques)."},
+      {"q": "¿Cómo saluda el camarero en Viena?", "a": "«Grüß Gott!»"},
+      {"q": "¿Qué alquila Lena en Zúrich?", "a": "Ein Velo: una bici."},
+      {"q": "En Zúrich dicen «Merci» para dar las gracias.", "tf": true, "a": true},
+      {"q": "Topfen es un tipo de carne.", "tf": true, "a": false, "why": "es requesón (quark)"},
+      {"q": "Lena lo entiende todo.", "tf": true, "a": false, "why": "solo la mitad (die Hälfte)"}
+    ]},
+    {"t": "write", "title": "Tu turno", "title_de": "Du bist dran", "icon": "🎤", "es": "Escribe 3 frases en alemán estándar. Léelas en voz alta y grábate.", "de": "Schreib drei Sätze auf Hochdeutsch und nimm dich auf.", "items": [
+      {"q": "Saluda y pide algo en una cafetería de Viena.", "lines": 2, "a": "Ej.: Grüß Gott! Einen Kaffee, bitte."},
+      {"q": "Cuenta qué palabra regional te gusta más y por qué.", "lines": 2, "a": "Ej.: Mir gefällt „Moin“, weil es kurz und freundlich ist."},
+      {"q": "Pide a alguien que hable más despacio porque no entiendes el dialecto.", "lines": 2, "a": "Ej.: Entschuldigung, können Sie bitte langsamer sprechen?"}
+    ]}
+  ],
+  "checklist": [
+    {"es": "Sé que Austria y Suiza tienen su propio alemán estándar, igual de correcto.", "de": "Ich weiß: Es gibt drei Standardvarietäten."},
+    {"es": "Reconozco saludos regionales: Grüß Gott, Servus, Grüezi, Moin.", "de": "Ich erkenne regionale Grüße."},
+    {"es": "Entiendo palabras austriacas de cocina: Paradeiser, Marille, Topfen.", "de": "Ich verstehe österreichische Wörter."},
+    {"es": "Sé que en Suiza se escribe ss en lugar de ß.", "de": "In der Schweiz schreibt man kein ß."},
+    {"es": "Reconozco el berlinés (icke, wat, jut) y el «isch» de Colonia.", "de": "Ich erkenne Berlinerisch und Kölsch."},
+    {"es": "Reconozco los dialectos, pero hablo estándar.", "de": "Ich erkenne Dialekte, aber ich spreche Hochdeutsch."}
+  ]
+}

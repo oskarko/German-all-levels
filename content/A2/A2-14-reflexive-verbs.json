@@ -1,0 +1,595 @@
+{
+  "id": "A2-14",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "VERBOS REFLEXIVOS",
+  "file_title": "reflexive verbs",
+  "subtitle": "sich waschen · mich, dich, sich…",
+  "icon": "🪞",
+  "map": {
+    "center": "La acción vuelve a ti: Ich wasche <b>mich</b> (me lavo). Como en español, pero el pronombre va <mark>detrás del verbo</mark>.",
+    "listen": "ich freue mich",
+    "nodes": [
+      { "title": "me, te, se…", "icon": "🪞", "color": "blue", "rows": [["ich", "<b>mich</b>"], ["du", "<b>dich</b>"], ["er · sie · es", "<b>sich</b>"], ["wir", "<b>uns</b>"], ["ihr", "<b>euch</b>"], ["sie · Sie", "<b>sich</b>"]] },
+      { "title": "Detrás del verbo", "icon": "➡️", "color": "green", "items": ["Ich <b>freue mich</b>.", "Heute <b>fühle</b> ich <b>mich</b> gut.", "Ich muss <b>mich</b> beeilen."], "after": "en la principal, nunca delante como el «me» español" },
+      { "title": "Dativo: mir, dir", "icon": "🧼", "color": "red", "html": "Si hay otra cosa (las manos, la chaqueta), ich y du cambian:<br>Ich wasche <b>mir</b> <pl>die Hände</pl>.", "art": "🙌" },
+      { "title": "Solo en alemán", "icon": "🇩🇪", "color": "purple", "rows": [["sich ausruhen", "descansar"], ["sich bedanken", "dar las gracias"], ["sich unterhalten", "charlar"]] },
+      { "title": "Solo en español", "icon": "🇪🇸", "color": "orange", "rows": [["aufstehen", "levantarse"], ["aufwachen", "despertarse"], ["bleiben", "quedarse"]], "after": "en alemán, sin sich" },
+      { "title": "Perfekt con haben", "icon": "🎒", "color": "pink", "items": ["Ich <b>habe</b> mich gefreut.", "Wir <b>haben</b> uns getroffen."], "after": "todos los reflexivos, con haben" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich mich wasche."],
+      "good": ["Ich wasche <b>mich</b>."],
+      "note": "En español «me» va delante del verbo. En alemán, mich va detrás del verbo conjugado."
+    },
+    "mini": {
+      "es": "Completa con el pronombre:",
+      "de": "Ergänze das Reflexivpronomen.",
+      "items": [
+        { "q": "🚿 Ich dusche ___ jeden Morgen.", "a": "mich" },
+        { "q": "😊 Freust du ___?", "a": "dich" },
+        { "q": "🏃 Wir müssen ___ beeilen.", "a": "uns" },
+        { "q": "🧼 Ich wasche ___ die Hände.", "a": "mir" },
+        { "q": "🤒 Lena fühlt ___ nicht gut.", "a": "sich" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es un verbo reflexivo?",
+      "title_de": "Was ist ein reflexives Verb?",
+      "icon": "🔎",
+      "es": "En «lavo el coche» lavas otra cosa. En «<b>me</b> lavo» la acción <mark>vuelve a ti</mark>, como en un espejo 🪞. Eso es un verbo reflexivo. El alemán funciona igual, con su propio juego de pronombres: <b>mich, dich, sich, uns, euch, sich</b>. En el diccionario los verás con <b>sich</b> delante: <i>sich waschen</i>, <i>sich freuen</i>. Dos sorpresas: el pronombre va <b>detrás</b> del verbo, y no siempre coincide con el español: «levantarse» no lleva sich, pero «descansar» sí (sich ausruhen).",
+      "de": "Bei reflexiven Verben geht die Handlung zurück zum Subjekt: Ich wasche mich.",
+      "formula": ["Ich wasche *das Auto*. (otra cosa)", "Ich wasche *mich*. (a mí mismo)"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · La acción vuelve al sujeto",
+      "title_de": "Die Handlung geht zurück",
+      "icon": "🪞",
+      "es": "Muchos verbos pueden ir con un objeto normal o con un reflexivo, igual que en español: <b>waschen</b> (lavar algo) / <b>sich waschen</b> (lavarse); <b>anziehen</b> (vestir a alguien) / <b>sich anziehen</b> (vestirse). Si quien hace la acción y quien la recibe <mark>son la misma persona</mark>, toca reflexivo.",
+      "de": "Subjekt und Objekt sind dieselbe Person: Dann brauchst du ein Reflexivpronomen.",
+      "formula": ["Lena wäscht *das Auto*. → otra cosa", "Lena wäscht *sich*. → ella misma"],
+      "examples": [
+        { "de": "Ich wasche <das>das Auto</das>.", "say": "iç váshə das áuto", "es": "Lavo el coche.", "icon": "🚗" },
+        { "de": "Ich wasche <b>mich</b>.", "say": "iç váshə miç", "es": "Me lavo.", "icon": "🧼" },
+        { "de": "Jonas zieht <b>sich</b> schnell an.", "say": "yóonas tsiit <u>s</u>iç shnel an", "es": "Jonas se viste rápido.", "icon": "👕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · mich, dich, sich, uns, euch, sich",
+      "title_de": "Die Reflexivpronomen",
+      "icon": "👥",
+      "color": "blue",
+      "es": "Es la serie del español «me, te, se, nos, os, se», casi palabra por palabra. Para ich y du es igual que el acusativo que ya conoces (mich, dich, → A2-10); para wir e ihr, también (uns, euch). La única pieza nueva es <mark>sich</mark>, para la tercera persona.",
+      "de": "ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich.",
+      "formula": ["me = *mich* · te = *dich* · se = *sich*", "nos = *uns* · os = *euch* · se = *sich*"],
+      "examples": [
+        { "de": "Ich fühle <b>mich</b> heute super.", "say": "iç füülə miç hóitə <u>s</u>úupa", "es": "Hoy me siento genial.", "icon": "😎" },
+        { "de": "Du musst <b>dich</b> beeilen!", "say": "du must diç bə'áilən!", "es": "¡Tienes que darte prisa!", "icon": "🏃" },
+        { "de": "Lena setzt <b>sich</b> ans Fenster.", "say": "léena <u>s</u>etst <u>s</u>iç ans fénsta", "es": "Lena se sienta junto a la ventana.", "icon": "🪟" },
+        { "de": "Wir freuen <b>uns</b> sehr!", "say": "viia fróiən uns <u>s</u>eea!", "es": "¡Estamos muy contentos!", "icon": "🥳" },
+        { "de": "Ihr müsst <b>euch</b> ausruhen.", "say": "iia müst oiç áusruuən", "es": "Tenéis que descansar.", "icon": "🛋️" },
+        { "de": "<pl>Die Kinder</pl> waschen <b>sich</b>.", "say": "dii kínda váshən <u>s</u>iç", "es": "Los niños se lavan.", "icon": "🛁" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · sich, también para Sie",
+      "title_de": "sich: er, sie, es, sie und Sie",
+      "icon": "🎩",
+      "color": "teal",
+      "es": "<b>sich</b> vale para todas las terceras personas: er, sie, es, sie (ellos) y también para <b>Sie</b> (usted). Ojo: Sie va con mayúscula, pero <mark>sich siempre en minúscula</mark>: Setzen Sie <b>sich</b>! (nunca «Sich»).",
+      "de": "Für er, sie, es, sie und Sie heißt das Reflexivpronomen sich – immer klein geschrieben.",
+      "formula": ["er · sie · es · sie · Sie → *sich*"],
+      "examples": [
+        { "de": "Setzen Sie <b>sich</b>, bitte!", "say": "<u>s</u>étsən <u>s</u>ii <u>s</u>iç, bítə!", "es": "¡Siéntese, por favor!", "icon": "🪑" },
+        { "de": "Herr Weber ärgert <b>sich</b> schon wieder.", "say": "her véeba érguat <u>s</u>iç shoon víida", "es": "El señor Weber ya se está enfadando otra vez.", "icon": "😠" },
+        { "de": "Fühlen Sie <b>sich</b> besser?", "say": "füülən <u>s</u>ii <u>s</u>iç bésa?", "es": "¿Se siente mejor?", "icon": "🤒" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · ¿Dónde va? Detrás del verbo",
+      "title_de": "Die Position: nach dem Verb",
+      "icon": "➡️",
+      "color": "green",
+      "es": "En español decimos «<i>me</i> siento». En alemán el pronombre va <mark>detrás del verbo conjugado</mark>: Ich fühle <b>mich</b>. Si el sujeto se pone detrás del verbo (pregunta o frase que empieza por otra palabra), el pronombre va justo después: Heute fühle ich <b>mich</b> gut. Con un modal, el pronombre se queda en medio y el infinitivo al final: Ich muss <b>mich</b> beeilen. <i>En la subordinada (→ A2-13), detrás del sujeto: …, weil ich <b>mich</b> nicht gut fühle.</i>",
+      "de": "Das Reflexivpronomen steht nach dem konjugierten Verb (oder nach dem Subjekt, wenn es hinter dem Verb steht).",
+      "formula": ["Ich + *fühle* + *mich* + gut.", "Heute + *fühle* + ich + *mich* + gut."],
+      "examples": [
+        { "de": "Heute fühle ich <b>mich</b> nicht gut.", "say": "hóitə füülə iç miç niçt guut", "es": "Hoy no me siento bien.", "icon": "🤢" },
+        { "de": "Warum ärgerst du <b>dich</b>?", "say": "varúm érguast du diç?", "es": "¿Por qué te enfadas?", "icon": "😤" },
+        { "de": "Ich muss <b>mich</b> beeilen.", "say": "iç mus miç bə'áilən", "es": "Tengo que darme prisa.", "icon": "⏰" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Con otra cosa: mir, dir",
+      "title_de": "Reflexivpronomen im Dativ",
+      "icon": "🧼",
+      "color": "red",
+      "es": "«Me lavo <b>las manos</b>»: aquí hay otra cosa (las manos) que recibe la acción. Entonces el reflexivo pasa a <b>dativo</b>. Buena noticia: <mark>solo cambian ich y du</mark>: mich → <b>mir</b>, dich → <b>dir</b>. Los demás (sich, uns, euch) se quedan igual. Pasa mucho con el cuerpo y la ropa, y con «comprarse, hacerse algo». Fíjate: el alemán dice <i>die</i> Hände, igual que el español «las manos», no «mis manos».",
+      "de": "Gibt es noch ein Akkusativobjekt, steht das Reflexivpronomen im Dativ: mir, dir. Die anderen bleiben gleich.",
+      "formula": ["Ich wasche *mich*. → sin otra cosa", "Ich wasche *mir* + die Hände. → con otra cosa"],
+      "examples": [
+        { "de": "Ich wasche <b>mir</b> <pl>die Hände</pl>.", "say": "iç váshə miia dii héndə", "es": "Me lavo las manos.", "icon": "🙌" },
+        { "de": "Putzt du <b>dir</b> <pl>die Zähne</pl>?", "say": "putst du diia dii tséenə?", "es": "¿Te lavas los dientes?", "icon": "🪥" },
+        { "de": "Ich ziehe <b>mir</b> <die>die Jacke</die> an.", "say": "iç tsíiə miia dii yákə an", "es": "Me pongo la chaqueta.", "icon": "🧥" },
+        { "de": "Lena kämmt <b>sich</b> <pl>die Haare</pl>.", "say": "léena kemt <u>s</u>iç dii háarə", "es": "Lena se peina.", "icon": "💇" },
+        { "de": "Wir kaufen <b>uns</b> <das>ein Eis</das>.", "say": "viia káufən uns ain ais", "es": "Nos compramos un helado.", "icon": "🍦" },
+        { "de": "Ich mache <b>mir</b> <der>einen Kaffee</der>.", "say": "iç májə miia áinən káfe", "es": "Me hago un café.", "icon": "☕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Reflexivos solo en alemán",
+      "title_de": "Nur auf Deutsch reflexiv",
+      "icon": "🇩🇪",
+      "color": "purple",
+      "es": "Algunos verbos llevan sich en alemán aunque en español no lleven «se». Hay que aprenderlos <mark>con su sich pegado</mark>: <b>sich ausruhen</b> (descansar), <b>sich bedanken</b> (dar las gracias), <b>sich unterhalten</b> (charlar), <b>sich bewerben</b> (solicitar un puesto), <b>sich treffen</b> (quedar). Sin sich, la frase cojea.",
+      "de": "Manche Verben sind nur auf Deutsch reflexiv: sich ausruhen, sich bedanken, sich unterhalten.",
+      "formula": ["descansar = *sich* ausruhen", "charlar = *sich* unterhalten"],
+      "examples": [
+        { "de": "Am Wochenende ruhe ich <b>mich</b> aus.", "say": "am vójənendə rúuə iç miç aus", "es": "El fin de semana descanso.", "icon": "🛋️" },
+        { "de": "Ich bedanke <b>mich</b> für <die>die Einladung</die>.", "say": "iç bədánkə miç füüa dii áinlaadung", "es": "Doy las gracias por la invitación.", "icon": "💌" },
+        { "de": "Lena und Sophie unterhalten <b>sich</b> stundenlang.", "say": "léena unt <u>s</u>ofíi untaháltən <u>s</u>iç shtúndənlang", "es": "Lena y Sophie charlan durante horas.", "icon": "💬" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Reflexivos solo en español",
+      "title_de": "Auf Deutsch ohne sich",
+      "icon": "🇪🇸",
+      "color": "orange",
+      "es": "Y al revés: muchos «-se» del español <mark>no llevan sich</mark> en alemán. Los más traicioneros: <b>aufstehen</b> (levantarse), <b>aufwachen</b> (despertarse), <b>einschlafen</b> (dormirse), <b>bleiben</b> (quedarse), <b>heiraten</b> (casarse), <b>lachen</b> (reírse), <b>weggehen</b> (irse). Nada de «Ich stehe mich auf»: Ich stehe auf. Punto.",
+      "de": "Viele spanische Verben mit „se“ sind auf Deutsch nicht reflexiv: aufstehen, aufwachen, einschlafen, bleiben.",
+      "formula": ["levantar*se* = aufstehen (sin sich)", "quedar*se* = bleiben (sin sich)"],
+      "examples": [
+        { "de": "Ich wache um sechs auf.", "say": "iç vájə um <u>s</u>eks auf", "es": "Me despierto a las seis.", "icon": "⏰" },
+        { "de": "Jonas schläft vor <der>dem Fernseher</der> ein.", "say": "yóonas shleeft fooa deem férn<u>s</u>eea ain", "es": "Jonas se duerme delante de la tele.", "icon": "📺" },
+        { "de": "Wir bleiben heute zu Hause.", "say": "viia bláibən hóitə tsu háu<u>s</u>ə", "es": "Hoy nos quedamos en casa.", "icon": "🏠" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Uno al otro: uns, euch, sich",
+      "title_de": "Reziprok: einander",
+      "icon": "🤝",
+      "color": "pink",
+      "es": "En plural, el reflexivo también significa <mark>«el uno al otro»</mark>, como el «nos vemos» español: Wir sehen <b>uns</b> morgen. Sirve con verbos como sich treffen (quedar), sich kennen (conocerse), sich sehen (verse), sich verstehen (llevarse bien).",
+      "de": "Im Plural kann das Reflexivpronomen „einander“ bedeuten: Wir treffen uns.",
+      "formula": ["Wir sehen *uns*. = nos vemos (el uno al otro)"],
+      "examples": [
+        { "de": "Wir treffen <b>uns</b> um acht vor <das>dem Kino</das>.", "say": "viia tréfən uns um ajt fooa deem kíino", "es": "Quedamos a las ocho delante del cine.", "icon": "🎬" },
+        { "de": "Lena und Jonas kennen <b>sich</b> seit <die>der Schule</die>.", "say": "léena unt yóonas kénən <u>s</u>iç <u>s</u>ait deea shúulə", "es": "Lena y Jonas se conocen desde el colegio.", "icon": "🏫" },
+        { "de": "Seht ihr <b>euch</b> am Wochenende?", "say": "<u>s</u>eet iia oiç am vójənendə?", "es": "¿Os veis el fin de semana?", "icon": "📅" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 9,
+      "title": "9 · Perfekt: siempre con haben",
+      "title_de": "Reflexive Verben im Perfekt",
+      "icon": "🎒",
+      "color": "yellow",
+      "es": "En el Perfekt (→ A2-04), los verbos reflexivos van <mark>siempre con haben</mark>, nunca con sein. El pronombre se queda detrás de haben y el participio, al final: Ich <b>habe</b> mich <b>gefreut</b>. <i>Compara: Ich <b>bin</b> aufgestanden (sin sich, con sein) / Ich <b>habe</b> mich gesetzt (con sich, con haben).</i>",
+      "de": "Reflexive Verben bilden das Perfekt immer mit haben.",
+      "formula": ["Ich *habe* + mich + sehr + *gefreut*."],
+      "examples": [
+        { "de": "Ich habe <b>mich</b> sehr gefreut.", "say": "iç háabə miç <u>s</u>eea gəfróit", "es": "Me alegré mucho.", "icon": "😊" },
+        { "de": "Hast du <b>dich</b> gut erholt?", "say": "hast du diç guut eahóolt?", "es": "¿Has descansado bien?", "icon": "🏖️" },
+        { "de": "Wir haben <b>uns</b> im Urlaub kennengelernt.", "say": "viia háabən uns im úualaup kénəngəlernt", "es": "Nos conocimos en las vacaciones.", "icon": "💘" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los reflexivos en una tabla",
+      "title_de": "Reflexivpronomen im Überblick",
+      "icon": "🧱",
+      "head": ["Persona", "Acusativo", "Ejemplo", "Dativo", "Ejemplo con otra cosa"],
+      "rows": [
+        ["ich", "<b>mich</b>", "Ich wasche <b>mich</b>.", "<em>mir</em>", "Ich wasche <em>mir</em> <pl>die Hände</pl>."],
+        ["du", "<b>dich</b>", "Du wäschst <b>dich</b>.", "<em>dir</em>", "Du wäschst <em>dir</em> <pl>die Hände</pl>."],
+        ["er · sie · es", "<b>sich</b>", "Er wäscht <b>sich</b>.", "sich", "Er wäscht sich <pl>die Hände</pl>."],
+        ["wir", "<b>uns</b>", "Wir waschen <b>uns</b>.", "uns", "Wir waschen uns <pl>die Hände</pl>."],
+        ["ihr", "<b>euch</b>", "Ihr wascht <b>euch</b>.", "euch", "Ihr wascht euch <pl>die Hände</pl>."],
+        ["sie · Sie", "<b>sich</b>", "Sie waschen <b>sich</b>.", "sich", "Sie waschen sich <pl>die Hände</pl>."]
+      ],
+      "note": "Solo cambian ich y du (mich → mir, dich → dir). Fíjate también en el verbo: du wäschst, er wäscht (con Umlaut).",
+      "note_de": "Nur ich und du haben eine eigene Dativform: mir, dir."
+    },
+    {
+      "t": "vocab",
+      "title": "Reflexivos del día a día",
+      "title_de": "Wichtige reflexive Verben",
+      "icon": "📒",
+      "wide": true,
+      "cols": 3,
+      "items": [
+        { "de": "sich freuen", "es": "alegrarse", "icon": "😊", "say": "<u>s</u>iç fróiən" },
+        { "de": "sich fühlen", "es": "sentirse", "icon": "🤒", "say": "<u>s</u>iç füülən" },
+        { "de": "sich beeilen", "es": "darse prisa", "icon": "🏃", "say": "<u>s</u>iç bə'áilən" },
+        { "de": "sich erinnern", "es": "acordarse", "icon": "🧠", "say": "<u>s</u>iç ea'ínan" },
+        { "de": "sich interessieren", "es": "interesarse", "icon": "🤓", "say": "<u>s</u>iç intəresíirən" },
+        { "de": "sich setzen", "es": "sentarse", "icon": "🪑", "say": "<u>s</u>iç <u>s</u>étsən" },
+        { "de": "sich waschen", "es": "lavarse", "icon": "🧼", "say": "<u>s</u>iç váshən" },
+        { "de": "sich anziehen", "es": "vestirse", "icon": "👕", "say": "<u>s</u>iç ántsiiən" },
+        { "de": "sich ärgern", "es": "enfadarse", "icon": "😠", "say": "<u>s</u>iç érguan" },
+        { "de": "sich erkälten", "es": "resfriarse", "icon": "🤧", "say": "<u>s</u>iç eakéltən" },
+        { "de": "sich verlieben", "es": "enamorarse", "icon": "😍", "say": "<u>s</u>iç fealíibən" },
+        { "de": "sich ausruhen", "es": "descansar", "icon": "🛋️", "say": "<u>s</u>iç áusruuən" },
+        { "de": "sich bedanken", "es": "dar las gracias", "icon": "🙏", "say": "<u>s</u>iç bədánkən" },
+        { "de": "sich unterhalten", "es": "charlar", "icon": "💬", "say": "<u>s</u>iç untaháltən" },
+        { "de": "sich treffen", "es": "quedar (con alguien)", "icon": "☕", "say": "<u>s</u>iç tréfən" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "¿sich o no sich?",
+      "title_de": "Mit oder ohne sich?",
+      "icon": "⚖️",
+      "es": "Muchos coinciden con el español, pero no todos. Estos son los que más se cuelan.",
+      "de": "Reflexiv auf Deutsch, auf Spanisch – oder nur in einer Sprache?",
+      "cols": [
+        { "head": "🤝 En los dos idiomas", "color": "green", "items": ["sich waschen = lavarse", "sich setzen = sentarse", "sich freuen = alegrarse", "sich beeilen = darse prisa"] },
+        { "head": "🇩🇪 Solo en alemán", "color": "purple", "items": ["sich ausruhen = descansar", "sich bedanken = dar las gracias", "sich unterhalten = charlar", "sich treffen = quedar"] },
+        { "head": "🇪🇸 Solo en español", "color": "orange", "items": ["aufstehen = levantarse", "aufwachen = despertarse", "einschlafen = dormirse", "bleiben = quedarse"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich dusche <b>mich</b> jeden Morgen.", "say": "iç dúushə miç yéedən mórguən", "es": "Me ducho todas las mañanas.", "icon": "🚿" },
+        { "de": "Jonas beeilt <b>sich</b>, weil <der>der Bus</der> kommt.", "say": "yóonas bə'áilt <u>s</u>iç, vail deea bus komt", "es": "Jonas se da prisa porque viene el autobús.", "icon": "🚌" },
+        { "de": "Ich interessiere <b>mich</b> für Fußball.", "say": "iç intəresíirə miç füüa fúusbal", "es": "Me interesa el fútbol.", "icon": "⚽" },
+        { "de": "Erinnerst du <b>dich</b> an Mehmet?", "say": "ea'ínast du diç an méhmet?", "es": "¿Te acuerdas de Mehmet?", "icon": "🥙" },
+        { "de": "Frau Schmidt beschwert <b>sich</b> über <der>den Lärm</der>.", "say": "frau shmit bəshvéeat <u>s</u>iç üüba deen lerm", "es": "La señora Schmidt se queja del ruido.", "icon": "🔊" },
+        { "de": "Ich habe <b>mich</b> erkältet.", "say": "iç háabə miç eakéltət", "es": "Me he resfriado.", "icon": "🤧" },
+        { "de": "Wir sehen <b>uns</b> morgen!", "say": "viia <u>s</u>éeən uns mórguən!", "es": "¡Nos vemos mañana!", "icon": "👋" },
+        { "de": "Sophie verliebt <b>sich</b> in <der>einen Kellner</der>.", "say": "<u>s</u>ofíi fealíipt <u>s</u>iç in áinən kélna", "es": "Sophie se enamora de un camarero.", "icon": "😍" },
+        { "de": "Ich entschuldige <b>mich</b> für <die>die Verspätung</die>.", "say": "iç entshúldiguə miç füüa dii feashpéetung", "es": "Pido disculpas por el retraso.", "icon": "🙇" },
+        { "de": "Setz <b>dich</b> doch!", "say": "<u>s</u>ets diç doj!", "es": "¡Siéntate, hombre!", "icon": "🪑" },
+        { "de": "Ich ziehe <b>mich</b> schnell um.", "say": "iç tsíiə miç shnel um", "es": "Me cambio de ropa rápido.", "icon": "👗" },
+        { "de": "Mehmet freut <b>sich</b>, wenn ich auf Deutsch bestelle.", "say": "méhmet froit <u>s</u>iç, ven iç auf doich bəshtélə", "es": "Mehmet se alegra cuando pido en alemán.", "icon": "😄" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "title": "¡Caza al Camaleón!",
+      "title_de": "Fang das Chamäleon!",
+      "items": [
+        { "bad": "Ich mich wasche.", "good": "Ich wasche <b>mich</b>.", "why": "El pronombre va detrás del verbo conjugado, no delante como en español.", "why_de": "Das Reflexivpronomen steht nach dem Verb." },
+        { "bad": "Wir treffen sich um acht.", "good": "Wir treffen <b>uns</b> um acht.", "why": "sich es solo para er, sie, es, sie y Sie. Con wir, uns.", "why_de": "wir → uns." },
+        { "bad": "Ich wasche mich die Hände.", "good": "Ich wasche <b>mir</b> die Hände.", "why": "Si hay otra cosa (die Hände), dativo: mir.", "why_de": "Mit Akkusativobjekt: Dativ (mir)." },
+        { "bad": "Ich stehe mich um sieben auf.", "good": "Ich stehe um sieben auf.", "why": "aufstehen no es reflexivo en alemán, aunque «levantarse» lo sea.", "why_de": "aufstehen ist nicht reflexiv." },
+        { "bad": "Ich freue.", "good": "Ich freue <b>mich</b>.", "why": "sich freuen no funciona sin su pronombre.", "why_de": "sich freuen braucht immer das Reflexivpronomen." },
+        { "bad": "Setzen Sie Sich, bitte.", "good": "Setzen Sie <b>sich</b>, bitte.", "why": "Sie (usted) va con mayúscula; sich, siempre en minúscula.", "why_de": "sich schreibt man immer klein." },
+        { "bad": "Ich bin mich erkältet.", "good": "Ich <b>habe</b> mich erkältet.", "why": "Los reflexivos forman el Perfekt con haben.", "why_de": "Reflexive Verben: Perfekt mit haben." },
+        { "bad": "Er fühlt ihn nicht gut.", "good": "Er fühlt <b>sich</b> nicht gut.", "why": "Si es él mismo, sich. «ihn» sería otra persona.", "why_de": "Dieselbe Person: sich, nicht ihn." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo usar un reflexivo",
+      "title_de": "So benutzt du reflexive Verben",
+      "color": "blue",
+      "items": [
+        { "es": "Mira si el verbo lleva sich en el diccionario: <b>sich</b> freuen, <b>sich</b> ausruhen. ¡No te fíes del español!", "de": "Steht sich im Wörterbuch?" },
+        { "es": "Cambia sich según la persona: ich → <b>mich</b>, du → <b>dich</b>, wir → <b>uns</b>, ihr → <b>euch</b>; el resto, sich.", "de": "Wähle das richtige Pronomen." },
+        { "es": "Ponlo <mark>detrás del verbo conjugado</mark> (o detrás del sujeto si este va después del verbo).", "de": "Pronomen nach dem Verb." },
+        { "es": "¿Hay otra cosa (die Hände, die Jacke, ein Eis)? Entonces ich y du pasan a <b>mir, dir</b>.", "de": "Noch ein Objekt? Dann mir, dir." },
+        { "es": "¿Perfekt? Siempre con <b>haben</b>: Ich habe mich gefreut.", "de": "Perfekt immer mit haben." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Lunes por la mañana",
+      "title_de": "Montagmorgen in der WG",
+      "lines": [
+        { "who": "Lena", "de": "Jonas, beeil <b>dich</b>! Wir sind spät dran.", "say": "yóonas, bə'áil diç! viia <u>s</u>int shpeet dran", "es": "¡Jonas, date prisa! Vamos tarde." },
+        { "who": "Jonas", "de": "Ich weiß, aber ich fühle <b>mich</b> nicht gut.", "say": "iç vais, áaba iç füülə miç niçt guut", "es": "Ya, pero no me encuentro bien." },
+        { "who": "Lena", "de": "Oh nein! Hast du <b>dich</b> erkältet?", "say": "oo nain! hast du diç eakéltət?", "es": "¡Oh, no! ¿Te has resfriado?" },
+        { "who": "Jonas", "de": "Ich glaube schon. Und ich bin um fünf aufgewacht.", "say": "iç gláubə shoon. unt iç bin um fünf áufgəvajt", "es": "Creo que sí. Y me he despertado a las cinco." },
+        { "who": "Lena", "de": "Dann ruh <b>dich</b> heute aus! Ich sage Herrn Weber Bescheid.", "say": "dan ruu diç hóitə aus! iç <u>s</u>áagə hern véeba bəsháit", "es": "¡Pues hoy descansa! Yo aviso al señor Weber." },
+        { "who": "Jonas", "de": "Danke, Lena. Ich bedanke <b>mich</b> mit einem Kuchen!", "say": "dánkə, léena. iç bədánkə miç mit áinəm kúujən!", "es": "Gracias, Lena. ¡Te lo agradezco con un pastel!" },
+        { "who": "Lena", "de": "Gern! Aber zieh <b>dir</b> eine Jacke an, wenn du rausgehst.", "say": "guern! áaba tsii diia áinə yákə an, ven du ráusgueest", "es": "¡Vale! Pero ponte una chaqueta si sales." },
+        { "who": "Jonas", "de": "Ja, Mama. 😄 Wir sehen <b>uns</b> heute Abend!", "say": "yaa, máma. viia <u>s</u>éeən uns hóitə áabənt!", "es": "Sí, mamá. ¡Nos vemos esta noche!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Como en español, pero detrás",
+      "title_de": "Wie auf Spanisch, nur danach",
+      "es": "Truco: piensa en español y <b>mueve el pronombre</b>. «<i>Me</i> siento bien» → Ich fühle <b>mich</b> gut. «<i>Nos</i> vemos» → Wir sehen <b>uns</b>. Y aprende cada verbo con su sich, como si fuera parte del nombre: no «freuen», sino <mark>«sich freuen»</mark>. Así no se te escapará el camaleón 🦎.",
+      "de": "Lerne reflexive Verben immer mit sich: sich freuen, sich ausruhen."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Qué pronombre?",
+      "title_de": "Welches Pronomen?",
+      "icon": "⭕",
+      "es": "Rodea el pronombre reflexivo correcto.",
+      "de": "Kreise das richtige Reflexivpronomen ein.",
+      "items": [
+        { "q": "Ich beeile [mich|dich|sich].", "a": "mich" },
+        { "q": "Du musst [mich|dich|uns] beeilen!", "a": "dich" },
+        { "q": "Lena ruht [mich|sich|euch] aus.", "a": "sich" },
+        { "q": "Wir freuen [uns|euch|sich] sehr.", "a": "uns" },
+        { "q": "Habt ihr [uns|euch|sich] erkältet?", "a": "euch" },
+        { "q": "Die Kinder freuen [uns|euch|sich] auf Weihnachten.", "a": "sich" },
+        { "q": "Bitte beeilen Sie [Sie|sich|euch]!", "a": "sich" },
+        { "q": "Ich bedanke [mich|mir|sich] für das Geschenk.", "a": "mich" },
+        { "q": "Jonas verspätet [ihn|mich|sich] schon wieder.", "a": "sich" },
+        { "q": "Ich habe [mich|mir|sich] erkältet.", "a": "mich" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Con sich o sin sich?",
+      "title_de": "Mit oder ohne sich?",
+      "icon": "🗂️",
+      "es": "Todos son reflexivos en español (darse prisa, levantarse, quedarse…). ¿Cuáles llevan sich también en alemán?",
+      "de": "Reflexiv oder nicht?",
+      "cats": [
+        { "name": "🪞 con sich", "words": ["beeilen", "freuen", "setzen", "erkälten", "verlieben"] },
+        { "name": "🚫 sin sich", "words": ["aufstehen", "aufwachen", "einschlafen", "bleiben", "heiraten"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde die Verben",
+      "icon": "🔗",
+      "es": "Une cada verbo con su traducción. Ojo: algunos no son reflexivos en español.",
+      "de": "Verbinde Deutsch und Spanisch.",
+      "pairs": [
+        ["sich ausruhen", "descansar"],
+        ["sich bedanken", "dar las gracias"],
+        ["sich unterhalten", "charlar"],
+        ["sich treffen", "quedar"],
+        ["sich erinnern", "acordarse"],
+        ["sich beeilen", "darse prisa"],
+        ["sich erkälten", "resfriarse"],
+        ["sich verlieben", "enamorarse"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El pronombre reflexivo",
+      "title_de": "Das Reflexivpronomen",
+      "icon": "✍️",
+      "es": "Escribe el pronombre reflexivo (mich, dich, sich, uns, euch).",
+      "de": "Ergänze das Reflexivpronomen im Akkusativ.",
+      "items": [
+        { "q": "Ich fühle ___ heute nicht gut.", "a": "mich" },
+        { "q": "Warum ärgerst du ___?", "a": "dich" },
+        { "q": "Mehmet freut ___ sehr.", "a": "sich" },
+        { "q": "Wir treffen ___ um acht.", "a": "uns" },
+        { "q": "Kinder, wascht ___ bitte!", "a": "euch" },
+        { "q": "Sophie und Lena unterhalten ___ stundenlang.", "a": "sich" },
+        { "q": "Frau Schmidt, setzen Sie ___ doch!", "a": "sich" },
+        { "q": "Erinnerst du ___ an Mehmet?", "a": "dich" },
+        { "q": "Ich muss ___ beeilen.", "a": "mich" },
+        { "q": "Ihr habt ___ erkältet, oder?", "a": "euch" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Conjuga con sich",
+      "title_de": "Konjugiere mit Reflexivpronomen",
+      "icon": "📋",
+      "wide": true,
+      "es": "Completa la tabla. La fila de du te sirve de modelo.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Persona", "sich freuen", "sich die Hände waschen"],
+      "rows": [
+        ["ich", "?ich freue mich", "?ich wasche mir die Hände"],
+        ["du", "du freust dich", "du wäschst dir die Hände"],
+        ["er · sie · es", "?er freut sich", "?er wäscht sich die Hände"],
+        ["wir", "?wir freuen uns", "?wir waschen uns die Hände"],
+        ["ihr", "?ihr freut euch", "?ihr wascht euch die Hände"],
+        ["sie · Sie", "?sie freuen sich", "?sie waschen sich die Hände"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿mich o mir?",
+      "title_de": "Akkusativ oder Dativ?",
+      "icon": "🧼",
+      "es": "¿Hay otra cosa en la frase (las manos, la chaqueta…)? Entonces mir o dir.",
+      "de": "Kreise mich/dich oder mir/dir ein.",
+      "items": [
+        { "q": "Ich wasche [mich|mir] jeden Morgen.", "a": "mich" },
+        { "q": "Ich wasche [mich|mir] die Hände.", "a": "mir" },
+        { "q": "Ich ziehe [mich|mir] schnell an.", "a": "mich" },
+        { "q": "Ich ziehe [mich|mir] die Jacke an.", "a": "mir" },
+        { "q": "Putzt du [dich|dir] die Zähne?", "a": "dir" },
+        { "q": "Du musst [dich|dir] beeilen.", "a": "dich" },
+        { "q": "Ich kaufe [mich|mir] ein neues Handy.", "a": "mir" },
+        { "q": "Ich fühle [mich|mir] müde.", "a": "mich" },
+        { "q": "Kämmst du [dich|dir] die Haare?", "a": "dir" },
+        { "q": "Ich mache [mich|mir] einen Tee.", "a": "mir" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "sich vale para er, sie, es, sie (ellos) y Sie.", "a": true },
+        { "q": "Con wir, el reflexivo es sich.", "a": false, "why": "es uns: Wir freuen uns." },
+        { "q": "En alemán el reflexivo va delante del verbo, como en español.", "a": false, "why": "va detrás: Ich wasche mich." },
+        { "q": "aufstehen (levantarse) lleva sich en alemán.", "a": false, "why": "Ich stehe auf, sin sich." },
+        { "q": "En «Ich wasche mir die Hände», mir es dativo.", "a": true },
+        { "q": "Entre acusativo y dativo solo cambian ich y du.", "a": true },
+        { "q": "Los reflexivos forman el Perfekt con sein.", "a": false, "why": "con haben: Ich habe mich gefreut." },
+        { "q": "sich ausruhen (descansar) es reflexivo en alemán, pero no en español.", "a": true }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cambia el sujeto",
+      "title_de": "Ändere das Subjekt",
+      "icon": "🔄",
+      "es": "Reescribe la frase con el sujeto del paréntesis. Cambia el verbo y el pronombre.",
+      "de": "Schreib den Satz mit dem neuen Subjekt.",
+      "items": [
+        { "q": "Ich freue mich. (Lena)", "a": "Lena freut sich." },
+        { "q": "Ich wasche mir die Hände. (du)", "a": "Du wäschst dir die Hände." },
+        { "q": "Du beeilst dich. (wir)", "a": "Wir beeilen uns." },
+        { "q": "Er erkältet sich oft. (ich)", "a": "Ich erkälte mich oft." },
+        { "q": "Wir ruhen uns aus. (ihr)", "a": "Ihr ruht euch aus." },
+        { "q": "Ich ziehe mich an. (die Kinder)", "a": "Die Kinder ziehen sich an." },
+        { "q": "Du setzt dich. (Sie, usted)", "a": "Sie setzen sich." },
+        { "q": "Ich putze mir die Zähne. (er)", "a": "Er putzt sich die Zähne." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Pásalo al Perfekt",
+      "title_de": "Schreib im Perfekt",
+      "icon": "🎒",
+      "es": "Escribe la frase en Perfekt. Recuerda: siempre con haben.",
+      "de": "Schreib den Satz im Perfekt.",
+      "items": [
+        { "q": "Ich freue mich.", "a": "Ich habe mich gefreut." },
+        { "q": "Wir treffen uns im Café.", "a": "Wir haben uns im Café getroffen." },
+        { "q": "Lena erkältet sich.", "a": "Lena hat sich erkältet." },
+        { "q": "Du beeilst dich.", "a": "Du hast dich beeilt." },
+        { "q": "Ich wasche mir die Hände.", "a": "Ich habe mir die Hände gewaschen." },
+        { "q": "Jonas ruht sich aus.", "a": "Jonas hat sich ausgeruht." },
+        { "q": "Ihr unterhaltet euch.", "a": "Ihr habt euch unterhalten." },
+        { "q": "Sie verlieben sich.", "a": "Sie haben sich verliebt." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in die richtige Reihenfolge",
+      "icon": "🧩",
+      "es": "Ordena las fichas. La mayúscula te dice cuál va primero.",
+      "de": "Ordne die Wörter.",
+      "items": [
+        { "q": "mich / Ich / heute / fühle / gut", "a": "Ich fühle mich heute gut." },
+        { "q": "dich / du / Freust / ?", "a": "Freust du dich?" },
+        { "q": "uns / Wir / um acht / treffen", "a": "Wir treffen uns um acht." },
+        { "q": "beeilen / Ich / mich / muss", "a": "Ich muss mich beeilen." },
+        { "q": "die Hände / Ich / mir / wasche", "a": "Ich wasche mir die Hände." },
+        { "q": "aus / Heute / mich / ruhe / ich", "a": "Heute ruhe ich mich aus." },
+        { "q": "setzen / Bitte / sich / Sie", "a": "Bitte setzen Sie sich." },
+        { "q": "gefreut / Ich / mich / habe / sehr", "a": "Ich habe mich sehr gefreut." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🦎",
+      "es": "Cada frase tiene un error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Korrigiere ihn.",
+      "items": [
+        { "q": "Ich mich freue.", "a": "Ich freue mich." },
+        { "q": "Wir treffen sich morgen.", "a": "Wir treffen uns morgen." },
+        { "q": "Ich wasche mich die Hände.", "a": "Ich wasche mir die Hände." },
+        { "q": "Ich wache mich um sieben auf.", "a": "Ich wache um sieben auf." },
+        { "q": "Setzen Sie Sich, bitte.", "a": "Setzen Sie sich, bitte." },
+        { "q": "Ich bin mich erkältet.", "a": "Ich habe mich erkältet." },
+        { "q": "Er fühlt ihn heute nicht gut.", "a": "Er fühlt sich heute nicht gut." },
+        { "q": "Ihr müsst uns beeilen.", "a": "Ihr müsst euch beeilen." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🇩🇪",
+      "es": "Traduce. ¡Cuidado con los «-se» que en alemán no llevan sich!",
+      "de": "Übersetze die Sätze.",
+      "items": [
+        { "q": "Me levanto a las siete.", "a": "Ich stehe um sieben auf." },
+        { "q": "Hoy no me siento bien.", "a": "Heute fühle ich mich nicht gut. (o: Ich fühle mich heute nicht gut.)" },
+        { "q": "Nos vemos mañana.", "a": "Wir sehen uns morgen." },
+        { "q": "Me lavo los dientes. <i>(putzen)</i>", "a": "Ich putze mir die Zähne." },
+        { "q": "¡Date prisa! <i>(du)</i>", "a": "Beeil dich!" },
+        { "q": "Siéntese, por favor. <i>(Sie)</i>", "a": "Setzen Sie sich, bitte." },
+        { "q": "El fin de semana descanso.", "a": "Am Wochenende ruhe ich mich aus." },
+        { "q": "Lena y Jonas se conocen desde el colegio.", "a": "Lena und Jonas kennen sich seit der Schule." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de reflexivos",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca los 8 verbos. Cuando encuentres uno, dilo en voz alta con sich: «sich freuen».",
+      "de": "Finde die 8 Verben und sag sie mit sich.",
+      "words": ["freuen", "waschen", "setzen", "treffen", "beeilen", "erinnern", "bedanken", "fühlen"],
+      "clues": ["sich freuen · alegrarse", "sich waschen · lavarse", "sich setzen · sentarse", "sich treffen · quedar", "sich beeilen · darse prisa", "sich erinnern · acordarse", "sich bedanken · dar las gracias", "sich fühlen · sentirse"]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Ein schwerer Montag",
+      "text": [
+        "Jonas wacht um sieben auf, aber er fühlt sich nicht gut. Er hat sich am Wochenende erkältet. Trotzdem steht er auf, duscht sich und zieht sich warm an.",
+        "Im Büro setzt er sich an seinen Platz. Herr Weber sieht ihn und sagt: „Jonas, Sie sehen müde aus. Ruhen Sie sich lieber zu Hause aus!“ Jonas bedankt sich und geht nach Hause.",
+        "Am Abend ruft Lena an: „Wie fühlst du dich?“ – „Schon besser, danke. Ich freue mich, dass du anrufst!“"
+      ],
+      "items": [
+        { "q": "Jonas se despierta a las siete.", "tf": true, "a": true },
+        { "q": "Jonas se resfrió en la oficina.", "tf": true, "a": false, "why": "Er hat sich am Wochenende erkältet." },
+        { "q": "Herr Weber le dice que descanse en casa.", "tf": true, "a": true },
+        { "q": "Copia dos verbos con sich del primer párrafo.", "a": "Dos de: fühlt sich, hat sich erkältet, duscht sich, zieht sich an." },
+        { "q": "¿Por qué «steht er auf» no lleva sich?", "a": "Porque aufstehen no es reflexivo en alemán (aunque «levantarse» sí)." },
+        { "q": "¿Qué pronombre usa Herr Weber con Sie?", "a": "sich: Ruhen Sie sich aus. Con Sie, el reflexivo es sich, en minúscula." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases tuyas con verbos reflexivos.",
+      "de": "Schreib eigene Sätze.",
+      "items": [
+        { "q": "Cuenta tu mañana con tres verbos (aufwachen, sich duschen, sich anziehen…).", "lines": 2, "a": "Ej.: Ich wache um sieben auf, dusche mich und ziehe mich an." },
+        { "q": "¿Cómo te sientes hoy? Usa sich fühlen.", "lines": 2, "a": "Ej.: Heute fühle ich mich super, weil ich gut geschlafen habe." },
+        { "q": "¿Qué haces el fin de semana para descansar? Usa sich ausruhen o sich treffen.", "lines": 2, "a": "Ej.: Am Wochenende ruhe ich mich aus und treffe mich mit Freunden." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé los pronombres: mich, dich, sich, uns, euch, sich.", "de": "Ich kenne die Reflexivpronomen." },
+    { "es": "Pongo el pronombre detrás del verbo: Ich freue mich.", "de": "Das Pronomen steht nach dem Verb." },
+    { "es": "Con otra cosa uso mir y dir: Ich wasche mir die Hände.", "de": "Mit Objekt: mir, dir." },
+    { "es": "Escribo sich en minúscula, también con Sie.", "de": "sich schreibe ich immer klein." },
+    { "es": "Sé que aufstehen, aufwachen y bleiben no llevan sich.", "de": "aufstehen, aufwachen und bleiben sind nicht reflexiv." },
+    { "es": "Formo el Perfekt de los reflexivos con haben.", "de": "Reflexive Verben: Perfekt mit haben." }
+  ]
+}

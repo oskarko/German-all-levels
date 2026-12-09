@@ -1,0 +1,665 @@
+{
+  "id": "A2-20",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "TEKAMOLO <em>y</em> NICHT",
+  "file_title": "tekamolo y nicht",
+  "subtitle": "Das Mittelfeld · el orden en el centro de la frase",
+  "icon": "🚂",
+  "map": {
+    "center": "El centro de la frase tiene su orden: <b>TeKaMoLo</b>, los pronombres primero y <b>nicht</b> casi al final. 🚂",
+    "listen": "heute nicht",
+    "nodes": [
+      {
+        "title": "TeKaMoLo",
+        "icon": "🚂",
+        "color": "blue",
+        "rows": [
+          ["<b>Te</b>mporal", "wann? ¿cuándo?"],
+          ["<b>Ka</b>usal", "warum? ¿por qué?"],
+          ["<b>Mo</b>dal", "wie? ¿cómo?"],
+          ["<b>Lo</b>kal", "wo? wohin? ¿dónde?"]
+        ]
+      },
+      {
+        "title": "Pronombres primero",
+        "icon": "🏃",
+        "color": "green",
+        "items": [
+          "Ich gebe <b>dir</b> das Buch.",
+          "pronombre antes que sustantivo",
+          "dos pronombres: <b>es dir</b> (acus. + dat.)"
+        ]
+      },
+      {
+        "title": "Dos objetos",
+        "icon": "🎁",
+        "color": "orange",
+        "rows": [
+          ["dem Kind den Ball", "dativo + acusativo"],
+          ["ihn dem Kind", "pronombre delante"]
+        ],
+        "after": "Ich gebe ihn ihm."
+      },
+      {
+        "title": "nicht, al final",
+        "icon": "🚫",
+        "color": "red",
+        "items": [
+          "Ich kaufe das Auto <b>nicht</b>.",
+          "Er hilft mir <b>nicht</b>.",
+          "detrás de objetos y de heute"
+        ]
+      },
+      {
+        "title": "nicht, delante de…",
+        "icon": "🧲",
+        "color": "purple",
+        "html": "…la 2.ª parte del verbo, el adjetivo y el lugar: Ich kann <b>nicht kommen</b>. Das ist <b>nicht gut</b>.",
+        "art": "🧲"
+      },
+      {
+        "title": "nicht… sondern",
+        "icon": "🎯",
+        "color": "teal",
+        "html": "Para negar una sola pieza: Ich komme <b>nicht morgen</b>, <b>sondern</b> heute.",
+        "art": "🎯"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich fahre nach Berlin morgen."],
+      "good": ["Ich fahre <b>morgen</b> nach Berlin. 🚂"],
+      "note": "Primero cuándo, luego dónde. En español da igual; en alemán, el lugar va al final."
+    },
+    "mini": {
+      "es": "Ordena lo que va entre paréntesis:",
+      "de": "Ordne die Wörter in Klammern.",
+      "items": [
+        {"q": "🚂 Ich fahre ___ (nach Bonn / morgen).", "a": "morgen nach Bonn"},
+        {"q": "🎁 Ich gebe ___ (das Buch / dir).", "a": "dir das Buch"},
+        {"q": "🎁 Ich gebe ___ (dir / es).", "a": "es dir"},
+        {"q": "🚫 Ich kaufe ___ (nicht / das Auto).", "a": "das Auto nicht"},
+        {"q": "🚫 Ich kann ___ (kommen / nicht).", "a": "nicht kommen"}
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "El tren de la frase",
+      "title_de": "Der Satz als Zug",
+      "icon": "🔎",
+      "es": "Ya sabes que el verbo conjugado va en la <b>casilla 2</b> (→ A1-20) y que a veces hay una segunda parte que se va <b>al final</b>: un infinitivo, un participio o un prefijo separable. Entre las dos queda el <mark>centro de la frase</mark>, el <i>Mittelfeld</i> (<code>mítəlfelt</code>). Ahí van los vagones del tren: cuándo, por qué, cómo, dónde, los objetos y <b>nicht</b>. En español los colocamos casi como queremos; en alemán, cada vagón tiene su sitio.",
+      "de": "Zwischen dem Verb auf Position 2 und dem Ende steht das Mittelfeld. Dort gibt es eine feste Reihenfolge.",
+      "formula": [
+        "Ich + *kann* + [morgen nicht] + *kommen*",
+        "Ich + *fahre* + [morgen mit dem Zug nach Bonn]"
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · La pinza y el centro",
+      "title_de": "Satzklammer und Mittelfeld",
+      "icon": "🗜️",
+      "color": "blue",
+      "es": "Imagina una <b>pinza</b>: un brazo es el verbo de la casilla 2 y el otro, la segunda parte del verbo al final (kommen, gelesen, an…). Todo lo demás queda <mark>dentro de la pinza</mark>. Si no hay segunda parte, la pinza está abierta, pero el orden de dentro es el mismo. Esta ficha trata solo de ese centro: qué va antes y qué va después.",
+      "de": "Das Verb auf Position 2 und der zweite Verbteil am Ende bilden eine Klammer. Alles andere steht dazwischen.",
+      "formula": [
+        "Ich + *habe* + [das Buch gestern] + *gelesen*",
+        "Lena + *ruft* + [mich heute] + *an*"
+      ],
+      "examples": [
+        {"de": "Ich habe das Buch gestern gelesen.", "say": "iç háabə das buuj guéstan gəlée<u>s</u>ən", "es": "Ayer leí el libro.", "icon": "📖"},
+        {"de": "Lena ruft mich heute an.", "say": "léena ruuft miç hóitə an", "es": "Lena me llama hoy.", "icon": "📞"},
+        {"de": "Wir müssen morgen früh aufstehen.", "say": "viia müsən mórguən früü áufshteeən", "es": "Mañana tenemos que madrugar.", "icon": "⏰"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · TeKaMoLo: cuándo, por qué, cómo, dónde",
+      "title_de": "Temporal, kausal, modal, lokal",
+      "icon": "🚂",
+      "color": "green",
+      "es": "Cuando hay varios complementos circunstanciales, el orden típico es <mark>Te-Ka-Mo-Lo</mark>: <b>Te</b>mporal (wann?, ¿cuándo?), <b>Ka</b>usal (warum?, ¿por qué?), <b>Mo</b>dal (wie?, ¿cómo?) y <b>Lo</b>kal (wo?/wohin?, ¿dónde?/¿adónde?). Es una tendencia, no una ley de hierro, pero lo más seguro es esto: <b>el lugar va al final</b>, pegado al verbo. Casi nunca salen los cuatro juntos; lo normal son dos o tres.",
+      "de": "Te – Ka – Mo – Lo: wann? warum? wie? wo/wohin? Der Ort steht meistens am Ende.",
+      "formula": [
+        "Ich fahre + *morgen* + *wegen der Arbeit* + *mit dem Zug* + *nach Bonn*"
+      ],
+      "examples": [
+        {"de": "Ich fahre morgen mit dem Zug nach Bonn.", "say": "iç fáarə mórguən mit deem tsuuk naaj bon", "es": "Mañana voy en tren a Bonn.", "icon": "🚆"},
+        {"de": "Wir bleiben heute wegen der Hitze zu Hause.", "say": "viia bláibən hóitə véeguən deea hítsə tsu háu<u>s</u>ə", "es": "Hoy nos quedamos en casa por el calor.", "icon": "🥵"},
+        {"de": "Jonas geht jeden Tag zu Fuß ins Büro.", "say": "yóonas gueet yéedən taak tsu fuus ins büróo", "es": "Jonas va cada día a pie a la oficina.", "icon": "🚶"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Los pronombres, primero",
+      "title_de": "Pronomen zuerst",
+      "icon": "🏃",
+      "color": "orange",
+      "es": "Los pronombres (mir, dir, ihn, es, sie…) son palabras cortas y <mark>van al principio del centro</mark>, justo detrás del verbo (o detrás del sujeto, si hay inversión). Van <b>delante de cualquier sustantivo</b> y delante de heute, morgen… El español los pone delante del verbo («<b>te</b> doy»); el alemán, justo detrás: Ich gebe <b>dir</b>.",
+      "de": "Pronomen stehen am Anfang des Mittelfelds, vor den Nomen.",
+      "formula": [
+        "Ich gebe + *dir* + morgen + das Buch",
+        "Morgen gebe + ich + *dir* + das Buch"
+      ],
+      "examples": [
+        {"de": "Ich gebe dir morgen das Buch.", "say": "iç guéebə diia mórguən das buuj", "es": "Mañana te doy el libro.", "icon": "📗"},
+        {"de": "Morgen zeige ich dir die Stadt.", "say": "mórguən tsáiguə iç diia dii shtat", "es": "Mañana te enseño la ciudad.", "icon": "🏙️"},
+        {"de": "Herr Weber hat ihn heute angerufen.", "say": "her véeba hat iin hóitə ánguəruufən", "es": "Herr Weber lo ha llamado hoy.", "icon": "☎️"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Dos sustantivos: dativo + acusativo",
+      "title_de": "Zwei Nomen: Dativ vor Akkusativ",
+      "icon": "🎁",
+      "color": "pink",
+      "es": "Con verbos como geben, schenken, zeigen o schicken hay dos objetos: la persona que recibe (<b>dativo</b>, Wem?) y la cosa (<b>acusativo</b>, Wen?/Was?). Si los dos son sustantivos: <mark>primero la persona, luego la cosa</mark>. Truco: «a quién» antes que «qué», como cuando das un regalo: miras a la persona y luego le das el paquete 🎁. Los artículos en dativo están en → A2-05.",
+      "de": "Zwei Nomen: zuerst der Dativ (die Person), dann der Akkusativ (die Sache).",
+      "formula": [
+        "Ich gebe + *dem Kind* (Wem?) + *den Ball* (Was?)"
+      ],
+      "examples": [
+        {"de": "Ich gebe dem Kind den Ball.", "say": "iç guéebə deem kint deen bal", "es": "Le doy la pelota al niño.", "icon": "⚽"},
+        {"de": "Sophie schenkt ihrer Mutter einen Schal.", "say": "<u>s</u>ofíi shenkt íira múta áinən shaal", "es": "Sophie le regala una bufanda a su madre.", "icon": "🧣"},
+        {"de": "Jonas zeigt seinen Freunden die Fotos.", "say": "yóonas tsaikt <u>s</u>áinən fróindən dii fóotos", "es": "Jonas les enseña las fotos a sus amigos.", "icon": "📸"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Con pronombres cambia",
+      "title_de": "Mit Pronomen: Akkusativ zuerst",
+      "icon": "🔄",
+      "color": "purple",
+      "es": "Si <b>uno</b> de los objetos es pronombre, ese va primero (regla 3), sea dativo o acusativo: Ich gebe <b>ihm</b> den Ball / Ich gebe <b>ihn</b> dem Kind. Si <b>los dos</b> son pronombres, el orden se da la vuelta: <mark>acusativo antes que dativo</mark>, es decir, «lo te» en vez de «te lo»: Ich gebe <b>es dir</b>. Lo viste en → A2-10.",
+      "de": "Ein Pronomen steht vor dem Nomen. Zwei Pronomen: Akkusativ vor Dativ.",
+      "formula": [
+        "Ich gebe + *ihn* + dem Kind",
+        "Ich gebe + *ihn* (Akk.) + *ihm* (Dat.)"
+      ],
+      "examples": [
+        {"de": "Ich gebe ihm den Ball.", "say": "iç guéebə iim deen bal", "es": "Le doy la pelota.", "icon": "👦"},
+        {"de": "Ich gebe ihn dem Kind.", "say": "iç guéebə iin deem kint", "es": "Se la doy al niño.", "icon": "🧒"},
+        {"de": "Ich gebe ihn ihm.", "say": "iç guéebə iin iim", "es": "Se la doy.", "icon": "🤲"},
+        {"de": "Kannst du es mir zeigen?", "say": "kanst du es miia tsáiguən?", "es": "¿Me lo puedes enseñar?", "icon": "👀"},
+        {"de": "Lena schickt sie ihrer Chefin.", "say": "léena shikt <u>s</u>ii íira shéfin", "es": "Lena se la envía a su jefa.", "icon": "📧"},
+        {"de": "Ich schenke es dir.", "say": "iç shénkə es diia", "es": "Te lo regalo.", "icon": "🎁"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · nicht para negar toda la frase",
+      "title_de": "nicht negiert den ganzen Satz",
+      "icon": "🚫",
+      "color": "red",
+      "es": "Cuando niegas la frase entera, <b>nicht</b> se va <mark>lo más atrás posible</mark>. Pasa <b>detrás</b> del sujeto, de los objetos (das Auto, mir, ihn) y de los tiempos concretos (heute, morgen, am Montag). Si no hay nada que lo pare, acaba al final del todo. Lo básico de nicht y kein está en → A1-18.",
+      "de": "Satznegation: nicht steht möglichst weit hinten, nach den Objekten und nach heute, morgen …",
+      "formula": [
+        "Ich kaufe + das Auto + *nicht*",
+        "Ich arbeite + heute + *nicht*"
+      ],
+      "examples": [
+        {"de": "Ich kaufe das Auto nicht.", "say": "iç káufə das áuto niçt", "es": "No compro el coche.", "icon": "🚗"},
+        {"de": "Er hilft mir nicht.", "say": "eea hilft miia niçt", "es": "No me ayuda.", "icon": "🙅"},
+        {"de": "Ich arbeite heute nicht.", "say": "iç árbaitə hóitə niçt", "es": "Hoy no trabajo.", "icon": "🏖️"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · nicht, delante del final",
+      "title_de": "nicht vor dem Satzende",
+      "icon": "🧲",
+      "color": "teal",
+      "es": "Hay piezas que «atraen» a nicht y lo obligan a quedarse <mark>justo delante</mark>: la <b>segunda parte del verbo</b> (kommen, gelesen, an), el <b>adjetivo</b> o sustantivo con sein (nicht gut, nicht müde), el <b>lugar o la dirección</b> (nicht in Berlin, nicht nach Hause) y el <b>modo</b> (nicht gern, nicht schnell, nicht mit dem Bus). Es decir: nicht se coloca delante de lo que cierra la frase.",
+      "de": "nicht steht vor dem zweiten Verbteil, vor Adjektiven, vor dem Ort und vor dem Modus.",
+      "formula": [
+        "Ich kann heute + *nicht* + kommen",
+        "Lena wohnt + *nicht* + in Berlin"
+      ],
+      "examples": [
+        {"de": "Ich kann heute nicht kommen.", "say": "iç kan hóitə niçt kómən", "es": "Hoy no puedo venir.", "icon": "🤒"},
+        {"de": "Wir haben das Buch nicht gelesen.", "say": "viia háabən das buuj niçt gəlée<u>s</u>ən", "es": "No hemos leído el libro.", "icon": "📕"},
+        {"de": "Jonas ruft mich nicht an.", "say": "yóonas ruuft miç niçt an", "es": "Jonas no me llama.", "icon": "📵"},
+        {"de": "Das Essen ist nicht gut.", "say": "das ésən ist niçt guut", "es": "La comida no está buena.", "icon": "🤢"},
+        {"de": "Lena wohnt nicht in Berlin.", "say": "léena voont niçt in berlíin", "es": "Lena no vive en Berlín.", "icon": "🏠"},
+        {"de": "Ich fahre nicht gern Auto.", "say": "iç fáarə niçt guern áuto", "es": "No me gusta conducir.", "icon": "🚙"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · nicht… sondern: negar una pieza",
+      "title_de": "Teilnegation: nicht … sondern",
+      "icon": "🎯",
+      "color": "orange",
+      "es": "A veces no niegas la frase, sino <b>una sola pieza</b>: «Vengo, pero <i>no mañana</i>». Entonces nicht va <mark>justo delante de esa pieza</mark>, aunque esté en mitad de la frase, y casi siempre sigue <b>sondern</b> (sino) con la corrección. Fíjate en la diferencia: Ich komme morgen nicht (no vengo) ↔ Ich komme <b>nicht morgen</b>, sondern heute (vengo, pero hoy).",
+      "de": "Teilnegation: nicht steht direkt vor dem Teil, den man negiert. Danach kommt oft sondern.",
+      "formula": [
+        "Ich komme + *nicht morgen*, + *sondern* heute"
+      ],
+      "examples": [
+        {"de": "Ich komme nicht morgen, sondern heute.", "say": "iç kómə niçt mórguən, <u>s</u>óndan hóitə", "es": "No vengo mañana, sino hoy.", "icon": "📅"},
+        {"de": "Nicht ich, sondern Lena hat angerufen.", "say": "niçt iç, <u>s</u>óndan léena hat ánguəruufən", "es": "No he llamado yo, sino Lena.", "icon": "👩"},
+        {"de": "Wir fahren nicht nach Köln, sondern nach Bonn.", "say": "viia fáarən niçt naaj köln, <u>s</u>óndan naaj bon", "es": "No vamos a Colonia, sino a Bonn.", "icon": "🗺️"}
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las casillas de la frase",
+      "title_de": "Die Felder im Satz",
+      "icon": "🧱",
+      "head": ["Casilla 1", "Verbo", "Pronombres", "Te ¿cuándo?", "Ka ¿por qué?", "Mo ¿cómo?", "Lo ¿dónde?", "Final"],
+      "rows": [
+        ["Ich", "fahre", "—", "morgen", "wegen der Arbeit", "mit dem Zug", "nach Bonn.", "—"],
+        ["Lena", "geht", "—", "heute", "—", "zu Fuß", "ins Büro.", "—"],
+        ["Lena", "ruft", "mich", "heute", "—", "—", "—", "an."],
+        ["Wir", "sind", "—", "gestern", "wegen des Regens", "—", "zu Hause", "geblieben."],
+        ["Ich", "kann", "es dir", "heute", "—", "—", "—", "nicht geben."]
+      ],
+      "note": "No hace falta llenar todas las casillas. Lo importante es el orden: <b>pronombres → Te → Ka → Mo → Lo</b>, y lo que cierra la pinza, al final.",
+      "note_de": "Pronomen → Te → Ka → Mo → Lo → Satzende."
+    },
+    {
+      "t": "compare",
+      "title": "¿Detrás o delante de nicht?",
+      "title_de": "Vor oder nach nicht?",
+      "icon": "🚦",
+      "es": "Para negar la frase entera, mira qué hay en ella. Lo de la izquierda se queda <b>delante</b> de nicht; lo de la derecha va <b>detrás</b>.",
+      "de": "Links: vor nicht. Rechts: nach nicht.",
+      "cols": [
+        {
+          "head": "⬅️ Antes de nicht",
+          "color": "blue",
+          "items": [
+            "el sujeto: <b>Lena</b> kommt nicht.",
+            "objetos: Ich kaufe <b>das Auto</b> nicht.",
+            "pronombres: Er hilft <b>mir</b> nicht.",
+            "tiempo concreto: Ich arbeite <b>heute</b> nicht."
+          ]
+        },
+        {
+          "head": "➡️ Después de nicht",
+          "color": "red",
+          "items": [
+            "2.ª parte del verbo: nicht <b>kommen</b>, nicht <b>gelesen</b>",
+            "adjetivo: Das ist nicht <b>gut</b>.",
+            "lugar: Er wohnt nicht <b>in Köln</b>.",
+            "modo: Ich schwimme nicht <b>gern</b>."
+          ]
+        }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Piezas para los vagones",
+      "title_de": "Bausteine fürs Mittelfeld",
+      "icon": "🧩",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        {"de": "heute", "es": "hoy (Te)", "icon": "📅", "say": "hóitə"},
+        {"de": "morgen", "es": "mañana (Te)", "icon": "🌅", "say": "mórguən"},
+        {"de": "jeden Tag", "es": "cada día (Te)", "icon": "🔁", "say": "yéedən taak"},
+        {"de": "wegen der Arbeit", "es": "por el trabajo (Ka)", "icon": "💼", "say": "véeguən deea árbait"},
+        {"de": "wegen des Regens", "es": "por la lluvia (Ka)", "icon": "🌧️", "say": "véeguən des réeguəns"},
+        {"de": "aus Liebe", "es": "por amor (Ka)", "icon": "❤️", "say": "aus líibə"},
+        {"de": "mit dem Zug", "es": "en tren (Mo)", "icon": "🚆", "say": "mit deem tsuuk"},
+        {"de": "zu Fuß", "es": "a pie (Mo)", "icon": "🚶", "say": "tsu fuus"},
+        {"de": "gern", "es": "con gusto (Mo)", "icon": "😊", "say": "guern"},
+        {"de": "nach Hause", "es": "a casa (Lo)", "icon": "🏠", "say": "naaj háu<u>s</u>ə"},
+        {"de": "zu Hause", "es": "en casa (Lo)", "icon": "🛋️", "say": "tsu háu<u>s</u>ə"},
+        {"de": "sondern", "es": "sino", "icon": "↩️", "say": "<u>s</u>óndan"}
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {"de": "Ich fahre am Montag mit dem Bus zur Arbeit.", "say": "iç fáarə am móontaak mit deem bus tsua árbait", "es": "El lunes voy en autobús al trabajo.", "icon": "🚌"},
+        {"de": "Mehmet arbeitet heute im Laden.", "say": "méhmet árbaitət hóitə im láadən", "es": "Hoy Mehmet trabaja en la tienda.", "icon": "🏪"},
+        {"de": "Sophie ist aus Liebe nach Wien gezogen.", "say": "<u>s</u>ofíi ist aus líibə naaj viin gətsóoguən", "es": "Sophie se mudó a Viena por amor.", "icon": "💕"},
+        {"de": "Frau Schmidt schickt dem Kunden die Rechnung.", "say": "frau shmit shikt deem kúndən dii réçnung", "es": "Frau Schmidt le envía la factura al cliente.", "icon": "🧾"},
+        {"de": "Ich erkläre es dir später.", "say": "iç eakléerə es diia shpéeta", "es": "Te lo explico luego.", "icon": "💬"},
+        {"de": "Ich verstehe dich nicht.", "say": "iç feashtéeə diç niçt", "es": "No te entiendo.", "icon": "🤷"},
+        {"de": "Der Zug fährt heute nicht nach München.", "say": "deea tsuuk feert hóitə niçt naaj münçən", "es": "Hoy el tren no va a Múnich.", "icon": "🚉"},
+        {"de": "Lena steht am Sonntag nicht früh auf.", "say": "léena shteet am <u>s</u>óntaak niçt früü auf", "es": "El domingo Lena no madruga.", "icon": "😴"},
+        {"de": "Ich trinke den Kaffee nicht.", "say": "iç trínkə deen káfe niçt", "es": "No me tomo el café.", "icon": "☕"},
+        {"de": "Wir treffen uns nicht im Café, sondern im Park.", "say": "viia tréfən uns niçt im kafée, <u>s</u>óndan im park", "es": "No quedamos en el café, sino en el parque.", "icon": "🌳"}
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "fugitivo",
+      "items": [
+        {"bad": "Ich fahre nach Berlin morgen.", "good": "Ich fahre <b>morgen</b> nach Berlin.", "why": "TeKaMoLo: el tiempo antes que el lugar. El lugar va al final.", "why_de": "Zeit vor Ort."},
+        {"bad": "Ich gebe das Buch dir.", "good": "Ich gebe <b>dir</b> das Buch.", "why": "El pronombre va delante del sustantivo.", "why_de": "Pronomen vor Nomen."},
+        {"bad": "Ich gebe dir es.", "good": "Ich gebe <b>es dir</b>.", "why": "Dos pronombres: acusativo primero, al revés que «te lo».", "why_de": "Zwei Pronomen: Akkusativ vor Dativ."},
+        {"bad": "Ich nicht komme heute.", "good": "Ich komme heute <b>nicht</b>.", "why": "Calco de «yo no vengo». En la frase principal, nicht nunca va delante del verbo conjugado.", "why_de": "Im Hauptsatz steht nicht nie vor dem konjugierten Verb."},
+        {"bad": "Ich kann kommen nicht.", "good": "Ich kann <b>nicht</b> kommen.", "why": "El infinitivo cierra la frase; nicht va justo delante.", "why_de": "nicht steht vor dem Infinitiv."},
+        {"bad": "Er ruft mich an nicht.", "good": "Er ruft mich <b>nicht</b> an.", "why": "El prefijo separable es la última pieza. nicht va delante.", "why_de": "nicht steht vor dem Präfix."},
+        {"bad": "Wir wohnen in Madrid nicht.", "good": "Wir wohnen <b>nicht</b> in Madrid.", "why": "El lugar atrae a nicht: va delante de in Madrid.", "why_de": "nicht steht vor dem Ort."}
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo montar el tren",
+      "title_de": "So baust du den Satz",
+      "color": "blue",
+      "items": [
+        {"es": "Pon una pieza en la casilla 1 y el verbo conjugado en la 2: <b>Ich fahre</b>…", "de": "Position 1 und Verb auf Position 2."},
+        {"es": "Si hay segunda parte del verbo (infinitivo, participio, prefijo), mándala al final.", "de": "Der zweite Verbteil kommt ans Ende."},
+        {"es": "Mete primero los <b>pronombres</b>; si hay dos, acusativo + dativo: es dir.", "de": "Zuerst die Pronomen."},
+        {"es": "Luego los vagones en orden <b>Te-Ka-Mo-Lo</b>: …morgen mit dem Zug nach Bonn.", "de": "Dann Te – Ka – Mo – Lo."},
+        {"es": "¿Hay que negar? Coloca <b>nicht</b> detrás de objetos y tiempo, delante de lo que cierra la frase.", "de": "nicht an die richtige Stelle."}
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "¿Vamos el sábado?",
+      "title_de": "Gehen wir am Samstag?",
+      "lines": [
+        {"who": "Jonas", "de": "Lena, gehen wir am Samstag zusammen ins Kino?", "say": "léena, guéeən viia am <u>s</u>ámstaak tsu<u>s</u>ámən ins kíino?", "es": "Lena, ¿vamos juntos al cine el sábado?"},
+        {"who": "Lena", "de": "Am Samstag kann ich leider nicht.", "say": "am <u>s</u>ámstaak kan iç láida niçt", "es": "El sábado, por desgracia, no puedo."},
+        {"who": "Lena", "de": "Ich fahre am Samstag wegen meiner Oma mit dem Zug nach Hamburg.", "say": "iç fáarə am <u>s</u>ámstaak véeguən máina óoma mit deem tsuuk naaj hámburk", "es": "El sábado voy en tren a Hamburgo por mi abuela."},
+        {"who": "Jonas", "de": "Oh, schade! Und am Sonntag?", "say": "oo, sháadə! unt am <u>s</u>óntaak?", "es": "¡Vaya, qué pena! ¿Y el domingo?"},
+        {"who": "Lena", "de": "Nicht am Sonntag, sondern am Montag. Geht das?", "say": "niçt am <u>s</u>óntaak, <u>s</u>óndan am móontaak. gueet das?", "es": "El domingo no, el lunes. ¿Te va bien?"},
+        {"who": "Jonas", "de": "Ja! Gibst du mir dann auch mein Buch zurück?", "say": "yaa! guiipst du miia dan auj main buuj tsurük?", "es": "¡Sí! ¿Y me devuelves también mi libro?"},
+        {"who": "Lena", "de": "Klar, ich gebe es dir am Montag. Ich habe es noch nicht gelesen!", "say": "klaa, iç guéebə es diia am móontaak. iç háabə es noj niçt gəlée<u>s</u>ən!", "es": "Claro, te lo doy el lunes. ¡Todavía no lo he leído!"}
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "TeKaMoLo = «te camelo»",
+      "title_de": "TeKaMoLo",
+      "es": "Dilo en voz alta: <b>Te-Ka-Mo-Lo</b> suena a «<mark>te camelo</mark>» 😉. Y así se camela a un alemán: primero le dices <b>cuándo</b>, luego <b>por qué</b>, luego <b>cómo</b> y, al final, <b>dónde</b>. Y nicht es como un invitado tímido: se sienta detrás de los que ya conoce (objetos, heute) y delante de la puerta de salida (kommen, gelesen, in Berlin).",
+      "de": "Wann? Warum? Wie? Wo? – und nicht steht vor dem Satzende."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Cuál suena natural?",
+      "title_de": "Was klingt natürlich?",
+      "icon": "🚂",
+      "es": "Rodea la frase con el orden normal: TeKaMoLo y pronombres primero.",
+      "de": "Kreise den Satz mit der normalen Wortstellung ein.",
+      "items": [
+        {"q": "[Ich fahre morgen nach Bonn.|Ich fahre nach Bonn morgen.]", "a": "Ich fahre morgen nach Bonn."},
+        {"q": "[Lena geht zu Fuß heute ins Büro.|Lena geht heute zu Fuß ins Büro.]", "a": "Lena geht heute zu Fuß ins Büro."},
+        {"q": "[Herr Weber arbeitet heute im Büro.|Herr Weber arbeitet im Büro heute.]", "a": "Herr Weber arbeitet heute im Büro."},
+        {"q": "[Jonas fährt mit dem Rad jeden Tag zur Uni.|Jonas fährt jeden Tag mit dem Rad zur Uni.]", "a": "Jonas fährt jeden Tag mit dem Rad zur Uni."},
+        {"q": "[Ich gebe dir das Buch.|Ich gebe das Buch dir.]", "a": "Ich gebe dir das Buch."},
+        {"q": "[Ich gebe es dir.|Ich gebe dir es.]", "a": "Ich gebe es dir."},
+        {"q": "[Sophie schenkt ihrer Mutter einen Schal.|Sophie schenkt einen Schal ihrer Mutter.]", "a": "Sophie schenkt ihrer Mutter einen Schal."},
+        {"q": "[Sophie schenkt ihrer Mutter ihn.|Sophie schenkt ihn ihrer Mutter.]", "a": "Sophie schenkt ihn ihrer Mutter."},
+        {"q": "[Morgen zeige ich dir die Stadt.|Morgen zeige ich die Stadt dir.]", "a": "Morgen zeige ich dir die Stadt."},
+        {"q": "[Wir essen heute Abend bei Lena.|Wir essen bei Lena heute Abend.]", "a": "Wir essen heute Abend bei Lena."}
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "Cada vagón a su vía",
+      "title_de": "Sortiere: Te, Ka, Mo, Lo",
+      "icon": "🗂️",
+      "es": "Escribe cada pieza en su columna: ¿responde a cuándo, por qué, cómo o dónde?",
+      "de": "Wann? Warum? Wie? Wo/Wohin? Sortiere.",
+      "cats": [
+        {"name": "⏰ Te · ¿cuándo?", "words": ["heute", "am Montag", "um acht Uhr", "jeden Tag"]},
+        {"name": "❓ Ka · ¿por qué?", "words": ["wegen der Arbeit", "wegen der Hitze", "aus Liebe", "wegen der Prüfung"]},
+        {"name": "🚲 Mo · ¿cómo?", "words": ["mit dem Bus", "zu Fuß", "gern", "schnell"]},
+        {"name": "📍 Lo · ¿dónde?", "words": ["nach Berlin", "im Büro", "zu Hause", "ins Kino"]}
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Desmonta el tren",
+      "title_de": "Zerlege den Satz",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe cada pieza de la frase en su casilla. Si no aparece, ya está la raya.",
+      "de": "Schreib die Teile in die Tabelle.",
+      "head": ["Frase", "Te ¿cuándo?", "Ka ¿por qué?", "Mo ¿cómo?", "Lo ¿dónde?"],
+      "rows": [
+        ["Ich fahre morgen wegen der Arbeit mit dem Zug nach Bonn.", "?morgen", "?wegen der Arbeit", "?mit dem Zug", "?nach Bonn"],
+        ["Lena geht heute zu Fuß ins Büro.", "?heute", "—", "?zu Fuß", "?ins Büro"],
+        ["Wir bleiben am Sonntag wegen der Hitze zu Hause.", "?am Sonntag", "?wegen der Hitze", "—", "?zu Hause"],
+        ["Mehmet fährt jeden Tag mit dem Rad zur Arbeit.", "?jeden Tag", "—", "?mit dem Rad", "?zur Arbeit"],
+        ["Sophie ist 2020 aus Liebe nach Wien gezogen.", "?2020", "?aus Liebe", "—", "?nach Wien"]
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Monta el tren",
+      "title_de": "Bau den Satz",
+      "icon": "🧱",
+      "es": "Ordena las fichas. Empieza por el sujeto (la primera ficha) y sigue las reglas de la ficha.",
+      "de": "Bring die Wörter in die richtige Reihenfolge. Beginne mit dem Subjekt.",
+      "items": [
+        {"q": "Ich / nach Berlin / fahre / morgen", "a": "Ich fahre morgen nach Berlin."},
+        {"q": "Lena / mit dem Rad / heute / fährt / zur Arbeit", "a": "Lena fährt heute mit dem Rad zur Arbeit."},
+        {"q": "Wir / zu Hause / wegen der Hitze / bleiben / heute", "a": "Wir bleiben heute wegen der Hitze zu Hause."},
+        {"q": "Jonas / im Park / joggt / am Sonntag", "a": "Jonas joggt am Sonntag im Park."},
+        {"q": "Ich / das Buch / gebe / dir", "a": "Ich gebe dir das Buch."},
+        {"q": "Herr Weber / ihr / gibt / es", "a": "Herr Weber gibt es ihr."},
+        {"q": "Sophie / einen Schal / schenkt / ihrer Mutter", "a": "Sophie schenkt ihrer Mutter einen Schal."},
+        {"q": "Ich / nicht / heute / kann / kommen", "a": "Ich kann heute nicht kommen."},
+        {"q": "Mehmet / nicht / das Auto / kauft", "a": "Mehmet kauft das Auto nicht."},
+        {"q": "Wir / nicht / fahren / nach Spanien / im Sommer", "a": "Wir fahren im Sommer nicht nach Spanien."}
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Pronombres en su sitio",
+      "title_de": "Das richtige Pronomen",
+      "icon": "🏃",
+      "es": "Completa con un pronombre de la caja. Fíjate: ¿es la cosa (acusativo) o la persona (dativo)?",
+      "de": "Ergänze das Pronomen.",
+      "bank": ["es", "sie", "ihn", "ihm", "ihr"],
+      "items": [
+        {"q": "Das Buch? Ich gebe ___ dir morgen.", "a": "es"},
+        {"q": "Die Tasche? Lena gibt ___ dir später.", "a": "sie"},
+        {"q": "Der Schlüssel? Ich gebe ___ dir gleich.", "a": "ihn"},
+        {"q": "Jonas hat Geburtstag. Ich schenke ___ einen Schal.", "a": "ihm"},
+        {"q": "Sophie ist neu hier. Ich zeige ___ die Stadt.", "a": "ihr"},
+        {"q": "Der Brief ist für Herrn Weber. Ich gebe ihn ___ morgen.", "a": "ihm"},
+        {"q": "Das Auto gehört Frau Schmidt. Ich gebe es ___ zurück.", "a": "ihr"},
+        {"q": "Der Kuchen? Mehmet bringt ___ uns heute Abend.", "a": "ihn"}
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Cambia por pronombres",
+      "title_de": "Ersetze durch Pronomen",
+      "icon": "🔄",
+      "es": "Sustituye lo subrayado por un pronombre y pon cada pieza en su sitio.",
+      "de": "Ersetze die unterstrichenen Wörter durch Pronomen.",
+      "items": [
+        {"q": "Ich gebe <u>dem Kind</u> den Ball.", "a": "Ich gebe ihm den Ball."},
+        {"q": "Ich gebe dem Kind <u>den Ball</u>.", "a": "Ich gebe ihn dem Kind."},
+        {"q": "Ich gebe <u>dem Kind</u> <u>den Ball</u>.", "a": "Ich gebe ihn ihm."},
+        {"q": "Lena schenkt <u>ihrem Bruder</u> ein Buch.", "a": "Lena schenkt ihm ein Buch."},
+        {"q": "Lena schenkt ihrem Bruder <u>das Buch</u>.", "a": "Lena schenkt es ihrem Bruder."},
+        {"q": "Jonas zeigt <u>Sophie</u> die Fotos.", "a": "Jonas zeigt ihr die Fotos."},
+        {"q": "Jonas zeigt Sophie <u>die Fotos</u>.", "a": "Jonas zeigt sie Sophie."},
+        {"q": "Herr Weber schickt <u>Frau Schmidt</u> <u>die E-Mail</u>.", "a": "Herr Weber schickt sie ihr."}
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Dilo en negativo",
+      "title_de": "Verneine den Satz",
+      "icon": "🚫",
+      "es": "Niega la frase entera con <b>nicht</b>. ¿Al final o delante de lo que cierra la frase?",
+      "de": "Verneine mit nicht.",
+      "items": [
+        {"q": "Ich komme heute.", "a": "Ich komme heute nicht."},
+        {"q": "Er hilft mir.", "a": "Er hilft mir nicht."},
+        {"q": "Sophie kauft den Mantel.", "a": "Sophie kauft den Mantel nicht."},
+        {"q": "Ich kann schwimmen.", "a": "Ich kann nicht schwimmen."},
+        {"q": "Wir haben das Buch gelesen.", "a": "Wir haben das Buch nicht gelesen."},
+        {"q": "Das Essen ist gut.", "a": "Das Essen ist nicht gut."},
+        {"q": "Lena wohnt in Berlin.", "a": "Lena wohnt nicht in Berlin."},
+        {"q": "Jonas ruft mich an.", "a": "Jonas ruft mich nicht an."},
+        {"q": "Ich fahre gern Auto.", "a": "Ich fahre nicht gern Auto."},
+        {"q": "Der Zug fährt nach München.", "a": "Der Zug fährt nicht nach München."}
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Dónde se esconde nicht?",
+      "title_de": "Wo steht nicht?",
+      "icon": "🕵️",
+      "es": "Rodea la opción que niega la frase entera (sin sondern).",
+      "de": "Kreise die richtige Stelle von nicht ein.",
+      "items": [
+        {"q": "Er [kommt nicht heute|kommt heute nicht].", "a": "kommt heute nicht"},
+        {"q": "Ich habe [das Buch nicht gelesen|nicht das Buch gelesen].", "a": "das Buch nicht gelesen"},
+        {"q": "Das Wetter ist [gut nicht|nicht gut].", "a": "nicht gut"},
+        {"q": "Wir [wohnen in Köln nicht|wohnen nicht in Köln].", "a": "wohnen nicht in Köln"},
+        {"q": "Kannst du [mich nicht abholen|nicht mich abholen]?", "a": "mich nicht abholen"},
+        {"q": "Ich [mag ihn nicht|mag nicht ihn].", "a": "mag ihn nicht"},
+        {"q": "Lena [steht nicht auf|steht auf nicht].", "a": "steht nicht auf"},
+        {"q": "Mehmet [arbeitet gern nicht|arbeitet nicht gern].", "a": "arbeitet nicht gern"}
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza al fugitivo",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UNA pieza fuera de sitio. Escríbela bien.",
+      "de": "Ein Teil steht falsch. Schreib den Satz richtig.",
+      "items": [
+        {"q": "Ich fahre nach Berlin morgen.", "a": "Ich fahre morgen nach Berlin."},
+        {"q": "Lena geht ins Kino heute.", "a": "Lena geht heute ins Kino."},
+        {"q": "Ich gebe das Buch dir.", "a": "Ich gebe dir das Buch."},
+        {"q": "Ich gebe dir es.", "a": "Ich gebe es dir."},
+        {"q": "Ich nicht komme heute.", "a": "Ich komme heute nicht."},
+        {"q": "Ich kann kommen nicht.", "a": "Ich kann nicht kommen."},
+        {"q": "Er ruft mich an nicht.", "a": "Er ruft mich nicht an."},
+        {"q": "Das ist gut nicht.", "a": "Das ist nicht gut."},
+        {"q": "Wir wohnen in Madrid nicht.", "a": "Wir wohnen nicht in Madrid."}
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {"q": "Según TeKaMoLo, el tiempo va antes que el lugar.", "a": true},
+        {"q": "«Ich gebe das Buch dir» es el orden normal.", "a": false, "why": "pronombre primero: Ich gebe dir das Buch"},
+        {"q": "Con dos sustantivos, el dativo suele ir antes que el acusativo.", "a": true},
+        {"q": "Con dos pronombres va primero el dativo: Ich gebe dir es.", "a": false, "why": "acusativo primero: Ich gebe es dir"},
+        {"q": "nicht va delante del infinitivo: Ich kann nicht kommen.", "a": true},
+        {"q": "Para negar la frase, nicht va delante del objeto: Ich kaufe nicht das Auto.", "a": false, "why": "va detrás: Ich kaufe das Auto nicht"},
+        {"q": "Para negar una sola pieza, nicht va delante de ella y suele seguir sondern.", "a": true},
+        {"q": "En la negación normal, nicht va detrás de heute: Ich arbeite heute nicht.", "a": true}
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes de escribir, piensa en las casillas: pronombres, TeKaMoLo y nicht.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        {"q": "Mañana voy en tren a Berlín.", "a": "Ich fahre morgen mit dem Zug nach Berlin."},
+        {"q": "Hoy no trabajo.", "a": "Ich arbeite heute nicht."},
+        {"q": "No puedo venir.", "a": "Ich kann nicht kommen."},
+        {"q": "Te doy el libro.", "a": "Ich gebe dir das Buch."},
+        {"q": "Te lo doy. <i>(das Buch)</i>", "a": "Ich gebe es dir."},
+        {"q": "Lena no vive en Múnich.", "a": "Lena wohnt nicht in München."},
+        {"q": "No he leído el libro.", "a": "Ich habe das Buch nicht gelesen."},
+        {"q": "Jonas no me llama. <i>(anrufen)</i>", "a": "Jonas ruft mich nicht an."},
+        {"q": "No vengo el lunes, sino el martes.", "a": "Ich komme nicht am Montag, sondern am Dienstag."},
+        {"q": "Mehmet le regala flores a su mujer. <i>(Blumen)</i>", "a": "Mehmet schenkt seiner Frau Blumen."}
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el mensaje de Lena en voz alta. Después marca V o F y contesta.",
+      "de": "Lies die Nachricht laut und beantworte die Fragen.",
+      "text_title": "Lena schreibt Jonas",
+      "text": [
+        "Hallo Jonas, leider kann ich am Samstag nicht mit dir ins Kino gehen.",
+        "Ich fahre am Samstag wegen meiner Oma mit dem Zug nach Hamburg. Sie ist krank. Am Sonntag komme ich zurück, aber nicht spät: Um sechs bin ich wieder zu Hause.",
+        "Hast du am Sonntagabend Zeit? Dann gebe ich dir auch dein Buch zurück. Ich habe es leider noch nicht gelesen! Liebe Grüße, Lena"
+      ],
+      "items": [
+        {"q": "Lena va al cine el sábado.", "tf": true, "a": false, "why": "Va a Hamburgo a ver a su abuela."},
+        {"q": "Lena viaja en tren.", "tf": true, "a": true},
+        {"q": "Lena ya ha leído el libro de Jonas.", "tf": true, "a": false, "why": "Ich habe es noch nicht gelesen."},
+        {"q": "¿Por qué va a Hamburgo?", "a": "Por su abuela, que está enferma."},
+        {"q": "Copia la frase que tiene Te, Ka, Mo y Lo.", "a": "Ich fahre am Samstag wegen meiner Oma mit dem Zug nach Hamburg."},
+        {"q": "¿Qué le devolverá el domingo por la noche?", "a": "Su libro (dein Buch)."}
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada palabra con su traducción.",
+      "de": "Verbinde.",
+      "pairs": [
+        ["wann?", "¿cuándo?"],
+        ["warum?", "¿por qué?"],
+        ["wie?", "¿cómo?"],
+        ["wohin?", "¿adónde?"],
+        ["zu Fuß", "a pie"],
+        ["wegen der Arbeit", "por el trabajo"],
+        ["nach Hause", "a casa"],
+        ["sondern", "sino"]
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de vagones",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Con cada una, di una frase con TeKaMoLo o con nicht.",
+      "de": "Finde die 10 Wörter.",
+      "words": ["nicht", "sondern", "heute", "morgen", "wegen", "gern", "schnell", "Zug", "Kino", "Hause"],
+      "clues": ["nicht · no", "sondern · sino", "heute · hoy", "morgen · mañana", "wegen · por (causa)", "gern · con gusto", "schnell · rápido", "Zug · tren", "Kino · cine", "Hause · (a/en) casa"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases sobre ti. Después léelas en voz alta.",
+      "de": "Schreib über dich.",
+      "items": [
+        {"q": "¿Cómo vas al trabajo o a clase? Usa cuándo, cómo y dónde.", "lines": 2, "a": "Ej.: Ich fahre jeden Tag mit dem Bus zur Arbeit."},
+        {"q": "Escribe tres cosas que no haces el domingo.", "lines": 2, "a": "Ej.: Am Sonntag arbeite ich nicht. Ich stehe nicht früh auf. Ich kaufe nicht ein."},
+        {"q": "Corrige este dato con nicht… sondern: «Wohnst du in Berlin?»", "lines": 2, "a": "Ej.: Nein, ich wohne nicht in Berlin, sondern in Madrid."}
+      ]
+    }
+  ],
+  "checklist": [
+    {"es": "Sé qué es el centro de la frase: entre el verbo en la casilla 2 y el final.", "de": "Ich kenne das Mittelfeld."},
+    {"es": "Ordeno los complementos con <b>TeKaMoLo</b>: cuándo, por qué, cómo, dónde.", "de": "Ich sage: wann, warum, wie, wo."},
+    {"es": "Pongo los pronombres delante de los sustantivos: Ich gebe <b>dir</b> das Buch.", "de": "Pronomen vor Nomen."},
+    {"es": "Con dos objetos: <b>dem Kind den Ball</b>, pero <b>es dir</b>.", "de": "Dativ vor Akkusativ, aber zwei Pronomen: Akkusativ vor Dativ."},
+    {"es": "Pongo <b>nicht</b> detrás de objetos y de heute, y delante de la segunda parte del verbo, el adjetivo y el lugar.", "de": "Ich weiß, wo nicht steht."},
+    {"es": "Niego una sola pieza con <b>nicht… sondern</b>.", "de": "Ich kann sagen: nicht morgen, sondern heute."}
+  ]
+}

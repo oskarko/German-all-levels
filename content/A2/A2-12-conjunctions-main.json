@@ -1,0 +1,542 @@
+{
+  "id": "A2-12",
+  "level": "A2",
+  "kind": "grammar",
+  "title": "UND ABER DENN <em>SONDERN</em>",
+  "file_title": "und aber denn sondern",
+  "subtitle": "Konjunktionen auf Position 0 · unir frases sin mover el verbo",
+  "icon": "🔗",
+  "map": {
+    "center": "<b>und, aber, denn, sondern, oder</b> unen dos frases sin mover el verbo: van en la <b>posición 0</b>.",
+    "listen": "denn ich habe",
+    "nodes": [
+      { "title": "ADUSO: posición 0", "icon": "🖐️", "color": "blue", "chips": ["aber", "denn", "und", "sondern", "oder"], "after": "No cuentan: detrás va la frase normal, con el verbo en posición 2." },
+      { "title": "und · oder", "icon": "➕", "color": "purple", "items": ["und = y · oder = o", "Ich koche und du spülst.", "Normalmente sin coma."] },
+      { "title": "aber = pero", "icon": "🙃", "color": "green", "items": ["Siempre con coma.", "Das Hotel ist alt, aber schön.", "Ich bin müde, aber ich komme."] },
+      { "title": "denn = porque", "icon": "💡", "color": "orange", "rows": [["denn ich bin müde", "verbo en posición 2"], ["weil ich müde bin", "verbo al final"]], "after": "A «Warum?» se responde con weil, nunca con denn." },
+      { "title": "sondern = sino", "icon": "🔄", "color": "pink", "html": "Corrige tras <b>nicht</b> o <b>kein</b>: Ich bin nicht Italiener, <b>sondern</b> Spanier.", "art": "🇪🇸" },
+      { "title": "Sujeto omitido", "icon": "✂️", "color": "teal", "items": ["Ich stehe auf und dusche.", "Con denn, nunca.", "Pero: und dann dusche <b>ich</b>."] }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Ich gehe, denn ich müde bin."],
+      "good": ["Ich gehe, denn ich <b>bin</b> müde. 💤"],
+      "note": "denn no mueve el verbo: se queda en posición 2. Solo weil lo manda al final (→ A2-13)."
+    },
+    "mini": {
+      "es": "Escribe la conjunción:",
+      "de": "Schreib die Konjunktion.",
+      "items": [
+        { "q": "☕ Tee ___ Kaffee? (o)", "a": "oder" },
+        { "q": "🌧️ Es regnet, ___ wir gehen raus. (pero)", "a": "aber" },
+        { "q": "😴 Ich gehe, ___ ich bin müde. (porque)", "a": "denn" },
+        { "q": "🇪🇸 Nicht Paris, ___ Madrid. (sino)", "a": "sondern" },
+        { "q": "🍕 Ich koche ___ Jonas spült. (y)", "a": "und" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Dos frases, una sola",
+      "title_de": "Was sind Konjunktionen?",
+      "icon": "🔎",
+      "es": "Una <b>conjunción</b> es una palabra que une dos frases: «y», «pero», «porque»… En alemán, cada conjunción decide dónde va el verbo. Aquí están las más fáciles: <mark>und, aber, denn, sondern, oder</mark>. No mueven nada: unes dos frases completas y cada una conserva su orden normal, con el verbo en la posición 2 (→ A1-20). «Ich bin müde. Ich gehe ins Bett.» → Ich bin müde <b>und</b> ich gehe ins Bett.",
+      "de": "und, aber, denn, sondern und oder verbinden zwei Hauptsätze. Die Wortstellung ändert sich nicht.",
+      "formula": ["Ich bin müde. + Ich gehe ins Bett.", "Ich bin müde + *und* + ich gehe ins Bett."]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · La posición 0: ADUSO",
+      "title_de": "Position 0: ADUSO",
+      "icon": "🖐️",
+      "color": "blue",
+      "es": "Recuerda la regla de oro: el verbo conjugado va en la <b>posición 2</b>. Estas cinco conjunciones se quedan fuera de la cuenta: van en la <mark>posición 0</mark>. Detrás empieza una frase normal: sujeto + verbo, o bien otra palabra + verbo + sujeto. Para recordarlas, dilas en este orden: <b>A</b>ber, <b>D</b>enn, <b>U</b>nd, <b>S</b>ondern, <b>O</b>der → <b>ADUSO</b>.",
+      "de": "aber, denn, und, sondern, oder stehen auf Position 0. Danach kommt ein normaler Hauptsatz.",
+      "formula": ["… + *aber* (0) + ich (1) + *komme* (2)", "… + *aber* (0) + morgen (1) + *komme* (2) + ich"],
+      "examples": [
+        { "de": "Lena arbeitet, aber Jonas schläft.", "say": "léena árbaitət, áaba yóonas shleeft", "es": "Lena trabaja, pero Jonas duerme.", "icon": "😴" },
+        { "de": "Ich habe heute keine Zeit, aber morgen komme ich.", "say": "iç háabə hóitə káinə tsait, áaba mórgən kómə iç", "es": "Hoy no tengo tiempo, pero mañana voy.", "icon": "📅" },
+        { "de": "Heute koche ich, denn du hast keine Zeit.", "say": "hóitə kójə iç, den du hast káinə tsait", "es": "Hoy cocino yo, porque tú no tienes tiempo.", "icon": "🍳" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · und y oder",
+      "title_de": "und und oder",
+      "icon": "➕",
+      "color": "purple",
+      "es": "<b>und</b> = y, <b>oder</b> = o. Unen palabras (Tee oder Kaffee) o frases enteras (Jonas kocht und ich spüle). Lo bueno: delante de und y oder <mark>normalmente no hay coma</mark>, igual que en español. Entre dos frases completas la coma está permitida, pero casi nadie la pone. Y si preguntas, la segunda frase también lleva el verbo delante: Kommst du <b>oder</b> bleibst du?",
+      "de": "und und oder: meistens ohne Komma. Jonas kocht und ich spüle.",
+      "formula": ["Jonas + kocht + *und* + ich + spüle", "Kommst + du + *oder* + bleibst + du + ?"],
+      "examples": [
+        { "de": "Ich trinke Kaffee und Lena trinkt Tee.", "say": "iç trínkə káfe unt léena trinkt tee", "es": "Yo bebo café y Lena bebe té.", "icon": "☕" },
+        { "de": "Kommst du mit oder bleibst du zu Hause?", "say": "komst du mit óoda blaipst du tsu háu<u>s</u>ə?", "es": "¿Vienes o te quedas en casa?", "icon": "🏠" },
+        { "de": "Wir gehen ins Kino oder wir kochen.", "say": "viia guéeən ins kíino óoda viia kójən", "es": "Vamos al cine o cocinamos.", "icon": "🎬" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · aber = pero",
+      "title_de": "aber: Gegensatz",
+      "icon": "🙃",
+      "color": "green",
+      "es": "<b>aber</b> = pero. Presenta algo que contrasta con lo anterior o que no te esperabas. Lleva <mark>siempre coma delante</mark>. Ojo al orden: detrás de aber la frase empieza de cero. <s>…, aber gehe ich</s> → …, aber ich gehe. Si repites el sujeto y el verbo, puedes quitarlos: Das Hotel war teuer, aber (es war) schön.",
+      "de": "aber: Gegensatz. Immer mit Komma. Das Hotel war teuer, aber schön.",
+      "formula": ["Ich bin müde + , *aber* + ich + gehe + zur Party"],
+      "examples": [
+        { "de": "Das Hotel war teuer, aber schön.", "say": "das hotél vaa tóia, áaba shöön", "es": "El hotel era caro, pero bonito.", "icon": "🏨" },
+        { "de": "Ich möchte kommen, aber ich habe keine Zeit.", "say": "iç möçtə kómən, áaba iç háabə káinə tsait", "es": "Quiero ir, pero no tengo tiempo.", "icon": "⏰" },
+        { "de": "Jonas ist nett, aber er ist chaotisch.", "say": "yóonas ist net, áaba eea ist kaóotish", "es": "Jonas es majo, pero es un desastre.", "icon": "🌀" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · denn = porque",
+      "title_de": "denn: Grund",
+      "icon": "💡",
+      "color": "orange",
+      "es": "<b>denn</b> = porque. Da la razón de lo que acabas de decir. Tres reglas: lleva <b>coma</b>; el verbo <mark>se queda en la posición 2</mark>; y la frase con denn va <b>siempre la segunda</b>: no puede empezar la oración. Suena un poco más cuidado que weil: lo verás mucho en emails y textos. Y nunca quites el sujeto detrás de denn.",
+      "de": "denn: Grund. Komma, Verb auf Position 2. Der Satz mit denn steht immer an zweiter Stelle.",
+      "formula": ["Ich bleibe zu Hause + , *denn* + ich + *bin* + krank"],
+      "examples": [
+        { "de": "Ich bleibe zu Hause, denn ich bin krank.", "say": "iç bláibə tsu háu<u>s</u>ə, den iç bin krank", "es": "Me quedo en casa, porque estoy enfermo.", "icon": "🤒" },
+        { "de": "Lena lernt Spanisch, denn sie hat einen Freund aus Madrid.", "say": "léena lernt shpáanish, den <u>s</u>ii hat áinən froint aus madrít", "es": "Lena aprende español, porque tiene un novio de Madrid.", "icon": "❤️" },
+        { "de": "Wir nehmen ein Taxi, denn der Bus kommt nicht.", "say": "viia néemən ain táksi, den deea bus komt niçt", "es": "Cogemos un taxi, porque el autobús no viene.", "icon": "🚕" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · denn o weil",
+      "title_de": "denn oder weil?",
+      "icon": "⚖️",
+      "color": "red",
+      "es": "Los dos significan «porque», pero tratan distinto al verbo. Con <b>denn</b> el verbo se queda en la posición 2; con <b>weil</b> se va <mark>al final</mark> (→ A2-13). Y solo weil sirve para responder a <b>Warum?</b> (¿por qué?): «Warum…? — <s>Denn…</s> Weil…». Por la calle oirás «weil ich bin müde»: es coloquial; en un examen, con weil, el verbo al final.",
+      "de": "denn: Verb auf Position 2. weil: Verb am Ende. Auf «Warum?» antwortet man mit weil.",
+      "formula": ["… + *denn* + ich + *bin* + müde", "… + *weil* + ich + müde + *bin*"],
+      "examples": [
+        { "de": "Ich gehe nach Hause, denn ich bin müde.", "say": "iç guéeə naaj háu<u>s</u>ə, den iç bin müüdə", "es": "Me voy a casa, porque estoy cansado.", "icon": "🏠" },
+        { "de": "Ich gehe nach Hause, weil ich müde bin.", "say": "iç guéeə naaj háu<u>s</u>ə, vail iç müüdə bin", "es": "Me voy a casa porque estoy cansado.", "icon": "😴" },
+        { "de": "Warum lernst du Deutsch? Weil ich in Berlin arbeite.", "say": "varúm lernst du doich? vail iç in berlíin árbaitə", "es": "¿Por qué aprendes alemán? Porque trabajo en Berlín.", "icon": "🐻" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · sondern = sino",
+      "title_de": "sondern: Korrektur",
+      "icon": "🔄",
+      "color": "pink",
+      "es": "<b>sondern</b> = sino. Sirve para <b>corregir</b>: primero niegas algo con <b>nicht</b> o <b>kein</b> y después dices lo correcto. Siempre con coma. Lo que va detrás suele ser corto, porque no repites lo que ya está dicho: Ich komme nicht aus Italien, <b>sondern aus Spanien</b>. Sin negación delante, <mark>no hay sondern</mark>.",
+      "de": "sondern: Korrektur nach nicht oder kein. Immer mit Komma.",
+      "formula": ["*nicht* / *kein* + X + , *sondern* + Y"],
+      "examples": [
+        { "de": "Ich komme nicht aus Italien, sondern aus Spanien.", "say": "iç kómə niçt aus itáaliən, <u>s</u>óndan aus shpáaniən", "es": "No soy de Italia, sino de España.", "icon": "🇪🇸" },
+        { "de": "Das ist kein Tee, sondern Kaffee.", "say": "das ist kain tee, <u>s</u>óndan káfe", "es": "Esto no es té, sino café.", "icon": "☕" },
+        { "de": "Wir fahren nicht mit dem Auto, sondern mit dem Zug.", "say": "viia fáarən niçt mit deem áuto, <u>s</u>óndan mit deem tsuuk", "es": "No vamos en coche, sino en tren.", "icon": "🚆" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · ¿aber o sondern?",
+      "title_de": "aber oder sondern?",
+      "icon": "🤔",
+      "color": "yellow",
+      "es": "Buena noticia: funcionan como en español. ¿Dirías <b>«sino»</b>? → <b>sondern</b>: lo segundo sustituye a lo primero. ¿Dirías <b>«pero»</b>? → <b>aber</b>: lo primero sigue siendo verdad y añades un contraste. «El coche no es nuevo, <mark>pero</mark> funciona bien» → aber. «El coche no es nuevo, <mark>sino</mark> viejo» → sondern. El truco de siempre: tradúcelo mentalmente.",
+      "de": "sondern = Korrektur (statt). aber = Gegensatz (trotzdem).",
+      "formula": ["nicht neu + , *aber* + es fährt gut → pero", "nicht neu + , *sondern* + alt → sino"],
+      "examples": [
+        { "de": "Das Auto ist nicht neu, aber es fährt gut.", "say": "das áuto ist niçt noi, áaba es feeat guut", "es": "El coche no es nuevo, pero funciona bien.", "icon": "🚗" },
+        { "de": "Das Auto ist nicht neu, sondern alt.", "say": "das áuto ist niçt noi, <u>s</u>óndan alt", "es": "El coche no es nuevo, sino viejo.", "icon": "🚙" },
+        { "de": "Ich habe keine Zeit, aber ich rufe dich an.", "say": "iç háabə káinə tsait, áaba iç rúufə diç an", "es": "No tengo tiempo, pero te llamo.", "icon": "📞" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Quitar el sujeto",
+      "title_de": "Subjekt weglassen",
+      "icon": "✂️",
+      "color": "teal",
+      "es": "Si las dos frases tienen el <b>mismo sujeto</b>, con <b>und</b> y <b>oder</b> (y a veces con aber) puedes no repetirlo, pero solo si <mark>el verbo va justo detrás</mark> de la conjunción: Ich stehe auf und dusche. Si detrás de und pones otra palabra (dann, morgen…), esa palabra ocupa la posición 1, el verbo va en la 2 y el sujeto <b>vuelve</b>: …und dann dusche <b>ich</b>. Con denn, nunca se quita.",
+      "de": "Gleiches Subjekt: Nach und/oder kann es wegfallen. Aber: … und dann dusche ich.",
+      "formula": ["Ich + stehe auf + *und* + dusche", "Ich + stehe auf + *und* + dann + dusche + *ich*"],
+      "examples": [
+        { "de": "Ich stehe auf und dusche.", "say": "iç shtéeə auf unt dúushə", "es": "Me levanto y me ducho.", "icon": "🚿" },
+        { "de": "Jonas kocht oder bestellt Pizza.", "say": "yóonas kojt óoda bəshtélt pítsa", "es": "Jonas cocina o pide pizza.", "icon": "🍕" },
+        { "de": "Ich stehe auf und dann dusche ich.", "say": "iç shtéeə auf unt dan dúushə iç", "es": "Me levanto y luego me ducho.", "icon": "⏰" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las cinco conjunciones ADUSO",
+      "title_de": "Die fünf Konjunktionen auf einen Blick",
+      "icon": "🧭",
+      "head": ["Conjunción", "Significa", "¿Coma?", "Ejemplo"],
+      "rows": [
+        ["<b>aber</b>", "pero", "sí", "Es ist spät, <b>aber</b> ich bin nicht müde."],
+        ["<b>denn</b>", "porque (da la razón)", "sí", "Ich esse nichts, <b>denn</b> ich habe keinen Hunger."],
+        ["<b>und</b>", "y", "normalmente no", "Lena liest <b>und</b> Jonas schläft."],
+        ["<b>sondern</b>", "sino (tras nicht, kein)", "sí", "Das ist nicht mein Handy, <b>sondern</b> deins."],
+        ["<b>oder</b>", "o", "normalmente no", "Gehen wir ins Kino <b>oder</b> bleiben wir hier?"]
+      ],
+      "note": "Detrás de las cinco: frase normal, verbo en posición 2. <i>Solo und y oder van normalmente sin coma.</i>",
+      "note_de": "Nach ADUSO: normaler Hauptsatz, Verb auf Position 2."
+    },
+    {
+      "t": "note",
+      "title": "Ojo: estas sí cuentan",
+      "es": "Palabras como <b>dann</b> (luego), <b>deshalb</b> (por eso) o <b>trotzdem</b> (aun así) también unen ideas, pero <mark>ocupan la posición 1</mark>, así que el verbo va justo detrás: …, deshalb <b>bleibe</b> ich zu Hause (→ B1-19). El <b>denn</b> de las preguntas (Was ist denn los?) es otra cosa, una partícula (→ B2-02). Y nicht nur… sondern auch llega en → B1-16.",
+      "de": "dann, deshalb, trotzdem stehen auf Position 1: Danach kommt sofort das Verb."
+    },
+    {
+      "t": "compare",
+      "title": "Las tres posiciones del verbo",
+      "title_de": "Drei Positionen für das Verb",
+      "icon": "🚦",
+      "es": "Mira la palabra que une y sabrás dónde va el verbo.",
+      "de": "Das Verbindungswort bestimmt die Position des Verbs.",
+      "cols": [
+        { "head": "0️⃣ No cuentan", "color": "green", "items": ["und, aber, denn, sondern, oder", "…, denn ich <b>bin</b> müde.", "sujeto + verbo"] },
+        { "head": "1️⃣ Cuentan", "color": "orange", "items": ["dann, deshalb, trotzdem", "…, deshalb <b>bleibe</b> ich hier.", "verbo + sujeto (→ B1-19)"] },
+        { "head": "🔚 Verbo al final", "color": "red", "items": ["weil, dass, wenn", "…, weil ich müde <b>bin</b>.", "verbo al final (→ A2-13)"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich habe Hunger, aber der Kühlschrank ist leer.", "say": "iç háabə húng-a, áaba deea küülshrank ist leea", "es": "Tengo hambre, pero la nevera está vacía.", "icon": "🧊" },
+        { "de": "Jonas kocht und ich spüle.", "say": "yóonas kojt unt iç shpüülə", "es": "Jonas cocina y yo friego.", "icon": "🍽️" },
+        { "de": "Trinkst du Tee oder Kaffee?", "say": "trinkst du tee óoda káfe?", "es": "¿Tomas té o café?", "icon": "☕" },
+        { "de": "Herr Weber ist nicht streng, sondern fair.", "say": "her véeba ist niçt shtreng, <u>s</u>óndan feea", "es": "El señor Weber no es estricto, sino justo.", "icon": "👔" },
+        { "de": "Ich nehme den Bus, denn mein Fahrrad ist kaputt.", "say": "iç néemə deen bus, den main fáaraat ist kapút", "es": "Cojo el autobús, porque mi bici está rota.", "icon": "🚌" },
+        { "de": "Lena wohnt nicht in Berlin, sondern in Potsdam.", "say": "léena voont niçt in berlíin, <u>s</u>óndan in pótsdam", "es": "Lena no vive en Berlín, sino en Potsdam.", "icon": "🏡" },
+        { "de": "Das Essen war gut, aber zu teuer.", "say": "das ésən vaa guut, áaba tsu tóia", "es": "La comida estaba buena, pero era demasiado cara.", "icon": "💸" },
+        { "de": "Wir können ins Kino gehen oder zu Hause bleiben.", "say": "viia könən ins kíino guéeən óoda tsu háu<u>s</u>ə bláibən", "es": "Podemos ir al cine o quedarnos en casa.", "icon": "🍿" },
+        { "de": "Mehmet hat heute zu, denn er ist im Urlaub.", "say": "méhmet hat hóitə tsu, den eea ist im úualaup", "es": "Mehmet cierra hoy, porque está de vacaciones.", "icon": "🏖️" },
+        { "de": "Frau Schmidt ist streng, aber sie ist auch nett.", "say": "frau shmit ist shtreng, áaba <u>s</u>ii ist auj net", "es": "La señora Schmidt es estricta, pero también es maja.", "icon": "🗑️" },
+        { "de": "Ich komme heute nicht, aber morgen komme ich bestimmt.", "say": "iç kómə hóitə niçt, áaba mórgən kómə iç bəshtímt", "es": "Hoy no voy, pero mañana voy seguro.", "icon": "👍" },
+        { "de": "Sophie spricht kein Spanisch, sondern Italienisch.", "say": "<u>s</u>ofíi shpriçt kain shpáanish, <u>s</u>óndan italiéenish", "es": "Sophie no habla español, sino italiano.", "icon": "🇮🇹" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "items": [
+        { "bad": "Ich gehe nach Hause, denn ich müde bin.", "good": "…, denn ich <b>bin</b> müde.", "why": "denn no mueve el verbo: se queda en posición 2. Al final, solo con weil.", "why_de": "denn: Verb auf Position 2." },
+        { "bad": "Ich bin müde, aber gehe ich zur Party.", "good": "…, aber <b>ich gehe</b> zur Party.", "why": "aber está en la posición 0: detrás va sujeto + verbo, sin inversión.", "why_de": "aber = Position 0." },
+        { "bad": "Warum kommst du nicht? Denn ich bin krank.", "good": "<b>Weil ich krank bin.</b>", "why": "A «Warum?» se contesta con weil. denn nunca empieza la respuesta.", "why_de": "Auf «Warum?» antwortet man mit weil." },
+        { "bad": "Ich stehe auf und dann dusche.", "good": "…und dann dusche <b>ich</b>.", "why": "dann ocupa la posición 1, así que el sujeto vuelve detrás del verbo.", "why_de": "Nach dann braucht man das Subjekt." },
+        { "bad": "Ich bleibe hier, denn bin krank.", "good": "…, denn <b>ich</b> bin krank.", "why": "Con denn nunca se quita el sujeto.", "why_de": "Nach denn steht immer ein Subjekt." },
+        { "bad": "Ich komme nicht aus Italien, aber aus Spanien.", "good": "…, <b>sondern</b> aus Spanien.", "why": "Es una corrección: «no de Italia, sino de España».", "why_de": "Korrektur nach nicht: sondern." },
+        { "bad": "Und dann wir essen Pizza.", "good": "Und dann <b>essen wir</b> Pizza.", "why": "und no cuenta, pero dann sí: posición 1. El verbo va justo detrás.", "why_de": "dann = Position 1, Verb auf Position 2." },
+        { "bad": "Lena ist nett aber Jonas ist chaotisch.", "good": "Lena ist nett<b>,</b> aber Jonas ist chaotisch.", "why": "Delante de aber, siempre coma.", "why_de": "Vor aber steht ein Komma." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Une dos frases en 5 pasos",
+      "title_de": "Zwei Sätze verbinden in 5 Schritten",
+      "color": "blue",
+      "items": [
+        { "es": "Escribe las dos frases completas: Ich bin müde. Ich gehe ins Bett.", "de": "Schreib zwei Hauptsätze." },
+        { "es": "Elige por el significado: <b>und</b> (y), <b>oder</b> (o), <b>aber</b> (pero), <b>denn</b> (porque), <b>sondern</b> (sino, tras nicht o kein).", "de": "Wähle die Konjunktion nach der Bedeutung." },
+        { "es": "Ponla entre las dos, en la <mark>posición 0</mark>. La segunda frase no cambia de orden.", "de": "Die Konjunktion steht auf Position 0." },
+        { "es": "Pon coma delante de aber, denn y sondern. Delante de und y oder, normalmente no.", "de": "Komma vor aber, denn, sondern." },
+        { "es": "¿Mismo sujeto con und u oder y el verbo justo detrás? Puedes quitarlo: Ich bin müde und gehe ins Bett.", "de": "Gleiches Subjekt nach und/oder: Du kannst es weglassen." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "¿Quién cocina hoy?",
+      "title_de": "Wer kocht heute in der WG?",
+      "lines": [
+        { "who": "Jonas", "de": "Kochst du heute oder bestellen wir Pizza?", "say": "kójst du hóitə óoda bəshtélən viia pítsa?", "es": "¿Cocinas tú hoy o pedimos pizza?" },
+        { "who": "Tú", "de": "Ich koche, aber du kaufst ein!", "say": "iç kójə, áaba du kaufst ain!", "es": "Cocino yo, ¡pero tú haces la compra!" },
+        { "who": "Jonas", "de": "Heute nicht, denn ich habe kein Geld.", "say": "hóitə niçt, den iç háabə kain guelt", "es": "Hoy no, porque no tengo dinero." },
+        { "who": "Tú", "de": "Kein Geld? Du warst gestern nicht im Supermarkt, sondern im Club!", "say": "kain guelt? du vaast guéstan niçt im <u>s</u>úupamarkt, <u>s</u>óndan im klup!", "es": "¿Sin dinero? ¡Ayer no estuviste en el súper, sino en la discoteca!" },
+        { "who": "Jonas", "de": "Ja, und das war teuer. Aber ich spüle heute ab!", "say": "yaa, unt das vaa tóia. áaba iç shpüülə hóitə ap!", "es": "Sí, y fue caro. ¡Pero hoy friego yo!" },
+        { "who": "Tú", "de": "Okay. Ich koche Nudeln und du deckst den Tisch.", "say": "okéi. iç kójə núudəln unt du dekst deen tish", "es": "Vale. Yo hago pasta y tú pones la mesa." },
+        { "who": "Jonas", "de": "Gern! Und Frau Schmidt? Sie kommt nicht zum Essen, oder?", "say": "guern! unt frau shmit? <u>s</u>ii komt niçt tsum ésən, óoda?", "es": "¡Vale! ¿Y la señora Schmidt? No viene a cenar, ¿no?" },
+        { "who": "Tú", "de": "Nein, denn sie ist bei ihrer Schwester.", "say": "nain, den <u>s</u>ii ist bai íira shvésta", "es": "No, porque está en casa de su hermana." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "ADUSO, el equipo del banquillo",
+      "title_de": "ADUSO sitzt auf der Bank",
+      "es": "Imagina la frase como un equipo de fútbol ⚽: <b>A</b>ber, <b>D</b>enn, <b>U</b>nd, <b>S</b>ondern y <b>O</b>der se sientan en el <mark>banquillo</mark>. Miran el partido, pero no juegan: no cuentan como posición. Después de ellas, el partido empieza de cero: sujeto (1) y verbo (2). Y para elegir entre aber y sondern, pregúntate en español: ¿«pero» o «sino»?",
+      "de": "ADUSO sitzt auf der Bank: Position 0. Danach: Subjekt und Verb wie immer."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Und, aber u oder?",
+      "title_de": "Und, aber oder oder?",
+      "icon": "⭕",
+      "es": "Rodea la conjunción correcta.",
+      "de": "Kreise die richtige Konjunktion ein.",
+      "items": [
+        { "q": "Möchtest du Tee [oder|aber] Kaffee?", "a": "oder" },
+        { "q": "Das Zimmer ist klein, [aber|oder] es ist schön.", "a": "aber" },
+        { "q": "Ich kaufe Brot [und|aber] Milch.", "a": "und" },
+        { "q": "Kommst du heute [oder|aber] morgen?", "a": "oder" },
+        { "q": "Die Wohnung ist teuer, [aber|oder] sie ist zentral.", "a": "aber" },
+        { "q": "Lena [und|oder] Jonas wohnen in Berlin.", "a": "und" },
+        { "q": "Ich bin müde, [aber|oder] ich muss arbeiten.", "a": "aber" },
+        { "q": "Gehen wir ins Kino [oder|aber] kochen wir zu Hause?", "a": "oder" },
+        { "q": "Mehmet verkauft Döner [und|aber] Getränke.", "a": "und" },
+        { "q": "Es regnet, [aber|oder] wir gehen spazieren.", "a": "aber" }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une las dos mitades",
+      "title_de": "Verbinde die Satzteile",
+      "icon": "🔗",
+      "es": "Une el principio con su final.",
+      "de": "Verbinde die Satzhälften.",
+      "pairs": [
+        ["Ich bleibe zu Hause,", "denn ich bin krank."],
+        ["Das ist kein Tee,", "sondern Kaffee."],
+        ["Trinkst du Wein", "oder lieber Bier?"],
+        ["Das Hotel war alt,", "aber sehr sauber."],
+        ["Jonas kocht", "und Lena deckt den Tisch."],
+        ["Wir fahren nicht nach Rom,", "sondern nach Wien."],
+        ["Ich lerne Deutsch,", "denn ich arbeite in Berlin."],
+        ["Es ist schon spät,", "aber ich bin noch nicht müde."]
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Dónde va el verbo después?",
+      "title_de": "Wo steht danach das Verb?",
+      "icon": "🗂️",
+      "es": "Clasifica cada palabra según lo que hace con el verbo de la frase que viene detrás.",
+      "de": "Sortiere die Wörter.",
+      "cats": [
+        { "name": "0️⃣ No cuenta (…, denn ich bin)", "words": ["und", "aber", "denn", "sondern", "oder"] },
+        { "name": "1️⃣ Cuenta (…, dann bin ich)", "words": ["dann", "deshalb", "trotzdem", "morgen", "heute"] },
+        { "name": "🔚 Verbo al final (…, weil ich … bin)", "words": ["weil", "dass", "wenn", "ob"] }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿Pero o sino?",
+      "title_de": "aber oder sondern?",
+      "icon": "🤔",
+      "es": "Escribe aber o sondern. Pregúntate: ¿«pero» o «sino»?",
+      "de": "Schreib aber oder sondern.",
+      "items": [
+        { "q": "Ich komme nicht aus Mexiko, ___ aus Spanien.", "a": "sondern" },
+        { "q": "Das Restaurant ist nicht billig, ___ das Essen ist super.", "a": "aber" },
+        { "q": "Das ist kein Bier, ___ Apfelsaft.", "a": "sondern" },
+        { "q": "Wir fahren nicht mit dem Auto, ___ mit dem Zug.", "a": "sondern" },
+        { "q": "Ich habe keine Zeit, ___ ich rufe dich morgen an.", "a": "aber" },
+        { "q": "Die Party ist nicht am Freitag, ___ am Samstag.", "a": "sondern" },
+        { "q": "Die Wohnung ist klein, ___ sehr hell.", "a": "aber" },
+        { "q": "Ich heiße nicht Jonas, ___ Lukas.", "a": "sondern" },
+        { "q": "Mein Deutsch ist noch nicht perfekt, ___ ich lerne jeden Tag.", "a": "aber" },
+        { "q": "Es ist schon spät, ___ ich bin nicht müde.", "a": "aber" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Denn o weil?",
+      "title_de": "denn oder weil?",
+      "icon": "⚖️",
+      "es": "Mira dónde está el verbo y rodea la conjunción correcta (alemán estándar).",
+      "de": "Wo steht das Verb? Kreise denn oder weil ein.",
+      "items": [
+        { "q": "Ich bleibe zu Hause, [denn|weil] ich bin krank.", "a": "denn" },
+        { "q": "Ich bleibe zu Hause, [denn|weil] ich krank bin.", "a": "weil" },
+        { "q": "Lena ist glücklich, [denn|weil] sie hat Urlaub.", "a": "denn" },
+        { "q": "Wir nehmen ein Taxi, [denn|weil] der Bus nicht kommt.", "a": "weil" },
+        { "q": "Warum lernst du Deutsch? [Denn|Weil] ich in Berlin arbeite.", "a": "Weil" },
+        { "q": "Jonas ist müde, [denn|weil] er hat schlecht geschlafen.", "a": "denn" },
+        { "q": "Ich esse nichts, [denn|weil] ich keinen Hunger habe.", "a": "weil" },
+        { "q": "Wir gehen nicht raus, [denn|weil] das Wetter ist schlecht.", "a": "denn" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Elige del banco",
+      "title_de": "Wähle aus dem Kasten",
+      "icon": "🧰",
+      "es": "Completa con und, aber, denn, sondern u oder. Piensa en el significado.",
+      "de": "Ergänze: und, aber, denn, sondern, oder.",
+      "bank": ["und", "aber", "denn", "sondern", "oder"],
+      "items": [
+        { "q": "Möchtest du Wasser ___ Saft?", "a": "oder" },
+        { "q": "Das ist nicht mein Handy, ___ deins.", "a": "sondern" },
+        { "q": "Lena ___ ich arbeiten zusammen.", "a": "und" },
+        { "q": "Ich gehe zum Arzt, ___ ich habe Fieber.", "a": "denn" },
+        { "q": "Die Pizza ist kalt, ___ sie schmeckt gut.", "a": "aber" },
+        { "q": "Ich trinke keinen Alkohol, ___ ich fahre heute Auto.", "a": "denn" },
+        { "q": "Herr Weber kommt nicht heute, ___ morgen.", "a": "sondern" },
+        { "q": "Wir können Fußball spielen ___ ins Kino gehen.", "a": "oder" },
+        { "q": "Jonas räumt auf ___ ich putze das Bad.", "a": "und" },
+        { "q": "Ich habe wenig Geld, ___ ich bin glücklich.", "a": "aber" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Une las frases",
+      "title_de": "Verbinde die Sätze",
+      "icon": "🪢",
+      "es": "Une las dos frases con la conjunción entre paréntesis. No olvides la coma cuando haga falta.",
+      "de": "Verbinde die Sätze mit der Konjunktion.",
+      "items": [
+        { "q": "Ich habe Hunger. Der Kühlschrank ist leer. <i>(aber)</i>", "a": "Ich habe Hunger, aber der Kühlschrank ist leer." },
+        { "q": "Ich bleibe zu Hause. Ich bin krank. <i>(denn)</i>", "a": "Ich bleibe zu Hause, denn ich bin krank." },
+        { "q": "Lena trinkt Tee. Jonas trinkt Kaffee. <i>(und)</i>", "a": "Lena trinkt Tee und Jonas trinkt Kaffee." },
+        { "q": "Kommst du mit? Bleibst du hier? <i>(oder)</i>", "a": "Kommst du mit oder bleibst du hier?" },
+        { "q": "Ich komme nicht heute. Ich komme morgen. <i>(sondern)</i>", "a": "Ich komme nicht heute, sondern morgen." },
+        { "q": "Ich lerne Deutsch. Ich arbeite in Berlin. <i>(denn)</i>", "a": "Ich lerne Deutsch, denn ich arbeite in Berlin." },
+        { "q": "Das Hotel ist alt. Es ist sehr sauber. <i>(aber)</i>", "a": "Das Hotel ist alt, aber es ist sehr sauber. (o: …, aber sehr sauber.)" },
+        { "q": "Ich stehe auf. Ich dusche. <i>(und, sin repetir ich)</i>", "a": "Ich stehe auf und dusche." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De weil a denn",
+      "title_de": "Von weil zu denn",
+      "icon": "🔁",
+      "es": "Cambia weil por denn. ¡Ojo: el verbo vuelve a la posición 2!",
+      "de": "Ersetze weil durch denn.",
+      "items": [
+        { "q": "Ich gehe nach Hause, weil ich müde bin.", "a": "Ich gehe nach Hause, denn ich bin müde." },
+        { "q": "Lena lacht, weil der Film lustig ist.", "a": "Lena lacht, denn der Film ist lustig." },
+        { "q": "Wir nehmen ein Taxi, weil der Bus nicht kommt.", "a": "Wir nehmen ein Taxi, denn der Bus kommt nicht." },
+        { "q": "Jonas ist sauer, weil Frau Schmidt den Müll kontrolliert.", "a": "Jonas ist sauer, denn Frau Schmidt kontrolliert den Müll." },
+        { "q": "Ich trinke Kaffee, weil ich heute viel arbeiten muss.", "a": "Ich trinke Kaffee, denn ich muss heute viel arbeiten." },
+        { "q": "Herr Weber ist nicht da, weil er im Urlaub ist.", "a": "Herr Weber ist nicht da, denn er ist im Urlaub." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas y pon la coma donde haga falta. La palabra con mayúscula va primero (salvo los nombres).",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "denn / Ich / zu / Hause / bleibe / ich / bin / krank", "a": "Ich bleibe zu Hause, denn ich bin krank." },
+        { "q": "liegt / Madrid / nicht / in / Italien / sondern / in / Spanien", "a": "Madrid liegt nicht in Italien, sondern in Spanien." },
+        { "q": "du / mit / oder / Kommst / bleibst / du / hier / ?", "a": "Kommst du mit oder bleibst du hier?" },
+        { "q": "aber / Der / Kühlschrank / leer / ist / ich / Hunger / habe", "a": "Der Kühlschrank ist leer, aber ich habe Hunger." },
+        { "q": "und / Jonas / kocht / ich / spüle", "a": "Jonas kocht und ich spüle." },
+        { "q": "denn / Lena / lernt / Spanisch / hat / sie / einen / Freund / in / Madrid", "a": "Lena lernt Spanisch, denn sie hat einen Freund in Madrid." },
+        { "q": "auf / Ich / stehe / und / dann / dusche / ich", "a": "Ich stehe auf und dann dusche ich." },
+        { "q": "sondern / Mehmet / keine / Pizza / verkauft / Döner", "a": "Mehmet verkauft keine Pizza, sondern Döner." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Ich gehe ins Bett, denn ich müde bin.", "a": "Ich gehe ins Bett, denn ich bin müde." },
+        { "q": "Es regnet, aber gehen wir spazieren.", "a": "Es regnet, aber wir gehen spazieren." },
+        { "q": "Das ist kein Wein, aber Saft.", "a": "Das ist kein Wein, sondern Saft." },
+        { "q": "Warum bist du so müde? Denn ich habe schlecht geschlafen.", "a": "Warum bist du so müde? Weil ich schlecht geschlafen habe." },
+        { "q": "Ich stehe auf und dann dusche.", "a": "Ich stehe auf und dann dusche ich." },
+        { "q": "Jonas bleibt zu Hause, denn ist krank.", "a": "Jonas bleibt zu Hause, denn er ist krank." },
+        { "q": "Ich wohne nicht in Berlin, aber in Hamburg.", "a": "Ich wohne nicht in Berlin, sondern in Hamburg." },
+        { "q": "Und dann wir essen Pizza.", "a": "Und dann essen wir Pizza." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "aber, denn, und, sondern y oder no cuentan para la posición del verbo.", "a": true },
+        { "q": "Después de denn, el verbo va al final.", "a": false, "why": "Va en posición 2: …, denn ich bin müde." },
+        { "q": "A la pregunta «Warum?» se puede responder con «Denn…».", "a": false, "why": "Se responde con Weil…" },
+        { "q": "sondern se usa después de nicht o kein para corregir.", "a": true },
+        { "q": "Delante de aber siempre va coma.", "a": true },
+        { "q": "Delante de und siempre hace falta coma.", "a": false, "why": "Normalmente sin coma: Ich koche und du spülst." },
+        { "q": "En «Ich stehe auf und dusche» falta el sujeto de dusche, y es correcto.", "a": true },
+        { "q": "dann también va en la posición 0.", "a": false, "why": "dann ocupa la posición 1: …und dann dusche ich (→ B1-19)." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Antes, piensa qué conjunción necesitas.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Tengo hambre, pero no tengo dinero.", "a": "Ich habe Hunger, aber ich habe kein Geld. (o: …, aber kein Geld.)" },
+        { "q": "¿Quieres té o café?", "a": "Möchtest du Tee oder Kaffee? (o: Willst du…)" },
+        { "q": "No soy italiano, sino español.", "a": "Ich bin nicht Italiener, sondern Spanier. (o: kein Italiener; mujer: Italienerin, Spanierin)" },
+        { "q": "Me quedo en casa, porque estoy enfermo. <i>(denn)</i>", "a": "Ich bleibe zu Hause, denn ich bin krank." },
+        { "q": "Lena trabaja y Jonas duerme.", "a": "Lena arbeitet und Jonas schläft." },
+        { "q": "No vamos en coche, sino en tren.", "a": "Wir fahren nicht mit dem Auto, sondern mit dem Zug." },
+        { "q": "Me levanto y me ducho. <i>(sin repetir ich)</i>", "a": "Ich stehe auf und dusche. (o: … und dusche mich.)" },
+        { "q": "¿Por qué aprendes alemán? Porque trabajo en Berlín.", "a": "Warum lernst du Deutsch? Weil ich in Berlin arbeite." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Mein neues Leben in Berlin",
+      "text": [
+        "Ich wohne jetzt in Berlin, aber ich komme nicht aus Deutschland, sondern aus Spanien. Ich arbeite in einem Büro und meine Kollegin Lena hilft mir viel.",
+        "Am Abend lerne ich Deutsch, denn ich will mit meinen Kollegen sprechen. Die Grammatik ist schwer, aber ich lerne jeden Tag ein bisschen.",
+        "Am Wochenende gehe ich mit Jonas ins Kino oder wir kochen zusammen. Jonas kocht nicht gut, aber er macht super Kaffee!"
+      ],
+      "items": [
+        { "q": "Quien escribe es alemán.", "tf": true, "a": false, "why": "«…ich komme nicht aus Deutschland, sondern aus Spanien.»" },
+        { "q": "Por la noche estudia alemán.", "tf": true, "a": true, "why": "«Am Abend lerne ich Deutsch.»" },
+        { "q": "¿Por qué aprende alemán?", "a": "Porque quiere hablar con sus compañeros: «denn ich will mit meinen Kollegen sprechen»." },
+        { "q": "¿Qué hace los fines de semana?", "a": "Va al cine con Jonas o cocinan juntos." },
+        { "q": "Busca en el texto un sondern. ¿Qué corrige?", "a": "«nicht aus Deutschland, sondern aus Spanien»: corrige el país de origen." },
+        { "q": "En «Jonas kocht nicht gut, aber er macht super Kaffee», ¿por qué aber y no sondern?", "a": "Porque no corrige nada: añade un contraste («pero»). sondern = «sino»." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases tuyas con las conjunciones ADUSO. Léelas en voz alta.",
+      "de": "Schreib eigene Sätze mit aber, denn, und, sondern, oder.",
+      "items": [
+        { "q": "Di de dónde no eres y de dónde sí (sondern).", "lines": 2, "a": "Ej.: Ich komme nicht aus Mexiko, sondern aus Spanien." },
+        { "q": "Explica por qué aprendes alemán (denn) y qué te cuesta (aber).", "lines": 2, "a": "Ej.: Ich lerne Deutsch, denn ich arbeite in Berlin. Die Grammatik ist schwer, aber interessant." },
+        { "q": "Describe tu mañana con und y und dann.", "lines": 2, "a": "Ej.: Ich stehe auf und dusche. Und dann trinke ich einen Kaffee." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Sé que aber, denn, und, sondern y oder (ADUSO) van en la posición 0.", "de": "ADUSO steht auf Position 0." },
+    { "es": "Pongo coma delante de aber, denn y sondern, y normalmente no delante de und y oder.", "de": "Ich setze das Komma richtig." },
+    { "es": "Con denn dejo el verbo en posición 2; con weil, al final.", "de": "denn: Position 2. weil: Verb am Ende." },
+    { "es": "Respondo a «Warum?» con weil, nunca con denn.", "de": "Auf «Warum?» antworte ich mit weil." },
+    { "es": "Uso sondern para corregir después de nicht o kein, igual que «sino».", "de": "nicht…, sondern…" },
+    { "es": "Quito el sujeto repetido con und, pero digo «und dann dusche ich».", "de": "Ich lasse das Subjekt nach und weg, aber nicht nach dann." }
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "id": "B1-05",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "EL PLUSQUAMPERFEKT",
+  "file_title": "Plusquamperfekt",
+  "subtitle": "Plusquamperfekt · el pasado del pasado (había hecho)",
+  "icon": "⏪",
+  "map": {
+    "center": "Para lo que <b>ya había pasado</b> antes de otro pasado: <b>hatte</b> o <b>war</b> + participio al final.",
+    "listen": "hatte vergessen",
+    "nodes": [
+      { "title": "La fórmula", "icon": "🧪", "color": "blue", "rows": [["hatte + participio", "Ich hatte gegessen."], ["war + participio", "Er war gegangen."]], "after": "= «había comido», «se había ido»" },
+      { "title": "¿hatte o war?", "icon": "⚖️", "color": "purple", "items": ["igual que en el Perfekt (→ A2-04)", "movimiento o cambio de estado → <b>war</b>", "todo lo demás → <b>hatte</b>"] },
+      { "title": "Dos pasados", "icon": "🚆", "color": "red", "html": "Als ich ankam, <b>war</b> der Zug schon <b>abgefahren</b>.<br><i>1.º se fue el tren · 2.º llegué yo</i>", "art": "💨" },
+      { "title": "nachdem", "icon": "⏭️", "color": "green", "rows": [["Nachdem ich gegessen <b>hatte</b>,", "ging ich ins Bett."]], "after": "nachdem: PQP · principal: Präteritum" },
+      { "title": "Palabras pista", "icon": "🔎", "color": "orange", "chips": ["schon", "vorher", "bereits", "noch nie", "nachdem"], "after": "avisan de que algo pasó <b>antes</b>" },
+      { "title": "Tu Lebenslauf", "icon": "📄", "color": "teal", "html": "Nachdem ich mein Studium <b>abgeschlossen hatte</b>, zog ich nach Berlin.", "art": "🎓" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Nachdem ich gegessen <b>habe</b>, ging ich."],
+      "good": ["Nachdem ich gegessen <b>hatte</b>, ging ich. ✅"],
+      "note": "Si la frase principal va en pasado, lo de nachdem va un escalón más atrás: Plusquamperfekt."
+    },
+    "mini": {
+      "es": "Completa con hatte o war (bien conjugados):",
+      "de": "Ergänze hatte oder war.",
+      "items": [
+        { "q": "🍝 Ich ___ schon gegessen.", "a": "hatte" },
+        { "q": "🚆 Der Zug ___ schon abgefahren.", "a": "war" },
+        { "q": "✈️ Wir ___ nach Berlin gezogen.", "a": "waren" },
+        { "q": "😴 Du ___ schon geschlafen.", "a": "hattest" },
+        { "q": "🏠 Ihr ___ zu Hause geblieben.", "a": "wart" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el Plusquamperfekt?",
+      "title_de": "Was ist das Plusquamperfekt?",
+      "icon": "🔎",
+      "es": "¡Buena noticia: ya lo usas en español! «Cuando llegué, el tren <b>ya se había ido</b>». Hay dos pasados y uno es <mark>más antiguo</mark> que el otro: es el <b>pasado del pasado</b>. En alemán se forma igual que «había + participio»: <b>hatte</b> o <b>war</b> + participio al final. El <b>participio</b> es la forma «comido, ido, hecho» (gegessen, gegangen, gemacht), que ya conoces del Perfekt (→ A2-04).",
+      "de": "Das Plusquamperfekt zeigt, was vor einem anderen Ereignis in der Vergangenheit passiert war: hatte/war + Partizip II.",
+      "formula": ["*hatte* + … + gegessen → había comido", "*war* + … + gegangen → se había ido"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · La fórmula: hatte/war + participio",
+      "title_de": "hatte/war + Partizip II",
+      "icon": "🧪",
+      "es": "Coge el Perfekt (<i>Ich habe gegessen</i>) y pon el auxiliar en pasado: <b>habe → hatte</b>, <b>bin → war</b> (las formas de hatte y war, en → A2-11). El participio <mark>no cambia</mark> y se va al <b>final</b> de la frase, como siempre. Solo conjugas hatte o war: ich hatte, du hattest, wir hatten…",
+      "de": "Man nimmt das Perfekt und setzt haben oder sein ins Präteritum. Das Partizip steht am Ende.",
+      "formula": ["Ich *habe* gegessen → Ich *hatte* gegessen", "Ich *bin* gegangen → Ich *war* gegangen"],
+      "examples": [
+        { "de": "Ich hatte schon gegessen.", "es": "Ya había comido.", "icon": "🍝" },
+        { "de": "Lena hatte den Bericht geschrieben.", "es": "Lena había escrito el informe.", "icon": "📝" },
+        { "de": "Jonas war schon gegangen.", "es": "Jonas ya se había ido.", "icon": "🚪" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · ¿hatte o war?",
+      "title_de": "haben oder sein?",
+      "icon": "⚖️",
+      "color": "purple",
+      "es": "Usa el <mark>mismo auxiliar que en el Perfekt</mark>: si es «ich bin gefahren», ahora es «ich <b>war</b> gefahren». Van con <b>war</b> los verbos de <b>movimiento</b> (gehen, fahren, kommen), de <b>cambio de estado</b> (aufstehen, einschlafen, sterben) y los tres especiales: <b>sein, bleiben, passieren</b>. Todos los demás, con <b>hatte</b>. <i>Sí, existe «war gewesen» (había estado) y «hatte gehabt» (había tenido).</i>",
+      "de": "Wie im Perfekt: Bewegung, Zustandswechsel, sein, bleiben und passieren mit war, alle anderen mit hatte.",
+      "formula": ["gehen · aufstehen · bleiben → *war*", "essen · arbeiten · haben → *hatte*"],
+      "examples": [
+        { "de": "Wir waren nach Hamburg gefahren.", "es": "Habíamos ido a Hamburgo.", "icon": "🚗" },
+        { "de": "Er war um sechs aufgestanden.", "es": "Se había levantado a las seis.", "icon": "⏰" },
+        { "de": "Was war passiert?", "say": "vas vaa pasíiat?", "es": "¿Qué había pasado?", "icon": "😱" },
+        { "de": "Ich war noch nie in Wien gewesen.", "es": "Nunca había estado en Viena.", "icon": "🇦🇹" },
+        { "de": "Wir hatten den ganzen Tag gearbeitet.", "es": "Habíamos trabajado todo el día.", "icon": "💼" },
+        { "de": "Sie hatte keine Zeit gehabt.", "es": "No había tenido tiempo.", "icon": "⌛" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · El pasado del pasado",
+      "title_de": "Vorvergangenheit",
+      "icon": "⏪",
+      "color": "red",
+      "es": "Imagina una línea del tiempo. Cuentas algo en pasado (Präteritum: <i>ich kam an</i>, llegué) y quieres decir que otra cosa pasó <mark>antes</mark>. Esa cosa más antigua va en Plusquamperfekt. Así el oyente sabe el orden aunque lo digas al revés. <b>Lo antiguo → hatte/war; lo reciente → Präteritum</b> (→ B1-04).",
+      "de": "Zwei Ereignisse in der Vergangenheit: Das frühere steht im Plusquamperfekt, das spätere im Präteritum.",
+      "formula": ["⏪ 1.º der Zug *war* abgefahren", "⏩ 2.º ich *kam* an"],
+      "examples": [
+        { "de": "Als ich ankam, war der Zug schon abgefahren.", "es": "Cuando llegué, el tren ya se había ido.", "icon": "🚆" },
+        { "de": "Jonas hatte schon alles gegessen, als ich nach Hause kam.", "es": "Jonas ya se lo había comido todo cuando llegué a casa.", "icon": "🧊" },
+        { "de": "Der Film hatte schon angefangen.", "es": "La película ya había empezado.", "icon": "🎬" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · nachdem + Plusquamperfekt",
+      "title_de": "nachdem + Plusquamperfekt",
+      "icon": "⏭️",
+      "color": "green",
+      "es": "<b>nachdem</b> <code>naajdéem</code> = «después de que». Es una conjunción de subordinada: el verbo conjugado (hatte/war) se va <mark>al final</mark> y lleva coma. Si la subordinada va primero, la principal empieza por el verbo: <i>Nachdem ich gegessen hatte, <b>ging</b> ich…</i> Truco español: «después de comer» se dice con sujeto y verbo: <b>nachdem ich gegessen hatte</b>. <i>Más conjunciones de tiempo (als, bevor, seit…) en → B1-10.</i>",
+      "de": "Nach nachdem steht das Verb am Ende. Steht der Nebensatz vorne, beginnt der Hauptsatz mit dem Verb.",
+      "formula": ["Nachdem + ich + gegessen + *hatte*, + *ging* + ich ins Bett", "Ich ging ins Bett, + nachdem + ich gegessen + *hatte*"],
+      "examples": [
+        { "de": "Nachdem Lena die E-Mail geschrieben hatte, ging sie nach Hause.", "es": "Después de escribir el correo, Lena se fue a casa.", "icon": "📧" },
+        { "de": "Nachdem wir angekommen waren, suchten wir ein Hotel.", "es": "Después de llegar, buscamos un hotel.", "icon": "🏨" },
+        { "de": "Jonas schlief ein, nachdem er den Film gesehen hatte.", "es": "Jonas se durmió después de ver la película.", "icon": "😴" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · La pareja de tiempos",
+      "title_de": "Die Zeitenfolge",
+      "icon": "👫",
+      "color": "orange",
+      "es": "Con nachdem, los dos verbos van <mark>a un escalón de distancia</mark>, nunca en el mismo tiempo. Principal en pasado (Präteritum, o Perfekt al hablar) → nachdem en <b>Plusquamperfekt</b>. Principal en presente o futuro → nachdem en <b>Perfekt</b>. Piensa en una escalera: lo de nachdem siempre está un peldaño más abajo.",
+      "de": "Hauptsatz Präteritum → Nebensatz Plusquamperfekt. Hauptsatz Präsens → Nebensatz Perfekt.",
+      "formula": ["ging (pasado) ↔ gegessen *hatte*", "gehe (presente) ↔ gegessen *habe*"],
+      "examples": [
+        { "de": "Nachdem ich gegessen hatte, ging ich spazieren.", "es": "Después de comer, fui a pasear.", "icon": "🚶" },
+        { "de": "Nachdem ich gegessen habe, gehe ich spazieren.", "es": "Después de comer, voy (siempre) a pasear.", "icon": "🔁" },
+        { "de": "Nachdem sie angekommen war, ist sie sofort eingeschlafen.", "es": "Después de llegar, se durmió enseguida.", "icon": "💤" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · En la subordinada, hatte al final",
+      "title_de": "Im Nebensatz steht hatte am Ende",
+      "icon": "🧱",
+      "es": "Con <b>weil, dass, als</b> y compañía (→ A2-13) el verbo conjugado salta al final. En el Plusquamperfekt eso significa: <mark>participio + hatte/war</mark>, en ese orden. Con verbos separables, el participio va pegado: <b>aufgestanden</b>, <b>angerufen</b>. Y los verbos sin ge- siguen sin ge-: <b>studiert</b>, <b>verstanden</b>, <b>vergessen</b>.",
+      "de": "Im Nebensatz: Partizip + hatte/war am Ende.",
+      "formula": ["…, weil ich den Termin *vergessen hatte*", "…, dass er schon *angerufen hatte*"],
+      "examples": [
+        { "de": "Herr Weber war sauer, weil ich das Meeting vergessen hatte.", "es": "El señor Weber estaba enfadado porque yo había olvidado la reunión.", "icon": "😠" },
+        { "de": "Ich wusste nicht, dass Sophie schon angerufen hatte.", "es": "No sabía que Sophie ya había llamado.", "icon": "📞" },
+        { "de": "Sie war müde, weil sie früh aufgestanden war.", "es": "Estaba cansada porque se había levantado temprano.", "icon": "🥱" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · Contar tu vida: el Lebenslauf",
+      "title_de": "Der Lebenslauf",
+      "icon": "📄",
+      "color": "teal",
+      "es": "El <b>Lebenslauf</b> <code>léebənslauf</code> (currículum) alemán es una tabla con fechas. Pero en la <b>entrevista</b> o en la carta de presentación cuentas tu trayectoria, y ahí el Plusquamperfekt ordena las etapas: <mark>Präteritum para cada paso y Plusquamperfekt para lo que ya habías hecho antes</mark>. <i>En la entrevista hablada vale también el Perfekt en la principal.</i>",
+      "de": "Im Vorstellungsgespräch erzählt man den Lebenslauf oft im Präteritum und Plusquamperfekt.",
+      "examples": [
+        { "de": "Nachdem ich das Abitur gemacht hatte, studierte ich in Sevilla.", "es": "Después de hacer el bachillerato, estudié en Sevilla.", "icon": "🎓" },
+        { "de": "Ich hatte schon ein Praktikum gemacht, als ich die Stelle bekam.", "es": "Ya había hecho unas prácticas cuando conseguí el puesto.", "icon": "💼" },
+        { "de": "Vorher hatte ich zwei Jahre in Madrid gearbeitet.", "es": "Antes había trabajado dos años en Madrid.", "icon": "🇪🇸" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "El Plusquamperfekt de un vistazo",
+      "title_de": "Das Plusquamperfekt auf einen Blick",
+      "icon": "🧭",
+      "head": ["Persona", "con hatte (machen)", "con war (kommen)", "Español"],
+      "rows": [
+        ["ich", "ich <b>hatte</b> gemacht", "ich <b>war</b> gekommen", "había hecho / había venido"],
+        ["du", "du <b>hattest</b> gemacht", "du <b>warst</b> gekommen", "habías hecho / habías venido"],
+        ["er / sie / es", "er <b>hatte</b> gemacht", "sie <b>war</b> gekommen", "había hecho / había venido"],
+        ["wir", "wir <b>hatten</b> gemacht", "wir <b>waren</b> gekommen", "habíamos hecho / habíamos venido"],
+        ["ihr", "ihr <b>hattet</b> gemacht", "ihr <b>wart</b> gekommen", "habíais hecho / habíais venido"],
+        ["sie / Sie", "sie <b>hatten</b> gemacht", "Sie <b>waren</b> gekommen", "habían hecho / habían venido"]
+      ],
+      "note": "El participio no cambia nunca: solo se conjuga hatte o war. Ojo a <b>ihr wart</b> (sin e) y a la doble t de <b>hatte</b>.",
+      "note_de": "Nur hatte/war wird konjugiert. Das Partizip bleibt gleich."
+    },
+    {
+      "t": "compare",
+      "title": "Tres pasados, tres trabajos",
+      "title_de": "Drei Vergangenheiten",
+      "icon": "🕰️",
+      "es": "Los tres hablan del pasado, pero cada uno tiene su oficio.",
+      "de": "Alle drei sind Vergangenheit, aber jede hat ihre Aufgabe.",
+      "cols": [
+        { "head": "🗣️ Perfekt", "color": "blue", "items": ["ich habe gegessen", "para hablar (→ A2-04)", "«he comido / comí»", "chats, conversación"] },
+        { "head": "📖 Präteritum", "color": "green", "items": ["ich aß", "para escribir y narrar (→ B1-04)", "«comí / comía»", "cuentos, noticias"] },
+        { "head": "⏪ Plusquamperfekt", "color": "red", "items": ["ich hatte gegessen", "lo que pasó <b>antes</b>", "«había comido»", "hablado y escrito"] }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Palabras para contar tu trayectoria",
+      "title_de": "Wörter für den Lebenslauf",
+      "icon": "🎒",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Lebenslauf</der>, ¨-e", "es": "el currículum", "icon": "📄", "say": "léebənslauf" },
+        { "de": "<das>das Abitur</das>", "es": "el bachillerato (examen final)", "icon": "🎓", "say": "abitúua" },
+        { "de": "<das>das Studium</das>, Studien", "es": "la carrera universitaria", "icon": "🏛️", "say": "shtúudium" },
+        { "de": "<die>die Ausbildung</die>, -en", "es": "la formación profesional", "icon": "🔧", "say": "áusbildung" },
+        { "de": "<das>das Praktikum</das>, Praktika", "es": "las prácticas", "icon": "🧑‍💻", "say": "práktikum" },
+        { "de": "<der>der Abschluss</der>, ¨-e", "es": "el título", "icon": "📜", "say": "ápshlus" },
+        { "de": "<die>die Stelle</die>, -n", "es": "el puesto de trabajo", "icon": "💼", "say": "shtélə" },
+        { "de": "abschließen (hat abgeschlossen)", "es": "terminar (estudios)", "icon": "✅", "say": "ápshliisən" },
+        { "de": "umziehen (ist umgezogen)", "es": "mudarse", "icon": "📦", "say": "úmtsiiən" },
+        { "de": "sich bewerben (hat sich beworben)", "es": "solicitar un puesto", "icon": "✉️", "say": "<u>s</u>iç bəvérbən" },
+        { "de": "vorher", "es": "antes", "icon": "⏪", "say": "fóoaheea" },
+        { "de": "bereits", "es": "ya (= schon, más formal)", "icon": "✔️", "say": "bəráits" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich hatte meinen Schlüssel vergessen.", "es": "Me había olvidado la llave.", "icon": "🔑" },
+        { "de": "Als wir ins Kino kamen, hatte der Film schon angefangen.", "es": "Cuando llegamos al cine, la película ya había empezado.", "icon": "🎬" },
+        { "de": "Frau Schmidt war wütend: Jemand hatte den Müll nicht getrennt.", "es": "La señora Schmidt estaba furiosa: alguien no había separado la basura.", "icon": "🗑️" },
+        { "de": "Mehmet hatte den Döner schon vorbereitet.", "es": "Mehmet ya había preparado el döner.", "icon": "🥙" },
+        { "de": "Ich hatte Sophie vorher noch nie getroffen.", "es": "Antes nunca había visto a Sophie.", "icon": "🤝" },
+        { "de": "Es hatte die ganze Nacht geregnet.", "es": "Había llovido toda la noche.", "icon": "🌧️" },
+        { "de": "Nachdem ich nach Berlin gezogen war, lernte ich Deutsch.", "es": "Después de mudarme a Berlín, aprendí alemán.", "icon": "🏙️" },
+        { "de": "Der Zug war bereits abgefahren.", "es": "El tren ya se había ido.", "icon": "🚆" },
+        { "de": "Jonas hatte verschlafen und kam zu spät.", "es": "Jonas se había dormido y llegó tarde.", "icon": "⏰" },
+        { "de": "Nachdem Herr Weber den Bericht gelesen hatte, rief er mich an.", "es": "Después de leer el informe, el señor Weber me llamó.", "icon": "📞" },
+        { "de": "Wir waren schon einmal in München gewesen.", "es": "Ya habíamos estado una vez en Múnich.", "icon": "🍺" },
+        { "de": "Hattest du das Formular schon ausgefüllt?", "es": "¿Ya habías rellenado el formulario?", "icon": "📋" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "viajero",
+      "items": [
+        { "bad": "Ich war schon gegessen.", "good": "Ich <b>hatte</b> schon gegessen.", "why": "essen va con haben en el Perfekt, así que aquí va con hatte.", "why_de": "essen bildet das Perfekt mit haben." },
+        { "bad": "Der Zug hatte schon abgefahren.", "good": "Der Zug <b>war</b> schon abgefahren.", "why": "abfahren es movimiento: Perfekt con sein, así que war.", "why_de": "Bewegung: sein → war." },
+        { "bad": "Nachdem ich gegessen habe, ging ich.", "good": "Nachdem ich gegessen <b>hatte</b>, ging ich.", "why": "Principal en pasado → nachdem un escalón más atrás.", "why_de": "Hauptsatz Präteritum → Nebensatz Plusquamperfekt." },
+        { "bad": "Nachdem ich hatte gegessen, …", "good": "Nachdem ich gegessen <b>hatte</b>, …", "why": "En la subordinada, hatte va al final del todo.", "why_de": "Im Nebensatz steht hatte am Ende." },
+        { "bad": "Nachdem wir angekommen waren, wir suchten ein Hotel.", "good": "…, <b>suchten wir</b> ein Hotel.", "why": "Tras la subordinada, primero el verbo y después el sujeto.", "why_de": "Nach dem Nebensatz kommt sofort das Verb." },
+        { "bad": "Ich hatte noch nie in Wien gewesen.", "good": "Ich <b>war</b> noch nie in Wien gewesen.", "why": "sein forma el Perfekt con sein: war gewesen.", "why_de": "sein → war gewesen." },
+        { "bad": "Nach essen ging ich ins Bett.", "good": "<b>Nachdem ich gegessen hatte</b>, ging ich ins Bett.", "why": "«Después de + infinitivo» no se calca. Usa nachdem con sujeto y verbo (o nach dem Essen).", "why_de": "Nicht „nach essen“: nachdem + Satz oder nach dem Essen." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo construir el Plusquamperfekt",
+      "title_de": "So baust du das Plusquamperfekt",
+      "color": "orange",
+      "items": [
+        { "es": "Ordena los hechos: ¿qué pasó <b>primero</b>? Solo ese va en Plusquamperfekt.", "de": "Was war zuerst? Nur das kommt ins Plusquamperfekt." },
+        { "es": "Piensa el Perfekt: ¿<i>habe</i> o <i>bin</i>? → ¿<b>hatte</b> o <b>war</b>?", "de": "Perfekt mit haben oder sein? → hatte oder war." },
+        { "es": "Conjuga hatte/war con el sujeto: wir <b>hatten</b>, du <b>warst</b>…", "de": "Konjugiere hatte/war." },
+        { "es": "Coloca el <b>participio al final</b>. En subordinada: participio + hatte/war.", "de": "Das Partizip steht am Ende." },
+        { "es": "El hecho posterior, en Präteritum (o Perfekt si hablas). ¡Y en voz alta!", "de": "Das spätere Ereignis im Präteritum." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Un lunes desastroso",
+      "title_de": "Ein Montag zum Vergessen",
+      "lines": [
+        { "who": "Lena", "de": "Du siehst müde aus. Was war denn los?", "es": "Pareces cansado. ¿Qué te pasó?" },
+        { "who": "Tú", "de": "Ich hatte verschlafen! Mein Handy war in der Nacht ausgegangen.", "es": "¡Me había quedado dormido! El móvil se me había apagado por la noche." },
+        { "who": "Lena", "de": "Oh nein. Und der Zug?", "es": "Oh, no. ¿Y el tren?" },
+        { "who": "Tú", "de": "Als ich zum Bahnhof kam, war er schon abgefahren.", "es": "Cuando llegué a la estación, ya se había ido." },
+        { "who": "Lena", "de": "Und Herr Weber? Das Meeting hatte um neun angefangen…", "es": "¿Y el señor Weber? La reunión había empezado a las nueve…" },
+        { "who": "Tú", "de": "Ja. Nachdem ich mich entschuldigt hatte, war er wieder freundlich.", "es": "Sí. Después de que me disculpara, volvió a ser amable." },
+        { "who": "Lena", "de": "Na also! Nächstes Mal stellst du zwei Wecker. 😉", "es": "¡Pues ya está! La próxima vez pones dos despertadores." }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "¿Cuándo NO hace falta?",
+      "es": "Si cuentas los hechos <b>en orden</b>, basta el Präteritum: <i>Ich stand auf, duschte und ging los.</i> El Plusquamperfekt solo aparece cuando saltas <mark>hacia atrás</mark>. Si lo pones en cada frase, suena pesado. <i>Curiosidad: en el sur oirás «Ich habe es vergessen gehabt». Es coloquial; tú usa el estándar.</i>",
+      "de": "Erzählt man der Reihe nach, reicht das Präteritum. Das Plusquamperfekt braucht man nur für einen Schritt zurück."
+    },
+    {
+      "t": "tip",
+      "title": "El truco del «había»",
+      "title_de": "Der „había“-Trick",
+      "es": "Aquí el español te regala la regla: cada vez que en español dirías <b>«había + -ado / -ido»</b>, en alemán va <mark>hatte/war + participio</mark>. «Había comido» → <i>ich hatte gegessen</i>. «Se había ido» → <i>er war gegangen</i>. Y si dudas entre hatte y war, di la frase en Perfekt en voz baja: el auxiliar te lo chiva.",
+      "de": "Wo man auf Spanisch „había + Partizip“ sagt, sagt man auf Deutsch hatte/war + Partizip."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿hatte o war?",
+      "title_de": "hatte oder war?",
+      "icon": "⚖️",
+      "es": "Rodea el auxiliar correcto. Piensa antes en el Perfekt.",
+      "de": "Kreise das richtige Hilfsverb ein.",
+      "items": [
+        { "q": "Ich [hatte|war] schon gegessen.", "a": "hatte" },
+        { "q": "Der Zug [hatte|war] schon abgefahren.", "a": "war" },
+        { "q": "Lena [hatte|war] die E-Mail geschrieben.", "a": "hatte" },
+        { "q": "Wir [hatten|waren] lange gewartet.", "a": "hatten" },
+        { "q": "Jonas [hatte|war] zu spät aufgestanden.", "a": "war" },
+        { "q": "Es [hatte|war] etwas passiert.", "a": "war" },
+        { "q": "Sophie [hatte|war] in Madrid geblieben.", "a": "war" },
+        { "q": "Ich [hatte|war] den Schlüssel vergessen.", "a": "hatte" },
+        { "q": "Ihr [hattet|wart] noch nie in Wien gewesen.", "a": "wart" },
+        { "q": "Herr Weber [hatte|war] schlecht geschlafen.", "a": "hatte" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Con hatte o con war?",
+      "title_de": "Mit hatte oder mit war?",
+      "icon": "🗂️",
+      "es": "Escribe cada participio en su columna.",
+      "de": "Sortiere die Partizipien.",
+      "cats": [
+        { "name": "hatte + …", "words": ["gegessen", "geschrieben", "vergessen", "gearbeitet", "verstanden", "studiert"] },
+        { "name": "war + …", "words": ["gekommen", "gegangen", "geblieben", "passiert", "aufgestanden", "eingeschlafen"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada frase con su traducción.",
+      "de": "Verbinde die Sätze.",
+      "pairs": [
+        ["Ich hatte gegessen.", "Había comido."],
+        ["Ich war gegangen.", "Me había ido."],
+        ["Wir hatten gewartet.", "Habíamos esperado."],
+        ["Er war geblieben.", "Se había quedado."],
+        ["Sie hatte geschlafen.", "Había dormido."],
+        ["Du warst gekommen.", "Habías venido."],
+        ["Ihr hattet gelernt.", "Habíais estudiado."],
+        ["Es war passiert.", "Había pasado."]
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe el Plusquamperfekt de machen y de kommen.",
+      "de": "Ergänze das Plusquamperfekt.",
+      "head": ["Persona", "machen", "kommen"],
+      "rows": [
+        ["ich", "?hatte gemacht", "?war gekommen"],
+        ["du", "?hattest gemacht", "?warst gekommen"],
+        ["er / sie / es", "hatte gemacht", "?war gekommen"],
+        ["wir", "?hatten gemacht", "waren gekommen"],
+        ["ihr", "?hattet gemacht", "?wart gekommen"],
+        ["sie / Sie", "?hatten gemacht", "?waren gekommen"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Formas de hatte y war",
+      "title_de": "Formen von hatte und war",
+      "icon": "✏️",
+      "es": "Completa con la forma correcta de hatte o war.",
+      "de": "Ergänze hatte oder war in der richtigen Form.",
+      "bank": ["hatte", "hattet", "hatten", "war", "warst", "wart", "waren"],
+      "items": [
+        { "q": "Als wir ankamen, ___ der Film schon angefangen.", "a": "hatte" },
+        { "q": "Ich ___ vorher noch nie Sushi gegessen.", "a": "hatte" },
+        { "q": "Du ___ schon nach Hause gegangen.", "a": "warst" },
+        { "q": "Wir ___ den ganzen Tag gearbeitet.", "a": "hatten" },
+        { "q": "Lena ___ gerade erst angekommen.", "a": "war" },
+        { "q": "Ihr ___ das Problem nicht verstanden.", "a": "hattet" },
+        { "q": "Die Gäste ___ schon gegangen.", "a": "waren" },
+        { "q": "Jonas ___ den Wecker nicht gehört.", "a": "hatte" },
+        { "q": "Es ___ die ganze Nacht geschneit.", "a": "hatte" },
+        { "q": "Ihr ___ zu spät aufgewacht.", "a": "wart" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El participio",
+      "title_de": "Das Partizip II",
+      "icon": "🧩",
+      "es": "Escribe el participio del verbo entre paréntesis.",
+      "de": "Schreib das Partizip II.",
+      "items": [
+        { "q": "Ich hatte die Wohnung ____. <i>(putzen)</i>", "a": "geputzt" },
+        { "q": "Sie war nach Hamburg ____. <i>(fahren)</i>", "a": "gefahren" },
+        { "q": "Wir hatten den Film schon ____. <i>(sehen)</i>", "a": "gesehen" },
+        { "q": "Er war um sechs ____. <i>(aufstehen)</i>", "a": "aufgestanden" },
+        { "q": "Ihr hattet nichts ____. <i>(sagen)</i>", "a": "gesagt" },
+        { "q": "Ich hatte die Rechnung schon ____. <i>(bezahlen)</i>", "a": "bezahlt" },
+        { "q": "Sophie hatte Medizin ____. <i>(studieren)</i>", "a": "studiert" },
+        { "q": "Der Zug war schon ____. <i>(abfahren)</i>", "a": "abgefahren" },
+        { "q": "Jonas hatte den Schlüssel ____. <i>(verlieren)</i>", "a": "verloren" },
+        { "q": "Wir waren zu Hause ____. <i>(bleiben)</i>", "a": "geblieben" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Qué pasó primero?",
+      "title_de": "Was war zuerst?",
+      "icon": "⏪",
+      "es": "Lee la frase alemana y marca si la afirmación en español es verdadera o falsa.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "<b>Als ich ankam, war Lena schon gegangen.</b> → Yo llegué antes de que Lena se fuera.", "a": false, "why": "Lena se fue primero (war gegangen)." },
+        { "q": "<b>Nachdem er gegessen hatte, rief er an.</b> → Primero comió y luego llamó.", "a": true },
+        { "q": "<b>Ich hatte die E-Mail schon geschickt, als Herr Weber anrief.</b> → Herr Weber llamó antes de que yo enviara el correo.", "a": false, "why": "El correo ya estaba enviado cuando llamó." },
+        { "q": "<b>Jonas schlief ein, nachdem er den Film gesehen hatte.</b> → Jonas vio la película entera.", "a": true },
+        { "q": "<b>Der Film hatte schon angefangen, als wir ins Kino kamen.</b> → Llegamos a tiempo para el principio.", "a": false, "why": "Ya había empezado." },
+        { "q": "<b>Sophie war schon einmal in Berlin gewesen.</b> → Sophie ya conocía Berlín.", "a": true },
+        { "q": "<b>Nachdem Mehmet den Laden geöffnet hatte, kamen die ersten Kunden.</b> → La tienda ya estaba abierta cuando llegaron los clientes.", "a": true },
+        { "q": "<b>Frau Schmidt war wütend, weil jemand den Müll nicht getrennt hatte.</b> → Lo de la basura pasó después del enfado.", "a": false, "why": "Primero el fallo con la basura (hatte getrennt), luego el enfado." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Un escalón más atrás",
+      "title_de": "Einen Schritt zurück",
+      "icon": "⏪",
+      "es": "Pasa la frase del Präteritum al Plusquamperfekt.",
+      "de": "Schreib den Satz im Plusquamperfekt.",
+      "items": [
+        { "q": "Ich aß Pizza.", "a": "Ich hatte Pizza gegessen." },
+        { "q": "Lena schrieb den Bericht.", "a": "Lena hatte den Bericht geschrieben." },
+        { "q": "Wir fuhren nach München.", "a": "Wir waren nach München gefahren." },
+        { "q": "Jonas verlor sein Handy.", "a": "Jonas hatte sein Handy verloren." },
+        { "q": "Der Zug kam pünktlich an.", "a": "Der Zug war pünktlich angekommen." },
+        { "q": "Sie kaufte eine Wohnung.", "a": "Sie hatte eine Wohnung gekauft." },
+        { "q": "Ich blieb zu Hause.", "a": "Ich war zu Hause geblieben." },
+        { "q": "Herr Weber rief an.", "a": "Herr Weber hatte angerufen." }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Únelas con nachdem",
+      "title_de": "Verbinde mit nachdem",
+      "icon": "⏭️",
+      "es": "Une las dos frases empezando por Nachdem. La primera acción va en Plusquamperfekt.",
+      "de": "Verbinde die Sätze mit nachdem.",
+      "items": [
+        { "q": "Lena trank einen Kaffee. Dann las sie ihre E-Mails.", "a": "Nachdem Lena einen Kaffee getrunken hatte, las sie ihre E-Mails." },
+        { "q": "Wir kamen in Berlin an. Dann suchten wir ein Hotel.", "a": "Nachdem wir in Berlin angekommen waren, suchten wir ein Hotel." },
+        { "q": "Jonas stand auf. Dann duschte er.", "a": "Nachdem Jonas aufgestanden war, duschte er." },
+        { "q": "Ich machte das Abitur. Dann studierte ich in Sevilla.", "a": "Nachdem ich das Abitur gemacht hatte, studierte ich in Sevilla." },
+        { "q": "Die Gäste gingen. Dann räumten wir auf.", "a": "Nachdem die Gäste gegangen waren, räumten wir auf." },
+        { "q": "Sophie schrieb die Prüfung. Dann feierte sie.", "a": "Nachdem Sophie die Prüfung geschrieben hatte, feierte sie." },
+        { "q": "Herr Weber las den Bericht. Dann rief er mich an.", "a": "Nachdem Herr Weber den Bericht gelesen hatte, rief er mich an." },
+        { "q": "Ich zog nach Berlin. Dann lernte ich Deutsch.", "a": "Nachdem ich nach Berlin gezogen war, lernte ich Deutsch." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La mayúscula te dice cuál va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "hatte / Ich / gegessen / schon", "a": "Ich hatte schon gegessen." },
+        { "q": "war / Der / abgefahren / Zug / schon", "a": "Der Zug war schon abgefahren." },
+        { "q": "ging / gegessen / ich / hatte, / Nachdem / ins Bett / ich", "a": "Nachdem ich gegessen hatte, ging ich ins Bett." },
+        { "q": "weil / sauer, / den Termin / ich / Herr Weber / war / vergessen / hatte", "a": "Herr Weber war sauer, weil ich den Termin vergessen hatte." },
+        { "q": "noch nie / Wir / in Wien / gewesen / waren", "a": "Wir waren noch nie in Wien gewesen." },
+        { "q": "ankam, / ich / Als / war / Lena / gegangen / schon", "a": "Als ich ankam, war Lena schon gegangen." },
+        { "q": "vergessen / Ich / meinen Pass / hatte", "a": "Ich hatte meinen Pass vergessen." },
+        { "q": "suchte / angekommen / Nachdem / war, / sie / sie / eine Wohnung", "a": "Nachdem sie angekommen war, suchte sie eine Wohnung." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler.",
+      "items": [
+        { "q": "Ich war schon gegessen.", "a": "Ich hatte schon gegessen." },
+        { "q": "Der Zug hatte schon abgefahren.", "a": "Der Zug war schon abgefahren." },
+        { "q": "Nachdem ich gegessen habe, ging ich ins Bett.", "a": "Nachdem ich gegessen hatte, ging ich ins Bett." },
+        { "q": "Nachdem ich hatte gegessen, ging ich ins Bett.", "a": "Nachdem ich gegessen hatte, ging ich ins Bett." },
+        { "q": "Nachdem wir angekommen waren, wir suchten ein Hotel.", "a": "Nachdem wir angekommen waren, suchten wir ein Hotel." },
+        { "q": "Lena hatte den Bericht geschreibt.", "a": "Lena hatte den Bericht geschrieben." },
+        { "q": "Er hatte um sechs aufgestanden.", "a": "Er war um sechs aufgestanden." },
+        { "q": "Ich hatte noch nie in Wien gewesen.", "a": "Ich war noch nie in Wien gewesen." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Pregúntate: ¿qué pasó primero?",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "Ya había comido.", "a": "Ich hatte schon gegessen." },
+        { "q": "Cuando llegué, el tren ya se había ido. <i>(abfahren)</i>", "a": "Als ich ankam, war der Zug schon abgefahren." },
+        { "q": "Nunca había estado en Alemania.", "a": "Ich war noch nie in Deutschland gewesen." },
+        { "q": "Habíamos esperado dos horas.", "a": "Wir hatten zwei Stunden gewartet." },
+        { "q": "¿Ya habías visto la película?", "a": "Hattest du den Film schon gesehen?" },
+        { "q": "El jefe estaba enfadado porque yo había olvidado la reunión. <i>(das Meeting)</i>", "a": "Der Chef war sauer, weil ich das Meeting vergessen hatte." },
+        { "q": "Después de que Lena se fue, Jonas encendió la tele. <i>(den Fernseher anmachen)</i>", "a": "Nachdem Lena gegangen war, machte Jonas den Fernseher an." },
+        { "q": "Después de terminar la carrera, me mudé a Berlín. <i>(das Studium abschließen · ziehen)</i>", "a": "Nachdem ich mein Studium abgeschlossen hatte, zog ich nach Berlin. (Hablando: … bin ich nach Berlin gezogen.)" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee la trayectoria de Lena. Después marca V o F y contesta.",
+      "de": "Lies den Text und beantworte die Fragen.",
+      "text_title": "Lenas Weg nach Berlin",
+      "text": [
+        "Lena wuchs in Leipzig auf. Nachdem sie 2012 das Abitur gemacht hatte, reiste sie ein Jahr durch Südamerika. In Chile lernte sie Spanisch. Vorher hatte sie nur Englisch und ein bisschen Französisch gesprochen.",
+        "Danach studierte sie in Dresden Informatik. Nachdem sie ihr Studium abgeschlossen hatte, machte sie ein Praktikum in München. Die Arbeit gefiel ihr, aber die Mieten waren zu teuer.",
+        "2021 zog sie nach Berlin. Sie hatte sich bei einem Start-up beworben und die Stelle sofort bekommen. Heute arbeitet sie dort als Entwicklerin, und ihr Chef heißt Herr Weber."
+      ],
+      "items": [
+        { "q": "Lena aprendió español en la universidad.", "tf": true, "a": false, "why": "Lo aprendió en Chile, durante su viaje." },
+        { "q": "Antes del viaje, Lena ya hablaba inglés.", "tf": true, "a": true },
+        { "q": "Lena hizo las prácticas antes de terminar la carrera.", "tf": true, "a": false, "why": "Nachdem sie ihr Studium abgeschlossen hatte…" },
+        { "q": "¿Qué pasó primero: la solicitud al start-up o la mudanza a Berlín? ¿Cómo lo sabes?", "a": "La solicitud: «Sie hatte sich … beworben» está en Plusquamperfekt." },
+        { "q": "Copia del texto tres verbos en Plusquamperfekt.", "a": "hatte gemacht, hatte gesprochen, hatte abgeschlossen, hatte sich beworben, (hatte) bekommen" },
+        { "q": "¿Por qué no se quedó en Múnich?", "a": "Porque los alquileres eran demasiado caros (die Mieten waren zu teuer)." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre ti. Usa el Plusquamperfekt para lo que pasó antes.",
+      "de": "Schreib über dich.",
+      "items": [
+        { "q": "Cuenta un día en que todo salió mal. Empieza: «Als ich … ankam, …».", "lines": 2, "a": "Ej.: Als ich ins Büro kam, hatte das Meeting schon angefangen." },
+        { "q": "Escribe 2 frases con nachdem sobre tu vida (estudios, trabajo, mudanzas).", "lines": 2, "a": "Ej.: Nachdem ich die Ausbildung abgeschlossen hatte, fand ich eine Stelle in Valencia." },
+        { "q": "¿Qué no habías hecho nunca antes de empezar alemán? Escribe 2 frases con «noch nie».", "lines": 2, "a": "Ej.: Ich hatte noch nie Sauerkraut gegessen. Ich war noch nie in Berlin gewesen." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Formo el Plusquamperfekt: <b>hatte/war</b> + participio al final.", "de": "Ich bilde das Plusquamperfekt mit hatte/war + Partizip." },
+    { "es": "Elijo hatte o war igual que haben o sein en el Perfekt.", "de": "Ich wähle hatte oder war wie im Perfekt." },
+    { "es": "Uso el Plusquamperfekt para lo que pasó <b>antes</b> de otro pasado.", "de": "Ich drücke Vorvergangenheit aus." },
+    { "es": "Construyo frases con nachdem: Nachdem ich gegessen hatte, ging ich…", "de": "Ich verwende nachdem mit Plusquamperfekt." },
+    { "es": "Combino los tiempos: nachdem + PQP con Präteritum, nachdem + Perfekt con presente.", "de": "Ich kenne die Zeitenfolge mit nachdem." },
+    { "es": "Cuento mi trayectoria (Lebenslauf) en una entrevista.", "de": "Ich kann meinen Lebenslauf erzählen." }
+  ]
+}

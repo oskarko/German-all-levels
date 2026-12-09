@@ -1,0 +1,599 @@
+{
+  "id": "B1-07",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "EL GENITIVO",
+  "file_title": "El genitivo",
+  "subtitle": "Der Genitiv · de quién es algo",
+  "icon": "🏷️",
+  "map": {
+    "center": "El genitivo responde a <b>Wessen?</b> (¿de quién?): das Büro <der>des Chefs</der>, das Auto <die>der Frau</die>, <b>Lenas</b> Handy.",
+    "listen": "wegen des Wetters",
+    "nodes": [
+      { "title": "Los artículos", "icon": "📋", "color": "blue", "rows": [["masculino", "<der>des Vaters</der>"], ["femenino", "<die>der Mutter</die>"], ["neutro", "<das>des Kindes</das>"], ["plural", "<pl>der Eltern</pl>"]] },
+      { "title": "La -s del final", "icon": "🐍", "color": "green", "items": ["masc. y neutro: <b>-s</b> (des Autos)", "una sílaba: <b>-es</b> (des Mannes)", "tras s, ß, z: <b>-es</b> (des Hauses)", "fem. y plural: <b>nada</b>"] },
+      { "title": "Nombres propios", "icon": "📛", "color": "pink", "rows": [["Lenas Auto", "el coche de Lena"], ["Jonas' Zimmer", "la habitación de Jonas"]], "after": "<s>Lena's</s>: ¡sin apóstrofo!" },
+      { "title": "Hablando: von", "icon": "🗣️", "color": "orange", "html": "En la charla se oye más <b>von + dativo</b>: das Auto <b>von</b> meinem Bruder. Escribiendo, mejor genitivo." },
+      { "title": "4 preposiciones", "icon": "🧲", "color": "purple", "chips": ["wegen", "trotz", "während", "statt"], "after": "wegen <das>des Wetters</das> · trotz <der>des Regens</der>" },
+      { "title": "¿Un caso en peligro?", "icon": "⚰️", "color": "red", "html": "«Der Dativ ist dem Genitiv sein Tod»: el dativo se está comiendo al genitivo… pero solo en la charla.", "art": "🧟" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["das Büro der Chef"],
+      "good": ["das Büro <der>des Chefs</der> 👔"],
+      "note": "Masculino y neutro llevan <b>dos marcas</b>: des delante y -s al final del sustantivo."
+    },
+    "mini": {
+      "es": "Escribe el artículo o el nombre:",
+      "de": "Ergänze den Artikel oder den Namen.",
+      "items": [
+        { "q": "👔 das Büro ___ Chefs", "a": "des" },
+        { "q": "👩 die Tasche ___ Frau", "a": "der" },
+        { "q": "🌧️ wegen ___ Wetters", "a": "des" },
+        { "q": "👪 die Wohnung ___ Eltern", "a": "der" },
+        { "q": "🚲 ____ Fahrrad (Lena)", "a": "Lenas" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el genitivo?",
+      "title_de": "Was ist der Genitiv?",
+      "icon": "🔎",
+      "es": "En «el coche <b>de mi hermano</b>», ese «de mi hermano» dice <mark>de quién es</mark> el coche: es el poseedor. El alemán no usa «de»: cambia el artículo y le pega una -s al sustantivo. Das Auto <b>meines Bruders</b>. Es el <b>genitivo</b>, el cuarto y último caso: ya conoces el nominativo (el sujeto), el acusativo (→ A1-21) y el dativo (→ A2-05). Su pregunta es <b>Wessen?</b> (¿de quién?). Buena noticia: en la charla se puede esquivar casi siempre.",
+      "de": "Der Genitiv zeigt, wem etwas gehört. Frage: Wessen? Das Auto meines Bruders.",
+      "formula": ["el coche + *de mi hermano*", "das Auto + *meines Bruders*", "*Wessen* Auto? → meines Bruders"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Los artículos: des y der",
+      "title_de": "Der bestimmte Artikel im Genitiv",
+      "icon": "📋",
+      "color": "blue",
+      "es": "Solo hay dos formas: <b>des</b> para masculino y neutro, y <b>der</b> para femenino y plural. Fíjate en el orden: primero va <b>lo que se posee</b> y detrás <b>el dueño</b>, como en español (el coche de…). <i>Ojo: der también es nominativo masculino (der Mann) y dativo femenino (der Frau). El sitio en la frase te dice cuál es.</i>",
+      "de": "Genitiv: der → des, das → des, die → der, Plural die → der.",
+      "formula": ["der Chef → das Büro + *des* Chefs", "die Chefin → das Büro + *der* Chefin"],
+      "examples": [
+        { "de": "das Büro <der>des Chefs</der>", "es": "el despacho del jefe", "icon": "👔" },
+        { "de": "die Tasche <die>der Frau</die>", "es": "el bolso de la mujer", "icon": "👜" },
+        { "de": "die Wohnung <pl>der Eltern</pl>", "es": "el piso de los padres", "icon": "🏠" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · La -s o -es del sustantivo",
+      "title_de": "Die Endung -s oder -es",
+      "icon": "🐍",
+      "color": "green",
+      "es": "En masculino y neutro, el sustantivo también cambia: lleva <b>-s</b> (des Vaters, des Autos, des Computers). Con <b>una sola sílaba</b> suele llevar <b>-es</b> (des Mannes, des Tages, des Jahres), salvo las palabras extranjeras (des Chefs, des Jobs). Si acaba en <b>s, ß, x, z</b>, el -es es obligatorio, para poder pronunciarlo: des Hauses <code>háu<u>s</u>əs</code>, des Fußes, des Platzes. Femenino y plural: <mark>el sustantivo no cambia</mark>.",
+      "de": "Maskulin und neutral: Nomen + -s oder -es. Feminin und Plural: keine Endung.",
+      "formula": ["des + Vater + *s*", "des + Haus + *es*", "der + Frau + (nada)"],
+      "examples": [
+        { "de": "die Farbe <das>des Hauses</das>", "es": "el color de la casa", "icon": "🎨" },
+        { "de": "am Ende <der>des Tages</der>", "es": "al final del día", "icon": "🌇" },
+        { "de": "der Preis <das>des Tickets</das>", "es": "el precio del billete", "icon": "🎫" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · eines, meines, unserer…",
+      "title_de": "ein, kein und mein im Genitiv",
+      "icon": "🧩",
+      "color": "teal",
+      "es": "Con ein, kein y los posesivos pasa lo mismo: masculino y neutro terminan en <b>-es</b> (eines, meines, deines, unseres) y femenino y plural en <b>-er</b> (einer, meiner, unserer). Y la -s del sustantivo sigue ahí: meines Vater<b>s</b>. <i>Ein no tiene plural: «la opinión de unos expertos» se dice mejor con von (die Meinung von Experten).</i>",
+      "de": "eines, meines, deines (maskulin, neutral) · einer, meiner, deiner (feminin, Plural).",
+      "formula": ["mein Vater → das Auto + *meines* Vaters", "meine Schwester → das Zimmer + *meiner* Schwester"],
+      "examples": [
+        { "de": "das Auto <der>meines Vaters</der>", "say": "… máinəs fáatas", "es": "el coche de mi padre", "icon": "🚗" },
+        { "de": "die Freundin <der>eines Freundes</der>", "es": "la novia de un amigo", "icon": "💑" },
+        { "de": "das Haus <pl>unserer Großeltern</pl>", "es": "la casa de nuestros abuelos", "icon": "🏡" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Lenas Auto: nombres propios",
+      "title_de": "Namen: Lenas Auto",
+      "icon": "📛",
+      "color": "pink",
+      "es": "Con nombres de persona, ciudad o país el truco es facilísimo: el nombre va <mark>delante</mark>, con <b>-s</b> pegada y <b>sin artículo</b>. Lenas Auto, Berlins Clubs, Deutschlands Hauptstadt. Si el nombre ya acaba en s, ß, x o z, solo se pone un apóstrofo: Jonas' Zimmer, Max' Fahrrad. <em>Nada de «Lena's»</em>: esa -s a la inglesa la ves en carteles (Susi's Imbiss) y los alemanes la llaman <b>Deppenapostroph</b>, «el apóstrofo de los tontos».",
+      "de": "Namen bekommen ein -s ohne Apostroph: Lenas Auto. Nach s, ß, x, z nur ein Apostroph: Jonas' Zimmer.",
+      "formula": ["Lena + *s* + Auto", "Jonas + *'* + Zimmer"],
+      "examples": [
+        { "de": "Lenas Fahrrad", "say": "léenas fáaraat", "es": "la bici de Lena", "icon": "🚲" },
+        { "de": "Jonas' Zimmer", "say": "yóonas tsíma", "es": "la habitación de Jonas", "icon": "🛏️" },
+        { "de": "Frau Schmidts Regeln", "es": "las normas de la señora Schmidt", "icon": "🗑️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Wessen? (¿de quién?)",
+      "title_de": "Die Frage: Wessen?",
+      "icon": "❓",
+      "color": "yellow",
+      "es": "La pregunta del genitivo es <b>Wessen?</b> <code>vésən</code>, y va pegada al sustantivo, sin artículo: Wessen Handy ist das? Es más bien formal o de oficina. Entre amigos se pregunta casi siempre <b>Wem gehört…?</b> (¿a quién pertenece…?), con dativo (→ A2-05).",
+      "de": "Frage nach dem Genitiv: Wessen? Umgangssprachlich: Wem gehört das?",
+      "formula": ["*Wessen* + Handy + ist das?", "*Wem* + gehört + das Handy?"],
+      "examples": [
+        { "de": "Wessen Jacke ist das?", "say": "vésən yákə ist das?", "es": "¿De quién es esta chaqueta?", "icon": "🧥" },
+        { "de": "Das ist Sophies Jacke.", "es": "Es la chaqueta de Sophie.", "icon": "👩" },
+        { "de": "Wem gehört der Schlüssel?", "es": "¿De quién es la llave?", "icon": "🔑" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Hablando: von + dativo",
+      "title_de": "Gesprochen: von + Dativ",
+      "icon": "🗣️",
+      "color": "orange",
+      "es": "En la conversación, muchos alemanes cambian el genitivo por <b>von + dativo</b>, igual que nuestro «de»: das Auto <b>von meinem Bruder</b>. Es correcto y nada vulgar. Y a veces es <mark>obligatorio</mark>: cuando no hay artículo que pueda mostrar el genitivo, sobre todo en plural (die Preise <b>von</b> Wohnungen en Berlín) o con nombres que ya llevan artículo o preposición.",
+      "de": "Im Gespräch sagt man oft von + Dativ: das Auto von meinem Bruder. Ohne Artikel ist von nötig.",
+      "formula": ["das Auto + *meines Bruders* (escrito)", "das Auto + *von meinem Bruder* (hablado)"],
+      "examples": [
+        { "de": "das Handy von meiner Schwester", "es": "el móvil de mi hermana", "icon": "📱" },
+        { "de": "der Döner von Mehmet", "es": "el döner de Mehmet", "icon": "🥙" },
+        { "de": "die Preise von Wohnungen in Berlin", "es": "los precios de los pisos en Berlín", "icon": "💸" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · wegen, trotz, während, statt",
+      "title_de": "Präpositionen mit Genitiv",
+      "icon": "🧲",
+      "color": "purple",
+      "es": "Estas cuatro preposiciones piden genitivo: <b>wegen</b> <code>véeguən</code> (por, a causa de), <b>trotz</b> <code>trots</code> (a pesar de), <b>während</b> <code>véerənt</code> (durante) y <b>statt</b> o anstatt (en lugar de). En los correos, las noticias y los avisos de la Deutsche Bahn verás genitivo. Hablando, oirás también dativo: wegen <s>des Wetters</s> dem Wetter. Es lo normal en la calle, pero escribe genitivo. Hay más preposiciones de este tipo, del lenguaje de oficina, en → B2-08.",
+      "de": "wegen, trotz, während und statt stehen mit Genitiv. Gesprochen hört man oft den Dativ.",
+      "formula": ["*wegen* + des Streiks", "*trotz* + des Regens", "*während* + der Arbeit", "*statt* + eines Taxis"],
+      "examples": [
+        { "de": "Wegen des Streiks fährt heute kein Zug.", "say": "véeguən des shtraiks …", "es": "Por la huelga hoy no circula ningún tren.", "icon": "🚆" },
+        { "de": "Trotz des Regens grillen wir.", "es": "A pesar de la lluvia, hacemos barbacoa.", "icon": "🌧️" },
+        { "de": "Während der Arbeit trinke ich viel Kaffee.", "es": "Durante el trabajo bebo mucho café.", "icon": "☕" },
+        { "de": "Statt eines Taxis nehmen wir die U-Bahn.", "es": "En lugar de un taxi, cogemos el metro.", "icon": "🚇" },
+        { "de": "Während des Meetings schaut Lena aufs Handy.", "es": "Durante la reunión, Lena mira el móvil.", "icon": "📱" },
+        { "de": "Trotz seiner Erkältung kommt Herr Weber ins Büro.", "es": "A pesar del resfriado, el señor Weber viene a la oficina.", "icon": "🤧" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · Con adjetivo: siempre -en",
+      "title_de": "Adjektive im Genitiv: immer -en",
+      "icon": "✨",
+      "color": "red",
+      "es": "¿Hay un adjetivo entre el artículo y el sustantivo? Regalo: tras des, der, eines, meiner… el adjetivo termina <mark>siempre en -en</mark>, en todos los géneros. Es la casilla del «mar de -en» de → A2-16. Des neu<b>en</b> Chefs, der neu<b>en</b> Kollegin, eines alt<b>en</b> Freundes.",
+      "de": "Nach des, der, eines, meiner … hat das Adjektiv immer die Endung -en.",
+      "formula": ["des + *neuen* + Chefs", "der + *neuen* + Kollegin"],
+      "examples": [
+        { "de": "das Büro <der>des neuen Chefs</der>", "es": "el despacho del jefe nuevo", "icon": "🧑‍💼" },
+        { "de": "die Zahlen <der>des letzten Monats</der>", "es": "las cifras del mes pasado", "icon": "📊" },
+        { "de": "der Geburtstag <die>meiner besten Freundin</die>", "es": "el cumpleaños de mi mejor amiga", "icon": "🎂" }
+      ]
+    },
+    {
+      "t": "note",
+      "title": "«Der Dativ ist dem Genitiv sein Tod»",
+      "es": "Es el título de un libro de Bastian Sick (2004) que vendió millones. La frase es una broma: está escrita con el giro coloquial <b>dem … sein</b> («al genitivo su muerte»), que en algunas regiones sustituye al genitivo (<i>meinem Bruder sein Auto</i>). Lo correcto sería «Der Dativ ist der Tod des Genitivs». Moraleja: el genitivo está vivo en lo escrito y en los nombres (Lenas). En la charla, von y el dativo ganan terreno. <i>Ojo: der Kollege → des Kollegen y der Name → des Namens son especiales: → B1-15.</i>",
+      "de": "Ein Buchtitel von Bastian Sick. Richtig wäre: Der Dativ ist der Tod des Genitivs."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los cuatro casos, de un vistazo",
+      "title_de": "Die vier Fälle auf einen Blick",
+      "icon": "📋",
+      "head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"],
+      "rows": [
+        ["Nominativo (sujeto)", "<der>der Vater</der>", "<die>die Mutter</die>", "<das>das Kind</das>", "<pl>die Eltern</pl>"],
+        ["Acusativo (compl. directo)", "<der>den Vater</der>", "<die>die Mutter</die>", "<das>das Kind</das>", "<pl>die Eltern</pl>"],
+        ["Dativo (a quién)", "<der>dem Vater</der>", "<die>der Mutter</die>", "<das>dem Kind</das>", "<pl>den Eltern</pl>"],
+        ["<b>Genitivo</b> (de quién)", "<der><mark>des</mark> Vater<mark>s</mark></der>", "<die><mark>der</mark> Mutter</die>", "<das><mark>des</mark> Kind<mark>es</mark></das>", "<pl><mark>der</mark> Eltern</pl>"],
+        ["Genitivo con mein", "<der>meines Vaters</der>", "<die>meiner Mutter</die>", "<das>meines Kindes</das>", "<pl>meiner Eltern</pl>"],
+        ["Genitivo + adjetivo", "<der>des alten Vaters</der>", "<die>der alten Mutter</die>", "<das>des kleinen Kindes</das>", "<pl>der alten Eltern</pl>"]
+      ],
+      "note": "Resumen: masculino y neutro, <b>des … -s</b>; femenino y plural, <b>der</b> y el sustantivo tal cual. Con adjetivo, siempre -en.",
+      "note_de": "Maskulin und neutral: des … -s. Feminin und Plural: der. Adjektiv: immer -en."
+    },
+    {
+      "t": "vocab",
+      "title": "Sustantivos con su genitivo",
+      "title_de": "Nomen mit Genitiv",
+      "icon": "📚",
+      "wide": true,
+      "cols": 3,
+      "items": [
+        { "de": "<der>der Vater</der> → des Vaters", "es": "el padre", "icon": "👨" },
+        { "de": "<der>der Monat</der> → des Monats", "es": "el mes", "icon": "📅" },
+        { "de": "<der>der Regen</der> → des Regens", "es": "la lluvia", "icon": "🌧️", "say": "deea réeguən" },
+        { "de": "<der>der Stress</der> → des Stresses", "es": "el estrés", "icon": "😵", "say": "des shtrésəs" },
+        { "de": "<der>der Streik</der> → des Streiks", "es": "la huelga", "icon": "✊", "say": "deea shtraik" },
+        { "de": "<das>das Haus</das> → des Hauses", "es": "la casa", "icon": "🏠", "say": "des háu<u>s</u>əs" },
+        { "de": "<das>das Jahr</das> → des Jahres", "es": "el año", "icon": "🗓️" },
+        { "de": "<das>das Wetter</das> → des Wetters", "es": "el tiempo (clima)", "icon": "⛅" },
+        { "de": "<das>das Meeting</das> → des Meetings", "es": "la reunión", "icon": "💼", "say": "das míiting" },
+        { "de": "<die>die Miete</die> → der Miete", "es": "el alquiler", "icon": "💶" },
+        { "de": "<die>die Hälfte</die> → der Hälfte", "es": "la mitad", "icon": "🌗", "say": "dii hélftə" },
+        { "de": "<pl>die Eltern</pl> → der Eltern", "es": "los padres", "icon": "👪" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Escrito, hablado y de barrio",
+      "title_de": "Geschrieben, gesprochen, Dialekt",
+      "icon": "⚖️",
+      "es": "Las tres columnas dicen lo mismo. Elige según con quién hables.",
+      "de": "Drei Varianten, eine Bedeutung.",
+      "cols": [
+        { "head": "📜 Escrito (genitivo)", "color": "blue", "items": ["das Auto meines Bruders", "wegen des Wetters", "trotz des Regens", "correos, cartas, noticias"] },
+        { "head": "🗣️ Hablado (von / dativo)", "color": "green", "items": ["das Auto von meinem Bruder", "wegen dem Wetter", "trotz dem Regen", "con amigos, en la WG"] },
+        { "head": "🙈 Muy coloquial", "color": "red", "items": ["meinem Bruder sein Auto", "regional y familiar", "lo entenderás en series", "<em>no lo escribas</em>"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Das ist das Büro <der>des Chefs</der>.", "es": "Este es el despacho del jefe.", "icon": "👔" },
+        { "de": "Die Wohnung <pl>meiner Eltern</pl> ist riesig.", "es": "El piso de mis padres es enorme.", "icon": "🏠" },
+        { "de": "Am Ende <der>des Monats</der> habe ich nie Geld.", "es": "A final de mes nunca tengo dinero.", "icon": "💸" },
+        { "de": "Jonas zahlt nur die Hälfte <die>der Miete</die>.", "es": "Jonas solo paga la mitad del alquiler.", "icon": "💶" },
+        { "de": "Wegen <das>des Wetters</das> bleiben wir zu Hause.", "es": "Por el tiempo nos quedamos en casa.", "icon": "⛈️" },
+        { "de": "Berlin ist die Hauptstadt Deutschlands.", "say": "… dóichlants", "es": "Berlín es la capital de Alemania.", "icon": "🇩🇪" },
+        { "de": "Mehmets Döner ist der beste der Stadt.", "es": "El döner de Mehmet es el mejor de la ciudad.", "icon": "🥙" },
+        { "de": "Die Farbe <das>des Hauses</das> gefällt Frau Schmidt nicht.", "es": "A la señora Schmidt no le gusta el color de la casa.", "icon": "🎨" },
+        { "de": "Der Name <das>des Hotels</das> ist zu lang.", "es": "El nombre del hotel es demasiado largo.", "icon": "🏨" },
+        { "de": "Sophies Bruder wohnt in Wien.", "es": "El hermano de Sophie vive en Viena.", "icon": "🇦🇹" },
+        { "de": "Trotz <der>des Stresses</der> ist Lena gut gelaunt.", "es": "A pesar del estrés, Lena está de buen humor.", "icon": "😄" },
+        { "de": "Das ist das Fahrrad von meinem Mitbewohner.", "es": "Es la bici de mi compañero de piso.", "icon": "🚲" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "camaleon",
+      "items": [
+        { "bad": "das Büro der Chef", "good": "das Büro <der>des Chefs</der>", "why": "Masculino: des delante y -s al final. Der solo vale para femenino y plural.", "why_de": "Maskulin: des + -s." },
+        { "bad": "wegen des Regen", "good": "wegen <der>des Regens</der>", "why": "Te has comido la -s del sustantivo: en masculino y neutro hacen falta las dos marcas.", "why_de": "Maskulin und neutral: Nomen + -s." },
+        { "bad": "die Farbe des Haus", "good": "die Farbe <das>des Hauses</das>", "why": "Acaba en s: necesita -es para poder pronunciarse.", "why_de": "Nach s, ß, x, z: -es." },
+        { "bad": "das Zimmer meines Schwester", "good": "das Zimmer <die>meiner Schwester</die>", "why": "Schwester es femenino: meiner, y el sustantivo sin -s.", "why_de": "Feminin: meiner, ohne -s." },
+        { "bad": "die Spielsachen der Kinders", "good": "die Spielsachen <pl>der Kinder</pl>", "why": "En plural el sustantivo no lleva -s de genitivo.", "why_de": "Plural: keine Genitiv-Endung." },
+        { "bad": "Lena's Auto", "good": "Lenas Auto", "why": "Nada de apóstrofo inglés: la -s va pegada al nombre.", "why_de": "Kein Apostroph vor dem -s." },
+        { "bad": "die Lenas Wohnung", "good": "Lenas Wohnung", "why": "Si el nombre va delante, no hay artículo, igual que en inglés con «Lena's flat».", "why_de": "Vor dem Namen-Genitiv steht kein Artikel." },
+        { "bad": "trotz das Wetter", "good": "trotz <das>des Wetters</das>", "why": "Trotz no pide acusativo: genitivo (o dativo, hablando).", "why_de": "trotz + Genitiv." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "El genitivo en 4 pasos",
+      "title_de": "Der Genitiv in vier Schritten",
+      "color": "orange",
+      "items": [
+        { "es": "Busca el <b>dueño</b>: el que responde a Wessen? (¿de quién?). En «el coche de mi padre», es «mi padre».", "de": "Wer ist der Besitzer? Frag: Wessen?" },
+        { "es": "¿Es un <b>nombre propio</b>? Ponlo delante con -s y sin artículo: <b>Lenas</b> Auto. Si acaba en s, ß, x o z, solo apóstrofo.", "de": "Name? Dann Name + -s vor das Nomen." },
+        { "es": "¿Masculino o neutro? <b>des / eines / meines</b> + sustantivo con <b>-s</b> (o -es si es corto o acaba en s, ß, x, z).", "de": "Maskulin oder neutral: des + Nomen + -s." },
+        { "es": "¿Femenino o plural? <b>der / einer / meiner</b>, y el sustantivo no se toca.", "de": "Feminin oder Plural: der, ohne Endung." },
+        { "es": "¿Hablando con amigos y no te sale? Usa <mark>von + dativo</mark>: das Auto von meinem Vater. Nadie se va a quejar.", "de": "Im Gespräch geht auch von + Dativ." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "La taza misteriosa",
+      "title_de": "Die geheimnisvolle Tasse",
+      "lines": [
+        { "who": "Lena", "de": "Wessen Tasse ist das? Sie steht seit Montag auf meinem Schreibtisch.", "say": "vésən tásə …", "es": "¿De quién es esta taza? Lleva desde el lunes en mi mesa." },
+        { "who": "Tú", "de": "Meine nicht. Da steht „Bester Chef der Welt“…", "es": "Mía no. Pone «Mejor jefe del mundo»…" },
+        { "who": "Lena", "de": "Ha! Dann ist das die Tasse des Chefs. Ein Geschenk seiner Tochter, glaube ich.", "es": "¡Ja! Entonces es la taza del jefe. Un regalo de su hija, creo." },
+        { "who": "Herr Weber", "de": "Guten Morgen! Ah, da ist ja meine Tasse! Ich habe sie überall gesucht.", "es": "¡Buenos días! ¡Ah, ahí está mi taza! La he buscado por todas partes." },
+        { "who": "Lena", "de": "Herr Weber, wegen des Meetings um zehn: Die Zahlen des letzten Monats sind noch nicht fertig.", "es": "Señor Weber, sobre la reunión de las diez: las cifras del mes pasado aún no están listas." },
+        { "who": "Herr Weber", "de": "Trotz des Stresses: Erst mal Kaffee!", "say": "… trots des shtrésəs …", "es": "A pesar del estrés: ¡primero, café!" },
+        { "who": "Tú", "de": "Natürlich in der Tasse des besten Chefs der Welt. 😄", "es": "En la taza del mejor jefe del mundo, claro." },
+        { "who": "Herr Weber", "de": "Sehr witzig. Aber stimmt.", "es": "Muy gracioso. Pero es verdad." }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El sándwich de eses",
+      "title_de": "Das S-Sandwich",
+      "es": "En masculino y neutro, el genitivo es un <b>sándwich de eses</b> 🥪: una s en el artículo (de<b>s</b>, eine<b>s</b>, meine<b>s</b>) y otra al final del sustantivo (Chef<b>s</b>, Haus<b>es</b>). Pan arriba, pan abajo. Si te falta una de las dos, el sándwich se desmonta. En femenino y plural no hay sándwich: solo <b>der</b> y el sustantivo tal cual. Dilo en voz alta: «de<b>s</b> Chef<b>s</b>, de<b>s</b> Haus<b>es</b>, de<b>s</b> Auto<b>s</b>».",
+      "de": "Maskulin und neutral: s vorne und s hinten, wie ein Sandwich: des Chefs."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿des o der?",
+      "title_de": "des oder der?",
+      "icon": "⭕",
+      "es": "Rodea el artículo correcto. Pista: mira si el sustantivo lleva -s.",
+      "de": "Kreise den richtigen Artikel ein.",
+      "items": [
+        { "q": "das Büro [des|der] Chefs", "a": "des" },
+        { "q": "die Tasche [des|der] Frau", "a": "der" },
+        { "q": "die Farbe [des|der] Autos", "a": "des" },
+        { "q": "das Ende [des|der] Woche", "a": "der" },
+        { "q": "der Preis [des|der] Tickets", "a": "des" },
+        { "q": "die Zimmer [des|der] Kinder", "a": "der" },
+        { "q": "die Tür [des|der] Hauses", "a": "des" },
+        { "q": "die Adresse [des|der] Firma", "a": "der" },
+        { "q": "am Ende [des|der] Monats", "a": "des" },
+        { "q": "die Meinung [des|der] Eltern", "a": "der" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿-s, -es o nada?",
+      "title_de": "-s, -es oder nichts?",
+      "icon": "🗂️",
+      "es": "¿Qué terminación lleva cada sustantivo en genitivo? Escríbelo en su columna.",
+      "de": "Welche Genitiv-Endung hat das Nomen?",
+      "cats": [
+        { "name": "-s (des Vaters)", "words": ["Vater", "Auto", "Lehrer", "Computer", "Zimmer"] },
+        { "name": "-es (des Hauses)", "words": ["Haus", "Fuß", "Platz", "Glas", "Preis"] },
+        { "name": "nada (der Frau)", "words": ["Frau", "Mutter", "Stadt", "Wohnung", "Kinder (pl.)"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une alemán y español",
+      "title_de": "Verbinde Deutsch und Spanisch",
+      "icon": "🔗",
+      "es": "Une cada expresión con su traducción.",
+      "de": "Verbinde die Ausdrücke.",
+      "pairs": [
+        ["wegen des Wetters", "por el tiempo"],
+        ["trotz des Regens", "a pesar de la lluvia"],
+        ["während der Arbeit", "durante el trabajo"],
+        ["statt eines Taxis", "en lugar de un taxi"],
+        ["am Ende des Monats", "a final de mes"],
+        ["Lenas Bruder", "el hermano de Lena"],
+        ["die Hälfte der Miete", "la mitad del alquiler"],
+        ["die Meinung des Chefs", "la opinión del jefe"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Pon el genitivo",
+      "title_de": "Setz den Genitiv ein",
+      "icon": "✏️",
+      "es": "Escribe el artículo y el sustantivo en genitivo.",
+      "de": "Schreib Artikel und Nomen im Genitiv.",
+      "items": [
+        { "q": "das Auto ________ <i>(der Lehrer)</i>", "a": "des Lehrers" },
+        { "q": "die Küche ________ <i>(die Wohnung)</i>", "a": "der Wohnung" },
+        { "q": "das Dach ________ <i>(das Haus)</i>", "a": "des Hauses" },
+        { "q": "das Spielzeug ________ <i>(die Kinder)</i>", "a": "der Kinder" },
+        { "q": "der Bildschirm ________ <i>(der Computer)</i>", "a": "des Computers" },
+        { "q": "die Hälfte ________ <i>(die Pizza)</i>", "a": "der Pizza" },
+        { "q": "die Größe ________ <i>(das Zimmer)</i>", "a": "des Zimmers" },
+        { "q": "das Zentrum ________ <i>(die Stadt)</i>", "a": "der Stadt" },
+        { "q": "die Nummer ________ <i>(der Platz)</i>", "a": "des Platzes" },
+        { "q": "der Anfang ________ <i>(das Jahr)</i>", "a": "des Jahres" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe el genitivo con el artículo y con mein.",
+      "de": "Schreib den Genitiv mit Artikel und mit mein.",
+      "head": ["Nominativo", "Genitivo (des / der)", "Genitivo (meines / meiner)"],
+      "rows": [
+        ["der Vater", "?des Vaters", "?meines Vaters"],
+        ["die Mutter", "?der Mutter", "?meiner Mutter"],
+        ["das Auto", "?des Autos", "?meines Autos"],
+        ["der Bruder", "des Bruders", "?meines Bruders"],
+        ["die Wohnung", "?der Wohnung", "?meiner Wohnung"],
+        ["das Haus", "?des Hauses", "?meines Hauses"],
+        ["die Eltern (pl.)", "?der Eltern", "?meiner Eltern"],
+        ["der Computer", "?des Computers", "meines Computers"],
+        ["die Schwester", "der Schwester", "?meiner Schwester"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "El adjetivo en genitivo",
+      "title_de": "Das Adjektiv im Genitiv",
+      "icon": "✨",
+      "es": "Escribe el adjetivo con su terminación. Pista: ¡siempre la misma!",
+      "de": "Ergänze das Adjektiv.",
+      "items": [
+        { "q": "wegen des ___ Wetters <i>(schlecht)</i>", "a": "schlechten" },
+        { "q": "das Büro des ___ Chefs <i>(neu)</i>", "a": "neuen" },
+        { "q": "die Wohnung meiner ___ Freundin <i>(best-)</i>", "a": "besten" },
+        { "q": "trotz des ___ Regens <i>(stark)</i>", "a": "starken" },
+        { "q": "die Zahlen des ___ Jahres <i>(letzt-)</i>", "a": "letzten" },
+        { "q": "das Auto eines ___ Freundes <i>(alt)</i>", "a": "alten" },
+        { "q": "die Farbe der ___ Schuhe <i>(rot)</i>", "a": "roten" },
+        { "q": "während der ___ Woche <i>(nächst-)</i>", "a": "nächsten" }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Qué preposición?",
+      "title_de": "Welche Präposition?",
+      "icon": "🧲",
+      "es": "Rodea la preposición que tiene sentido.",
+      "de": "Kreise die passende Präposition ein.",
+      "items": [
+        { "q": "[Wegen|Trotz] des Streiks fährt heute kein Zug.", "a": "Wegen" },
+        { "q": "[Wegen|Trotz] des Regens gehen wir spazieren. Wir haben ja Schirme!", "a": "Trotz" },
+        { "q": "[Während|Statt] des Meetings schläft der Praktikant fast ein.", "a": "Während" },
+        { "q": "[Während|Statt] eines Taxis nehmen wir den Bus. Das ist billiger.", "a": "Statt" },
+        { "q": "[Wegen|Trotz] der Verspätung kommt Lena zu spät ins Büro.", "a": "Wegen" },
+        { "q": "[Trotz|Während] des Essens spricht man nicht mit vollem Mund.", "a": "Während" },
+        { "q": "[Statt|Wegen] eines Geschenks schickt Jonas nur eine WhatsApp.", "a": "Statt" },
+        { "q": "[Trotz|Wegen] seiner Erkältung geht Herr Weber ins Büro. Typisch!", "a": "Trotz" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Del habla a la escritura",
+      "title_de": "Vom Gesprochenen zum Geschriebenen",
+      "icon": "📜",
+      "es": "Cambia von + dativo por el genitivo, como en un correo formal.",
+      "de": "Schreib mit Genitiv statt mit von.",
+      "items": [
+        { "q": "das Auto von meinem Vater", "a": "das Auto meines Vaters" },
+        { "q": "die Wohnung von meiner Schwester", "a": "die Wohnung meiner Schwester" },
+        { "q": "die Farbe von dem Haus", "a": "die Farbe des Hauses" },
+        { "q": "der Laptop von der Chefin", "a": "der Laptop der Chefin" },
+        { "q": "der Garten von unseren Nachbarn", "a": "der Garten unserer Nachbarn" },
+        { "q": "das Ende von dem Monat", "a": "das Ende des Monats" },
+        { "q": "die Adresse von der Firma", "a": "die Adresse der Firma" },
+        { "q": "die Spielsachen von den Kindern", "a": "die Spielsachen der Kinder" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Nombres propios",
+      "title_de": "Namen im Genitiv",
+      "icon": "📛",
+      "es": "Pon el nombre delante, con -s o con apóstrofo.",
+      "de": "Schreib den Namen mit -s oder Apostroph vor das Nomen.",
+      "items": [
+        { "q": "das Auto von Lena", "a": "Lenas Auto" },
+        { "q": "der Bruder von Sophie", "a": "Sophies Bruder" },
+        { "q": "der Späti von Mehmet", "a": "Mehmets Späti" },
+        { "q": "das Zimmer von Jonas", "a": "Jonas' Zimmer" },
+        { "q": "die Katze von Max", "a": "Max' Katze" },
+        { "q": "die Regeln von Frau Schmidt", "a": "Frau Schmidts Regeln" },
+        { "q": "die Clubs von Berlin", "a": "Berlins Clubs" },
+        { "q": "die Hauptstadt von Österreich", "a": "Österreichs Hauptstadt (o: die Hauptstadt Österreichs)" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las palabras. Recuerda: el verbo, en posición 2.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "ist / Lenas / Das / Fahrrad", "a": "Das ist Lenas Fahrrad." },
+        { "q": "Handy / ist / Wessen / das / ?", "a": "Wessen Handy ist das?" },
+        { "q": "komme / Streiks / Wegen / ich / des / spät", "a": "Wegen des Streiks komme ich spät." },
+        { "q": "des / Das / ist / Büro / Chefs / oben", "a": "Das Büro des Chefs ist oben." },
+        { "q": "schläft / Meetings / Während / Jonas / des", "a": "Während des Meetings schläft Jonas." },
+        { "q": "Monats / Am / zahle / ich / des / Ende / die Miete", "a": "Am Ende des Monats zahle ich die Miete." },
+        { "q": "grillen / des / Trotz / wir / Regens", "a": "Trotz des Regens grillen wir." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Das ist das Auto der Chef.", "a": "Das ist das Auto des Chefs." },
+        { "q": "Das ist Lena's Wohnung.", "a": "Das ist Lenas Wohnung." },
+        { "q": "Wegen des Regen bleiben wir zu Hause.", "a": "Wegen des Regens bleiben wir zu Hause." },
+        { "q": "Die Farbe des Haus gefällt mir.", "a": "Die Farbe des Hauses gefällt mir." },
+        { "q": "Das Zimmer meines Schwester ist klein.", "a": "Das Zimmer meiner Schwester ist klein." },
+        { "q": "Die Spielsachen der Kinders liegen überall.", "a": "Die Spielsachen der Kinder liegen überall." },
+        { "q": "Die Lenas Wohnung ist sehr schön.", "a": "Lenas Wohnung ist sehr schön." },
+        { "q": "Trotz das Wetter gehen wir joggen.", "a": "Trotz des Wetters gehen wir joggen." }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "La pregunta del genitivo es Wessen?", "a": true },
+        { "q": "En femenino, el genitivo es des: des Frau.", "a": false, "why": "es der: der Frau" },
+        { "q": "Masculino y neutro añaden -s o -es al sustantivo.", "a": true },
+        { "q": "En plural el sustantivo añade -s: der Kinders.", "a": false, "why": "el plural no cambia: der Kinder" },
+        { "q": "«Lena's Auto», con apóstrofo, es lo correcto.", "a": false, "why": "Lenas Auto, sin apóstrofo" },
+        { "q": "Hablando, «das Auto von meinem Bruder» es correcto.", "a": true },
+        { "q": "Por escrito, tras wegen y trotz va genitivo.", "a": true },
+        { "q": "Con Jonas se escribe «Jonas' Zimmer».", "a": true },
+        { "q": "Tras des o der, el adjetivo acaba siempre en -en.", "a": true }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce usando el genitivo.",
+      "de": "Übersetze mit Genitiv.",
+      "items": [
+        { "q": "El coche de mi padre es nuevo.", "a": "Das Auto meines Vaters ist neu." },
+        { "q": "¿De quién es esta taza?", "a": "Wessen Tasse ist das?" },
+        { "q": "La habitación de Jonas siempre está desordenada.", "a": "Jonas' Zimmer ist immer unordentlich." },
+        { "q": "Por el tiempo nos quedamos en casa.", "a": "Wegen des Wetters bleiben wir zu Hause." },
+        { "q": "A pesar de la lluvia, Lena va a la oficina en bici.", "a": "Trotz des Regens fährt Lena mit dem Fahrrad ins Büro." },
+        { "q": "Durante la reunión, el señor Weber habla mucho. <i>(die Besprechung)</i>", "a": "Während der Besprechung spricht Herr Weber viel." },
+        { "q": "En lugar de un café, bebo un té.", "a": "Statt eines Kaffees trinke ich einen Tee." },
+        { "q": "A final de mes no tengo dinero.", "a": "Am Ende des Monats habe ich kein Geld." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee la nota que Frau Schmidt ha colgado en la escalera. Después contesta.",
+      "de": "Lies den Zettel und beantworte die Fragen.",
+      "text_title": "Ein Zettel im Treppenhaus",
+      "text": [
+        "Liebe Mieterinnen und Mieter, wegen eines Streiks kommt die Müllabfuhr diese Woche erst am Freitag. Trotz des Streiks gelten meine Regeln: Der Müll bleibt in den Tonnen, nicht im Treppenhaus!",
+        "Gestern stand das Fahrrad eines Mieters im Flur. Es ist rot und hat einen Korb. Wessen Fahrrad ist das? Bitte stellen Sie es in den Hof.",
+        "Und noch etwas: Während der Mittagsruhe (13 bis 15 Uhr) bitte keine laute Musik. Statt des Fernsehers können Sie ja ein Buch lesen. Mit freundlichen Grüßen, Ihre Frau Schmidt",
+        "PS (con otra letra): Das rote Fahrrad ist meins. Sorry! Jonas"
+      ],
+      "items": [
+        { "q": "El camión de la basura viene esta semana el lunes.", "tf": true, "a": false, "why": "erst am Freitag" },
+        { "q": "Por la huelga, la basura puede quedarse en la escalera.", "tf": true, "a": false, "why": "Trotz des Streiks gelten meine Regeln." },
+        { "q": "Durante la hora de la siesta se puede poner música alta.", "tf": true, "a": false, "why": "Während der Mittagsruhe bitte keine laute Musik." },
+        { "q": "¿De quién es la bici roja?", "a": "De Jonas: es Jonas' Fahrrad." },
+        { "q": "Copia las cuatro preposiciones con genitivo del texto, con lo que va detrás.", "a": "wegen eines Streiks, trotz des Streiks, während der Mittagsruhe, statt des Fernsehers" },
+        { "q": "¿Por qué «eines Mieters» lleva -s?", "a": "Porque Mieter es masculino: eines + sustantivo con -s." }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa del genitivo",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Cuando encuentres una, di una frase corta con ella.",
+      "de": "Finde die 10 Wörter.",
+      "words": ["Genitiv", "Wessen", "wegen", "trotz", "statt", "während", "Vaters", "Hauses", "Monats", "Eltern"],
+      "clues": ["der Genitiv · el genitivo", "Wessen? · ¿de quién?", "wegen · por, a causa de", "trotz · a pesar de", "statt · en lugar de", "während · durante", "des Vaters · del padre", "des Hauses · de la casa", "des Monats · del mes", "der Eltern · de los padres"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe frases con genitivo sobre tu vida.",
+      "de": "Schreib Sätze mit Genitiv.",
+      "items": [
+        { "q": "Describe 2 cosas de tu familia o tus amigos con genitivo (das Auto meines…, die Wohnung meiner…).", "lines": 2, "a": "Ej.: Die Wohnung meiner Schwester ist sehr hell. Das Auto meines Vaters ist alt." },
+        { "q": "Escribe 2 frases con nombres propios (Lenas…, Jonas'…).", "lines": 2, "a": "Ej.: Sophies Bruder wohnt in Wien. Jonas' Zimmer ist immer chaotisch." },
+        { "q": "Escribe una excusa para un correo al jefe con wegen o trotz.", "lines": 2, "a": "Ej.: Wegen des Streiks komme ich heute etwas später. Trotz des Streiks bin ich um zehn im Meeting." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Pregunto con Wessen? y sé qué es el genitivo.", "de": "Ich kenne die Frage Wessen?" },
+    { "es": "Uso <b>des … -s</b> en masculino y neutro, y <b>der</b> en femenino y plural.", "de": "Ich bilde den Genitiv: des Vaters, der Mutter." },
+    { "es": "Sé cuándo toca -es: des Hauses, des Mannes.", "de": "Ich weiß, wann -es kommt." },
+    { "es": "Escribo nombres propios sin apóstrofo: Lenas Auto, Jonas' Zimmer.", "de": "Ich schreibe Lenas Auto ohne Apostroph." },
+    { "es": "Uso wegen, trotz, während y statt con genitivo al escribir.", "de": "Ich benutze wegen, trotz, während und statt." },
+    { "es": "Sé cambiarlo por von + dativo cuando hablo.", "de": "Im Gespräch sage ich auch: von meinem Bruder." }
+  ]
+}

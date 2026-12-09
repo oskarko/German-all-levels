@@ -1,0 +1,618 @@
+{
+  "id": "A1-08",
+  "level": "A1",
+  "kind": "sound",
+  "title": "W, V, J, H, PF, QU",
+  "file_title": "W V J H PF QU",
+  "subtitle": "W, V, J, H, PF und QU · letras que engañan",
+  "icon": "🍷",
+  "map": {
+    "center": "En alemán la <b>w</b> suena <code>v</code>, la <b>v</b> suena <code>f</code>, la <b>j</b> suena <code>y</code> y la <b>h</b> se sopla.",
+    "listen": "Wasser",
+    "nodes": [
+      {
+        "title": "W = v (dientes)",
+        "icon": "💧",
+        "color": "blue",
+        "rows": [["Wasser", "<code>vása</code>"], ["Wein", "<code>vain</code>"], ["warum", "<code>varúm</code>"]],
+        "after": "dientes sobre el labio y <b>con voz</b>"
+      },
+      {
+        "title": "V = f",
+        "icon": "👨",
+        "color": "green",
+        "rows": [["Vater", "<code>fáata</code>"], ["vier", "<code>fiia</code>"], ["viel", "<code>fiil</code>"]],
+        "after": "en palabras extranjeras, <code>v</code>: Vase"
+      },
+      {
+        "title": "J = y",
+        "icon": "👍",
+        "color": "orange",
+        "rows": [["ja", "<code>yaa</code>"], ["jetzt", "<code>yetst</code>"], ["jung", "<code>yung</code>"]],
+        "after": "¡nunca jota española!"
+      },
+      {
+        "title": "H: se sopla o calla",
+        "icon": "🌬️",
+        "color": "purple",
+        "items": ["al principio <b>se oye</b>: Haus <code>haus</code>", "tras vocal <b>es muda</b>: sehen <code><u>s</u>éeən</code>", "la h muda solo alarga la vocal"]
+      },
+      {
+        "title": "PF, QU, PH, TH",
+        "icon": "🍎",
+        "color": "red",
+        "rows": [["Apfel", "<code>ápfəl</code>"], ["bequem", "<code>bəkvéem</code>"], ["Physik", "<code>fü<u>s</u>íik</code>"], ["Thema", "<code>téema</code>"]]
+      },
+      {
+        "title": "El truco VW",
+        "icon": "🚗",
+        "color": "yellow",
+        "html": "Volkswagen = <code>fólksvaagən</code>: la <b>V</b> suena f y la <b>W</b> suena v. ¡Al revés que en español!",
+        "art": "🚙"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Wein → <code>bain</code> (con b)"],
+      "good": ["<code>vain</code> 🍷"],
+      "note": "Con b dices Bein: «pierna». La w alemana es una v de verdad: dientes de arriba sobre el labio de abajo."
+    },
+    "mini": {
+      "es": "Escribe cómo suena:",
+      "de": "Schreib, wie es klingt.",
+      "items": [
+        {"q": "💧 Wasser → ____", "a": "vása"},
+        {"q": "👨 Vater → ____", "a": "fáata"},
+        {"q": "👍 ja → ____", "a": "yaa"},
+        {"q": "🏠 Haus → ____", "a": "haus"},
+        {"q": "🍎 Apfel → ____", "a": "ápfəl"}
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué letras engañan?",
+      "title_de": "Welche Buchstaben täuschen?",
+      "icon": "🔎",
+      "es": "Estas letras existen en español, pero en alemán suenan distinto. La <b>w</b> es una <code>v</code> de verdad (con los dientes), la <b>v</b> casi siempre es <code>f</code>, la <b>j</b> es una <code>y</code> y la <b>h</b> no es muda: se sopla. <mark>Si lees «a la española», dirás pierna en vez de vino.</mark> Además, verás tres combinaciones: <b>pf</b>, <b>qu</b> = <code>kv</code> y las griegas <b>ph</b> y <b>th</b>.",
+      "de": "W spricht man /v/, V meist /f/, J wie /j/. Das H am Wortanfang hört man. Pf, qu, ph und th haben feste Laute.",
+      "formula": ["w → *v*", "v → *f*", "j → *y*", "h → *aliento*"]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {"part": "teeth", "es": "Para la <b>w</b> (y la v extranjera): apoya los <b>dientes de arriba</b> sobre el labio de abajo. Es la misma postura de la f española.", "de": "Für w: obere Zähne auf die Unterlippe, wie bei f."},
+        {"part": "voice", "es": "La <code>v</code> es una <b>f con voz</b>: pon la mano en la garganta. Con <code>f</code> no vibra; con <code>v</code> sí, como un zumbido.", "de": "/v/ ist ein f mit Stimme: der Hals vibriert."},
+        {"part": "lips", "es": "Para la <b>b</b> española juntas los dos labios. Para la w alemana, <b>no</b>: el labio de arriba no toca el de abajo.", "de": "Bei w berühren sich die Lippen nicht."},
+        {"part": "air", "es": "La <b>h</b> es solo aire: como cuando echas vaho en un cristal para limpiarlo. Sin raspar la garganta (eso sería jota).", "de": "H ist nur Luft, wie Hauch auf eine Brille."},
+        {"part": "tongue", "es": "Para la <b>j</b> (= <code>y</code>), la lengua sube como en «yo», pero suave. Nada de jota del fondo de la boca.", "de": "Für j: Zunge wie bei i, weich, nicht hinten."}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · La w suena v",
+      "title_de": "W spricht man /v/",
+      "icon": "💧",
+      "es": "La <b>w</b> alemana es una <code>v</code> de verdad, que en español casi no usamos (aunque escribamos v, decimos b): <b>dientes sobre el labio</b> y con voz. No es «gu» (como en «whisky») ni b. <mark>Wein = vino, Bein = pierna</mark>: la diferencia está en los dientes.",
+      "de": "W spricht man immer /v/: obere Zähne auf der Unterlippe, mit Stimme.",
+      "formula": ["*W*asser → *v*ása", "*w*arum → *v*arúm"],
+      "examples": [
+        {"de": "das Wasser", "say": "das vása", "es": "el agua", "icon": "💧"},
+        {"de": "der Wein", "say": "deea vain", "es": "el vino", "icon": "🍷"},
+        {"de": "warum?", "say": "varúm", "es": "¿por qué?", "icon": "❓"},
+        {"de": "wir", "say": "viia", "es": "nosotros", "icon": "👥"},
+        {"de": "wo?", "say": "voo", "es": "¿dónde?", "icon": "📍"},
+        {"de": "die Woche", "say": "dii vójə", "es": "la semana", "icon": "📅"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · La v suena f",
+      "title_de": "V spricht man meist /f/",
+      "icon": "👨",
+      "es": "En las palabras alemanas de toda la vida, la <b>v</b> suena <code>f</code>: Vater = <code>fáata</code>. <i>Excepción: en palabras que vienen del latín o de otras lenguas (Vase, Video, Klavier, November), suena <code>v</code>, como la w.</i> Si la palabra se parece al español, apuesta por <code>v</code>.",
+      "de": "In deutschen Wörtern spricht man V als /f/. In Fremdwörtern (Vase, Video) spricht man /v/.",
+      "formula": ["*V*ater → *f*áata", "*V*ase → *v*áa<u>s</u>ə (extranjera)"],
+      "examples": [
+        {"de": "der Vater", "say": "deea fáata", "es": "el padre", "icon": "👨"},
+        {"de": "vier", "say": "fiia", "es": "cuatro", "icon": "4️⃣"},
+        {"de": "viel", "say": "fiil", "es": "mucho", "icon": "➕"},
+        {"de": "von", "say": "fon", "es": "de, desde", "icon": "➡️"},
+        {"de": "die Vase", "say": "dii váa<u>s</u>ə", "es": "el jarrón", "icon": "🏺"},
+        {"de": "das Video", "say": "das víideo", "es": "el vídeo", "icon": "🎬"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · La j suena y",
+      "title_de": "J spricht man /j/",
+      "icon": "👍",
+      "es": "La <b>j</b> alemana es nuestra <code>y</code> de «ya» o «yo», nunca la jota. Ja = <code>yaa</code>. <mark>Si dices «ja» con jota, suena a risa: «¡ja!»</mark> 😂 <i>En unas pocas palabras de otras lenguas suena distinto (Job, Journalist): las verás más adelante.</i>",
+      "de": "J spricht man wie das spanische y in „yo“, nie wie das spanische j.",
+      "formula": ["*J*a → *y*aa", "*j*etzt → *y*etst"],
+      "examples": [
+        {"de": "ja", "say": "yaa", "es": "sí", "icon": "👍"},
+        {"de": "jetzt", "say": "yetst", "es": "ahora", "icon": "⏰"},
+        {"de": "jung", "say": "yung", "es": "joven", "icon": "🧒"},
+        {"de": "das Jahr", "say": "das yaa", "es": "el año", "icon": "📆"},
+        {"de": "der Januar", "say": "deea yánuaa", "es": "enero", "icon": "❄️"},
+        {"de": "der Joghurt", "say": "deea yóogurt", "es": "el yogur", "icon": "🥣"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · La h del principio se oye",
+      "title_de": "H am Anfang hört man",
+      "icon": "🌬️",
+      "es": "Al principio de palabra (o de una pieza de la palabra), la <b>h</b> se pronuncia: es un <b>aliento suave</b>, como el vaho en el cristal. No es jota (no raspa) y no es muda como en español. <mark>Haus no es «aus»</mark>: aus significa «fuera».",
+      "de": "Am Wort- oder Silbenanfang hört man das H als Hauch.",
+      "formula": ["*H*aus → *h*aus (aliento)", "*H*allo → *h*álo"],
+      "examples": [
+        {"de": "das Haus", "say": "das haus", "es": "la casa", "icon": "🏠"},
+        {"de": "Hallo!", "say": "hálo", "es": "¡hola!", "icon": "👋"},
+        {"de": "haben", "say": "háabən", "es": "tener", "icon": "🤲"},
+        {"de": "heute", "say": "hóitə", "es": "hoy", "icon": "📅"},
+        {"de": "der Hund", "say": "deea hunt", "es": "el perro", "icon": "🐕"},
+        {"de": "hier", "say": "hiia", "es": "aquí", "icon": "📍"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · La h tras vocal es muda",
+      "title_de": "Dehnungs-h ist stumm",
+      "icon": "🤫",
+      "es": "Cuando la <b>h</b> va detrás de una vocal, no suena: solo avisa de que esa vocal es <b>larga</b> (lo viste en la ficha A1-02). Sehen = <code><u>s</u>éeən</code>, sin aliento en medio. <i>Pista: si después de la h viene una vocal de otra pieza (ge-hen, se-hen), tampoco se sopla.</i>",
+      "de": "Nach einem Vokal ist das H stumm. Es zeigt nur, dass der Vokal lang ist.",
+      "formula": ["U + *h* + r → *uu*a (Uhr)", "se + *h* + en → <u>s</u>*ée*ən"],
+      "examples": [
+        {"de": "die Uhr", "say": "dii uua", "es": "el reloj", "icon": "⌚"},
+        {"de": "sehen", "say": "<u>s</u>éeən", "es": "ver", "icon": "👀"},
+        {"de": "gehen", "say": "guéeən", "es": "ir (a pie)", "icon": "🚶"},
+        {"de": "wohnen", "say": "vóonən", "es": "vivir (en un sitio)", "icon": "🏡"},
+        {"de": "der Schuh", "say": "deea shuu", "es": "el zapato", "icon": "👟"},
+        {"de": "froh", "say": "froo", "es": "contento", "icon": "😊"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · pf: p y f a la vez",
+      "title_de": "Pf: p und f zusammen",
+      "icon": "🍎",
+      "es": "La <b>pf</b> es una p que termina en f: cierra los labios, ábrelos soplando y apoya enseguida los dientes: <code>pf</code>. Suena como cuando algo te da igual: «¡pff!». <mark>No te comas la p</mark>: Pferd (caballo) no es fert.",
+      "de": "Pf ist ein p mit einem f direkt danach. Man hört beide Laute.",
+      "formula": ["A + *pf* + el → á*pf*əl", "To + *pf* → to*pf*"],
+      "examples": [
+        {"de": "der Apfel", "say": "deea ápfəl", "es": "la manzana", "icon": "🍎"},
+        {"de": "das Pferd", "say": "das pfeeat", "es": "el caballo", "icon": "🐴"},
+        {"de": "der Kopf", "say": "deea kopf", "es": "la cabeza", "icon": "🙆"},
+        {"de": "der Pfeffer", "say": "deea pféfa", "es": "la pimienta", "icon": "🌶️"},
+        {"de": "die Pfanne", "say": "dii pfánə", "es": "la sartén", "icon": "🍳"},
+        {"de": "der Topf", "say": "deea topf", "es": "la olla", "icon": "🍲"}
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · qu = kv · ph = f · th = t",
+      "title_de": "Qu, ph und th",
+      "icon": "🦆",
+      "es": "<b>qu</b> suena <code>kv</code> (k + la v de la w): bequem = <code>bəkvéem</code>, nunca «bekém». <b>ph</b> (palabras griegas) suena <code>f</code>: Physik = <code>fü<u>s</u>íik</code>. Y en <b>th</b> la h no se oye: Thema = <code>téema</code>, como «tema».",
+      "de": "Qu spricht man /kv/, ph spricht man /f/, th spricht man /t/.",
+      "formula": ["*qu* → *kv* (Quelle → kvélə)", "*ph* → *f* · *th* → *t*"],
+      "examples": [
+        {"de": "bequem", "say": "bəkvéem", "es": "cómodo", "icon": "🛋️"},
+        {"de": "die Quelle", "say": "dii kvélə", "es": "la fuente (de agua)", "icon": "⛲"},
+        {"de": "der Quatsch", "say": "deea kvach", "es": "la tontería", "icon": "🤪"},
+        {"de": "die Physik", "say": "dii fü<u>s</u>íik", "es": "la física", "icon": "⚛️"},
+        {"de": "das Thema", "say": "das téema", "es": "el tema", "icon": "📝"},
+        {"de": "das Theater", "say": "das te'áata", "es": "el teatro", "icon": "🎭"}
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas en español",
+      "title_de": "Spanische Anker",
+      "items": [
+        {"de": "Wasser", "ipa": "ˈvasɐ", "say": "vása", "es": "agua", "icon": "💧", "anchor": "«<b>vaso</b>» con v de dientes", "tip": "Un vaso de agua: muerde suave el labio y di «vása». Nada de «básser»."},
+        {"de": "Wein", "ipa": "vaɪ̯n", "say": "vain", "es": "vino", "icon": "🍷", "anchor": "«<b>vaina</b>» sin la a final", "tip": "Si juntas los labios, dices Bein (pierna). Dientes sobre el labio."},
+        {"de": "warum", "ipa": "vaˈʁʊm", "say": "varúm", "es": "por qué", "icon": "❓", "anchor": "«<b>va, rum</b>»", "tip": "Fuerza al final: va-RUM. Una sola r, suave."},
+        {"de": "Vater", "ipa": "ˈfaːtɐ", "say": "fáata", "es": "padre", "icon": "👨", "anchor": "«<b>fata</b> morgana»", "tip": "La v es f. Primera a larga, la final corta y floja."},
+        {"de": "viel", "ipa": "fiːl", "say": "fiil", "es": "mucho", "icon": "➕", "anchor": "«<b>fiel</b>» sin la e", "tip": "Una i larga y una l: fiil. Vielen Dank = <code>fíilən dank</code>."},
+        {"de": "vier", "ipa": "fiːɐ̯", "say": "fiia", "es": "cuatro", "icon": "4️⃣", "anchor": "«<b>fía</b>» con i larga", "tip": "La r final se convierte en una a suave: fiia, nunca «fier»."},
+        {"de": "Vase", "ipa": "ˈvaːzə", "say": "váa<u>s</u>ə", "es": "jarrón", "icon": "🏺", "anchor": "«<b>vas</b>ija» (¡extranjera!)", "tip": "Viene del francés, así que v = v. La s zumba como una abeja."},
+        {"de": "ja", "ipa": "jaː", "say": "yaa", "es": "sí", "icon": "👍", "anchor": "«<b>ya</b>» alargado", "tip": "«¡Ya, ya!» = ja, ja. Con jota sonaría a carcajada."},
+        {"de": "jetzt", "ipa": "jɛtst", "say": "yetst", "es": "ahora", "icon": "⏰", "anchor": "«<b>ye</b>ti» + tst", "tip": "Ye + tst muy seco: yetst. Las tres consonantes se oyen."},
+        {"de": "Haus", "ipa": "haʊ̯s", "say": "haus", "es": "casa", "icon": "🏠", "anchor": "«<b>vaho</b>» + «aus»", "tip": "Echa vaho en un cristal y di «aus» con ese aliento: haus."},
+        {"de": "Hallo", "ipa": "ˈhalo", "say": "hálo", "es": "hola", "icon": "👋", "anchor": "«<b>halo</b>» con h que suena", "tip": "Como «halo» pero soplando la h. No «jalo» ni «alo»."},
+        {"de": "Apfel", "ipa": "ˈapfl̩", "say": "ápfəl", "es": "manzana", "icon": "🍎", "anchor": "«<b>a</b>» + «¡<b>pff</b>!» + l", "tip": "El «¡pff!» de cuando algo te da igual, metido en medio: a-pfəl."},
+        {"de": "Quatsch", "ipa": "kvatʃ", "say": "kvach", "es": "tontería", "icon": "🤪", "anchor": "«<b>cuá</b>» de pato + «ch»", "tip": "Ojo: no es «cuá»: la u es una v de dientes, kv. ¡Quatsch!"},
+        {"de": "Thema", "ipa": "ˈteːma", "say": "téema", "es": "tema", "icon": "📝", "anchor": "«<b>tema</b>» con e larga", "tip": "La h no suena. Igual que en español, pero alarga la e."}
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        {"q": "Wasser", "es": "agua"},
+        {"q": "Vater", "es": "padre"},
+        {"q": "jetzt", "es": "ahora"},
+        {"q": "Haus", "es": "casa"},
+        {"q": "Apfel", "es": "manzana"},
+        {"q": "bequem", "es": "cómodo"}
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Se escribe… y suena",
+      "title_de": "Man schreibt… und spricht",
+      "icon": "🧭",
+      "head": ["Se escribe", "Suena", "Ejemplos", "Ojo"],
+      "rows": [
+        ["w", "<code>v</code> (dientes, con voz)", "Wasser, Wein, wir", "nunca b ni «gu»"],
+        ["v", "<code>f</code>", "Vater, vier, viel, von", "extranjeras: <code>v</code> (Vase, Video)"],
+        ["j", "<code>y</code>", "ja, jetzt, jung, Jahr", "nunca jota"],
+        ["h al principio", "<code>h</code> (aliento)", "Haus, Hallo, haben", "ni muda ni jota"],
+        ["h tras vocal", "no suena", "sehen, Uhr, wohnen", "alarga la vocal"],
+        ["pf", "<code>pf</code>", "Apfel, Pferd, Kopf", "se oyen p y f"],
+        ["qu", "<code>kv</code>", "Quelle, bequem", "nunca «k» sola"],
+        ["ph · th", "<code>f</code> · <code>t</code>", "Physik · Thema", "la h no suena"]
+      ]
+    },
+    {
+      "t": "pairs",
+      "title": "Parejas que confunden",
+      "title_de": "Minimalpaare",
+      "icon": "👯",
+      "items": [
+        {"a": {"de": "Wein", "ipa": "vaɪ̯n", "say": "vain", "es": "vino", "icon": "🍷"}, "b": {"de": "Bein", "ipa": "baɪ̯n", "say": "bain", "es": "pierna", "icon": "🦵"}, "tip": "Dientes en el labio: vino. Labios juntos: pierna."},
+        {"a": {"de": "wir", "ipa": "viːɐ̯", "say": "viia", "es": "nosotros", "icon": "👥"}, "b": {"de": "Bier", "ipa": "biːɐ̯", "say": "biia", "es": "cerveza", "icon": "🍺"}, "tip": "«Wir trinken Bier»: primero v, luego b."},
+        {"a": {"de": "Wald", "ipa": "valt", "say": "valt", "es": "bosque", "icon": "🌲"}, "b": {"de": "bald", "ipa": "balt", "say": "balt", "es": "pronto", "icon": "⏳"}, "tip": "La d final suena t en los dos (lo verás en A1-09)."},
+        {"a": {"de": "Haus", "ipa": "haʊ̯s", "say": "haus", "es": "casa", "icon": "🏠"}, "b": {"de": "aus", "ipa": "aʊ̯s", "say": "aus", "es": "fuera, de", "icon": "🚪"}, "tip": "Sin aliento cambias de palabra."},
+        {"a": {"de": "heiß", "ipa": "haɪ̯s", "say": "hais", "es": "muy caliente", "icon": "🔥"}, "b": {"de": "Eis", "ipa": "aɪ̯s", "say": "ais", "es": "hielo, helado", "icon": "🍦"}, "tip": "Caliente con aliento, helado sin él."},
+        {"a": {"de": "hier", "ipa": "hiːɐ̯", "say": "hiia", "es": "aquí", "icon": "📍"}, "b": {"de": "ihr", "ipa": "iːɐ̯", "say": "iia", "es": "vosotros", "icon": "👫"}, "tip": "Aquí lleva vaho; vosotros, no (su h es muda)."}
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        {"de": "Ein Wasser, bitte.", "say": "ain vása, bítə", "es": "Un agua, por favor.", "icon": "💧"},
+        {"de": "Warum trinkst du keinen Wein?", "say": "varúm trinkst du káinən vain?", "es": "¿Por qué no bebes vino?", "icon": "🍷"},
+        {"de": "Wir wohnen in Wien.", "say": "viia vóonən in viin", "es": "Vivimos en Viena.", "icon": "🏙️"},
+        {"de": "Mein Vater hat vier Hunde.", "say": "main fáata hat fiia húndə", "es": "Mi padre tiene cuatro perros.", "icon": "🐕"},
+        {"de": "Vielen Dank!", "say": "fíilən dank", "es": "¡Muchas gracias!", "icon": "🙏"},
+        {"de": "Ja, jetzt!", "say": "yaa, yetst", "es": "¡Sí, ahora!", "icon": "⏰"},
+        {"de": "Im Januar bin ich in Hamburg.", "say": "im yánuaa bin iç in hámburk", "es": "En enero estoy en Hamburgo.", "icon": "❄️"},
+        {"de": "Hallo, wie heißt du?", "say": "hálo, vii haist du?", "es": "Hola, ¿cómo te llamas?", "icon": "👋"},
+        {"de": "Die Uhr ist hier.", "say": "dii uua ist hiia", "es": "El reloj está aquí.", "icon": "⌚"},
+        {"de": "Ich esse einen Apfel.", "say": "iç ésə áinən ápfəl", "es": "Me como una manzana.", "icon": "🍎"},
+        {"de": "Das Sofa ist bequem.", "say": "das <u>s</u>óofa ist bəkvéem", "es": "El sofá es cómodo.", "icon": "🛋️"},
+        {"de": "Das ist doch Quatsch!", "say": "das ist doj kvach", "es": "¡Pero eso es una tontería!", "icon": "🤪"}
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        {"bad": "Wein → <code>bain</code>", "good": "<code>vain</code>", "why": "Con labios juntos dices Bein, «pierna». La w es v con los dientes.", "why_de": "W ist /v/, nicht /b/."},
+        {"bad": "warum → <code>guarúm</code>", "good": "<code>varúm</code>", "why": "La w alemana no es la de «whisky» ni la de «Walter» en español.", "why_de": "W ist nie /w/ wie im Englischen."},
+        {"bad": "Vater → <code>báata</code>", "good": "<code>fáata</code>", "why": "En palabras alemanas la v es f.", "why_de": "V spricht man in deutschen Wörtern /f/."},
+        {"bad": "ja → <code>jaa</code> (con jota)", "good": "<code>yaa</code>", "why": "La j alemana es y. Con jota suena a risa.", "why_de": "J ist /j/, nicht /x/."},
+        {"bad": "Haus → <code>aus</code>", "good": "<code>haus</code>", "why": "La h del principio se oye. Aus es otra palabra: «fuera».", "why_de": "Das H am Anfang muss man hören."},
+        {"bad": "Hallo → <code>jálo</code>", "good": "<code>hálo</code>", "why": "La h es aliento, no jota. No raspes la garganta.", "why_de": "H ist ein Hauch, kein /x/."},
+        {"bad": "sehen → <code><u>s</u>éhən</code>", "good": "<code><u>s</u>éeən</code>", "why": "Tras vocal la h es muda: solo alarga la e.", "why_de": "Das Dehnungs-h ist stumm."},
+        {"bad": "Apfel → <code>áfəl</code>", "good": "<code>ápfəl</code>", "why": "No te comas la p: se oyen las dos, p y f.", "why_de": "Bei pf hört man p und f."}
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "En el Späti de Mehmet",
+      "title_de": "Im Späti bei Mehmet",
+      "lines": [
+        {"who": "Mehmet", "de": "Hallo! Was möchtest du?", "say": "hálo! vas möçtəst du?", "es": "¡Hola! ¿Qué quieres?"},
+        {"who": "Tú", "de": "Hallo! Ein Wasser, bitte.", "say": "hálo! ain vása, bítə", "es": "¡Hola! Un agua, por favor."},
+        {"who": "Mehmet", "de": "Mit oder ohne Kohlensäure?", "say": "mit óoda óonə kóolən<u>s</u>oirə?", "es": "¿Con o sin gas?"},
+        {"who": "Tú", "de": "Ohne, bitte. Und vier Äpfel.", "say": "óonə, bítə. unt fiia épfəl", "es": "Sin, por favor. Y cuatro manzanas."},
+        {"who": "Mehmet", "de": "Vier Äpfel? Jetzt?", "say": "fiia épfəl? yetst?", "es": "¿Cuatro manzanas? ¿Ahora?"},
+        {"who": "Tú", "de": "Ja! Für meinen Vater. Was macht das?", "say": "yaa! füüa máinən fáata. vas majt das?", "es": "¡Sí! Para mi padre. ¿Cuánto es?"},
+        {"who": "Mehmet", "de": "Vier Euro zwanzig.", "say": "fiia óiro tsvántsiç", "es": "Cuatro euros con veinte."},
+        {"who": "Tú", "de": "Hier, bitte. Vielen Dank!", "say": "hiia, bítə. fíilən dank!", "es": "Aquí tienes. ¡Muchas gracias!"}
+      ]
+    },
+    {
+      "t": "twister",
+      "items": [
+        {"de": "Wir Wiener Waschweiber würden weiße Wäsche waschen, wenn wir wüssten, wo warmes Wasser wäre.", "say": "viia víina váshvaiba vürdən váisə véshə váshən, ven viia vüstən, voo várməs vása véerə", "es": "Nosotras, las lavanderas de Viena, lavaríamos ropa blanca si supiéramos dónde hay agua caliente."},
+        {"de": "Vier Vögel sitzen auf Vaters Vase.", "say": "fiia föögəl <u>s</u>ítsən auf fáatas váa<u>s</u>ə", "es": "Cuatro pájaros están sentados en el jarrón de papá."},
+        {"de": "Hans hat hundert Hühner hinter dem Haus.", "say": "hans hat húndat hüüna hínta deem haus", "es": "Hans tiene cien gallinas detrás de la casa."},
+        {"de": "Pia packt Pfeffer in den Topf.", "say": "píia pakt pféfa in deen topf", "es": "Pia echa pimienta en la olla."}
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El truco del Volkswagen",
+      "title_de": "Der VW-Trick",
+      "es": "Piensa en un <b>Volkswagen</b> 🚗: <code>fólksvaagən</code>. Ahí tienes dos reglas en una palabra: la <b>V</b> suena f y la <b>W</b> suena v. Cada vez que dudes, di «Volkswagen» en voz alta. Y para la h, echa vaho en tus gafas: <b>Haus, Hallo, heute</b>.",
+      "de": "Denk an Volkswagen: V klingt wie f, W klingt wie v."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Cómo suena?",
+      "title_de": "Wie klingt es?",
+      "icon": "🔍",
+      "es": "Rodea cómo suena el principio de cada palabra.",
+      "de": "Wie klingt der erste Buchstabe? Kreise ein.",
+      "items": [
+        {"q": "Wasser → [v|b|gu]", "a": "v"},
+        {"q": "Vater → [f|v|b]", "a": "f"},
+        {"q": "ja → [y|j|h]", "a": "y"},
+        {"q": "Wein → [v|b|gu]", "a": "v"},
+        {"q": "vier → [f|v|b]", "a": "f"},
+        {"q": "Vase → [f|v|b]", "a": "v"},
+        {"q": "jung → [y|j|h]", "a": "y"},
+        {"q": "Video → [f|v|b]", "a": "v"},
+        {"q": "Physik → [f|p|ps]", "a": "f"},
+        {"q": "Quelle → [kv|k|ku]", "a": "kv"}
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿f o v?",
+      "title_de": "/f/ oder /v/?",
+      "icon": "🗂️",
+      "es": "Di cada palabra en voz alta y escríbela según su primer sonido.",
+      "de": "Sag jedes Wort laut und ordne es zu.",
+      "cats": [
+        {"name": "🔥 suena f", "words": ["Vater", "vier", "viel", "von", "Vogel", "Physik"]},
+        {"name": "💧 suena v", "words": ["Wasser", "Wein", "warum", "wir", "Vase", "Video"]}
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Se sopla la h?",
+      "title_de": "Hört man das H?",
+      "icon": "🌬️",
+      "es": "Fíjate en la h de cada palabra: ¿se oye o es muda?",
+      "de": "Hört man das H oder ist es stumm?",
+      "cats": [
+        {"name": "🌬️ h que suena", "words": ["Haus", "Hallo", "heute", "Hund", "hier"]},
+        {"name": "🤫 h muda", "words": ["Uhr", "sehen", "gehen", "Schuh", "wohnen"]}
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une cada palabra con su sonido",
+      "title_de": "Verbinde Wort und Klang",
+      "icon": "🔗",
+      "es": "Une la palabra con su pronunciación figurada.",
+      "de": "Verbinde jedes Wort mit seiner Aussprache.",
+      "pairs": [
+        ["Wein", "<code>vain</code>"],
+        ["Bein", "<code>bain</code>"],
+        ["vier", "<code>fiia</code>"],
+        ["Bier", "<code>biia</code>"],
+        ["jetzt", "<code>yetst</code>"],
+        ["heiß", "<code>hais</code>"],
+        ["Eis", "<code>ais</code>"],
+        ["Kopf", "<code>kopf</code>"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Escribe cómo suena",
+      "title_de": "Schreib, wie es klingt",
+      "icon": "✍️",
+      "es": "Escribe la pronunciación figurada. Vocal larga = doble; tilde en la sílaba fuerte.",
+      "de": "Schreib die Aussprache auf.",
+      "items": [
+        {"q": "🍷 Wein → ____", "a": "vain"},
+        {"q": "➕ viel → ____", "a": "fiil"},
+        {"q": "⏰ jetzt → ____", "a": "yetst"},
+        {"q": "🐕 Hund → ____", "a": "hunt", "hint": "la d final suena t (→ A1-09)"},
+        {"q": "⌚ Uhr → ____", "a": "uua"},
+        {"q": "🙆 Kopf → ____", "a": "kopf"},
+        {"q": "❓ warum → ____", "a": "varúm"},
+        {"q": "📅 heute → ____", "a": "hóitə"},
+        {"q": "🛋️ bequem → ____", "a": "bəkvéem"},
+        {"q": "📝 Thema → ____", "a": "téema"}
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Vino o pierna?",
+      "title_de": "Wein oder Bein?",
+      "icon": "👂",
+      "es": "Lees la pronunciación figurada. Rodea la palabra que es.",
+      "de": "Welches Wort ist es? Kreise ein.",
+      "items": [
+        {"q": "<code>vain</code> → [Wein|Bein]", "a": "Wein"},
+        {"q": "<code>biia</code> → [wir|Bier]", "a": "Bier"},
+        {"q": "<code>valt</code> → [Wald|bald]", "a": "Wald"},
+        {"q": "<code>aus</code> → [Haus|aus]", "a": "aus"},
+        {"q": "<code>hais</code> → [heiß|Eis]", "a": "heiß"},
+        {"q": "<code>iia</code> → [hier|ihr]", "a": "ihr"},
+        {"q": "<code>bain</code> → [Wein|Bein]", "a": "Bein"},
+        {"q": "<code>viia</code> → [wir|Bier]", "a": "wir"}
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "Completa los huecos. En la última columna escribe la letra que engaña y cómo suena (p. ej. w = v).",
+      "de": "Ergänze die Lücken.",
+      "head": ["Alemán", "Español", "Suena", "Letra → sonido"],
+      "rows": [
+        ["Wasser", "?agua", "?vása", "w = v"],
+        ["?Vater", "padre", "fáata", "?v = f"],
+        ["ja", "?sí", "?yaa", "j = y"],
+        ["Haus", "casa", "?haus", "?h = h (aliento)"],
+        ["Apfel", "?manzana", "ápfəl", "?pf = pf"],
+        ["?Quelle", "fuente", "kvélə", "?qu = kv"],
+        ["Physik", "?física", "?fü<u>s</u>íik", "ph = f"],
+        ["Uhr", "?reloj", "uua", "?h muda"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        {"q": "La w alemana se pronuncia con los dientes sobre el labio.", "a": true},
+        {"q": "«Vater» empieza con el mismo sonido que «Wasser».", "a": false, "why": "Vater = <code>fáata</code> (f); Wasser = <code>vása</code> (v)"},
+        {"q": "En «Vase» y «Video» la v suena v.", "a": true},
+        {"q": "La j de «ja» suena como la jota de «jamón».", "a": false, "why": "suena y: <code>yaa</code>"},
+        {"q": "La h de «Haus» es muda, como en español.", "a": false, "why": "se oye: es un aliento, <code>haus</code>"},
+        {"q": "En «sehen» la h no se pronuncia.", "a": true},
+        {"q": "En «Apfel» se oyen la p y la f.", "a": true},
+        {"q": "«Thema» se pronuncia con la th inglesa de «think».", "a": false, "why": "th = t: <code>téema</code>"}
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "Escribe la palabra",
+      "title_de": "Schreib das Wort",
+      "icon": "🔤",
+      "es": "Escribe la palabra alemana. ¡Ojo con w, v, j, h y pf!",
+      "de": "Schreib das deutsche Wort.",
+      "items": [
+        {"q": "💧 agua", "a": "Wasser"},
+        {"q": "👨 padre", "a": "Vater"},
+        {"q": "4️⃣ cuatro", "a": "vier"},
+        {"q": "👍 sí", "a": "ja"},
+        {"q": "⏰ ahora", "a": "jetzt"},
+        {"q": "🏠 casa", "a": "Haus"},
+        {"q": "⌚ reloj", "a": "Uhr"},
+        {"q": "🍎 manzana", "a": "Apfel"},
+        {"q": "🐴 caballo", "a": "Pferd"},
+        {"q": "🛋️ cómodo", "a": "bequem"}
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige la pronunciación",
+      "title_de": "Korrigiere die Aussprache",
+      "icon": "🩹",
+      "es": "Cada pronunciación figurada tiene un fallo. Escríbela bien.",
+      "de": "Jede Aussprache hat einen Fehler. Korrigiere sie.",
+      "items": [
+        {"q": "Wasser → <code>bása</code>", "a": "vása"},
+        {"q": "Vater → <code>váata</code>", "a": "fáata"},
+        {"q": "jung → <code>jung</code> (con jota)", "a": "yung"},
+        {"q": "Hallo → <code>álo</code>", "a": "hálo"},
+        {"q": "Uhr → <code>huua</code>", "a": "uua"},
+        {"q": "Pferd → <code>feeat</code>", "a": "pfeeat"},
+        {"q": "Quelle → <code>kélə</code>", "a": "kvélə"},
+        {"q": "Vase → <code>fáa<u>s</u>ə</code>", "a": "váa<u>s</u>ə (palabra extranjera)"}
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez.",
+      "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        {"q": "Ein Wasser, bitte.", "say": "ain vása, bítə"},
+        {"q": "Warum?", "say": "varúm"},
+        {"q": "Vielen Dank!", "say": "fíilən dank"},
+        {"q": "Ja, jetzt!", "say": "yaa, yetst"},
+        {"q": "Hallo, Herr Weber!", "say": "hálo, her véeba"},
+        {"q": "Wir wohnen hier.", "say": "viia vóonən hiia"},
+        {"q": "Mein Vater hat vier Hunde.", "say": "main fáata hat fiia húndə"},
+        {"q": "Das ist doch Quatsch!", "say": "das ist doj kvach"}
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán (los sustantivos, con su artículo). Después dilo en voz alta.",
+      "de": "Übersetze ins Deutsche und sag es laut.",
+      "items": [
+        {"q": "el agua", "a": "das Wasser (<code>das vása</code>)"},
+        {"q": "el vino", "a": "der Wein (<code>deea vain</code>)"},
+        {"q": "el padre", "a": "der Vater (<code>deea fáata</code>)"},
+        {"q": "cuatro", "a": "vier (<code>fiia</code>)"},
+        {"q": "el año", "a": "das Jahr (<code>das yaa</code>)"},
+        {"q": "la casa", "a": "das Haus (<code>das haus</code>)"},
+        {"q": "el reloj", "a": "die Uhr (<code>dii uua</code>)"},
+        {"q": "la manzana", "a": "der Apfel (<code>deea ápfəl</code>)"},
+        {"q": "la cabeza", "a": "der Kopf (<code>deea kopf</code>)"},
+        {"q": "¿Por qué?", "a": "Warum? (<code>varúm</code>)"}
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de letras traicioneras",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 palabras. Dila en voz alta cada vez que encuentres una.",
+      "de": "Finde 10 Wörter.",
+      "words": ["Wasser", "Wein", "Vater", "vier", "jetzt", "Jahr", "Haus", "Hund", "Apfel", "Kopf"],
+      "clues": ["Wasser · agua", "Wein · vino", "Vater · padre", "vier · cuatro", "jetzt · ahora", "Jahr · año", "Haus · casa", "Hund · perro", "Apfel · manzana", "Kopf · cabeza"]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y caza las letras",
+      "title_de": "Lies und finde die Buchstaben",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Jonas hat Hunger",
+      "text": [
+        "Jonas wohnt in einer WG in Berlin. Heute ist Mittwoch. Jonas hat Hunger, aber im Kühlschrank ist nur Wasser.",
+        "Er geht zu Mehmet und kauft vier Äpfel und ein Brot. „Warum so viel?“, fragt Mehmet. „Mein Vater kommt jetzt!“, sagt Jonas."
+      ],
+      "items": [
+        {"q": "¿Qué hay en la nevera de Jonas?", "a": "Solo agua: Wasser (<code>vása</code>)."},
+        {"q": "¿Cuántas manzanas compra?", "a": "Cuatro: vier Äpfel (<code>fiia épfəl</code>)."},
+        {"q": "Escribe 3 palabras del texto con w que suena <code>v</code>.", "a": "wohnt, Mittwoch, Wasser, warum (tres cualesquiera)."},
+        {"q": "Escribe 2 palabras del texto con v que suena <code>f</code>.", "a": "vier, viel, Vater (dos cualesquiera)."},
+        {"q": "En «Jonas» la J suena como la jota de «jamón».", "tf": true, "a": false, "why": "suena y: <code>yóonas</code>"},
+        {"q": "En «geht» la h no se pronuncia.", "tf": true, "a": true}
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe 3 frases tuyas con palabras de esta ficha. Léelas en voz alta y grábate.",
+      "de": "Schreib drei Sätze und nimm dich auf.",
+      "items": [
+        {"q": "Pide algo de beber (Wasser, Wein…).", "lines": 2, "a": "Ej.: Ein Wasser, bitte."},
+        {"q": "Una frase con un número: vier, viel, vierzig…", "lines": 2, "a": "Ej.: Mein Vater hat vier Hunde."},
+        {"q": "Una frase con ja, jetzt o heute.", "lines": 2, "a": "Ej.: Ja, ich komme jetzt!"}
+      ]
+    }
+  ],
+  "checklist": [
+    {"es": "Digo la <b>w</b> con los dientes: <code>vása</code>, <code>vain</code> (¡no «bain»!).", "de": "Ich spreche W als /v/."},
+    {"es": "Sé que la <b>v</b> alemana suena f: <code>fáata</code>, <code>fiia</code>; y v en Vase o Video.", "de": "V klingt meist wie f."},
+    {"es": "Digo la <b>j</b> como y: <code>yaa</code>, <code>yetst</code>.", "de": "J klingt wie y."},
+    {"es": "Soplo la <b>h</b> del principio (Haus, Hallo) y callo la de después de vocal (sehen, Uhr).", "de": "Ich höre das H am Anfang. Nach Vokalen ist es stumm."},
+    {"es": "Pronuncio <b>pf</b> y <b>qu</b>: <code>ápfəl</code>, <code>bəkvéem</code>.", "de": "Ich kann pf und qu sagen."},
+    {"es": "No confundo Wein 🍷 con Bein 🦵 ni Haus 🏠 con aus.", "de": "Ich verwechsle Wein und Bein nicht."}
+  ]
+}

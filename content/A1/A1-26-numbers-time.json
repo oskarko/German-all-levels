@@ -1,0 +1,606 @@
+{
+  "id": "A1-26",
+  "level": "A1",
+  "kind": "grammar",
+  "title": "NÚMEROS <em>y</em> LA HORA",
+  "file_title": "Zahlen Uhrzeit Datum",
+  "subtitle": "Zahlen, Uhrzeit, Datum · números, hora y fecha",
+  "icon": "🕝",
+  "map": {
+    "center": "Del 21 al 99, <b>primero la unidad</b>: ein<b>und</b>zwanzig. Y <b>halb drei</b> son las <b>2:30</b>, no las 3:30.",
+    "listen": "Wie spät ist es?",
+    "nodes": [
+      { "title": "0-12, de memoria", "icon": "🔢", "color": "blue", "html": "null · eins · zwei · drei · vier · fünf · sechs · sieben · acht · neun · zehn · <b>elf</b> · <b>zwölf</b>", "after": "al teléfono: <b>zwo</b> = 2" },
+      { "title": "Al revés: 21-99", "icon": "🔄", "color": "orange", "html": "<b>ein</b>und<b>zwanzig</b> = 1 + 20", "after": "todo junto, unidad primero" },
+      { "title": "Precios", "icon": "💶", "color": "green", "rows": [["3,50 €", "drei Euro fünfzig"], ["0,99 €", "neunundneunzig Cent"]] },
+      { "title": "Hora oficial", "icon": "🚆", "color": "purple", "rows": [["14:30", "vierzehn Uhr dreißig"], ["8:05", "acht Uhr fünf"]], "after": "hora + Uhr + minutos" },
+      { "title": "¡Ojo con halb!", "icon": "⚠️", "color": "red", "items": ["halb drei = <b>2:30</b>", "Viertel nach zwei = 2:15", "Viertel vor drei = 2:45"] },
+      { "title": "Días y fechas", "icon": "📅", "color": "teal", "html": "Heute ist <b>der 3.</b> Mai.", "after": "der dritte Mai · días y meses: der" }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["halb drei = 3:30"],
+      "good": ["halb drei = <b>2:30</b>"],
+      "note": "halb mira a la hora siguiente: «media hora <em>hacia</em> las tres». Un despiste aquí y llegas una hora tarde."
+    },
+    "mini": {
+      "es": "Escribe en alemán:",
+      "de": "Schreib auf Deutsch.",
+      "items": [
+        { "q": "🔢 21 = ___", "a": "einundzwanzig" },
+        { "q": "🔢 16 = ___", "a": "sechzehn" },
+        { "q": "💶 2,50 € = zwei Euro ___", "a": "fünfzig" },
+        { "q": "🚆 14:30 = vierzehn Uhr ___", "a": "dreißig" },
+        { "q": "🕝 2:30 = Es ist ___ drei.", "a": "halb" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "Números para sobrevivir",
+      "title_de": "Zahlen zum Überleben",
+      "icon": "🔎",
+      "es": "Con números pagas en el Späti, das tu teléfono, dices tu edad y llegas a tiempo al tren. La buena noticia: el alemán construye los números como un Lego, con pocas piezas. La mala: dos trampas para hispanohablantes. Una, del 21 al 99 se dice <mark>primero la unidad</mark> («uno y veinte»). Dos, <mark>halb drei</mark> son las <b>2:30</b>. Vamos pieza a pieza.",
+      "de": "Zahlen brauchst du jeden Tag: Preise, Telefonnummern, Uhrzeit, Datum.",
+      "formula": ["21 = *ein* + und + *zwanzig*", "2:30 = *halb* drei"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Del 0 al 12: las piezas básicas",
+      "title_de": "Die Zahlen 0 bis 12",
+      "icon": "🔢",
+      "color": "blue",
+      "es": "Estos hay que aprenderlos de memoria, como en español «once» y «doce». Fíjate en <b>elf</b> (11) y <b>zwölf</b> (12): no se parecen a nada. Truco de teléfono: como <b>zwei</b> y <b>drei</b> suenan parecido, por teléfono o por megafonía se dice <mark>zwo</mark> en vez de zwei. Y «uno» al contar es <b>eins</b>, con -s.",
+      "de": "0-12 lernt man auswendig. Am Telefon sagt man oft zwo statt zwei.",
+      "formula": ["2 = *zwei* · al teléfono: *zwo*"],
+      "examples": [
+        { "de": "null, eins, zwei, drei", "say": "nul, ains, tsvai, drai", "es": "0, 1, 2, 3", "icon": "🔢" },
+        { "de": "sieben, acht, neun, zehn", "say": "<u>s</u>íibən, ajt, noin, tseen", "es": "7, 8, 9, 10", "icon": "✋" },
+        { "de": "elf, zwölf", "say": "elf, tsvölf", "es": "11, 12 (¡de memoria!)", "icon": "🧠" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Del 13 al 19: unidad + zehn",
+      "title_de": "13 bis 19: -zehn",
+      "icon": "➕",
+      "color": "orange",
+      "es": "Fácil: la unidad y después <b>zehn</b> (diez), todo junto: drei + zehn = <b>dreizehn</b>. Como en español «dieciséis», pero al revés. Dos números se ponen a dieta: <mark>sechzehn</mark> pierde la -s de sechs (<s>sechszehn</s>) y <mark>siebzehn</mark> pierde la -en de sieben (<s>siebenzehn</s>).",
+      "de": "Einer + zehn: dreizehn, vierzehn… Achtung: sechzehn, siebzehn.",
+      "formula": ["drei + *zehn* = dreizehn", "<s>sechszehn</s> → *sechzehn* · <s>siebenzehn</s> → *siebzehn*"],
+      "examples": [
+        { "de": "dreizehn · vierzehn", "say": "dráitseen · fírtseen", "es": "13 · 14", "icon": "🔢" },
+        { "de": "sechzehn", "say": "<u>s</u>éçtseen", "es": "16 (sin la -s de sechs)", "icon": "✂️" },
+        { "de": "siebzehn", "say": "<u>s</u>íiptseen", "es": "17 (sin el -en de sieben)", "icon": "✂️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Las decenas: -zig",
+      "title_de": "Die Zehner: -zig",
+      "icon": "🔟",
+      "color": "purple",
+      "es": "Las decenas acaban en <b>-zig</b> (se dice «tsiç»): vier<b>zig</b>, fünf<b>zig</b>, acht<b>zig</b>. Tres rebeldes: <b>zwanzig</b> (20, no «zweizig»), <mark>dreißig</mark> (30, con ß, la única con -ßig) y los mismos recortes de antes: <b>sechzig</b> y <b>siebzig</b>. 100 es <b>hundert</b>.",
+      "de": "Zehner enden auf -zig. Aber: zwanzig, dreißig, sechzig, siebzig.",
+      "formula": ["vier + *zig* = vierzig", "20 *zwanzig* · 30 *dreißig*"],
+      "examples": [
+        { "de": "zwanzig", "say": "tsvántsiç", "es": "20", "icon": "2️⃣" },
+        { "de": "dreißig", "say": "dráisiç", "es": "30 (¡con ß!)", "icon": "3️⃣" },
+        { "de": "sechzig · siebzig", "say": "<u>s</u>éçtsiç · <u>s</u>íiptsiç", "es": "60 · 70 (los mismos recortes)", "icon": "✂️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Del 21 al 99: ¡primero la unidad!",
+      "title_de": "21 bis 99: erst die Einer",
+      "icon": "🔄",
+      "color": "red",
+      "es": "Aquí está la gran trampa. El alemán dice <mark>«uno y veinte»</mark>: <b>einundzwanzig</b> (ein + und + zwanzig). Todo en una palabra, por larga que sea. Y eins pierde su -s: <s>einsundzwanzig</s>. Truco para entenderlos: espera a oír la decena antes de escribir y escribe las cifras <em>al revés</em>: oyes «fünf… und vierzig» → primero el 5 en las unidades, luego el 4 delante: 45.",
+      "de": "Erst die Einer, dann und, dann die Zehner: einundzwanzig, fünfundvierzig.",
+      "formula": ["*ein* + und + *zwanzig* = 21", "*fünf* + und + *vierzig* = 45"],
+      "examples": [
+        { "de": "einundzwanzig", "say": "áinuntsvantsiç", "es": "21 = 1 + 20", "icon": "🔄" },
+        { "de": "fünfundvierzig", "say": "fünfuntfirtsiç", "es": "45 = 5 + 40", "icon": "🔄" },
+        { "de": "achtundneunzig", "say": "ájtuntnointsiç", "es": "98 = 8 + 90", "icon": "🔄" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Cientos y miles",
+      "title_de": "Hunderter und Tausender",
+      "icon": "💯",
+      "color": "teal",
+      "es": "<b>hundert</b> (100) y <b>tausend</b> (1000) se pegan delante, como piezas de Lego: zwei<b>hundert</b>, drei<b>tausend</b>. Puedes decir hundert o einhundert, igual que tausend o eintausend. Después va el resto <mark>con la regla del revés</mark>: 365 = drei<b>hundert</b> + fünf<b>und</b>sechzig. Y sí: <b>todo junto</b>. En alemán, los números son trenes de mercancías.",
+      "de": "hundert, zweihundert… tausend. 365 = dreihundertfünfundsechzig.",
+      "formula": ["*drei* + hundert + *fünfundsechzig* = 365"],
+      "examples": [
+        { "de": "hundert · einhundert", "say": "húndat · áinhundat", "es": "100", "icon": "💯" },
+        { "de": "hundertzwanzig", "say": "húndattsvantsiç", "es": "120", "icon": "🔢" },
+        { "de": "dreihundertfünfundsechzig", "say": "dráihundatfünfunt<u>s</u>eçtsiç", "es": "365 (¡todo junto!)", "icon": "🚂" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Teléfonos y precios",
+      "title_de": "Telefonnummern und Preise",
+      "icon": "💶",
+      "color": "green",
+      "es": "<b>Teléfonos</b>: lo más claro es cifra a cifra (null, eins, sieben…), con <b>zwo</b> para el 2; muchos alemanes también los dicen de dos en dos. <b>Precios</b>: donde en España ves 3,50 €, se dice <mark>drei Euro fünfzig</mark>: euros, la palabra Euro y los céntimos. Ni «Komma» ni plural: <s>drei Euros</s>. Si no llega a un euro: <b>neunundneunzig Cent</b>. Para preguntar: <b>Was kostet</b>…? / <b>Wie viel kostet</b>…?",
+      "de": "3,50 € = drei Euro fünfzig. 0,99 € = neunundneunzig Cent. Nach Zahlen: Euro ohne Plural.",
+      "formula": ["3,50 € = *drei* Euro *fünfzig*", "0,99 € = *neunundneunzig* Cent"],
+      "examples": [
+        { "de": "Die Nummer ist null, drei, null, zwo, zwo…", "say": "dii núma ist nul, drai, nul, tsvoo, tsvoo…", "es": "El número es el 030 22…", "icon": "📞" },
+        { "de": "Das kostet drei Euro fünfzig.", "say": "das kóstət drai óiro fünftsiç", "es": "Cuesta 3,50 €.", "icon": "💶" },
+        { "de": "Das Wasser kostet neunundneunzig Cent.", "say": "das vása kóstət nóinuntnointsiç tsent", "es": "El agua cuesta 99 céntimos.", "icon": "💧" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · La hora oficial: 24 horas",
+      "title_de": "Die offizielle Uhrzeit",
+      "icon": "🚆",
+      "color": "purple",
+      "es": "Para preguntar: <b>Wie spät ist es?</b> o <b>Wie viel Uhr ist es?</b> Se contesta con <b>Es ist</b>… La hora oficial (trenes, radio, citas) usa las 24 horas y es facilísima: <mark>hora + Uhr + minutos</mark>. 14:30 = vierzehn Uhr dreißig. Trampa: la 1:00 es <b>ein Uhr</b> (<s>eins Uhr</s>). Otra: <b>die Uhr</b> es el reloj y la hora del reloj; una hora de duración es <b>eine Stunde</b>.",
+      "de": "Wie spät ist es? Es ist vierzehn Uhr dreißig. 1:00 = ein Uhr.",
+      "formula": ["14:30 = *vierzehn* Uhr *dreißig*", "1:00 = *ein* Uhr"],
+      "examples": [
+        { "de": "Wie spät ist es?", "say": "vii shpeet ist es?", "es": "¿Qué hora es?", "icon": "❓" },
+        { "de": "Es ist vierzehn Uhr dreißig.", "say": "es ist fírtseen uua dráisiç", "es": "Son las 14:30.", "icon": "🚆" },
+        { "de": "Es ist ein Uhr.", "say": "es ist ain uua", "es": "Es la una (1:00).", "icon": "🕐" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 8,
+      "title": "8 · La hora de la calle: Viertel y halb",
+      "title_de": "Die Uhrzeit im Alltag",
+      "icon": "⚠️",
+      "color": "red",
+      "es": "Entre amigos se usan las 12 horas, como en español: <b>nach</b> = «y», <b>vor</b> = «menos», <b>Viertel</b> = «cuarto». Hasta aquí, fácil. Ahora la gran trampa: <mark>halb drei = 2:30</mark>, «media hora hacia las tres». Y de ahí sale lo más raro: <b>fünf vor halb drei</b> = 2:25 (cinco minutos antes de las 2:30) y <b>fünf nach halb drei</b> = 2:35. <i>En el este y el sur de Alemania también oirás «viertel drei» (2:15) y «dreiviertel drei» (2:45).</i>",
+      "de": "Viertel nach zwei = 2:15. Halb drei = 2:30! Viertel vor drei = 2:45.",
+      "formula": ["2:30 = *halb* drei", "2:25 = fünf *vor halb* drei"],
+      "examples": [
+        { "de": "Es ist Viertel nach zwei.", "say": "es ist fírtəl naaj tsvai", "es": "Son las dos y cuarto (2:15).", "icon": "🕑" },
+        { "de": "Es ist halb drei.", "say": "es ist halp drai", "es": "Son las dos y media (2:30). ⚠️", "icon": "🕝" },
+        { "de": "Es ist Viertel vor drei.", "say": "es ist fírtəl fooa drai", "es": "Son las tres menos cuarto (2:45).", "icon": "🕞" },
+        { "de": "Es ist zehn nach zwei.", "say": "es ist tseen naaj tsvai", "es": "Son las dos y diez (2:10).", "icon": "🕑" },
+        { "de": "Es ist fünf vor halb drei.", "say": "es ist fünf fooa halp drai", "es": "Son las dos y veinticinco (2:25).", "icon": "🕝" },
+        { "de": "Es ist fünf nach halb drei.", "say": "es ist fünf naaj halp drai", "es": "Son las tres menos veinticinco (2:35).", "icon": "🕝" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 9,
+      "title": "9 · Días, meses y fechas",
+      "title_de": "Tage, Monate, Datum",
+      "icon": "📅",
+      "color": "teal",
+      "es": "Buena noticia: <mark>todos los días y todos los meses son der</mark>, y se parecen mucho al español (Mai, Juli, Oktober…). Para la fecha: <b>Heute ist der 3. Mai</b>. El <b>punto</b> tras el número significa «-ésimo» y se lee <b>der dritte</b>. Hasta el 19 se añade -te (zwei<b>te</b>, vier<b>te</b>), con rebeldes: <b>erste</b>, <b>dritte</b>, <b>siebte</b> y <b>achte</b> (una sola t). Desde el 20, -ste (zwanzig<b>ste</b>). «El lunes», «en mayo»… llevan preposición: eso, en → A1-27.",
+      "de": "Alle Tage und Monate sind maskulin. Heute ist der 3. (dritte) Mai.",
+      "formula": ["3. Mai = der *dritte* Mai", "1. · 3. · 7. = *erste* · *dritte* · *siebte*"],
+      "examples": [
+        { "de": "Heute ist Montag.", "say": "hóitə ist móontaak", "es": "Hoy es lunes.", "icon": "📅" },
+        { "de": "Heute ist der 3. (dritte) Mai.", "say": "hóitə ist deea drítə mai", "es": "Hoy es 3 de mayo.", "icon": "🌷" },
+        { "de": "Heute ist der 1. (erste) Januar.", "say": "hóitə ist deea éeastə yánuaa", "es": "Hoy es 1 de enero.", "icon": "🎆" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Del 1 al 99: tu tablero de Lego",
+      "title_de": "Die Zahlen auf einen Blick",
+      "icon": "🧱",
+      "head": ["Base", "1-9", "11-19 (-zehn)", "decenas (-zig)"],
+      "rows": [
+        ["1", "eins", "elf (11)", "zehn (10)"],
+        ["2", "zwei", "zwölf (12)", "<em>zwanzig</em>"],
+        ["3", "drei", "dreizehn", "<em>dreißig</em>"],
+        ["4", "vier", "vierzehn", "vierzig"],
+        ["5", "fünf", "fünfzehn", "fünfzig"],
+        ["6", "sechs", "<em>sechzehn</em>", "<em>sechzig</em>"],
+        ["7", "sieben", "<em>siebzehn</em>", "<em>siebzig</em>"],
+        ["8", "acht", "achtzehn", "achtzig"],
+        ["9", "neun", "neunzehn", "neunzig"]
+      ],
+      "note": "En rojo, los rebeldes. Para el resto: unidad + und + decena, todo junto: 34 = vierunddreißig, 76 = sechsundsiebzig, 99 = neunundneunzig.",
+      "note_de": "Einer + und + Zehner: vierunddreißig, sechsundsiebzig."
+    },
+    {
+      "t": "table",
+      "title": "La hora: oficial y de la calle",
+      "title_de": "Offiziell und im Alltag",
+      "icon": "🕝",
+      "head": ["Reloj", "oficial", "en la calle"],
+      "rows": [
+        ["14:00", "vierzehn Uhr", "zwei (Uhr)"],
+        ["14:05", "vierzehn Uhr fünf", "fünf nach zwei"],
+        ["14:10", "vierzehn Uhr zehn", "zehn nach zwei"],
+        ["14:15", "vierzehn Uhr fünfzehn", "Viertel nach zwei"],
+        ["14:20", "vierzehn Uhr zwanzig", "zwanzig nach zwei"],
+        ["14:25", "vierzehn Uhr fünfundzwanzig", "<em>fünf vor halb drei</em>"],
+        ["14:30", "vierzehn Uhr dreißig", "<em>halb drei</em>"],
+        ["14:35", "vierzehn Uhr fünfunddreißig", "<em>fünf nach halb drei</em>"],
+        ["14:40", "vierzehn Uhr vierzig", "zwanzig vor drei"],
+        ["14:45", "vierzehn Uhr fünfundvierzig", "Viertel vor drei"],
+        ["14:50", "vierzehn Uhr fünfzig", "zehn vor drei"]
+      ],
+      "note": "De :25 a :35, todo gira alrededor de halb. Para 14:20 y 14:40 también oirás «zehn vor halb drei» y «zehn nach halb drei».",
+      "note_de": "Zwischen :25 und :35 denkt man an halb."
+    },
+    {
+      "t": "vocab",
+      "title": "La semana",
+      "title_de": "Die Woche",
+      "icon": "🗓️",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Montag</der>, -e", "es": "el lunes", "icon": "😩", "say": "deea móontaak" },
+        { "de": "<der>der Dienstag</der>, -e", "es": "el martes", "icon": "💼", "say": "deea díinstaak" },
+        { "de": "<der>der Mittwoch</der>, -e", "es": "el miércoles", "icon": "🐪", "say": "deea mítvoj" },
+        { "de": "<der>der Donnerstag</der>, -e", "es": "el jueves", "icon": "⚡", "say": "deea dónastaak" },
+        { "de": "<der>der Freitag</der>, -e", "es": "el viernes", "icon": "🍻", "say": "deea fráitaak" },
+        { "de": "<der>der Samstag</der>, -e", "es": "el sábado", "icon": "🛒", "say": "deea <u>s</u>ámstaak" },
+        { "de": "<der>der Sonntag</der>, -e", "es": "el domingo", "icon": "☀️", "say": "deea <u>s</u>óntaak" },
+        { "de": "<das>das Wochenende</das>, -n", "es": "el fin de semana", "icon": "🎉", "say": "das vójənendə" },
+        { "de": "<der>der Tag</der>, -e", "es": "el día", "icon": "📆", "say": "deea taak" },
+        { "de": "<die>die Woche</die>, -n", "es": "la semana", "icon": "🗓️", "say": "dii vójə" },
+        { "de": "heute", "es": "hoy", "icon": "👉", "say": "hóitə" },
+        { "de": "morgen", "es": "mañana", "icon": "⏭️", "say": "mórgən" }
+      ]
+    },
+    {
+      "t": "vocab",
+      "title": "Los meses (todos der)",
+      "title_de": "Die Monate",
+      "icon": "📅",
+      "wide": true,
+      "cols": 4,
+      "items": [
+        { "de": "<der>der Januar</der>", "es": "enero", "icon": "❄️", "say": "deea yánuaa" },
+        { "de": "<der>der Februar</der>", "es": "febrero", "icon": "🎭", "say": "deea féebruaa" },
+        { "de": "<der>der März</der>", "es": "marzo", "icon": "🌱", "say": "deea merts" },
+        { "de": "<der>der April</der>", "es": "abril", "icon": "🌦️", "say": "deea apríl" },
+        { "de": "<der>der Mai</der>", "es": "mayo", "icon": "🌷", "say": "deea mai" },
+        { "de": "<der>der Juni</der>", "es": "junio", "icon": "🍓", "say": "deea yúuni" },
+        { "de": "<der>der Juli</der>", "es": "julio", "icon": "🏖️", "say": "deea yúuli" },
+        { "de": "<der>der August</der>", "es": "agosto", "icon": "🌞", "say": "deea augúst" },
+        { "de": "<der>der September</der>", "es": "septiembre", "icon": "🍂", "say": "deea <u>s</u>eptémba" },
+        { "de": "<der>der Oktober</der>", "es": "octubre", "icon": "🍺", "say": "deea októoba" },
+        { "de": "<der>der November</der>", "es": "noviembre", "icon": "🌧️", "say": "deea novémba" },
+        { "de": "<der>der Dezember</der>", "es": "diciembre", "icon": "🎄", "say": "deea detsémba" }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Wie spät ist es? – Es ist halb neun.", "say": "vii shpeet ist es? es ist halp noin", "es": "¿Qué hora es? – Las ocho y media.", "icon": "🕣" },
+        { "de": "Was kostet das Brötchen? – Fünfzig Cent.", "say": "vas kóstət das bröötçən? fünftsiç tsent", "es": "¿Cuánto cuesta el panecillo? – 50 céntimos.", "icon": "🥐" },
+        { "de": "Meine Nummer ist null, eins, fünf, zwo, drei, acht…", "say": "máinə núma ist nul, ains, fünf, tsvoo, drai, ajt…", "es": "Mi número es el 0152 38…", "icon": "📱" },
+        { "de": "Jonas ist vierundzwanzig Jahre alt.", "say": "yóonas ist fíiauntsvantsiç yáarə alt", "es": "Jonas tiene 24 años.", "icon": "🎂" },
+        { "de": "Es ist Viertel vor acht. Ich bin spät dran!", "say": "es ist fírtəl fooa ajt. iç bin shpeet dran!", "es": "¡Son las ocho menos cuarto! ¡Llego tarde!", "icon": "🏃" },
+        { "de": "Heute ist Freitag, der dreizehnte!", "say": "hóitə ist fráitaak, deea dráitseentə!", "es": "¡Hoy es viernes 13!", "icon": "🐈‍⬛" },
+        { "de": "Die Miete kostet achthundertfünfzig Euro.", "say": "dii míitə kóstət ájthundatfünftsiç óiro", "es": "El alquiler cuesta 850 euros.", "icon": "🏠" },
+        { "de": "Herr Weber hat heute Geburtstag. Er ist sechzig!", "say": "her véeba hat hóitə gəbúuatstaak. eea ist <u>s</u>éçtsiç!", "es": "El señor Weber cumple años hoy. ¡Tiene sesenta!", "icon": "🎉" },
+        { "de": "Eine Woche hat sieben Tage.", "say": "áinə vójə hat <u>s</u>íibən táagə", "es": "Una semana tiene siete días.", "icon": "🗓️" },
+        { "de": "Ein Jahr hat zwölf Monate.", "say": "ain yaar hat tsvölf móonatə", "es": "Un año tiene doce meses.", "icon": "📅" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "items": [
+        { "bad": "zwanzigeins", "good": "<b>einundzwanzig</b>", "why": "Primero la unidad, luego und, luego la decena.", "why_de": "Erst die Einer: einundzwanzig." },
+        { "bad": "einsundzwanzig", "good": "<b>einundzwanzig</b>", "why": "En los números compuestos, eins pierde la -s.", "why_de": "ein-, nicht eins-." },
+        { "bad": "sechszehn · siebenzehn", "good": "<b>sechzehn</b> · <b>siebzehn</b>", "why": "16 y 17 se recortan. Igual 60 y 70: sechzig, siebzig.", "why_de": "sechzehn, siebzehn, sechzig, siebzig." },
+        { "bad": "dreizig", "good": "<b>dreißig</b>", "why": "El 30 es el único con ß.", "why_de": "30 = dreißig." },
+        { "bad": "halb drei = 3:30", "good": "halb drei = <b>2:30</b>", "why": "halb mira a la hora siguiente: media hora hacia las tres.", "why_de": "halb drei = 2:30." },
+        { "bad": "Es ist eins Uhr.", "good": "Es ist <b>ein</b> Uhr. (o: Es ist eins.)", "why": "Delante de Uhr, ein. Sin Uhr, eins.", "why_de": "ein Uhr, aber: Es ist eins." },
+        { "bad": "drei Komma fünfzig Euro", "good": "drei <b>Euro</b> fünfzig", "why": "Precios: euros + Euro + céntimos, sin «Komma».", "why_de": "3,50 € = drei Euro fünfzig." },
+        { "bad": "zwei Euros", "good": "zwei <b>Euro</b>", "why": "Euro y Cent no hacen plural con números.", "why_de": "zwei Euro, zehn Cent." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "En el Späti de Mehmet",
+      "title_de": "Im Späti",
+      "lines": [
+        { "who": "Tú", "de": "Hallo Mehmet! Was kostet der Kaffee?", "say": "hálo méemet! vas kóstət deea káfe?", "es": "¡Hola, Mehmet! ¿Cuánto cuesta el café?" },
+        { "who": "Mehmet", "de": "Ein Euro achtzig.", "say": "ain óiro ájtsiç", "es": "Un euro ochenta." },
+        { "who": "Tú", "de": "Und das Wasser?", "say": "unt das vása?", "es": "¿Y el agua?" },
+        { "who": "Mehmet", "de": "Neunundneunzig Cent. Zusammen zwei Euro neunundsiebzig.", "say": "nóinuntnointsiç tsent. tsu<u>s</u>ámən tsvai óiro nóinuntsiiptsiç", "es": "99 céntimos. En total, 2,79 €." },
+        { "who": "Tú", "de": "Hier sind drei Euro. Wie spät ist es?", "say": "hiia <u>s</u>int drai óiro. vii shpeet ist es?", "es": "Aquí tienes tres euros. ¿Qué hora es?" },
+        { "who": "Mehmet", "de": "Es ist Viertel vor acht. Und einundzwanzig Cent zurück.", "say": "es ist fírtəl fooa ajt. unt áinuntsvantsiç tsent tsurük", "es": "Las ocho menos cuarto. Y 21 céntimos de vuelta." },
+        { "who": "Tú", "de": "Oh! Ich muss gehen. Tschüss!", "say": "oo! iç mus guéeən. chüs!", "es": "¡Uy! Me tengo que ir. ¡Adiós!" },
+        { "who": "Mehmet", "de": "Tschüss! Bis morgen!", "say": "chüs! bis mórgən!", "es": "¡Adiós! ¡Hasta mañana!" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "El reloj de la media",
+      "title_de": "Die halbe Stunde",
+      "es": "Para <b>halb</b>, imagina que la hora siguiente es un tren que llega 🚆: a las 2:30 ya vas <em>a mitad de camino hacia las tres</em>, así que es <b>halb drei</b>. Para los números del 21 al 99, piensa en el alemán como en el que lee el número <b>de derecha a izquierda</b>: 47 → primero el 7 (sieben), luego el 4 (vierzig): <b>siebenundvierzig</b>. Y si un alemán te cita «halb acht», apúntalo en el móvil como 7:30, no como 8:30 😉.",
+      "de": "halb drei = 2:30: die halbe Stunde bis drei. 47 = siebenundvierzig."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "match",
+      "title": "Une cifra y palabra",
+      "title_de": "Verbinde Zahl und Wort",
+      "icon": "🔗",
+      "es": "Une cada cifra con su número. ¡Cuidado con las parejas parecidas!",
+      "de": "Verbinde.",
+      "pairs": [
+        ["13", "dreizehn"],
+        ["30", "dreißig"],
+        ["16", "sechzehn"],
+        ["60", "sechzig"],
+        ["17", "siebzehn"],
+        ["70", "siebzig"],
+        ["45", "fünfundvierzig"],
+        ["54", "vierundfünfzig"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "Rodea el número bien escrito",
+      "title_de": "Kreise die richtige Zahl ein",
+      "icon": "⭕",
+      "es": "Rodea la forma correcta.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "16 = [sechszehn|sechzehn|sechzig]", "a": "sechzehn" },
+        { "q": "17 = [siebzehn|siebenzehn|siebzig]", "a": "siebzehn" },
+        { "q": "30 = [dreizig|dreißig|dreizehn]", "a": "dreißig" },
+        { "q": "21 = [zwanzigeins|einundzwanzig|einsundzwanzig]", "a": "einundzwanzig" },
+        { "q": "60 = [sechzig|sechszig|sechzehn]", "a": "sechzig" },
+        { "q": "45 = [vierundfünfzig|fünfundvierzig|vierzigfünf]", "a": "fünfundvierzig" },
+        { "q": "12 = [zwölf|zweizehn|elf]", "a": "zwölf" },
+        { "q": "70 = [siebzig|siebenzig|siebzehn]", "a": "siebzig" },
+        { "q": "100 = [hundert|tausend|zehnzig]", "a": "hundert" },
+        { "q": "99 = [neunzigneun|neunundneunzig|neunzehn]", "a": "neunundneunzig" }
+      ]
+    },
+    {
+      "t": "spell",
+      "title": "Escribe el número en letras",
+      "title_de": "Schreib die Zahl als Wort",
+      "icon": "🔤",
+      "es": "Escribe el número con letras, todo junto.",
+      "de": "Schreib die Zahl in Buchstaben.",
+      "items": [
+        { "q": "🔢 13", "a": "dreizehn" },
+        { "q": "🔢 16", "a": "sechzehn" },
+        { "q": "🔢 17", "a": "siebzehn" },
+        { "q": "🔢 30", "a": "dreißig" },
+        { "q": "🔢 21", "a": "einundzwanzig" },
+        { "q": "🔢 48", "a": "achtundvierzig" },
+        { "q": "🔢 67", "a": "siebenundsechzig" },
+        { "q": "🔢 100", "a": "hundert" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Qué hora es?",
+      "title_de": "Wie spät ist es?",
+      "icon": "🗂️",
+      "es": "Escribe cada hora en la columna de su reloj.",
+      "de": "Sortiere die Uhrzeiten.",
+      "cats": [
+        { "name": "🕑 2:15 / 14:15", "words": ["Viertel nach zwei", "vierzehn Uhr fünfzehn", "zwei Uhr fünfzehn"] },
+        { "name": "🕝 2:30 / 14:30", "words": ["halb drei", "vierzehn Uhr dreißig", "zwei Uhr dreißig"] },
+        { "name": "🕞 2:45 / 14:45", "words": ["Viertel vor drei", "vierzehn Uhr fünfundvierzig", "zwei Uhr fünfundvierzig"] }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "La hora de la calle",
+      "title_de": "Die Uhrzeit im Alltag",
+      "icon": "🕰️",
+      "es": "Completa con una palabra: halb, Viertel, nach, vor o la hora.",
+      "de": "Ergänze ein Wort.",
+      "items": [
+        { "q": "8:30 → Es ist ___ neun.", "a": "halb" },
+        { "q": "7:15 → Es ist ___ nach sieben.", "a": "Viertel" },
+        { "q": "4:45 → Es ist Viertel ___ fünf.", "a": "vor" },
+        { "q": "10:20 → Es ist zwanzig ___ zehn.", "a": "nach" },
+        { "q": "6:30 → Es ist halb ___.", "a": "sieben" },
+        { "q": "11:25 → Es ist fünf vor halb ___.", "a": "zwölf" },
+        { "q": "3:35 → Es ist fünf nach ___ vier.", "a": "halb" },
+        { "q": "12:45 → Es ist Viertel vor ___.", "a": "eins" },
+        { "q": "9:50 → Es ist zehn vor ___.", "a": "zehn" },
+        { "q": "1:00 → Es ist ___ Uhr.", "a": "ein" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Oficial y de la calle",
+      "title_de": "Offiziell und im Alltag",
+      "icon": "📋",
+      "es": "Completa la tabla. En la columna «en la calle», usa Viertel o halb.",
+      "de": "Ergänze die Tabelle.",
+      "head": ["Reloj", "oficial", "en la calle"],
+      "rows": [
+        ["07:15", "sieben Uhr fünfzehn", "?Viertel nach sieben"],
+        ["19:30", "?neunzehn Uhr dreißig", "halb acht"],
+        ["08:45", "?acht Uhr fünfundvierzig", "?Viertel vor neun"],
+        ["12:30", "?zwölf Uhr dreißig", "?halb eins"],
+        ["16:15", "?sechzehn Uhr fünfzehn", "Viertel nach vier"],
+        ["21:45", "?einundzwanzig Uhr fünfundvierzig", "?Viertel vor zehn"],
+        ["10:30", "zehn Uhr dreißig", "?halb elf"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Qué marca el reloj?",
+      "title_de": "Welche Uhrzeit?",
+      "icon": "⏰",
+      "es": "Rodea la hora correcta. ¡Cuidado con halb!",
+      "de": "Kreise die richtige Uhrzeit ein.",
+      "items": [
+        { "q": "halb fünf = [4:30|5:30]", "a": "4:30" },
+        { "q": "Viertel nach acht = [7:45|8:15]", "a": "8:15" },
+        { "q": "Viertel vor zwölf = [11:45|12:15]", "a": "11:45" },
+        { "q": "fünf vor halb zehn = [9:25|9:35|10:25]", "a": "9:25" },
+        { "q": "zehn nach drei = [2:50|3:10]", "a": "3:10" },
+        { "q": "zwanzig vor sieben = [6:40|7:20]", "a": "6:40" },
+        { "q": "halb eins = [12:30|1:30]", "a": "12:30" },
+        { "q": "achtzehn Uhr zwanzig = [6:20 de la mañana|6:20 de la tarde]", "a": "6:20 de la tarde" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Dilo en palabras",
+      "title_de": "Sag es in Worten",
+      "icon": "💶",
+      "es": "Escribe los precios y los números como se dicen.",
+      "de": "Schreib die Preise und Zahlen in Worten.",
+      "items": [
+        { "q": "2,50 €", "a": "zwei Euro fünfzig" },
+        { "q": "0,80 €", "a": "achtzig Cent" },
+        { "q": "1,99 €", "a": "ein Euro neunundneunzig" },
+        { "q": "12,00 €", "a": "zwölf Euro" },
+        { "q": "35,40 €", "a": "fünfunddreißig Euro vierzig" },
+        { "q": "100 €", "a": "hundert Euro (o: einhundert Euro)" },
+        { "q": "Bus 48", "a": "Bus achtundvierzig" },
+        { "q": "365 Tage", "a": "dreihundertfünfundsechzig Tage" }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La mayúscula te dice qué palabra va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "spät / Wie / es / ist / ?", "a": "Wie spät ist es?" },
+        { "q": "halb / Es / drei / ist", "a": "Es ist halb drei." },
+        { "q": "kostet / Das / Euro / fünfzig / drei", "a": "Das kostet drei Euro fünfzig." },
+        { "q": "ist / Heute / Montag", "a": "Heute ist Montag." },
+        { "q": "der / Heute / dritte / ist / Mai", "a": "Heute ist der dritte Mai." },
+        { "q": "Uhr / Es / dreißig / ist / vierzehn", "a": "Es ist vierzehn Uhr dreißig." },
+        { "q": "viel / Wie / kostet / das / ?", "a": "Wie viel kostet das?" },
+        { "q": "Nummer / ist / Wie / deine / ?", "a": "Wie ist deine Nummer?" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "⚖️",
+      "es": "Marca V o F. Si es falso, piensa por qué.",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "Del 21 al 99, en alemán se dice primero la unidad.", "a": true },
+        { "q": "«halb drei» son las 3:30.", "a": false, "why": "son las 2:30" },
+        { "q": "16 se escribe sechzehn, sin la -s de sechs.", "a": true },
+        { "q": "Todos los días de la semana y los meses son der.", "a": true },
+        { "q": "«Viertel vor drei» son las 3:15.", "a": false, "why": "son las 2:45" },
+        { "q": "Por teléfono se dice a menudo zwo en vez de zwei.", "a": true },
+        { "q": "La 1:00 es «eins Uhr».", "a": false, "why": "ein Uhr (o: Es ist eins.)" },
+        { "q": "En «der 3. Mai», el punto indica que se lee «der dritte».", "a": true }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Caza el error",
+      "title_de": "Finde den Fehler",
+      "icon": "🔍",
+      "es": "Cada frase tiene UN error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+      "items": [
+        { "q": "Das kostet drei Komma fünfzig Euro.", "a": "Das kostet drei Euro fünfzig." },
+        { "q": "Ich bin sechszehn Jahre alt.", "a": "Ich bin sechzehn Jahre alt." },
+        { "q": "Es ist eins Uhr.", "a": "Es ist ein Uhr." },
+        { "q": "Ich wohne in Zimmer zwanzigvier.", "a": "Ich wohne in Zimmer vierundzwanzig." },
+        { "q": "Heute ist die erste Mai.", "a": "Heute ist der erste Mai." },
+        { "q": "Wie spät es ist?", "a": "Wie spät ist es?" },
+        { "q": "Die Pizza kostet dreizig Euro.", "a": "Die Pizza kostet dreißig Euro." },
+        { "q": "Siebenzehn Leute kommen.", "a": "Siebzehn Leute kommen." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze ins Deutsche",
+      "icon": "🌍",
+      "es": "Traduce. Los números, en letras.",
+      "de": "Übersetze ins Deutsche.",
+      "items": [
+        { "q": "¿Qué hora es?", "a": "Wie spät ist es? (o: Wie viel Uhr ist es?)" },
+        { "q": "Son las dos y media. <i>(de la calle)</i>", "a": "Es ist halb drei." },
+        { "q": "Son las ocho y cuarto. <i>(de la calle)</i>", "a": "Es ist Viertel nach acht." },
+        { "q": "El café cuesta 2,50 €.", "a": "Der Kaffee kostet zwei Euro fünfzig." },
+        { "q": "Hoy es viernes.", "a": "Heute ist Freitag." },
+        { "q": "Hoy es 1 de mayo.", "a": "Heute ist der erste Mai." },
+        { "q": "Tengo 35 años.", "a": "Ich bin fünfunddreißig (Jahre alt)." },
+        { "q": "¿Cuánto cuesta esto?", "a": "Wie viel kostet das? (o: Was kostet das?)" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y contesta",
+      "title_de": "Lies und antworte",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta. Después marca V o F y contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Ein Dienstag",
+      "text": [
+        "Heute ist Dienstag, der zwölfte März. Es ist halb sieben. Lena trinkt einen Kaffee und isst ein Brötchen.",
+        "Im Büro sagt Herr Weber: „Das Meeting ist heute. Beginn: vierzehn Uhr dreißig.“ Lena schreibt in ihr Handy: 14:30.",
+        "Mittags kauft Lena bei Mehmet einen Döner. Er kostet sechs Euro fünfzig. Sie bezahlt mit zehn Euro. Zurück bekommt sie drei Euro fünfzig."
+      ],
+      "items": [
+        { "q": "Hoy es martes 12 de marzo.", "tf": true, "a": true },
+        { "q": "Lena desayuna a las 7:30.", "tf": true, "a": false, "why": "halb sieben = 6:30" },
+        { "q": "La reunión es a las 14:30.", "tf": true, "a": true },
+        { "q": "¿Cuánto cuesta el döner? Escríbelo en alemán.", "a": "6,50 €: sechs Euro fünfzig." },
+        { "q": "¿Cuánto le devuelven a Lena?", "a": "3,50 € (drei Euro fünfzig)." },
+        { "q": "Di «halb sieben» con la hora oficial.", "a": "sechs Uhr dreißig" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de días y meses",
+      "title_de": "Tage und Monate",
+      "icon": "🔎",
+      "es": "Busca las 10 palabras. Con cada una, di en voz alta «Heute ist…».",
+      "de": "Finde die 10 Wörter.",
+      "words": ["montag", "dienstag", "mittwoch", "donnerstag", "freitag", "samstag", "sonntag", "januar", "mai", "juli"],
+      "clues": ["Montag · lunes", "Dienstag · martes", "Mittwoch · miércoles", "Donnerstag · jueves", "Freitag · viernes", "Samstag · sábado", "Sonntag · domingo", "Januar · enero", "Mai · mayo", "Juli · julio"]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "✍️",
+      "es": "Escribe sobre ti. Los números, en letras.",
+      "de": "Schreib über dich.",
+      "items": [
+        { "q": "¿Cuántos años tienes? ¿Cuál es tu número de teléfono? (inventa uno)", "lines": 2, "a": "Ej.: Ich bin zweiunddreißig Jahre alt. Meine Nummer ist null, eins, sieben, zwo, vier, acht." },
+        { "q": "¿Qué día es hoy y qué hora es? Dila de las dos maneras.", "lines": 2, "a": "Ej.: Heute ist Mittwoch, der vierte Juni. Es ist sechzehn Uhr fünfzehn, also Viertel nach vier." },
+        { "q": "¿Cuánto cuestan en tu ciudad un café y una cerveza?", "lines": 2, "a": "Ej.: Ein Kaffee kostet ein Euro sechzig. Ein Bier kostet zwei Euro fünfzig." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Cuento del 0 al 20 sin pensar (y uso zwo al teléfono).", "de": "Ich kann von 0 bis 20 zählen." },
+    { "es": "Digo del 21 al 999 con la unidad primero: einundzwanzig, dreihundertfünfundsechzig.", "de": "Ich kann große Zahlen sagen." },
+    { "es": "Digo precios y teléfonos: drei Euro fünfzig, null, eins, sieben…", "de": "Ich kann Preise und Telefonnummern sagen." },
+    { "es": "Pregunto y digo la hora oficial: Wie spät ist es? Es ist vierzehn Uhr dreißig.", "de": "Ich kann die offizielle Uhrzeit sagen." },
+    { "es": "Entiendo la hora de la calle: halb drei = 2:30, Viertel nach, Viertel vor.", "de": "Ich verstehe halb, Viertel nach, Viertel vor." },
+    { "es": "Sé los días, los meses y digo la fecha: Heute ist der dritte Mai.", "de": "Ich kann das Datum sagen." }
+  ]
+}

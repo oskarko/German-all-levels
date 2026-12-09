@@ -1,0 +1,614 @@
+{
+  "id": "B1-04",
+  "level": "B1",
+  "kind": "grammar",
+  "title": "EL <em>PRÄTERITUM</em>",
+  "file_title": "El Präteritum",
+  "subtitle": "Das Präteritum · el pasado para contar y escribir",
+  "icon": "📜",
+  "map": {
+    "center": "Para <b>escribir</b> y <b>narrar</b>: cuentos, noticias, novelas. Una sola palabra: <b>ging</b>, <b>machte</b>, <b>dachte</b>.",
+    "listen": "es war einmal",
+    "nodes": [
+      {
+        "title": "Regulares: + te",
+        "icon": "🧩",
+        "color": "blue",
+        "rows": [["machen", "ich <b>machte</b>"], ["wohnen", "ich <b>wohnte</b>"], ["arbeiten", "ich <b>arbeitete</b>"]],
+        "after": "raíz + <b>te</b> (tras -t/-d: <b>ete</b>)"
+      },
+      {
+        "title": "Irregulares: otra vocal",
+        "icon": "🔀",
+        "color": "red",
+        "rows": [["gehen", "<b>ging</b>"], ["kommen", "<b>kam</b>"], ["schreiben", "<b>schrieb</b>"]],
+        "after": "sin -te: se aprenden de memoria"
+      },
+      {
+        "title": "Mixtos: vocal + te",
+        "icon": "🧪",
+        "color": "purple",
+        "rows": [["denken", "<b>dachte</b>"], ["bringen", "<b>brachte</b>"], ["wissen", "<b>wusste</b>"], ["kennen", "<b>kannte</b>"]]
+      },
+      {
+        "title": "Terminaciones",
+        "icon": "🔚",
+        "color": "orange",
+        "items": ["ich ging = er ging (sin -t)", "du ging<b>st</b> · ihr ging<b>t</b>", "wir ging<b>en</b> · sie ging<b>en</b>"]
+      },
+      {
+        "title": "¿Cuándo?",
+        "icon": "🤔",
+        "color": "teal",
+        "items": ["📖 escrito: Präteritum", "🗣️ hablado: Perfekt (→ A2-04)", "war, hatte, konnte: siempre (→ A2-11)"]
+      },
+      {
+        "title": "Es war einmal…",
+        "icon": "👑",
+        "color": "green",
+        "html": "Es <b>war</b> einmal ein König. Er <b>hatte</b> drei Töchter. Eines Tages <b>kam</b> ein Drache…",
+        "art": "🐉"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Er <s>gehte</s> nach Hause."],
+      "good": ["Er <b>ging</b> nach Hause. ✅"],
+      "note": "Los irregulares no llevan -te: cambian la vocal, como «hago → hice»."
+    },
+    "mini": {
+      "es": "Escribe el Präteritum:",
+      "de": "Schreib das Präteritum.",
+      "items": [
+        { "q": "🚶 gehen → er ____", "a": "ging" },
+        { "q": "📝 schreiben → ich ____", "a": "schrieb" },
+        { "q": "💭 denken → wir ____", "a": "dachten" },
+        { "q": "💼 arbeiten → sie (ella) ____", "a": "arbeitete" },
+        { "q": "🔎 finden → wir ____", "a": "fanden" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el Präteritum?",
+      "title_de": "Was ist das Präteritum?",
+      "icon": "🔎",
+      "es": "Es el <b>pasado de una sola palabra</b>: <i>ich ging</i> = «fui» o «iba». Ya conoces <b>war</b>, <b>hatte</b> y <b>konnte</b> (→ A2-11); ahora toca el resto de verbos. Es el pasado de los <mark>libros, cuentos y noticias</mark>. Al hablar, los alemanes prefieren el Perfekt (<i>ich bin gegangen</i>, → A2-04). Ojo: el alemán no distingue «fui» de «iba»: las dos son <b>ging</b>.",
+      "de": "Das Präteritum ist die Vergangenheit der geschriebenen Sprache: Märchen, Romane, Nachrichten.",
+      "formula": ["🗣️ Ich *bin* nach Hause *gegangen*. → hablado", "📖 Ich *ging* nach Hause. → escrito"]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · Regulares: raíz + te",
+      "title_de": "Regelmäßige Verben: Stamm + te",
+      "icon": "🧩",
+      "es": "La <b>raíz</b> es el verbo sin <b>-en</b>: machen → <b>mach-</b>. Añade <b>-te</b> y la terminación de la persona. <mark>ich y er/sie/es son iguales</mark> y no llevan nada más: <i>ich machte, er machte</i>. Igual que los modales que ya conoces: <i>ich wollte</i>.",
+      "de": "Regelmäßige Verben: Stamm + te + Endung. Die ich- und die er-Form sind gleich.",
+      "formula": ["mach + *te* → ich/er machte", "mach + *te* + *n* → wir/sie machten"],
+      "examples": [
+        { "de": "Jonas kaufte ein neues Fahrrad.", "es": "Jonas se compró una bici nueva.", "icon": "🚲" },
+        { "de": "Wir wohnten zwei Jahre in Madrid.", "es": "Vivimos dos años en Madrid.", "icon": "🏙️" },
+        { "de": "Herr Weber sagte kein Wort.", "es": "El señor Weber no dijo ni una palabra.", "icon": "🤐" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Raíz en -t o -d: + ete",
+      "title_de": "Stamm auf -t/-d: + ete",
+      "icon": "🗣️",
+      "es": "Si la raíz acaba en <b>-t</b> o <b>-d</b> (arbeit-, wart-, red-), <i>arbeitte</i> sería imposible de pronunciar: mete una <b>e</b> → <b>arbeitete</b>. Lo mismo con <b>-m/-n tras consonante</b>: öffnen → <b>öffnete</b>, regnen → <b>regnete</b>, atmen → <b>atmete</b>. Pero tras l o r no hace falta: lernen → <b>lernte</b>.",
+      "de": "Endet der Stamm auf -t, -d oder Konsonant + m/n, kommt ein -e- dazu: arbeitete, öffnete.",
+      "formula": ["arbeit + *ete* → arbeitete", "red + *ete* → redete", "öffn + *ete* → öffnete"],
+      "examples": [
+        { "de": "Lena arbeitete bis acht Uhr.", "es": "Lena trabajó hasta las ocho.", "icon": "💻" },
+        { "de": "Es regnete den ganzen Tag.", "es": "Llovió todo el día.", "icon": "🌧️" },
+        { "de": "Mehmet öffnete den Späti um sechs.", "es": "Mehmet abrió el Späti a las seis.", "icon": "🏪" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Irregulares: cambia la vocal",
+      "title_de": "Unregelmäßige Verben: neuer Vokal",
+      "icon": "🔀",
+      "es": "Los irregulares (<i>starke Verben</i>) <b>no llevan -te</b>: cambian la vocal de la raíz, como en español «hago → hice». La forma de ich y er/sie/es es la <mark>raíz nueva, sin terminación</mark>: <b>ich ging, er ging</b>. Las demás personas añaden -st, -en, -t, -en.",
+      "de": "Starke Verben ändern den Vokal und haben kein -te. ich und er: keine Endung.",
+      "formula": ["gehen → ich/er *ging*", "ging + *st* → du gingst", "ging + *en* → wir/sie gingen"],
+      "examples": [
+        { "de": "Ich ging früh nach Hause.", "es": "Me fui pronto a casa.", "icon": "🏠" },
+        { "de": "Sophie kam aus München.", "es": "Sophie venía de Múnich.", "icon": "🚆" },
+        { "de": "Wir sahen einen Film von Fatih Akin.", "es": "Vimos una película de Fatih Akin.", "icon": "🎬" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · Las familias de vocales",
+      "title_de": "Vokalfamilien",
+      "icon": "👨‍👩‍👧",
+      "es": "No hay regla fija, pero los irregulares van en <b>familias</b> que suenan parecido. Apréndelos por grupos y en voz alta: si sabes <b>schreiben → schrieb</b>, ya intuyes <b>bleiben → blieb</b>. Más familias: ei → i (schneiden → schnitt), a/au → ie (laufen → lief, fallen → fiel).",
+      "de": "Starke Verben bilden Gruppen mit ähnlichem Vokalwechsel.",
+      "formula": ["ei → *ie*: bleiben → blieb, schreiben → schrieb", "ie → *o*: fliegen → flog, verlieren → verlor", "i → *a*: finden → fand, trinken → trank", "e → *a*: sprechen → sprach, sehen → sah, essen → aß", "a → *u*: fahren → fuhr · a → *ie*: schlafen → schlief"],
+      "examples": [
+        { "de": "Lena schrieb eine lange E-Mail.", "es": "Lena escribió un email largo.", "icon": "📧" },
+        { "de": "Das Flugzeug flog nach Palma.", "es": "El avión volaba a Palma.", "icon": "✈️" },
+        { "de": "Jonas schlief bis Mittag.", "es": "Jonas durmió hasta mediodía.", "icon": "😴" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Mixtos: vocal nueva + te",
+      "title_de": "Mischverben: neuer Vokal + te",
+      "icon": "🧪",
+      "es": "Un grupito pequeño mezcla las dos cosas: <b>cambia la vocal y además lleva -te</b>. Son pocos, pero se usan muchísimo: <b>denken → dachte</b>, <b>bringen → brachte</b>, <b>wissen → wusste</b>, <b>kennen → kannte</b>, <b>nennen → nannte</b>, <b>rennen → rannte</b>, <b>brennen → brannte</b>. Su participio también es mixto: gedacht, gebracht, gewusst, gekannt.",
+      "de": "Mischverben ändern den Vokal und bekommen -te: dachte, brachte, wusste, kannte.",
+      "formula": ["denk → *dach* + *te* → dachte", "wiss → *wuss* + *te* → wusste"],
+      "examples": [
+        { "de": "Ich dachte an meine Familie.", "es": "Pensaba en mi familia.", "icon": "💭" },
+        { "de": "Mehmet brachte uns zwei Tee.", "es": "Mehmet nos trajo dos tés.", "icon": "🍵" },
+        { "de": "Niemand wusste die Antwort.", "es": "Nadie sabía la respuesta.", "icon": "❓" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · Separables: el prefijo, al final",
+      "title_de": "Trennbare Verben",
+      "icon": "✂️",
+      "es": "Los verbos separables (→ A1-23) se separan igual que en presente: el verbo en <b>2.ª posición</b> y el prefijo al <mark>final de la frase</mark>. aufstehen → Ich <b>stand</b> um sieben <b>auf</b>. En una subordinada (con weil, dass…) se vuelven a juntar al final: …, weil ich um sieben <b>aufstand</b>.",
+      "de": "Trennbare Verben: Das Präfix steht am Satzende. Im Nebensatz ist das Verb wieder zusammen.",
+      "formula": ["aufstehen → Ich *stand* um sieben *auf*.", "…, weil ich um sieben *aufstand*."],
+      "examples": [
+        { "de": "Der Zug kam pünktlich an.", "es": "El tren llegó puntual.", "icon": "🚄" },
+        { "de": "Jonas rief seine Mutter an.", "es": "Jonas llamó a su madre.", "icon": "📞" },
+        { "de": "Lena kaufte nach der Arbeit ein.", "es": "Lena hizo la compra después del trabajo.", "icon": "🛒" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 7,
+      "title": "7 · ¿Präteritum o Perfekt?",
+      "title_de": "Präteritum oder Perfekt?",
+      "icon": "⚖️",
+      "es": "Significan lo mismo; cambia el <b>registro</b>. <mark>Escrito</mark> (cuentos, novelas, noticias, informes): Präteritum. <mark>Hablado</mark> (y chats): Perfekt. En el norte se oye más Präteritum al hablar; en el sur, Austria y Suiza, casi solo Perfekt. Siempre en Präteritum, también hablando: <b>war, hatte</b>, los modales y <b>es gab</b> (→ A2-11). Y muy a menudo <b>wusste</b>.",
+      "de": "Schriftlich: Präteritum. Mündlich: Perfekt. Aber war, hatte, Modalverben und wusste auch mündlich.",
+      "formula": ["🗣️ Gestern *habe* ich Pizza *gegessen*.", "📖 Gestern *aß* ich Pizza."],
+      "examples": [
+        { "de": "Ich war gestern im Kino.", "es": "Ayer estuve en el cine.", "icon": "🍿" },
+        { "de": "Wir hatten keine Zeit.", "es": "No teníamos tiempo.", "icon": "⏰" },
+        { "de": "Das wusste ich nicht!", "es": "¡No lo sabía!", "icon": "😮" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Las terminaciones de un vistazo",
+      "title_de": "Die Endungen auf einen Blick",
+      "icon": "🧭",
+      "head": ["Persona", "machen (regular)", "arbeiten (+ ete)", "gehen (irregular)", "denken (mixto)"],
+      "rows": [
+        ["ich", "mach<b>te</b>", "arbeit<b>ete</b>", "<b>ging</b>", "<b>dach</b>te"],
+        ["du", "mach<b>test</b>", "arbeit<b>etest</b>", "ging<b>st</b>", "dach<b>test</b>"],
+        ["er / sie / es", "mach<b>te</b>", "arbeit<b>ete</b>", "<b>ging</b>", "<b>dach</b>te"],
+        ["wir", "mach<b>ten</b>", "arbeit<b>eten</b>", "ging<b>en</b>", "dach<b>ten</b>"],
+        ["ihr", "mach<b>tet</b>", "arbeit<b>etet</b>", "ging<b>t</b>", "dach<b>tet</b>"],
+        ["sie / Sie", "mach<b>ten</b>", "arbeit<b>eten</b>", "ging<b>en</b>", "dach<b>ten</b>"]
+      ],
+      "note": "ich = er/sie/es siempre. wir = sie/Sie siempre. Los irregulares no tienen -te en ninguna persona.",
+      "note_de": "ich = er/sie/es und wir = sie/Sie, in allen Verben."
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Los 20 irregulares que más vas a leer",
+      "title_de": "Die 20 wichtigsten starken Verben",
+      "icon": "📚",
+      "head": ["Infinitivo", "Präteritum", "Perfekt", "Español"],
+      "rows": [
+        ["gehen", "<b>ging</b>", "ist gegangen", "ir"],
+        ["kommen", "<b>kam</b>", "ist gekommen", "venir"],
+        ["sehen", "<b>sah</b>", "hat gesehen", "ver"],
+        ["geben", "<b>gab</b>", "hat gegeben", "dar"],
+        ["essen", "<b>aß</b>", "hat gegessen", "comer"],
+        ["lesen", "<b>las</b>", "hat gelesen", "leer"],
+        ["sprechen", "<b>sprach</b>", "hat gesprochen", "hablar"],
+        ["nehmen", "<b>nahm</b>", "hat genommen", "coger, tomar"],
+        ["helfen", "<b>half</b>", "hat geholfen", "ayudar"],
+        ["finden", "<b>fand</b>", "hat gefunden", "encontrar"],
+        ["trinken", "<b>trank</b>", "hat getrunken", "beber"],
+        ["bleiben", "<b>blieb</b>", "ist geblieben", "quedarse"],
+        ["schreiben", "<b>schrieb</b>", "hat geschrieben", "escribir"],
+        ["fliegen", "<b>flog</b>", "ist geflogen", "volar, ir en avión"],
+        ["fahren", "<b>fuhr</b>", "ist gefahren", "ir (en vehículo), conducir"],
+        ["schlafen", "<b>schlief</b>", "hat geschlafen", "dormir"],
+        ["laufen", "<b>lief</b>", "ist gelaufen", "correr, ir a pie"],
+        ["rufen", "<b>rief</b>", "hat gerufen", "llamar, gritar"],
+        ["stehen", "<b>stand</b>", "hat gestanden", "estar de pie"],
+        ["tun", "<b>tat</b>", "hat getan", "hacer"]
+      ],
+      "note": "Con verbos de movimiento (gehen, kommen, fahren…) el Perfekt va con sein. En el sur dicen también «ist gestanden».",
+      "note_de": "Lerne immer drei Formen: gehen – ging – gegangen."
+    },
+    {
+      "t": "vocab",
+      "title": "Conectores para contar una historia",
+      "title_de": "Wörter zum Erzählen",
+      "icon": "🧵",
+      "wide": true,
+      "cols": 3,
+      "items": [
+        { "de": "es war einmal", "es": "érase una vez", "icon": "🏰", "say": "es vaa áinmaal" },
+        { "de": "eines Tages", "es": "un día", "icon": "📅", "say": "áinəs táaguəs" },
+        { "de": "damals", "es": "entonces, en aquella época", "icon": "🕰️", "say": "dáamaals" },
+        { "de": "zuerst", "es": "primero", "icon": "1️⃣", "say": "tsu'éeast" },
+        { "de": "dann", "es": "luego", "icon": "➡️" },
+        { "de": "danach", "es": "después", "icon": "⏭️" },
+        { "de": "plötzlich", "es": "de repente", "icon": "⚡", "say": "plötsliç" },
+        { "de": "auf einmal", "es": "de golpe", "icon": "💥" },
+        { "de": "kurz darauf", "es": "poco después", "icon": "⏱️" },
+        { "de": "am nächsten Morgen", "es": "a la mañana siguiente", "icon": "🌅" },
+        { "de": "schließlich", "es": "al final, por fin", "icon": "🏁", "say": "shlíisliç" },
+        { "de": "am Ende", "es": "al final", "icon": "🔚" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Mismo pasado, dos registros",
+      "title_de": "Gleiche Zeit, zwei Register",
+      "icon": "⚖️",
+      "es": "Dicen lo mismo. Lo que cambia es dónde y cómo lo usas.",
+      "de": "Beide bedeuten dasselbe. Der Unterschied ist das Register.",
+      "cols": [
+        { "head": "📖 Präteritum", "color": "green", "items": ["Lena <b>ging</b> nach Hause.", "cuentos, novelas, noticias, informes", "en el norte, también al hablar", "war, hatte, konnte, wusste: siempre"] },
+        { "head": "🗣️ Perfekt", "color": "blue", "items": ["Lena <b>ist</b> nach Hause <b>gegangen</b>.", "conversación, chats, emails a amigos", "en el sur, Austria y Suiza: casi solo este", "dos piezas: haben/sein + participio"] }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Cuentos y noticias para leer en voz alta",
+      "title_de": "Märchen und Nachrichten",
+      "items": [
+        { "de": "Es war einmal ein armer Müller.", "say": "es vaa áinmaal áin árma müla", "es": "Érase una vez un molinero pobre.", "icon": "🌾" },
+        { "de": "Er hatte drei Söhne und eine Katze.", "es": "Tenía tres hijos y un gato.", "icon": "🐈" },
+        { "de": "Eines Tages kam ein Fremder ins Dorf.", "es": "Un día llegó un forastero al pueblo.", "icon": "🧳" },
+        { "de": "Die Prinzessin schlief hundert Jahre.", "es": "La princesa durmió cien años.", "icon": "👸" },
+        { "de": "Rotkäppchen brachte der Großmutter Kuchen und Wein.", "es": "Caperucita llevó a la abuela pastel y vino.", "icon": "🧺" },
+        { "de": "Der Wolf fraß die Großmutter.", "say": "deea volf fraas dii gróosmuta", "es": "El lobo se comió a la abuela.", "icon": "🐺" },
+        { "de": "Die Polizei fand das Auto am nächsten Morgen.", "es": "La policía encontró el coche a la mañana siguiente.", "icon": "🚓" },
+        { "de": "Der ICE kam mit zwei Stunden Verspätung an.", "es": "El ICE llegó con dos horas de retraso.", "icon": "🚆" },
+        { "de": "Die Ministerin sprach von einem großen Erfolg.", "es": "La ministra habló de un gran éxito.", "icon": "🎤" },
+        { "de": "Sechs Millionen Menschen besuchten das Oktoberfest.", "es": "Seis millones de personas visitaron el Oktoberfest.", "icon": "🍺" },
+        { "de": "Lena las die Nachricht und lachte laut.", "es": "Lena leyó el mensaje y se rio a carcajadas.", "icon": "😂" },
+        { "de": "Damals wohnte ich in Sevilla und wusste kein Wort Deutsch.", "es": "Entonces vivía en Sevilla y no sabía ni una palabra de alemán.", "icon": "☀️" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "error",
+      "title": "¡Caza al monstruo!",
+      "title_de": "Fang das Monster!",
+      "items": [
+        { "bad": "Er <s>gehte</s> nach Hause.", "good": "Er <b>ging</b> nach Hause.", "why": "gehen es irregular: cambia la vocal y no lleva -te.", "why_de": "gehen ist stark: ging." },
+        { "bad": "Ich <s>denkte</s> an dich.", "good": "Ich <b>dachte</b> an dich.", "why": "denken es mixto: vocal nueva y -te.", "why_de": "denken ist ein Mischverb: dachte." },
+        { "bad": "Sie <s>arbeitte</s> bis spät.", "good": "Sie <b>arbeitete</b> bis spät.", "why": "Raíz en -t: hace falta la e de apoyo.", "why_de": "Stamm auf -t: arbeitete." },
+        { "bad": "Er <s>kamt</s> um zehn.", "good": "Er <b>kam</b> um zehn.", "why": "En Präteritum, er/sie/es no lleva -t: es igual que ich.", "why_de": "Die er-Form hat keine Endung." },
+        { "bad": "Ich <s>wisste</s> das nicht.", "good": "Ich <b>wusste</b> das nicht.", "why": "wissen → wusste, con u y doble s.", "why_de": "wissen → wusste." },
+        { "bad": "Gestern <s>ich sah</s> einen Film.", "good": "Gestern <b>sah ich</b> einen Film.", "why": "El verbo va 2.º aunque esté en pasado: Gestern sah ich…", "why_de": "Das Verb steht an Position 2." },
+        { "bad": "Jonas <s>aufstand</s> um elf.", "good": "Jonas <b>stand</b> um elf <b>auf</b>.", "why": "En la frase principal el prefijo se separa y va al final.", "why_de": "Das Präfix steht am Ende." }
+      ]
+    },
+    {
+      "t": "steps",
+      "title": "Cómo escribir una historia en 5 pasos",
+      "title_de": "So schreibst du eine Geschichte",
+      "color": "orange",
+      "items": [
+        { "es": "¿Es un texto escrito (cuento, noticia, informe, diario)? → Präteritum.", "de": "Schriftlicher Text? → Präteritum." },
+        { "es": "Mira el verbo: ¿regular (+te), irregular (vocal nueva) o mixto (las dos cosas)? Si dudas, busca en la tabla.", "de": "Regelmäßig, stark oder gemischt?" },
+        { "es": "Conjuga: ich = er sin terminación, du -st, wir/sie -en, ihr -t.", "de": "Konjugiere: ich = er, du -st, wir -en, ihr -t." },
+        { "es": "Verbo en 2.ª posición. Si es separable, el prefijo al final: <i>Dann rief ich Lena an.</i>", "de": "Verb auf Position 2, Präfix am Ende." },
+        { "es": "Enlaza con conectores (zuerst, dann, plötzlich, schließlich) y recuerda la inversión: <i>Dann ging ich…</i>", "de": "Verbinde mit zuerst, dann, plötzlich, schließlich." }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "Hablas como un libro",
+      "title_de": "Du sprichst wie ein Buch",
+      "lines": [
+        { "who": "Sophie", "de": "Servus! Was hast du am Wochenende gemacht?", "es": "¡Hola! ¿Qué hiciste el fin de semana?" },
+        { "who": "Tú", "de": "Ich ging ins Museum und danach aß ich eine Weißwurst.", "es": "Fui al museo y después me comí una salchicha blanca." },
+        { "who": "Sophie", "de": "Haha, du sprichst wie ein Buch! Hier sagt man: Ich bin ins Museum gegangen.", "es": "¡Jaja, hablas como un libro! Aquí se dice: «he ido al museo»." },
+        { "who": "Tú", "de": "Also beim Sprechen lieber Perfekt?", "es": "¿O sea que al hablar, mejor el Perfekt?" },
+        { "who": "Sophie", "de": "Genau. Nur war, hatte und die Modalverben sagen wir im Präteritum.", "es": "Exacto. Solo war, hatte y los modales los decimos en Präteritum." },
+        { "who": "Tú", "de": "Und wann brauche ich dann das Präteritum?", "es": "¿Y entonces cuándo necesito el Präteritum?" },
+        { "who": "Sophie", "de": "Beim Schreiben: Geschichten, Berichte, Zeitungsartikel. Und in jedem Märchen!", "es": "Al escribir: historias, informes, artículos de periódico. ¡Y en todos los cuentos!" },
+        { "who": "Tú", "de": "Alles klar. Es war einmal ein Spanier in München…", "es": "Entendido. Érase una vez un español en Múnich…" }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "Truco: los primos ingleses",
+      "title_de": "Trick: die englischen Cousins",
+      "es": "Muchos irregulares tienen un primo inglés con el mismo cambio de vocal: <b>singen – sang</b> (sing – sang), <b>trinken – trank</b> (drink – drank), <b>beginnen – begann</b> (begin – began), <b>schwimmen – schwamm</b> (swim – swam), <b>kommen – kam</b> (come – came). Apréndelos en tríos y en voz alta: <mark>gehen – ging – gegangen</mark>.",
+      "de": "Viele starke Verben sind wie im Englischen: singen – sang, trinken – trank, kommen – kam."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "Elige la forma correcta",
+      "title_de": "Wähle die richtige Form",
+      "icon": "☑️",
+      "es": "Rodea el Präteritum correcto.",
+      "de": "Kreise die richtige Form ein.",
+      "items": [
+        { "q": "Gestern [gehte|ging|gang] ich ins Kino.", "a": "ging" },
+        { "q": "Lena [arbeitete|arbeitte|arbeitet] bis acht.", "a": "arbeitete" },
+        { "q": "Ich [denkte|dachte|dacht] an dich.", "a": "dachte" },
+        { "q": "Wir [sahen|sehten|sah] einen Film.", "a": "sahen" },
+        { "q": "Jonas [schlafte|schlief|schliefte] bis Mittag.", "a": "schlief" },
+        { "q": "Herr Weber [wusste|wisste|wusst] alles.", "a": "wusste" },
+        { "q": "Du [kamst|kamt|kommtest] zu spät.", "a": "kamst" },
+        { "q": "Es [regnete|regnte|regnet] den ganzen Tag.", "a": "regnete" },
+        { "q": "Mehmet [bringte|brachte|brang] uns Tee.", "a": "brachte" },
+        { "q": "Ihr [fuhrt|fahrtet|fuhrst] nach Hamburg.", "a": "fuhrt" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Regular, irregular o mixto?",
+      "title_de": "Regelmäßig, stark oder gemischt?",
+      "icon": "🗂️",
+      "es": "Escribe cada forma en su columna.",
+      "de": "Sortiere die Formen.",
+      "cats": [
+        { "name": "regular (+te)", "words": ["machte", "wohnte", "arbeitete", "kaufte", "öffnete"] },
+        { "name": "irregular", "words": ["ging", "sah", "blieb", "fuhr", "trank"] },
+        { "name": "mixto", "words": ["dachte", "brachte", "wusste", "kannte", "rannte"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "Une infinitivo y Präteritum",
+      "title_de": "Verbinde",
+      "icon": "🔗",
+      "es": "Une cada verbo con su forma de pasado.",
+      "de": "Verbinde Infinitiv und Präteritum.",
+      "pairs": [
+        ["schreiben", "schrieb"],
+        ["fliegen", "flog"],
+        ["finden", "fand"],
+        ["sprechen", "sprach"],
+        ["fahren", "fuhr"],
+        ["schlafen", "schlief"],
+        ["nehmen", "nahm"],
+        ["tun", "tat"]
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de irregulares",
+      "title_de": "Suchrätsel",
+      "icon": "🔍",
+      "es": "Busca las 10 formas de Präteritum. Escribe al lado su infinitivo.",
+      "de": "Finde die 10 Präteritumformen.",
+      "words": ["Ging", "Kam", "Sah", "Fand", "Blieb", "Schrieb", "Dachte", "Wusste", "Brachte", "Kannte"],
+      "clues": ["ging · gehen", "kam · kommen", "sah · sehen", "fand · finden", "blieb · bleiben", "schrieb · schreiben", "dachte · denken", "wusste · wissen", "brachte · bringen", "kannte · kennen"]
+    },
+    {
+      "t": "fill",
+      "title": "Completa con el Präteritum",
+      "title_de": "Ergänze das Präteritum",
+      "icon": "✏️",
+      "es": "Escribe el verbo entre paréntesis en Präteritum.",
+      "de": "Ergänze das Verb im Präteritum.",
+      "items": [
+        { "q": "Lena ___ bis acht Uhr im Büro. (arbeiten)", "a": "arbeitete" },
+        { "q": "Wir ___ den ganzen Abend Karten. (spielen)", "a": "spielten" },
+        { "q": "Jonas ___ seinen Schlüssel nicht. (finden)", "a": "fand" },
+        { "q": "Ich ___ einen Brief an Frau Schmidt. (schreiben)", "a": "schrieb" },
+        { "q": "Ihr ___ zu spät zum Meeting. (kommen)", "a": "kamt" },
+        { "q": "Du ___ die ganze Nacht. (schlafen)", "a": "schliefst" },
+        { "q": "Die Kinder ___ Apfelsaft. (trinken)", "a": "tranken" },
+        { "q": "Herr Weber ___ die Antwort nicht. (wissen)", "a": "wusste" },
+        { "q": "Es ___ drei Tage lang. (regnen)", "a": "regnete" },
+        { "q": "Mehmet ___ uns zwei Döner. (bringen)", "a": "brachte" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "wide": true,
+      "es": "Escribe el Präteritum de wohnen (regular), fahren (irregular) y bringen (mixto).",
+      "de": "Ergänze das Präteritum.",
+      "head": ["Persona", "wohnen", "fahren", "bringen"],
+      "rows": [
+        ["ich", "wohnte", "?fuhr", "?brachte"],
+        ["du", "?wohntest", "?fuhrst", "?brachtest"],
+        ["er / sie / es", "?wohnte", "fuhr", "?brachte"],
+        ["wir", "?wohnten", "?fuhren", "brachten"],
+        ["ihr", "?wohntet", "?fuhrt", "?brachtet"],
+        ["sie / Sie", "?wohnten", "?fuhren", "?brachten"]
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "Un lunes horrible",
+      "title_de": "Ein schrecklicher Montag",
+      "icon": "😫",
+      "es": "Completa la historia con el Präteritum del verbo entre paréntesis.",
+      "de": "Ergänze die Geschichte im Präteritum.",
+      "items": [
+        { "q": "Am Montag ___ ich zu spät auf. (aufstehen)", "a": "stand" },
+        { "q": "Ich ___ keine Zeit für einen Kaffee. (haben)", "a": "hatte" },
+        { "q": "Der Bus ___ mir vor der Nase weg. (wegfahren)", "a": "fuhr" },
+        { "q": "Also ___ ich zur U-Bahn. (laufen)", "a": "lief" },
+        { "q": "Die U-Bahn ___ zwanzig Minuten im Tunnel. (stehen)", "a": "stand" },
+        { "q": "Im Büro ___ Herr Weber schon auf mich. (warten)", "a": "wartete" },
+        { "q": "Ich ___: «Jetzt ist er sauer!» (denken)", "a": "dachte" },
+        { "q": "Aber er ___ nur: «Guten Morgen!» (sagen)", "a": "sagte" },
+        { "q": "Dann ___ ich meinen Laptop. (öffnen)", "a": "öffnete" },
+        { "q": "Er ___ nicht an. Was für ein Tag! (angehen)", "a": "ging" }
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "✅",
+      "es": "Marca V o F.",
+      "de": "Kreuze an: richtig oder falsch?",
+      "items": [
+        { "q": "El Präteritum de gehen es «gehte».", "a": false, "why": "es ging" },
+        { "q": "En Präteritum, ich y er/sie/es tienen la misma forma.", "a": true },
+        { "q": "Los verbos mixtos cambian la vocal y además llevan -te.", "a": true },
+        { "q": "En Baviera y Austria se habla sobre todo en Präteritum.", "a": false, "why": "allí se habla casi solo en Perfekt" },
+        { "q": "arbeiten hace el Präteritum «arbeitete».", "a": true },
+        { "q": "El alemán tiene una forma para «fui» y otra para «iba».", "a": false, "why": "las dos son ging" },
+        { "q": "En cuentos y noticias se usa sobre todo el Präteritum.", "a": true },
+        { "q": "En «Ich stand früh auf» el prefijo auf va al final.", "a": true }
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Qué suena más natural?",
+      "title_de": "Was klingt natürlicher?",
+      "icon": "🎭",
+      "es": "Mira el contexto (🗣️ hablado · 📖 escrito) y elige lo más natural.",
+      "de": "Achte auf den Kontext und wähle.",
+      "items": [
+        { "q": "🗣️ En un bar: Gestern [habe ich Fußball gespielt|spielte ich Fußball].", "a": "habe ich Fußball gespielt" },
+        { "q": "📖 Cuento: Der Prinz [ist in den Wald gegangen|ging in den Wald].", "a": "ging in den Wald" },
+        { "q": "📖 Periódico: Die Ministerin [hat Paris besucht|besuchte Paris].", "a": "besuchte Paris" },
+        { "q": "🗣️ Con amigos: Ich [war|bin gewesen] gestern total müde.", "a": "war" },
+        { "q": "🗣️ Al teléfono: Wir [konnten|haben gekonnt] nicht kommen.", "a": "konnten" },
+        { "q": "🗣️ WhatsApp: Ich [habe den Bus verpasst|verpasste den Bus]!", "a": "habe den Bus verpasst" },
+        { "q": "📖 Novela: Es [regnete|hat geregnet] die ganze Nacht.", "a": "regnete" },
+        { "q": "🗣️ En la oficina: Sorry, das [wusste ich|habe ich gewusst] nicht.", "a": "wusste ich" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "Del Perfekt al Präteritum",
+      "title_de": "Vom Perfekt ins Präteritum",
+      "icon": "🔄",
+      "es": "Pasa cada frase hablada a lenguaje escrito (Präteritum).",
+      "de": "Schreib die Sätze im Präteritum.",
+      "items": [
+        { "q": "Ich habe ein Buch gelesen.", "a": "Ich las ein Buch." },
+        { "q": "Wir sind nach Hamburg gefahren.", "a": "Wir fuhren nach Hamburg." },
+        { "q": "Lena hat einen Kaffee getrunken.", "a": "Lena trank einen Kaffee." },
+        { "q": "Jonas ist zu Hause geblieben.", "a": "Jonas blieb zu Hause." },
+        { "q": "Ich habe an meine Familie gedacht.", "a": "Ich dachte an meine Familie." },
+        { "q": "Herr Weber hat lange telefoniert.", "a": "Herr Weber telefonierte lange." },
+        { "q": "Der Film hat um acht angefangen.", "a": "Der Film fing um acht an." },
+        { "q": "Sophie hat mir einen Brief geschrieben.", "a": "Sophie schrieb mir einen Brief." },
+        { "q": "Ihr habt das nicht gewusst.", "a": "Ihr wusstet das nicht." },
+        { "q": "Mehmet hat den Späti um sechs aufgemacht.", "a": "Mehmet machte den Späti um sechs auf." }
+      ]
+    },
+    {
+      "t": "order",
+      "title": "Ordena la frase",
+      "title_de": "Bring die Wörter in Ordnung",
+      "icon": "🧱",
+      "es": "Ordena las fichas. La mayúscula te dice cuál va primero.",
+      "de": "Bring die Wörter in die richtige Reihenfolge.",
+      "items": [
+        { "q": "einmal / Es / ein König / war", "a": "Es war einmal ein König." },
+        { "q": "ich / einen Film / Gestern / sah", "a": "Gestern sah ich einen Film." },
+        { "q": "auf / um sieben / Jonas / stand", "a": "Jonas stand um sieben auf." },
+        { "q": "es / Plötzlich / an der Tür / klingelte", "a": "Plötzlich klingelte es an der Tür." },
+        { "q": "der Zug / an / Wann / kam / ?", "a": "Wann kam der Zug an?" },
+        { "q": "wohnten / in Madrid / Damals / wir", "a": "Damals wohnten wir in Madrid." },
+        { "q": "ab / Lena / die E-Mail / schickte", "a": "Lena schickte die E-Mail ab." },
+        { "q": "nicht / Ich / das / wusste", "a": "Ich wusste das nicht." }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige el error",
+      "title_de": "Korrigiere den Fehler",
+      "icon": "🚫",
+      "es": "Cada frase tiene un error. Escríbela bien.",
+      "de": "Jeder Satz hat einen Fehler. Korrigiere ihn.",
+      "items": [
+        { "q": "Gestern gehte ich ins Kino.", "a": "Gestern ging ich ins Kino." },
+        { "q": "Ich denkte, du warst krank.", "a": "Ich dachte, du warst krank." },
+        { "q": "Lena arbeitte bis acht.", "a": "Lena arbeitete bis acht." },
+        { "q": "Er kamt um zehn nach Hause.", "a": "Er kam um zehn nach Hause." },
+        { "q": "Wir trinkten Bier im Biergarten.", "a": "Wir tranken Bier im Biergarten." },
+        { "q": "Am Morgen ich stand früh auf.", "a": "Am Morgen stand ich früh auf." },
+        { "q": "Sie wisste die Antwort.", "a": "Sie wusste die Antwort." },
+        { "q": "Jonas aufstand um elf.", "a": "Jonas stand um elf auf." }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce al alemán",
+      "title_de": "Übersetze",
+      "icon": "🌍",
+      "es": "Traduce usando el Präteritum.",
+      "de": "Übersetze ins Deutsche (Präteritum).",
+      "items": [
+        { "q": "Érase una vez una princesa.", "a": "Es war einmal eine Prinzessin." },
+        { "q": "Ayer fui al médico.", "a": "Gestern ging ich zum Arzt." },
+        { "q": "Lena escribió un email.", "a": "Lena schrieb eine E-Mail." },
+        { "q": "Pensaba en ti.", "a": "Ich dachte an dich." },
+        { "q": "No lo sabíamos.", "a": "Wir wussten das nicht." },
+        { "q": "El tren llegó tarde.", "a": "Der Zug kam spät an." },
+        { "q": "Jonas se quedó en casa.", "a": "Jonas blieb zu Hause." },
+        { "q": "De repente vi a Mehmet.", "a": "Plötzlich sah ich Mehmet." }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee la noticia",
+      "title_de": "Lies die Nachricht",
+      "icon": "📰",
+      "es": "Lee esta noticia (inventada). Después marca V o F y contesta.",
+      "de": "Lies den Text und beantworte die Fragen.",
+      "text_title": "Kuh stoppt ICE",
+      "text": [
+        "Fulda. Am Dienstagmorgen erlebten die Fahrgäste im ICE nach Hamburg eine Überraschung: Plötzlich stand eine Kuh auf dem Gleis. Der Zug hielt sofort an. Niemand wusste, woher das Tier kam.",
+        "Der Lokführer stieg aus und rief die Polizei an. Nach einer halben Stunde kamen zwei Polizisten. Die Kuh fand das alles nicht besonders interessant: Sie fraß in aller Ruhe Gras neben den Schienen.",
+        "Schließlich brachte ein Bauer aus dem Nachbardorf das Tier nach Hause. «Sie heißt Berta und war schon immer neugierig», sagte er. Der ICE fuhr mit 90 Minuten Verspätung weiter. Die Fahrgäste nahmen es mit Humor: Viele machten Fotos von Berta."
+      ],
+      "items": [
+        { "q": "Die Kuh fuhr im ICE mit.", "tf": true, "a": false, "why": "sie stand auf dem Gleis" },
+        { "q": "Der Lokführer rief die Polizei an.", "tf": true, "a": true },
+        { "q": "Die Polizei kam sofort.", "tf": true, "a": false, "why": "nach einer halben Stunde" },
+        { "q": "¿Qué hacía la vaca mientras esperaban?", "a": "Sie fraß Gras neben den Schienen (comía hierba)." },
+        { "q": "¿Cuánto retraso tuvo el ICE?", "a": "90 Minuten (hora y media)." },
+        { "q": "Busca 3 irregulares en Präteritum y escribe su infinitivo.", "a": "Ej.: stand → stehen, hielt → halten, kam → kommen, fraß → fressen, fuhr → fahren." }
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno: escribe",
+      "title_de": "Jetzt du: schreib",
+      "icon": "✍️",
+      "es": "Escribe 3-4 frases en Präteritum para cada consigna.",
+      "de": "Schreib 3-4 Sätze im Präteritum.",
+      "items": [
+        { "q": "Empieza un cuento: «Es war einmal…»", "lines": 3, "a": "Ej.: Es war einmal ein kleiner Drache. Er wohnte in einem Wald und hatte keine Freunde. Eines Tages kam ein Mädchen in den Wald…" },
+        { "q": "Escribe una noticia breve (inventada) sobre tu ciudad.", "lines": 3, "a": "Ej.: Gestern Abend feierten tausend Menschen auf der Plaza Mayor. Plötzlich begann es zu regnen. Die Party ging trotzdem weiter." },
+        { "q": "Cuenta por escrito tu primer día en Alemania.", "lines": 3, "a": "Ej.: Ich kam an einem Montag in Berlin an. Zuerst ging ich zum Bürgeramt. Danach trank ich einen Kaffee und rief meine Familie an." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Formo el Präteritum regular: machte, arbeitete.", "de": "Ich bilde das Präteritum regelmäßiger Verben." },
+    { "es": "Me sé los 20 irregulares más comunes: ging, kam, sah…", "de": "Ich kenne die wichtigsten starken Verben." },
+    { "es": "Uso los mixtos: dachte, brachte, wusste, kannte.", "de": "Ich benutze die Mischverben." },
+    { "es": "Separo bien los separables: Ich stand früh auf.", "de": "Ich trenne trennbare Verben richtig." },
+    { "es": "Sé cuándo escribir en Präteritum y cuándo hablar en Perfekt.", "de": "Ich weiß, wann Präteritum und wann Perfekt." },
+    { "es": "Escribo un cuento o una noticia corta.", "de": "Ich schreibe ein Märchen oder eine kurze Nachricht." }
+  ]
+}

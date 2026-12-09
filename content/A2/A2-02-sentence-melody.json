@@ -1,0 +1,844 @@
+{
+  "id": "A2-02",
+  "level": "A2",
+  "kind": "sound",
+  "title": "RITMO <em>Y MELODÍA</em>",
+  "file_title": "Ritmo y melodía de frase",
+  "subtitle": "Satzakzent und Satzmelodie · la palabra estrella y la voz que sube o baja",
+  "icon": "🎵",
+  "map": {
+    "center": "Cada frase tiene <b>una palabra estrella</b> ⭐ (la nueva). Y la voz <b>baja</b> ↘ al mandar y <b>sube</b> ↗ al pedir.",
+    "listen": "Bahnhof",
+    "nodes": [
+      {
+        "title": "La palabra estrella",
+        "icon": "⭐",
+        "color": "green",
+        "items": [
+          "— Wann kommst du?",
+          "— Ich komme <em>morgen</em>."
+        ],
+        "after": "el golpe gordo va en lo <b>nuevo</b>"
+      },
+      {
+        "title": "Compuestos",
+        "icon": "🚉",
+        "color": "blue",
+        "rows": [
+          ["<b>BAHN</b>hof", "<code>báanhoof</code>"],
+          ["<b>KRAN</b>kenhaus", "<code>kránkənhaus</code>"]
+        ],
+        "after": "manda la <b>1.ª parte</b>"
+      },
+      {
+        "title": "Separables",
+        "icon": "☎️",
+        "color": "orange",
+        "rows": [
+          ["<b>AN</b>rufen", "<code>ánruufən</code>"],
+          ["<b>AUF</b>stehen", "<code>áufshteeən</code>"]
+        ],
+        "after": "golpe en el <b>prefijo</b>"
+      },
+      {
+        "title": "Inseparables",
+        "icon": "🔒",
+        "color": "purple",
+        "rows": [
+          ["ver<b>STE</b>hen", "<code>feashtéeən</code>"],
+          ["be<b>ZAH</b>len", "<code>bətsáalən</code>"]
+        ],
+        "after": "be- ver- er-: <b>nunca</b> fuertes"
+      },
+      {
+        "title": "¿Orden o petición?",
+        "icon": "🙏",
+        "color": "pink",
+        "items": [
+          "Mach das Fenster zu! ↘ 😠",
+          "Kannst du bitte…? ↗ 😊"
+        ],
+        "after": "pedir = pregunta que <b>sube</b>"
+      },
+      {
+        "title": "…, oder? ↗",
+        "icon": "🤝",
+        "color": "yellow",
+        "html": "Nuestro «¿no?» es <b>oder?</b> (o <b>ne?</b>), con la voz <b>subiendo</b>: <i>Du bist neu hier, oder?</i>",
+        "art": "🙂"
+      }
+    ],
+    "error": {
+      "title": "Error común",
+      "bad": ["Du bist neu, <b>nein</b>?", "<code>baanhóof</code>"],
+      "good": ["Du bist neu, <b>oder</b>? ↗", "<code>báanhoof</code>"],
+      "note": "«¿no?» no es <i>nein?</i>. Y en los compuestos manda la primera parte, como en <b>FÚT</b>bol."
+    },
+    "mini": {
+      "es": "Escribe la sílaba fuerte:",
+      "de": "Schreib die betonte Silbe.",
+      "items": [
+        { "q": "🚉 Bahnhof → ____", "a": "Bahn" },
+        { "q": "🏥 Krankenhaus → ____", "a": "Kran" },
+        { "q": "☎️ anrufen → ____", "a": "an" },
+        { "q": "🤔 verstehen → ____", "a": "ste" },
+        { "q": "💶 bezahlen → ____", "a": "zah" }
+      ]
+    }
+  },
+  "explain": [
+    {
+      "t": "intro",
+      "title": "¿Qué es el ritmo de frase?",
+      "title_de": "Was ist Satzmelodie?",
+      "icon": "🔎",
+      "es": "Ya sabes dónde va el golpe en cada palabra (→ A1-10). Ahora subimos un piso: la <b>frase</b>. En alemán, cada frase tiene <b>una palabra estrella</b> ⭐ que se lleva el golpe gordo; el resto se dice más flojito y rápido. Y la voz dibuja una melodía: <b>baja</b> ↘ en las órdenes y <b>sube</b> ↗ en las peticiones amables y en el «¿no?» alemán (<i>oder?</i>). <mark>Si lo dices todo igual de fuerte, suenas a robot… o a enfadado.</mark>",
+      "de": "Jeder Satz hat ein wichtigstes Wort mit dem stärksten Akzent. Die Stimme fällt bei Befehlen und steigt bei höflichen Bitten und bei „…, oder?“.",
+      "formula": [
+        "lo *nuevo* = golpe gordo ⭐",
+        "orden ↘ · petición ↗ · …, oder? ↗"
+      ]
+    },
+    {
+      "t": "mouth",
+      "title": "Así se pone la boca",
+      "title_de": "So geht der Mund",
+      "items": [
+        {
+          "part": "jaw",
+          "es": "En la sílaba estrella, <b>abre más la boca</b> y alarga la vocal: <code>báaaanhoof</code>. En las sílabas flojas, la mandíbula casi no se mueve.",
+          "de": "In der betonten Silbe den Mund weiter öffnen und den Vokal dehnen."
+        },
+        {
+          "part": "air",
+          "es": "Más aire y más volumen en la estrella, como si la empujaras. Las palabras de relleno (ich, der, in…) salen con poco aire.",
+          "de": "Mehr Luft und Lautstärke auf dem wichtigsten Wort."
+        },
+        {
+          "part": "voice",
+          "es": "La voz hace de ascensor: en una orden <b>cae</b> al final ↘; en una pregunta amable <b>sube</b> ↗ en la última sílaba fuerte y sigue arriba.",
+          "de": "Die Stimme fällt am Ende (Befehl) oder steigt (Bitte, Frage)."
+        },
+        {
+          "part": "lips",
+          "es": "Truco de actor: <b>sonríe</b> al pedir algo. La voz sale más alta y amable sin que hagas nada más.",
+          "de": "Beim Bitten lächeln: Die Stimme klingt freundlicher."
+        },
+        {
+          "part": "ear",
+          "es": "Escucha la «montaña» de cada frase: <b>una sola cumbre</b>. Tararéala sin palabras (ta-ta-TAA-ta) y luego pon las palabras.",
+          "de": "Hör auf den Gipfel im Satz und summ die Melodie."
+        }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 1,
+      "title": "1 · La palabra estrella",
+      "title_de": "Der Satzakzent",
+      "icon": "⭐",
+      "es": "En cada frase, <b>una</b> palabra se lleva el golpe más fuerte: la que trae la <b>información nueva</b>, lo que de verdad quieres decir. Normalmente está <b>hacia el final</b>. Truco: piensa a qué pregunta respondes. Si te preguntan «¿cuándo?», la estrella es el cuándo. <i>En estos ejemplos va en rojo.</i>",
+      "de": "Das wichtigste, neue Wort bekommt den stärksten Akzent. Meistens steht es am Ende.",
+      "formula": [
+        "Wann? + Ich komme *MORGEN*.",
+        "Wer? + *LENA* kommt morgen."
+      ],
+      "examples": [
+        { "de": "Wann kommst du? Ich komme <em>morgen</em>.", "say": "van komst du? iç kómə mórgən", "es": "¿Cuándo vienes? Vengo mañana.", "icon": "📅" },
+        { "de": "Wer kommt morgen? <em>Lena</em> kommt morgen.", "say": "veea komt mórgən? léena komt mórgən", "es": "¿Quién viene mañana? Lena viene mañana.", "icon": "👩" },
+        { "de": "Ich fahre nach <em>Hamburg</em>.", "say": "iç fáarə naaj hámburk", "es": "Voy a Hamburgo.", "icon": "🚆" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 2,
+      "title": "2 · Las palabras de relleno, flojitas",
+      "title_de": "Kleine Wörter sind schwach",
+      "icon": "🪶",
+      "es": "Las palabras <b>de relleno</b> (ich, du, der, die, ein, in, und, hat, ist…) se dicen flojas, rápidas y casi pegadas. Las palabras <b>con contenido</b> (sustantivos, verbos, adjetivos) llevan su golpe. Resultado: el alemán suena a <b>ta-ta-TAM-ta</b>, con golpes y huecos, y no a ametralladora (ta-ta-ta-ta) como el español. <i>El ritmo a fondo y el acento de contraste (ICH, nicht DU) → C1-01.</i>",
+      "de": "Pronomen, Artikel und Präpositionen spricht man schwach und schnell. Inhaltswörter sind stark.",
+      "examples": [
+        { "de": "Ich gehe in die <em>Stadt</em>.", "say": "iç guéeə in dii shtat", "es": "Voy al centro.", "icon": "🏙️" },
+        { "de": "Wir sind im <em>Büro</em>.", "say": "viia <u>s</u>int im büróo", "es": "Estamos en la oficina.", "icon": "🏢" },
+        { "de": "Er hat ein neues <em>Auto</em>.", "say": "eea hat ain nóiəs áuto", "es": "Tiene un coche nuevo.", "icon": "🚗" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 3,
+      "title": "3 · Compuestos: manda la 1.ª parte",
+      "title_de": "Komposita: vorne betont",
+      "icon": "🚉",
+      "es": "El alemán pega palabras para hacer otras (Bahn «tren» + Hof «patio» = Bahnhof «estación»). El golpe va <mark>siempre en la primera pieza</mark>; las demás se dicen más flojas. Ojo: si la primera pieza empieza por ge- o be-, el golpe va en su raíz: Geburtstag = <code>gəbúuatstaak</code>. <i>Compuestos larguísimos y siglas → B1-01.</i>",
+      "de": "In zusammengesetzten Wörtern ist der erste Teil betont: BAHNhof, KRANkenhaus.",
+      "formula": [
+        "*BAHN* + hof → báanhoof",
+        "*KRAN*ken + haus → kránkənhaus"
+      ],
+      "examples": [
+        { "de": "<der>der Bahnhof</der>", "say": "deea báanhoof", "es": "la estación", "icon": "🚉" },
+        { "de": "<das>das Krankenhaus</das>", "say": "das kránkənhaus", "es": "el hospital", "icon": "🏥" },
+        { "de": "<der>der Kühlschrank</der>", "say": "deea küülshrank", "es": "la nevera", "icon": "🧊" },
+        { "de": "<der>der Fußball</der>", "say": "deea fúusbal", "es": "el fútbol", "icon": "⚽" },
+        { "de": "<die>die Hausaufgabe</die>", "say": "dii háus'aufgaabə", "es": "los deberes", "icon": "📝" },
+        { "de": "<die>die Hauptstadt</die>", "say": "dii háuptshtat", "es": "la capital", "icon": "🏛️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 4,
+      "title": "4 · ¿Separable o inseparable?",
+      "title_de": "Trennbar oder untrennbar?",
+      "icon": "☎️",
+      "es": "Los verbos <b>separables</b> (an-, auf-, ein-, mit-…, → A1-23) llevan el golpe en el <b>prefijo</b>, también cuando se va al final: <i>Kommst du MIT?</i> Los <b>inseparables</b> (be-, ver-, er-, ge-, zer-, ent-, emp-) <mark>nunca</mark> llevan el golpe: va en la raíz. Truco: si el prefijo puede «escaparse» al final de la frase, es fuerte.",
+      "de": "Trennbare Verben sind auf dem Präfix betont (ANrufen), untrennbare auf dem Stamm (verSTEHen).",
+      "formula": [
+        "*AN* + rufen → ánruufən (separable)",
+        "ver + *STE* + hen → feashtéeən (inseparable)"
+      ],
+      "examples": [
+        { "de": "anrufen", "say": "ánruufən", "es": "llamar por teléfono", "icon": "☎️" },
+        { "de": "aufstehen", "say": "áufshteeən", "es": "levantarse", "icon": "⏰" },
+        { "de": "Kommst du <em>mit</em>?", "say": "komst du mit↗", "es": "¿Te vienes?", "icon": "🙋" },
+        { "de": "verstehen", "say": "feashtéeən", "es": "entender", "icon": "🤔" },
+        { "de": "bezahlen", "say": "bətsáalən", "es": "pagar", "icon": "💶" },
+        { "de": "erzählen", "say": "eatséelən", "es": "contar (una historia)", "icon": "🗣️" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 5,
+      "title": "5 · Orden ↘ o petición ↗",
+      "title_de": "Befehl oder Bitte?",
+      "icon": "🙏",
+      "es": "Una <b>orden</b> (imperativo, → A1-28) cae a plomo ↘ y suena seca. Una <b>petición amable</b> es una pregunta (Kannst du…?, Könnten Sie…?, → A2-19) con <b>bitte</b> o <b>mal</b>, y la voz <b>sube</b> ↗ al final. <mark>Con la melodía equivocada, hasta una petición suena a bronca.</mark> <i>Las partículas mal, doch, ja → B2-02.</i>",
+      "de": "Befehle fallen am Ende. Höfliche Bitten sind Fragen mit bitte oder mal, und die Stimme steigt.",
+      "examples": [
+        { "de": "Komm her! ↘", "say": "kom heea↘", "es": "¡Ven aquí! (seco)", "icon": "😠" },
+        { "de": "Kommst du mal her? ↗", "say": "komst du maal heea↗", "es": "¿Vienes un momento?", "icon": "😊" },
+        { "de": "Gib mir das Salz! ↘", "say": "guiip miia das <u>s</u>alts↘", "es": "¡Dame la sal!", "icon": "🧂" },
+        { "de": "Gibst du mir bitte das Salz? ↗", "say": "guiipst du miia bítə das <u>s</u>alts↗", "es": "¿Me pasas la sal, por favor?", "icon": "🙂" },
+        { "de": "Hilf mir! ↘", "say": "hilf miia↘", "es": "¡Ayúdame!", "icon": "🆘" },
+        { "de": "Könnten Sie mir bitte helfen? ↗", "say": "köntən <u>s</u>ii miia bítə hélfən↗", "es": "¿Podría ayudarme, por favor?", "icon": "🤝" }
+      ]
+    },
+    {
+      "t": "rule",
+      "num": 6,
+      "title": "6 · El «¿no?» alemán: …, oder?",
+      "title_de": "Rückfragen: …, oder? …, ne?",
+      "icon": "🤝",
+      "es": "Para pedir confirmación, al final se dice <b>oder?</b> (el más común, en todas partes) o <b>ne?</b> (muy coloquial, sobre todo en el norte). En el sur y en Austria 🇦🇹 oirás <b>gell?</b>; formal y de libro: <b>nicht wahr?</b>. Siempre con la voz <b>subiendo</b> ↗. <mark>Nunca «…, nein?»</mark>: es un calco del español.",
+      "de": "Mit „…, oder?“ oder „…, ne?“ bittet man um Bestätigung. Die Stimme steigt.",
+      "examples": [
+        { "de": "Du bist neu hier, oder? ↗", "say": "du bist noi hiia, óoda↗", "es": "Eres nuevo aquí, ¿no?", "icon": "🆕" },
+        { "de": "Schönes Wetter heute, ne? ↗", "say": "shöönəs véta hóitə, ne↗", "es": "Hace bueno hoy, ¿eh?", "icon": "☀️" },
+        { "de": "Wir sehen uns morgen, oder? ↗", "say": "viia <u>s</u>éeən uns mórgən, óoda↗", "es": "Nos vemos mañana, ¿no?", "icon": "📅" }
+      ]
+    },
+    {
+      "t": "anchors",
+      "title": "Anclas de ritmo en español",
+      "title_de": "Spanische Rhythmus-Anker",
+      "items": [
+        {
+          "de": "Bahnhof",
+          "ipa": "ˈbaːnˌhoːf",
+          "say": "báanhoof",
+          "es": "estación",
+          "icon": "🚉",
+          "anchor": "<b>BAN</b>co 🏦 (●•)",
+          "tip": "Mismo ritmo que «banco»: golpe delante, «hof» flojito. Nunca <s>baanhóof</s>."
+        },
+        {
+          "de": "Fußball",
+          "ipa": "ˈfuːsbal",
+          "say": "fúusbal",
+          "es": "fútbol",
+          "icon": "⚽",
+          "anchor": "<b>FÚT</b>bol ⚽ (●•)",
+          "tip": "¡Igual que en español! Alarga la u: FUUS-bal."
+        },
+        {
+          "de": "Kühlschrank",
+          "ipa": "ˈkyːlʃʁaŋk",
+          "say": "küülshrank",
+          "es": "nevera",
+          "icon": "🧊",
+          "anchor": "<b>CÉS</b>ped 🌱 (●•)",
+          "tip": "Ritmo de «césped». El golpe en la ü larga (labios de u, di i)."
+        },
+        {
+          "de": "Krankenhaus",
+          "ipa": "ˈkʁaŋkn̩ˌhaʊ̯s",
+          "say": "kránkənhaus",
+          "es": "hospital",
+          "icon": "🏥",
+          "anchor": "<b>PÁ</b>jaro 🐦 (●••)",
+          "tip": "Esdrújula, como «pájaro»: KRAN-ken-haus. Nada de <s>krankenháus</s>."
+        },
+        {
+          "de": "anrufen",
+          "ipa": "ˈanˌʁuːfn̩",
+          "say": "ánruufən",
+          "es": "llamar (por teléfono)",
+          "icon": "☎️",
+          "anchor": "<b>MÉ</b>dico 🩺 (●••)",
+          "tip": "Llamas al médico: «MÉ-di-co» = «ÁN-ru-fen». Separable: golpe en an."
+        },
+        {
+          "de": "aufstehen",
+          "ipa": "ˈaʊ̯fˌʃteːən",
+          "say": "áufshteeən",
+          "es": "levantarse",
+          "icon": "⏰",
+          "anchor": "<b>SÁ</b>bado 😴 (●••)",
+          "tip": "El sábado no te levantas: «SÁ-ba-do» = «ÁUF-shte-en»."
+        },
+        {
+          "de": "einkaufen",
+          "ipa": "ˈaɪ̯nˌkaʊ̯fn̩",
+          "say": "áinkaufən",
+          "es": "hacer la compra",
+          "icon": "🛒",
+          "anchor": "<b>MÚ</b>sica 🎧 (●••)",
+          "tip": "Compras con música: «MÚ-si-ca» = «ÁIN-kau-fen»."
+        },
+        {
+          "de": "verstehen",
+          "ipa": "fɛɐ̯ˈʃteːən",
+          "say": "feashtéeən",
+          "es": "entender",
+          "icon": "🤔",
+          "anchor": "pa<b>TA</b>ta 🥔 (•●•)",
+          "tip": "Llana, como «patata»: ver- flojito, el golpe en STE. Nunca <s>férshteen</s>."
+        },
+        {
+          "de": "bezahlen",
+          "ipa": "bəˈtsaːlən",
+          "say": "bətsáalən",
+          "es": "pagar",
+          "icon": "💶",
+          "anchor": "to<b>MA</b>te 🍅 (•●•)",
+          "tip": "Pagas los tomates: «to-MA-te» = «be-TSAA-len». Alarga la a."
+        },
+        {
+          "de": "Geburtstag",
+          "ipa": "ɡəˈbuːɐ̯tsˌtaːk",
+          "say": "gəbúuatstaak",
+          "es": "cumpleaños",
+          "icon": "🎂",
+          "anchor": "ca<b>MI</b>sa 👕 (•●•)",
+          "tip": "Te regalan una camisa: ge- flojo, golpe en BURTS."
+        },
+        {
+          "de": "oder?",
+          "ipa": "ˈoːdɐ",
+          "say": "óoda↗",
+          "es": "¿no?",
+          "icon": "🤝",
+          "anchor": "…, ¿<b>no</b>? ↗",
+          "tip": "Igual que nuestro «¿no?» del final: la voz sube. Sin r: <code>óoda</code>."
+        },
+        {
+          "de": "ne?",
+          "ipa": "nɛ",
+          "say": "ne↗",
+          "es": "¿eh?, ¿no?",
+          "icon": "😉",
+          "anchor": "…, ¿<b>eh</b>? ↗",
+          "tip": "Corto y coloquial, como «¿eh?». Con amigos sí; con Herr Weber, mejor oder."
+        }
+      ]
+    },
+    {
+      "t": "listen",
+      "items": [
+        { "q": "Bahnhof", "es": "estación" },
+        { "q": "Krankenhaus", "es": "hospital" },
+        { "q": "anrufen", "es": "llamar" },
+        { "q": "verstehen", "es": "entender" },
+        { "q": "kannst du bitte", "es": "¿puedes, por favor…?" },
+        { "q": "gell", "es": "¿eh? (sur)" }
+      ]
+    },
+    {
+      "t": "table",
+      "wide": true,
+      "title": "Dónde va el golpe y adónde va la voz",
+      "title_de": "Akzent und Melodie auf einen Blick",
+      "icon": "🧭",
+      "head": ["Caso", "El golpe / la voz", "Ejemplo", "Suena"],
+      "rows": [
+        ["palabra suelta", "1.ª sílaba de la raíz (→ A1-10)", "Arbeit", "<code>árbait</code>"],
+        ["compuesto", "1.ª parte", "Bahnhof, Krankenhaus", "<code>báanhoof</code>, <code>kránkənhaus</code>"],
+        ["separable", "prefijo, aunque se vaya al final", "anrufen · Ich rufe dich an.", "<code>ánruufən</code> · <code>iç rúufə diç an</code>"],
+        ["inseparable", "raíz (be- ver- er- flojos)", "verstehen, bezahlen", "<code>feashtéeən</code>, <code>bətsáalən</code>"],
+        ["frase", "la palabra nueva ⭐", "Ich komme <em>morgen</em>.", "<code>iç kómə mórgən</code>"],
+        ["orden", "voz que cae ↘", "Mach das Fenster zu!", "<code>maj das fénsta tsuu↘</code>"],
+        ["petición", "voz que sube ↗", "Kannst du bitte…?", "<code>kanst du bítə…↗</code>"],
+        ["confirmación", "sube al final ↗", "…, oder? · …, ne?", "<code>óoda↗</code> · <code>ne↗</code>"],
+        ["lista", "sube, sube… y baja ↘", "Milch ↗, Eier ↗ und Brot ↘", "<code>milç↗, áia↗ unt broot↘</code>"]
+      ],
+      "note": "Regla de bolsillo: <b>delante</b> en compuestos y separables, <b>en la raíz</b> con be-/ver-/er-, y en la frase, <b>lo nuevo</b>. ¿Pides o confirmas? ↗. ¿Mandas o terminas? ↘.",
+      "note_de": "Komposita und trennbare Verben: vorne betont. Untrennbare: Stamm. Im Satz: das Neue."
+    },
+    {
+      "t": "stress",
+      "wide": true,
+      "cols": 4,
+      "title": "¿Dónde cae el golpe?",
+      "title_de": "Wo liegt der Akzent?",
+      "icon": "🥁",
+      "es": "La sílaba en MAYÚSCULAS es la fuerte. Fíjate: compuestos y separables, delante; con be-, ver-, er-, ge-, en la raíz.",
+      "de": "Die großgeschriebene Silbe ist betont.",
+      "items": [
+        { "syl": ["Bahn", "hof"], "s": 0, "say": "báanhoof", "es": "estación", "icon": "🚉" },
+        { "syl": ["Kran", "ken", "haus"], "s": 0, "say": "kránkənhaus", "es": "hospital", "icon": "🏥" },
+        { "syl": ["Fahr", "kar", "te"], "s": 0, "say": "fáakartə", "es": "billete", "icon": "🎫" },
+        { "syl": ["Schreib", "tisch"], "s": 0, "say": "shráiptish", "es": "escritorio", "icon": "🖥️" },
+        { "syl": ["an", "ru", "fen"], "s": 0, "say": "ánruufən", "es": "llamar", "icon": "☎️" },
+        { "syl": ["ein", "kau", "fen"], "s": 0, "say": "áinkaufən", "es": "hacer la compra", "icon": "🛒" },
+        { "syl": ["mit", "kom", "men"], "s": 0, "say": "mítkomən", "es": "venir con alguien", "icon": "🙋" },
+        { "syl": ["fern", "se", "hen"], "s": 0, "say": "férn<u>s</u>eeən", "es": "ver la tele", "icon": "📺" },
+        { "syl": ["ver", "ste", "hen"], "s": 1, "say": "feashtéeən", "es": "entender", "icon": "🤔" },
+        { "syl": ["be", "su", "chen"], "s": 1, "say": "bə<u>s</u>úujən", "es": "visitar", "icon": "🏠" },
+        { "syl": ["ver", "ges", "sen"], "s": 1, "say": "feaguésən", "es": "olvidar", "icon": "🙈" },
+        { "syl": ["Ge", "burts", "tag"], "s": 1, "say": "gəbúuatstaak", "es": "cumpleaños", "icon": "🎂" }
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Tres melodías, tres intenciones",
+      "title_de": "Drei Melodien",
+      "icon": "🎢",
+      "es": "Las mismas palabras cambian de tono según adónde vaya la voz al final.",
+      "de": "Dieselben Wörter klingen anders, je nach Melodie.",
+      "cols": [
+        {
+          "head": "😠 Orden ↘",
+          "color": "red",
+          "items": [
+            "imperativo, verbo delante",
+            "la voz cae a plomo",
+            "corta y sin bitte",
+            "Mach das Fenster zu!"
+          ]
+        },
+        {
+          "head": "😊 Petición ↗",
+          "color": "green",
+          "items": [
+            "pregunta: Kannst du…?",
+            "con bitte o mal",
+            "la voz sube al final",
+            "Kannst du bitte das Fenster zumachen?"
+          ]
+        },
+        {
+          "head": "🤝 Confirmación ↗",
+          "color": "blue",
+          "items": [
+            "frase normal + oder? / ne?",
+            "esperas un «sí»",
+            "sube solo en la coletilla",
+            "Das Fenster ist zu, oder?"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "examples",
+      "title": "Frases para leer en voz alta",
+      "title_de": "Sätze zum lauten Lesen",
+      "items": [
+        { "de": "Ich fahre morgen nach <em>Berlin</em>.", "say": "iç fáarə mórgən naaj berlíin", "es": "Mañana voy a Berlín.", "icon": "🚆" },
+        { "de": "Wer hat angerufen? <em>Lena</em> hat angerufen.", "say": "veea hat ángəruufən? léena hat ángəruufən", "es": "¿Quién ha llamado? Ha llamado Lena.", "icon": "📞" },
+        { "de": "Wir treffen uns am <em>Bahnhof</em>.", "say": "viia tréfən uns am báanhoof", "es": "Quedamos en la estación.", "icon": "🚉" },
+        { "de": "Der Zug hat zwanzig Minuten <em>Verspätung</em>.", "say": "deea tsuuk hat tsvántsiç minúutən feashpéetung", "es": "El tren lleva veinte minutos de retraso.", "icon": "⏳" },
+        { "de": "Das Krankenhaus ist neben dem <em>Bahnhof</em>.", "say": "das kránkənhaus ist néebən deem báanhoof", "es": "El hospital está al lado de la estación.", "icon": "🏥" },
+        { "de": "Kannst du bitte das Fenster zumachen? ↗", "say": "kanst du bítə das fénsta tsúumajən↗", "es": "¿Puedes cerrar la ventana, por favor?", "icon": "🪟" },
+        { "de": "Mach das Fenster zu! ↘", "say": "maj das fénsta tsuu↘", "es": "¡Cierra la ventana!", "icon": "😠" },
+        { "de": "Du bist Sophie, oder? ↗", "say": "du bist <u>s</u>ofíi, óoda↗", "es": "Tú eres Sophie, ¿no?", "icon": "👋" },
+        { "de": "Ich brauche Milch ↗, Eier ↗ und Brot ↘.", "say": "iç bráujə milç↗, áia↗ unt broot↘", "es": "Necesito leche, huevos y pan.", "icon": "🛒" },
+        { "de": "Herr Weber, könnten Sie das bitte wiederholen? ↗", "say": "her véeba, köntən <u>s</u>ii das bítə viidahóolən↗", "es": "Señor Weber, ¿podría repetirlo, por favor?", "icon": "👔" },
+        { "de": "Ich verstehe das <em>nicht</em>.", "say": "iç feashtéeə das niçt", "es": "No lo entiendo.", "icon": "😵" },
+        { "de": "Kommst du heute Abend <em>mit</em>? ↗", "say": "komst du hóitə áabənt mit↗", "es": "¿Te vienes esta noche?", "icon": "🍻" }
+      ]
+    },
+    {
+      "t": "errors",
+      "monster": "trampas",
+      "title": "¡Caza las Trampas Españolas!",
+      "title_de": "Fang die spanischen Fallen!",
+      "items": [
+        {
+          "bad": "Du kommst morgen, <s>nein</s>?",
+          "good": "Du kommst morgen, <b>oder</b>? ↗",
+          "why": "El «¿no?» del final es oder? (o ne?). Con nein suena rarísimo.",
+          "why_de": "Rückfrage mit oder? oder ne?, nicht mit nein?"
+        },
+        {
+          "bad": "Bahnhof → <code>baanhóof</code>",
+          "good": "<code>báanhoof</code>",
+          "why": "En los compuestos manda la primera pieza, como en FÚTbol.",
+          "why_de": "Komposita sind vorne betont."
+        },
+        {
+          "bad": "verstehen → <code>férshteen</code>",
+          "good": "<code>feashtéeən</code>",
+          "why": "ver- nunca lleva el golpe. Y sin r vibrante: «fea».",
+          "why_de": "ver- ist unbetont."
+        },
+        {
+          "bad": "anrufen → <code>anrúufən</code>",
+          "good": "<code>ánruufən</code>",
+          "why": "Separable = golpe en el prefijo. También en el participio: ÁNgerufen.",
+          "why_de": "Trennbare Verben: Präfix betont."
+        },
+        {
+          "bad": "Kannst du das Fenster zumachen? ↘ (cayendo)",
+          "good": "Kannst du <b>bitte</b> das Fenster zumachen? ↗",
+          "why": "Si la voz cae, la petición suena a bronca. Sube y añade bitte.",
+          "why_de": "Bitten steigen am Ende."
+        },
+        {
+          "bad": "ICH FAH-RE MOR-GEN NACH BER-LIN (todo igual)",
+          "good": "Ich fahre morgen nach <em>Berlin</em>.",
+          "why": "Hablar en ametralladora agota al oyente. Una estrella y el resto flojito.",
+          "why_de": "Nicht jedes Wort gleich stark: ein Hauptakzent pro Satz."
+        },
+        {
+          "bad": "Herr Weber, geben Sie mir den Bericht! ↘",
+          "good": "Herr Weber, könnten Sie mir bitte den Bericht geben? ↗",
+          "why": "Al jefe no se le dan órdenes: pregunta con Könnten Sie… bitte y sube (→ A2-19).",
+          "why_de": "Zum Chef höflich: Könnten Sie bitte …?"
+        }
+      ]
+    },
+    {
+      "t": "dialogue",
+      "title": "La basura de Jonas",
+      "title_de": "Jonas und der Müll",
+      "lines": [
+        { "who": "Frau Schmidt", "de": "Jonas! Der Müll steht schon wieder im <em>Flur</em>! ↘", "say": "yóonas! deea mül shteet shoon víida im fluua↘", "es": "¡Jonas! ¡La basura está otra vez en el pasillo!" },
+        { "who": "Jonas", "de": "Oh … Entschuldigung, Frau Schmidt.", "say": "oo… entshúldigung, frau shmit", "es": "Oh… Perdón, señora Schmidt." },
+        { "who": "Frau Schmidt", "de": "Bringen Sie ihn bitte heute noch <em>runter</em>! ↘", "say": "bríng-ən <u>s</u>ii iin bítə hóitə noj rúnta↘", "es": "¡Bájela hoy mismo, por favor!" },
+        { "who": "Jonas", "de": "Du hilfst mir, oder? ↗", "say": "du hilfst miia, óoda↗", "es": "Tú me ayudas, ¿no?" },
+        { "who": "Tú", "de": "Klar. Aber machst du dann bitte das Fenster <em>zu</em>? ↗", "say": "klaa. áaba majst du dan bítə das fénsta tsuu↗", "es": "Claro. Pero luego cierras la ventana, ¿vale?" },
+        { "who": "Jonas", "de": "Mach ich! Kommst du danach mit zum <em>Bahnhof</em>? ↗", "say": "maj iç! komst du danáaj mit tsum báanhoof↗", "es": "¡Hecho! ¿Te vienes luego a la estación?" },
+        { "who": "Tú", "de": "Zum Bahnhof? Du fährst doch <em>morgen</em> nach Hamburg, oder? ↗", "say": "tsum báanhoof? du feeast doj mórgən naaj hámburk, óoda↗", "es": "¿A la estación? Te vas mañana a Hamburgo, ¿no?" },
+        { "who": "Jonas", "de": "Nein, <em>heute</em>! … Mein Zug! Tschüss!", "say": "nain, hóitə! … main tsuuk! chüs!", "es": "¡No, hoy! … ¡Mi tren! ¡Adiós!" }
+      ]
+    },
+    {
+      "t": "twister",
+      "title": "Trabalenguas de ritmo",
+      "title_de": "Rhythmus-Zungenbrecher",
+      "items": [
+        {
+          "de": "Bahnhof, Kühlschrank, Krankenhaus: vorne stark und hinten schwach.",
+          "say": "báanhoof, küülshrank, kránkənhaus: fórnə shtark unt híntən shvaj",
+          "es": "Estación, nevera, hospital: fuerte delante y flojo detrás."
+        },
+        {
+          "de": "Ich rufe an, du stehst auf, wir kaufen ein.",
+          "say": "iç rúufə an, du shteest auf, viia káufən ain",
+          "es": "Yo llamo, tú te levantas, nosotros hacemos la compra."
+        },
+        {
+          "de": "Kannst du bitte helfen? ↗ Nein! Hilf dir selbst! ↘",
+          "say": "kanst du bítə hélfən↗ nain! hilf diia <u>s</u>elpst↘",
+          "es": "¿Puedes ayudar, por favor? ¡No! ¡Ayúdate tú solo!"
+        }
+      ]
+    },
+    {
+      "t": "tip",
+      "title": "La montaña rusa",
+      "title_de": "Die Achterbahn",
+      "es": "Imagina cada frase como una montaña rusa 🎢 con <b>una sola cumbre</b>: la palabra nueva ⭐. En compuestos y separables, la cumbre va <b>delante</b> (BAHNhof, ANrufen); con be-, ver-, er-, en la raíz. Y al final del viaje: ¿pides o confirmas? ↗. ¿Mandas o terminas? ↘. <mark>Si dudas, sube: suena más amable.</mark>",
+      "de": "Ein Gipfel pro Satz. Vorne betont: Komposita und trennbare Verben. Bitte und Rückfrage: hoch. Befehl: runter."
+    }
+  ],
+  "exercises": [
+    {
+      "t": "choose",
+      "title": "¿Dónde cae el golpe?",
+      "title_de": "Wo ist der Akzent?",
+      "icon": "🥁",
+      "es": "Rodea la sílaba fuerte de cada palabra.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        { "q": "Bahnhof → [BAHN|HOF]", "a": "BAHN" },
+        { "q": "Krankenhaus → [KRAN|KEN|HAUS]", "a": "KRAN" },
+        { "q": "Kühlschrank → [KÜHL|SCHRANK]", "a": "KÜHL" },
+        { "q": "anrufen → [AN|RU|FEN]", "a": "AN" },
+        { "q": "verstehen → [VER|STE|HEN]", "a": "STE" },
+        { "q": "bezahlen → [BE|ZAH|LEN]", "a": "ZAH" },
+        { "q": "einkaufen → [EIN|KAU|FEN]", "a": "EIN" },
+        { "q": "Fahrkarte → [FAHR|KAR|TE]", "a": "FAHR" },
+        { "q": "erzählen → [ER|ZÄH|LEN]", "a": "ZÄH" },
+        { "q": "Geburtstag → [GE|BURTS|TAG]", "a": "BURTS" }
+      ]
+    },
+    {
+      "t": "classify",
+      "title": "¿Golpe delante o en la raíz?",
+      "title_de": "Präfix oder Stamm?",
+      "icon": "🗂️",
+      "es": "Di cada verbo en voz alta y escríbelo en su columna.",
+      "de": "Sag jedes Verb laut und schreib es in die richtige Spalte.",
+      "cats": [
+        { "name": "☎️ golpe en el prefijo (separable)", "words": ["anrufen", "aufstehen", "einkaufen", "mitkommen", "fernsehen", "zumachen", "ausgehen"] },
+        { "name": "🔒 golpe en la raíz (inseparable)", "words": ["verstehen", "bezahlen", "erzählen", "besuchen", "vergessen", "gehören", "empfehlen"] }
+      ]
+    },
+    {
+      "t": "match",
+      "title": "¿Qué intención tiene?",
+      "title_de": "Was meint die Melodie?",
+      "icon": "🔗",
+      "es": "Une cada frase con lo que expresa su melodía.",
+      "de": "Verbinde Satz und Bedeutung.",
+      "pairs": [
+        ["Mach das Fenster zu! ↘", "orden seca 😠"],
+        ["Kannst du bitte das Fenster zumachen? ↗", "petición amable 😊"],
+        ["Du bist neu hier, oder? ↗", "pido confirmación («¿no?»)"],
+        ["Ich brauche Milch ↗, Eier ↗ und Brot ↘.", "una lista: sube, sube… y baja"],
+        ["Ach so. ↘", "«ah, vale»: lo he entendido"],
+        ["Echt? ↗", "«¿en serio?»: sorpresa"]
+      ]
+    },
+    {
+      "t": "choose",
+      "title": "¿Sube o baja?",
+      "title_de": "Steigt oder fällt die Stimme?",
+      "icon": "🎢",
+      "es": "Rodea la melodía del final: ↗ (sube) o ↘ (baja).",
+      "de": "Kreise ein: ↗ oder ↘?",
+      "items": [
+        { "q": "Komm sofort her! [↗|↘]", "a": "↘" },
+        { "q": "Du bist neu hier, oder? [↗|↘]", "a": "↗" },
+        { "q": "Hast du heute Zeit? [↗|↘]", "a": "↗" },
+        { "q": "Ich heiße Lena. [↗|↘]", "a": "↘" },
+        { "q": "Kannst du bitte das Fenster zumachen? [↗|↘]", "a": "↗" },
+        { "q": "Schön hier, ne? [↗|↘]", "a": "↗" },
+        { "q": "Gib mir das Handy! [↗|↘]", "a": "↘" },
+        { "q": "Ich komme aus Spanien. [↗|↘]", "a": "↘" }
+      ]
+    },
+    {
+      "t": "stressmark",
+      "title": "Rodea la sílaba fuerte",
+      "title_de": "Markiere die betonte Silbe",
+      "icon": "⭕",
+      "es": "Rodea la sílaba fuerte. Recuerda: compuestos y separables, delante; be-, ver-, ge-, nunca.",
+      "de": "Kreise die betonte Silbe ein.",
+      "items": [
+        { "syl": ["Haupt", "stadt"], "s": 0, "es": "capital" },
+        { "syl": ["Haus", "auf", "ga", "be"], "s": 0, "es": "deberes" },
+        { "syl": ["Fuß", "ball"], "s": 0, "es": "fútbol" },
+        { "syl": ["Schreib", "tisch"], "s": 0, "es": "escritorio" },
+        { "syl": ["Mit", "be", "woh", "ner"], "s": 0, "es": "compañero de piso" },
+        { "syl": ["ver", "ges", "sen"], "s": 1, "es": "olvidar" },
+        { "syl": ["be", "su", "chen"], "s": 1, "es": "visitar" },
+        { "syl": ["auf", "ste", "hen"], "s": 0, "es": "levantarse" },
+        { "syl": ["fern", "se", "hen"], "s": 0, "es": "ver la tele" },
+        { "syl": ["Ver", "spä", "tung"], "s": 1, "es": "retraso" }
+      ]
+    },
+    {
+      "t": "fill",
+      "title": "¿Cuál es la palabra estrella?",
+      "title_de": "Welches Wort ist am wichtigsten?",
+      "icon": "⭐",
+      "es": "Lee la pregunta y la respuesta. Escribe la palabra de la respuesta que se lleva el golpe gordo (la que contesta a la pregunta).",
+      "de": "Schreib das Wort mit dem Satzakzent.",
+      "items": [
+        { "q": "Wann kommst du? Ich komme morgen. → ____", "a": "morgen" },
+        { "q": "Wer kommt morgen? Lena kommt morgen. → ____", "a": "Lena" },
+        { "q": "Wohin fährst du? Ich fahre nach Hamburg. → ____", "a": "Hamburg" },
+        { "q": "Was trinkst du? Ich trinke Tee. → ____", "a": "Tee" },
+        { "q": "Wie kommst du? Ich komme mit dem Rad. → ____", "a": "Rad" },
+        { "q": "Wo wohnt Jonas? Jonas wohnt in Kreuzberg. → ____", "a": "Kreuzberg" },
+        { "q": "Wer hat angerufen? Herr Weber hat angerufen. → ____", "a": "Weber" },
+        { "q": "Was isst du? Ich esse einen Döner. → ____", "a": "Döner" }
+      ]
+    },
+    {
+      "t": "tablefill",
+      "title": "Completa la tabla",
+      "title_de": "Ergänze die Tabelle",
+      "icon": "📋",
+      "es": "¿Es separable? ¿Qué sílaba es la fuerte? Completa los huecos.",
+      "de": "Trennbar? Welche Silbe ist betont?",
+      "head": ["Verbo", "¿Separable?", "Sílaba fuerte", "Suena"],
+      "rows": [
+        ["anrufen", "?sí", "?an", "<code>ánruufən</code>"],
+        ["verstehen", "?no", "?ste", "<code>feashtéeən</code>"],
+        ["einkaufen", "sí", "?ein", "<code>áinkaufən</code>"],
+        ["bezahlen", "?no", "?zah", "<code>bətsáalən</code>"],
+        ["mitkommen", "?sí", "mit", "<code>mítkomən</code>"],
+        ["erzählen", "no", "?zäh", "<code>eatséelən</code>"],
+        ["fernsehen", "?sí", "?fern", "<code>férn<u>s</u>eeən</code>"],
+        ["besuchen", "?no", "?su", "<code>bə<u>s</u>úujən</code>"]
+      ]
+    },
+    {
+      "t": "truefalse",
+      "title": "¿Verdadero o falso?",
+      "title_de": "Richtig oder falsch?",
+      "icon": "🤔",
+      "es": "Rodea V (verdadero) o F (falso).",
+      "de": "Richtig oder falsch?",
+      "items": [
+        { "q": "En «Bahnhof» el golpe va en «hof».", "a": false, "why": "manda la 1.ª parte: <code>báanhoof</code>" },
+        { "q": "En los verbos separables, el golpe va en el prefijo: ANrufen.", "a": true },
+        { "q": "be-, ver- y er- nunca llevan el golpe.", "a": true },
+        { "q": "Para pedir confirmación se dice «…, nein?».", "a": false, "why": "se dice «…, oder?» o «…, ne?»" },
+        { "q": "Una orden con la voz cayendo ↘ puede sonar borde.", "a": true },
+        { "q": "En una frase, todas las palabras suenan igual de fuertes.", "a": false, "why": "hay una palabra estrella; pronombres y artículos van flojos" },
+        { "q": "En «Kommst du mit?», mit lleva un golpe fuerte.", "a": true },
+        { "q": "«Geburtstag» lleva el golpe en «Ge».", "a": false, "why": "ge- es átono: <code>gəbúuatstaak</code>" }
+      ]
+    },
+    {
+      "t": "rewrite",
+      "title": "De orden a petición",
+      "title_de": "Vom Befehl zur Bitte",
+      "icon": "🙏",
+      "es": "Convierte cada orden en una petición amable. Empieza con <b>Kannst du bitte…</b> y pon el verbo al final (→ A1-24). Léela con la voz subiendo ↗.",
+      "de": "Mach aus dem Befehl eine höfliche Bitte mit „Kannst du bitte …?“.",
+      "items": [
+        { "q": "Mach das Fenster zu!", "a": "Kannst du bitte das Fenster zumachen? ↗" },
+        { "q": "Ruf Herrn Weber an!", "a": "Kannst du bitte Herrn Weber anrufen? ↗" },
+        { "q": "Kauf Brot!", "a": "Kannst du bitte Brot kaufen? ↗" },
+        { "q": "Bring den Müll runter!", "a": "Kannst du bitte den Müll runterbringen? ↗" },
+        { "q": "Mach die Musik leiser!", "a": "Kannst du bitte die Musik leiser machen? ↗" },
+        { "q": "Räum die Küche auf!", "a": "Kannst du bitte die Küche aufräumen? ↗" },
+        { "q": "Schalt das Licht aus!", "a": "Kannst du bitte das Licht ausschalten? ↗" },
+        { "q": "Komm mit!", "a": "Kannst du bitte mitkommen? ↗" }
+      ]
+    },
+    {
+      "t": "error",
+      "title": "Corrige el golpe",
+      "title_de": "Korrigiere den Akzent",
+      "icon": "🩹",
+      "es": "En cada figurada, la tilde (el golpe) está en el sitio equivocado. Escríbela bien.",
+      "de": "Der Akzent ist falsch. Korrigiere ihn.",
+      "items": [
+        { "q": "Bahnhof → <code>baanhóof</code>", "a": "báanhoof" },
+        { "q": "Krankenhaus → <code>krankənháus</code>", "a": "kránkənhaus" },
+        { "q": "anrufen → <code>anrúufən</code>", "a": "ánruufən" },
+        { "q": "verstehen → <code>féashteeən</code>", "a": "feashtéeən" },
+        { "q": "bezahlen → <code>bétsaalən</code>", "a": "bətsáalən" },
+        { "q": "einkaufen → <code>ainkáufən</code>", "a": "áinkaufən" },
+        { "q": "Fußball → <code>fuusbál</code>", "a": "fúusbal" },
+        { "q": "aufstehen → <code>aufshtéeən</code>", "a": "áufshteeən" },
+        { "q": "besuchen → <code>bé<u>s</u>uujən</code>", "a": "bə<u>s</u>úujən" },
+        { "q": "Geburtstag → <code>guébuuatstaak</code>", "a": "gəbúuatstaak" }
+      ]
+    },
+    {
+      "t": "readaloud",
+      "title": "Lee en voz alta",
+      "title_de": "Lies laut vor",
+      "icon": "📣",
+      "es": "Lee cada frase 3 veces (despacio, normal, rápido) y marca una casilla cada vez. Exagera la palabra estrella y las flechas.",
+      "de": "Lies jeden Satz dreimal und kreuze jedes Mal ein Kästchen an.",
+      "items": [
+        { "q": "Ich komme morgen.", "say": "iç kómə mórgən" },
+        { "q": "Am Bahnhof.", "say": "am báanhoof" },
+        { "q": "Kommst du mit? ↗", "say": "komst du mit↗" },
+        { "q": "Kannst du mir bitte helfen? ↗", "say": "kanst du miia bítə hélfən↗" },
+        { "q": "Mach das Fenster zu! ↘", "say": "maj das fénsta tsuu↘" },
+        { "q": "Du bist neu hier, oder? ↗", "say": "du bist noi hiia, óoda↗" },
+        { "q": "Ich rufe dich später an.", "say": "iç rúufə diç shpéeta an" },
+        { "q": "Ich verstehe das nicht.", "say": "iç feashtéeə das niçt" }
+      ]
+    },
+    {
+      "t": "translate",
+      "title": "Traduce y dilo",
+      "title_de": "Übersetze und sag es",
+      "icon": "🌍",
+      "es": "Traduce al alemán y dilo en voz alta con la melodía correcta.",
+      "de": "Übersetze ins Deutsche und sag es mit der richtigen Melodie.",
+      "items": [
+        { "q": "Eres nuevo aquí, ¿no?", "a": "Du bist neu hier, oder? ↗ (<code>du bist noi hiia, óoda↗</code>)" },
+        { "q": "¿Puedes ayudarme, por favor?", "a": "Kannst du mir bitte helfen? ↗ (<code>kanst du miia bítə hélfən↗</code>)" },
+        { "q": "¡Ven aquí!", "a": "Komm her! ↘ (<code>kom heea↘</code>)" },
+        { "q": "Te llamo mañana.", "a": "Ich rufe dich morgen an. (<code>iç rúufə diç mórgən an</code>)" },
+        { "q": "No lo entiendo.", "a": "Ich verstehe das nicht. (<code>iç feashtéeə das niçt</code>)" },
+        { "q": "El hospital está al lado de la estación.", "a": "Das Krankenhaus ist neben dem Bahnhof. (<code>das kránkənhaus ist néebən deem báanhoof</code>)" },
+        { "q": "Hace buen tiempo hoy, ¿eh?", "a": "Schönes Wetter heute, ne? ↗ (<code>shöönəs véta hóitə, ne↗</code>)" },
+        { "q": "Señor Weber, ¿podría repetirlo, por favor?", "a": "Herr Weber, könnten Sie das bitte wiederholen? ↗ (<code>her véeba, köntən <u>s</u>ii das bítə viidahóolən↗</code>)" }
+      ]
+    },
+    {
+      "t": "reading",
+      "title": "Lee y escucha la melodía",
+      "title_de": "Lies und hör die Melodie",
+      "icon": "📖",
+      "es": "Lee el texto en voz alta, con sus subidas y bajadas. Después contesta.",
+      "de": "Lies den Text laut und beantworte die Fragen.",
+      "text_title": "Mein erster Tag im Büro",
+      "text": [
+        "Lena kommt zu mir und lächelt: „Hallo! Du bist neu hier, oder?“ Ich sage: „Ja, ich komme aus Valencia.“ Dann ruft Herr Weber an. Er ist sehr höflich: „Könnten Sie mir bitte den Bericht schicken?“",
+        "Am Abend schreibt mir Jonas, mein Mitbewohner, nur zwei Wörter: „Kauf Milch!“ Typisch Jonas!"
+      ],
+      "items": [
+        { "q": "¿Qué hace la voz de Lena en «…, oder?»?", "a": "Sube ↗: pide confirmación (= «¿no?»)." },
+        { "q": "Herr Weber pide algo. ¿Con qué melodía y qué palabras?", "a": "Con la voz subiendo ↗: Könnten Sie … bitte …? (petición amable)." },
+        { "q": "En «anrufen», ¿qué sílaba es la fuerte?", "a": "an: <code>ánruufən</code> (separable)." },
+        { "q": "Jonas pide la leche de forma muy amable.", "tf": true, "a": false, "why": "«Kauf Milch!» es una orden seca ↘, sin bitte." },
+        { "q": "«Büro» lleva el golpe en la última sílaba.", "tf": true, "a": true, "why": "es un extranjerismo: <code>büróo</code>" },
+        { "q": "«Mitbewohner» lleva el golpe en «Mit».", "tf": true, "a": true, "why": "compuesto: manda la 1.ª parte" }
+      ]
+    },
+    {
+      "t": "wordsearch",
+      "title": "Sopa de golpes",
+      "title_de": "Buchstabensalat",
+      "icon": "🔎",
+      "es": "Busca 10 palabras. Cada vez que encuentres una, dila en voz alta exagerando la sílaba fuerte.",
+      "de": "Finde 10 Wörter und sag sie laut.",
+      "words": ["Bahnhof", "Kühlschrank", "anrufen", "verstehen", "bezahlen", "einkaufen", "Geburtstag", "Fahrkarte", "oder", "bitte"],
+      "clues": [
+        "Bahnhof · estación",
+        "Kühlschrank · nevera",
+        "anrufen · llamar",
+        "verstehen · entender",
+        "bezahlen · pagar",
+        "einkaufen · hacer la compra",
+        "Geburtstag · cumpleaños",
+        "Fahrkarte · billete",
+        "oder · ¿no? (al final)",
+        "bitte · por favor"
+      ]
+    },
+    {
+      "t": "write",
+      "title": "Tu turno",
+      "title_de": "Du bist dran",
+      "icon": "🎤",
+      "es": "Escribe tus frases, marca con <b>rojo</b> o subrayado la palabra estrella y pon ↗ o ↘ al final. Léelas en voz alta y grábate.",
+      "de": "Schreib Sätze, markiere den Satzakzent und die Melodie.",
+      "items": [
+        { "q": "Pide algo amablemente a tu compañero de piso (Kannst du bitte…?).", "lines": 2, "a": "Ej.: Kannst du bitte den Müll runterbringen? ↗" },
+        { "q": "Confirma algo con …, oder?", "lines": 2, "a": "Ej.: Du kommst heute Abend mit, oder? ↗" },
+        { "q": "Contesta: Wann fährst du nach Hause? (marca la estrella)", "lines": 2, "a": "Ej.: Ich fahre am <em>Freitag</em> nach Hause." }
+      ]
+    }
+  ],
+  "checklist": [
+    { "es": "Pongo el golpe gordo en la <b>palabra nueva</b> de la frase.", "de": "Ich betone das wichtigste Wort im Satz." },
+    { "es": "Digo bien los compuestos: <code>báanhoof</code>, <code>kránkənhaus</code>.", "de": "Ich betone Komposita vorne." },
+    { "es": "Sé que los separables van fuertes delante (<code>ánruufən</code>) y los inseparables no (<code>feashtéeən</code>).", "de": "Ich kenne den Akzent bei trennbaren und untrennbaren Verben." },
+    { "es": "Pido las cosas con <b>Kannst du bitte…?</b> y la voz subiendo ↗.", "de": "Ich bitte höflich mit steigender Melodie." },
+    { "es": "Uso <b>…, oder?</b> en vez de «…, nein?».", "de": "Ich frage nach mit „…, oder?“." },
+    { "es": "Distingo de oído una orden ↘ de una petición ↗.", "de": "Ich höre den Unterschied zwischen Befehl und Bitte." }
+  ]
+}
